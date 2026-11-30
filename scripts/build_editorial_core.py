@@ -123,6 +123,7 @@ for p, rows_out in ((en, en_out), (pt, pt_out), (ja, ja_out), (zh, zh_out)):
     p['entries'] = rows_out
     p['version'] = VERSION
     p['status'] = 'editorial-reviewed'
+    p['english_explanations'] = False  # `description` é do próprio idioma; o inglês fica em description_en
     p['license'] = OWN_LICENSE
     p['sources'] = ['ISHIDA MULTILANG editorial review 2.0 (English pivot ids)', 'VCU14 everyday-vocabulary ranking and environments (ISHIDA MULTILANG)']
     p['notes'] = [NOTE, LEVEL_NOTE]
