@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.5.6",
+  "version": "1.6.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "2288e1b5ea4511fdffa1648fda478635ed5e3dcb31babef9abc44bb3d7153d3f",
-      "version": "2.6.3",
-      "size_bytes": 2452013
+      "sha256": "db8a52bb199d6278c5f1951d5f8a34cf5a72f57d6a9caed934949b04c11ae0b2",
+      "version": "2.7.0",
+      "size_bytes": 2495574
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "a620b16c81932b08848bdf1b1ce213be47a4c4766492ecf2dd9c1595a3a9f05a",
-      "version": "2.6.3",
-      "size_bytes": 2439984
+      "sha256": "87e7d17f7a32d5d9ce104775837363cfb63d334ed9d23537ef738282c97c2e7b",
+      "version": "2.7.0",
+      "size_bytes": 2485846
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "f7e527975373e2979e40eb5c0051059d9f6766c4cbef7ba9a6d09b4898ecac38",
-      "version": "2.6.3",
-      "size_bytes": 4542552
+      "sha256": "04e911c3d1cb1c69ebe32e01de52c5c998c3fa266dccaeb88688464e79a46a4b",
+      "version": "2.7.0",
+      "size_bytes": 4568022
     },
     {
       "id": "es-core-v2",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "1efdeb1dae27c3dd1bdb7e08cf9f19f53ef21a773022e600404f6dcee0282810",
-      "version": "2.6.3",
-      "size_bytes": 2823454
+      "sha256": "e694e29bad5904dc4637598dca01c3171b7f3996631f61982e6fb553290764f5",
+      "version": "2.7.0",
+      "size_bytes": 2835799
     },
     {
       "id": "ko-core-v2",
@@ -939,6 +939,7 @@
     "1.5.2: core 2.5.2.",
     "1.5.3: core 2.5.3.",
     "1.5.4: candidato NOVREV dos quatro núcleos 2.5.4.",
-    "1.5.5: core 2.6.1 — relatos de correção do dono aplicados e 49 palavras novas das importações por foto; anteriores 2.6.0 em v2/previous/."
+    "1.5.5: core 2.6.1 — relatos de correção do dono aplicados e 49 palavras novas das importações por foto; anteriores 2.6.0 em v2/previous/.",
+    "1.6.0: core 2.7.0 — famílias de palavras (campo families, 7 posições fixas); anteriores em v2/previous/."
   ]
 }
