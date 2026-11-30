@@ -1,0 +1,389 @@
+// formato: #grupo idioma: SLOT*linha (base) SLOT=linha ; outra família
+// V verbo A adjetivo S substantivo C contrário G agente Q qualidade D advérbio P "que se pode"
+#1 pt: V*6 S=2 A=4 C=3
+en: V*1 S=2 A=4 C=3
+ja: V*1 S=2
+zh: V*1 S=2
+#3 pt: A*5 D=1 Q=2
+en: A*5 D=1 Q=2 ; A*3 D=6
+ja: A*5 D=1 ; S*2 A=4
+#4 pt: V*5 S=1 G=4
+en: V*5 G=4
+ja: V*5 S=2 G=4
+zh: V*5 G=4
+#6 pt: V*1 S=2
+#7 pt: V*4 S=2 G=3
+ja: V*4 S=2 G=3
+zh: V*4 S=2
+#9 pt: V*1 S=3 A=4
+en: V*1 S=3
+#11 all: S*1 A=2
+#12 pt: A*1 Q=3 V=6
+en: A*1 Q=3
+zh: A*1 Q=3
+#14 pt: V*1 S=2
+ja: V*1 S=2
+#16 pt,en,ja: V*1 S=2
+#18 pt: S*1 Q=3
+en: S*1 A=2 Q=3
+#19 pt,en: V*1 A=3
+#21 pt,en: A*1 C=2 D=3 Q=4
+ja,zh: A*1 C=2 Q=4
+#22 pt,en,ja: A*1 Q=2
+#23 pt: V*2 S=1
+#24 pt,ja: V*1 S=2
+#25 pt: V*1 S=6
+ja: V*1 S=2 ; S*6 V=3
+#27 all: A*1 D=2
+#28 pt: S*1 V=9
+ja: S*1 V=9
+#30 en: V*1 S=2
+#31 pt,en: V*1 G=2
+#32 pt,en: S*1 A=2
+#34 en: V*1 S=2
+#35 en: S*2 A=1
+ja: A*1 Q=2
+#36 all: A*1 D=2
+#37 pt,en,ja: S*2 A=1
+#39 pt,en,ja: V*1 A=2
+#43 pt: V*5 S=1 ; A*3 Q=4 C=7
+en: V*5 S=2 ; A*3 Q=4 C=7
+ja: V*5 S=1 ; S*2 V=6 ; S*4 C=7
+zh: A*3 C=7
+#44 pt,en: S*1 A=2
+#45 pt,en: V*1 S=2
+#46 all: S*1 G=2
+#47 en: S*1 A=2
+#48 pt,en: A*2 D=1
+#49 en: A*2 D=1
+#50 pt: V*1 G=6 A=3 ; A*2 Q=4
+en: V*1 G=6 ; A*2 Q=4 ; A*5 Q=7
+ja,zh: A*2 Q=4
+#52 en,ja: V*1 G=2
+#53 pt,ja: A*1 D=2
+en: A*3 D=2
+#55 pt,en: V*2 S=1
+#56 pt,en,ja: V*2 S=1
+#58 pt: V*1 S=2
+en: V*3 S=2
+#61 pt,en: V*1 S=2 A=3
+#62 pt: V*4 S=3 A=1
+ja: V*4 A=1
+#63 pt,en,ja: V*2 S=1
+#64 pt,en,ja: V*3 S=1
+#65 pt: V*1 A=14 ; V*16 S=4
+ja: S*4 V=16 ; S*7 A=6
+#66 pt: A*2 D=1 V=6 S=3
+en: A*2 D=1
+ja: S*3 V=6
+#69 pt,en: V*1 A=2
+#70 pt,en,zh: A*1 D=2
+#72 pt: S*10 A=2 ; A*3 D=12 ; A*13 Q=5
+en: S*10 A=2 ; A*11 D=12
+#73 pt,en: V*1 S=2
+#74 pt,en: S*1 A=2
+#75 all: A*1 Q=2
+#77 pt,en: A*1 Q=2
+#78 pt,en,zh: V*1 S=2
+#79 all: A*3 D=1
+#81 pt,en: A*2 Q=1
+#82 pt,en,ja: A*1 D=3
+#83 pt,en,ja: V*2 S=1
+#84 pt,en: V*1 S=2
+#85 pt,en,zh: V*1 C=2
+#88 pt,en,zh: V*2 A=1
+#89 pt,en: A*3 D=4
+#90 pt: V*1 S=2
+#91 pt,en: S*3 A=2
+#93 pt: V*2 S=1
+#94 pt,en: S*1 A=2
+#95 pt: S*6 G=1
+en: S*6 A=5
+#96 pt,ja: V*1 S=3
+en: V*1 S=2
+#97 pt,en,ja: V*3 S=2
+#98 pt,ja: A*1 S=2
+#99 pt,en,ja: V*2 S=1
+#103 en: A*1 D=2
+#105 pt,en,ja: A*1 Q=2
+#107 pt: V*1 A=2 S=4
+en: V*1 A=2 ; S*4 A=3
+ja: S*4 V=1 A=2
+#108 pt,en: S*3 A=2
+#110 pt,en: V*1 S=2
+#111 pt: A*1 D=2 V=3
+zh: A*1 D=2
+#112 pt,en: S*2 A=1
+#113 pt: V*3 S=1 A=2
+en: V*3 A=2
+ja: S*1 A=2 V=3
+#116 pt: A*1 Q=3
+en,ja: A*1 D=2 Q=3
+#117 pt,en: S*1 A=2
+#119 pt,en: S*2 A=1
+#120 pt,en,ja: V*1 A=2
+#121 pt,en: S*1 A=2
+#124 pt,en,ja: V*1 S=2
+#125 pt,en,ja: V*1 S=2
+#126 pt,ja: V*1 G=3
+#127 pt,ja: A*1 Q=2
+#131 pt: V*3 S=2 A=1
+en: V*3 A=1
+ja: S*2 V=3
+#136 pt,en: V*1 A=2
+#138 pt,en,ja: V*1 A=2
+// #139 printer: instrumento não é agente
+#140 pt,en: V*1 G=2 S=3
+ja: V*1 G=2
+#143 pt: V*3 S=2
+#147 pt: S*1 G=3
+#148 en: S*2 A=1
+#149 en: S*2 A=1
+#150 en: S*2 A=1
+#151 pt,en: V*1 S=2
+#157 pt,en: S*3 A=1
+#166 pt: S*1 A=2
+#168 pt,ja: V*2 S=1
+// instrumentos (impressora, carregador, borracha) não entram como agente
+#170 pt,en: S*4 A=2
+#174 pt,en: V*1 S=2
+#175 pt,en,zh: V*1 S=2
+#176 pt: S*1 A=2
+#178 pt,en,ja,zh: A*1 Q=2
+#179 pt: A*6 D=2 ; A*3 D=5
+en: A*6 D=2 ; A*3 D=5 ; A*7 D=4
+#182 pt,en: V*1 S=2
+ja: V*1 S=3
+#183 pt,en: V*2 S=1
+#184 pt: A*1 Q=2 C=4
+en: A*1 C=4 ; A*3 Q=2
+ja,zh: V*1 C=4
+#186 pt: A*1 S=2
+#189 pt,en: S*1 A=2
+#190 en: S*1 A=2
+#191 pt,en: A*1 S=2 D=3
+#192 all: S*1 A=2
+#194 en: S*1 A=2
+#196 pt,en,ja: S*1 A=2
+#197 pt: A*1 D=5 ; S*2 A=6
+en: A*1 D=5 ; S*2 A=6 ; A*4 D=3
+#198 pt,en: S*1 A=2
+#199 pt,en: S*1 G=3
+#200 pt,en: A*2 Q=3
+#201 pt,en,zh: A*1 D=2
+#203 pt,ja: A*1 D=3
+en: A*1 D=5
+#204 pt,ja: V*1 S=2
+#205 pt,ja: V*2 S=1
+#206 pt,en: V*1 S=2
+#207 pt: A*3 D=4 ; V*5 S=2 G=1
+en: A*3 D=4 ; V*5 S=2 G=1
+ja: A*3 D=4 ; V*5 G=1
+zh: A*3 D=4
+#208 pt,en: S*4 A=3
+#210 pt: A*1 D=4 ; S*3 A=6
+en: A*1 D=4 ; S*3 A=6 G=8
+ja: A*1 D=4 ; S*3 A=6 G=8
+zh: S*3 A=6 G=8
+#211 pt,en: V*3 S=1
+ja: S*1 V=3
+#212 pt,en,ja: V*2 S=1
+#214 pt,ja: V*1 S=3
+#215 pt: V*2 S=1
+#216 all: S*1 A=3 G=4
+#217 pt,en,ja: A*1 Q=3
+#218 pt,en: S*1 A=2
+#219 pt,en,ja: S*2 A=1
+#220 pt,en: S*1 A=2
+#221 pt,en,ja: A*1 D=2
+#222 en,zh: S*1 A=2
+#223 pt,en: S*1 A=2 D=4
+ja,zh: A*2 D=4
+#224 pt: V*3 S=1
+#225 pt,ja: V*1 S=2
+#227 pt: V*1 S=2
+en,ja: V*1 S=3
+#228 pt: V*2 A=1 S=3
+en,ja: V*2 A=1
+#229 pt,en,zh: S*1 A=2
+#230 pt: V*2 S=1
+ja: S*1 V=2
+#231 pt,en: V*1 S=2
+#232 pt,en: V*1 A=2 S=3
+#233 pt,en,ja: S*1 A=2
+#234 pt,en: S*2 A=1
+#235 pt: V*2 S=4
+en: V*2 A=1 S=5
+ja: A*1 V=2
+#237 pt,en: V*3 S=1
+ja: S*1 V=4
+#238 pt,ja: A*3 D=1
+en: A*4 D=1 ; A*3 D=2
+#239 pt,en: V*1 A=2
+#240 pt,en: A*1 D=2
+#241 pt,en,zh: S*1 A=2
+#243 en,ja,zh: A*2 D=1
+#244 pt,en: A*3 D=2
+#245 pt,en: A*2 D=1
+#246 pt,ja: V*3 S=5
+en: V*3 G=1 S=4
+#247 pt: V*2 S=1 A=3
+en,ja: V*2 S=1
+#248 pt: V*2 S=3 G=1
+en: V*2 S=3
+#249 en: V*3 S=1
+#250 pt,en: V*3 S=2
+ja: S*2 V=3
+#251 en,ja: A*1 D=2
+pt: A*3 D=2
+#253 all: A*3 D=1
+#256 pt: V*3 G=1 S=2
+en: V*3 G=1
+#259 pt,en,zh: A*3 D=1
+#260 pt,en: V*5 S=4
+ja: S*4 V=5
+#261 pt,en: A*1 Q=2
+ja,zh: S*2 A=1
+#262 pt: V*2 S=1
+#263 pt,en: V*1 S=2
+#264 pt,en: V*4 S=3 ; S*1 A=2
+#265 pt: S*3 A=2
+#267 pt,ja: V*2 S=1
+#268 pt,en: V*1 S=2
+#269 pt,en,ja: S*1 G=2
+#270 pt,en: S*1 A=2
+#271 pt,en,zh: S*1 A=3
+#272 pt,en,ja: S*1 A=2
+#274 pt,en,zh: S*1 A=2
+#275 en: S*1 A=2
+#278 pt,en,ja: A*3 Q=1
+#279 pt: V*2 S=1
+ja: S*1 V=2
+#280 pt,en: V*1 S=2
+#281 pt,ja: V*2 S=1
+#282 pt: V*3 S=1
+ja: S*1 V=3
+#283 en: S*2 A=1
+#284 pt,en: S*2 A=1
+#285 pt,en,zh: S*2 A=1
+#288 all: S*2 A=1
+#290 en: V*1 A=2
+#291 pt: V*2 A=1
+#294 en,ja: V*1 S=2
+#295 pt,en: V*2 S=1
+#297 pt: V*2 S=1
+ja: S*1 V=2
+#298 pt,en,ja: A*2 D=1
+#301 pt: V*2 S=1
+ja: S*1 V=2
+#302 en: V*1 S=2
+#303 pt,en,ja: S*2 A=1
+#304 pt,en: A*1 Q=2
+#305 pt,en: V*1 S=2
+#306 pt,en: V*3 S=1 A=2
+ja: V*3 S=1
+#307 pt,en: V*1 S=2
+#308 pt,en: V*2 S=3 A=1
+ja: S*3 V=2
+#309 all: S*2 G=3
+#310 pt,en: V*1 S=2
+ja: S*2 V=1
+#311 en: S*1 A=2
+#314 pt,en: A*1 S=3
+#315 en: V*2 S=1
+ja: S*1 V=2
+#316 pt: V*7 S=2
+en: S*2 A=4
+#317 pt,en: V*2 A=1
+#318 en,ja: V*2 S=1
+#319 pt,en: S*2 G=1
+#320 pt,en: S*2 A=1
+#321 pt: V*1 S=2
+ja: S*2 V=1
+#323 pt,en: S*1 G=2
+#325 pt,en: S*2 A=3 D=1
+#326 pt: S*4 A=3
+ja,zh: S*2 A=3
+#328 pt,en: V*1 S=2
+#329 pt,en,zh: A*2 C=1
+#330 pt: V*2 S=1
+en: V*2 S=3
+#333 en: V*1 S=2
+#334 pt,en: A*1 Q=2
+ja,zh: S*2 C=3
+#335 pt,en,ja: V*1 S=2
+#336 pt: S*3 A=1
+#337 pt,ja: V*1 S=2
+#338 pt,en: V*2 A=1
+#339 pt: S*1 V=2
+#340 pt,en: S*1 A=2
+#342 pt,en: V*2 S=1
+ja: S*1 V=2
+#343 pt: V*2 S=1
+ja: V*2 S=3
+#344 pt,en,ja: V*4 S=3
+#346 pt,en: V*2 S=1
+#347 pt,en: S*1 G=2
+#348 pt,en: V*2 S=1
+ja: S*1 V=2
+#349 en: S*2 A=1
+#350 pt,en: V*2 S=1
+ja: S*1 V=2
+#351 pt: V*2 S=1
+#352 pt,en,ja: V*1 G=2
+#353 pt,en: S*2 A=1
+#354 pt,en: S*1 A=2
+#356 pt,en: S*5 A=3 D=1
+ja: A*3 D=1
+#357 all: S*2 G=1
+#358 pt,en: S*2 A=1
+#359 pt,en: V*3 A=2
+#360 pt,en: S*2 D=1
+#361 pt,en: V*1 S=3
+#363 pt,en: A*1 D=2
+#364 pt,en: A*2 D=1
+#366 pt,en,ja: V*2 S=1
+#367 pt,en: V*2 S=1
+ja: S*1 V=2
+#370 pt,en,zh: S*2 A=1
+#376 pt,en: V*2 S=1
+#377 pt,en: V*1 A=3
+#378 pt,en: A*2 Q=1
+#385 pt,en: V*2 S=1
+#388 pt,en: S*2 C=1
+#389 pt,en: V*2 S=1
+ja: S*1 V=2
+#392 pt,en: A*2 Q=1
+#393 pt,en: S*1 C=2
+#394 en,ja: V*1 S=2
+#395 all: A*2 C=1
+#397 pt,en,zh: S*3 A=2
+#398 pt,en: V*1 S=2
+#399 pt,en: V*1 S=2
+#403 pt: S*3 A=2
+#404 pt,en: V*1 C=2
+#405 pt: V*2 S=1
+#406 pt,en,zh: S*1 A=2
+#409 pt: V*2 S=1
+ja: S*1 V=2
+#412 pt,en: V*2 G=1
+#413 pt: V*2 S=1
+#415 pt: V*1 S=2
+ja: S*2 V=1
+#417 pt: V*2 S=1
+#419 pt,en: S*1 A=2
+#422 pt,en: S*1 A=2
+#425 pt,en,zh: S*2 A=1 G=3
+#427 pt,en,zh: S*2 A=1
+#428 pt,en: V*2 A=1
+#434 pt,en,ja: V*2 A=1
+#436 all: S*2 G=1
+#438 en: V*2 S=1
+#439 en: V*2 S=1
+ja: S*1 V=2
+#441 pt,ja: V*2 S=1
+#442 pt,ja: S*1 V=2
+#444 pt: V*2 S=1
+#445 pt: V*1 C=2
+#446 pt: V*2 S=1
+ja: S*1 V=2
