@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.7.3",
+ "version": "2.7.4",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -32075,13 +32075,14 @@
     "grammar"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "最初の",
+   "text": "最初",
    "alternatives": [
+    "最初の",
     "一番目の",
     "初めの"
    ],
-   "reading": "さいしょの",
-   "romanization": "saisho no",
+   "reading": "さいしょ",
+   "romanization": "saisho",
    "class_real": "noun + の",
    "study_tier": "expansão estruturante",
    "study_priority": 954,
@@ -33015,8 +33016,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "なぜなら",
    "alternatives": [
-    "から",
-    "ので",
     "だって"
    ],
    "reading": "なぜなら",
@@ -33031,7 +33030,7 @@
    ],
    "study_tier": "núcleo inicial",
    "study_priority": 33,
-   "description": "あとに理由を述べるときに使う言葉。文のはじめにも置ける。話し言葉では「だって」「から」「ので」でも言える。",
+   "description": "前に言ったことの理由を、あとから説明するときに文のはじめに置く言葉。「なぜなら、雨が降っているからだ」のように、文の終わりの「から」「ので」といっしょに使う。質問の「なぜ」とちがい、答える側の言葉。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": []
@@ -33523,14 +33522,15 @@
     "actions"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "必要だ",
+   "text": "必要",
    "alternatives": [
+    "必要だ",
     "要る",
     "必要とする",
     "いる"
    ],
-   "reading": "ひつようだ",
-   "romanization": "hitsuyou da",
+   "reading": "ひつよう",
+   "romanization": "hitsuyou",
    "class_real": "na-adjective (nominal adjective)",
    "study_tier": "inicial",
    "study_priority": 39,
@@ -33915,7 +33915,7 @@
    "class_real": "interrogative adverb",
    "study_tier": "inicial",
    "study_priority": 45,
-   "description": "理由やわけをたずねる言葉。「なぜ行かないの」のように使う。会話では「どうして」ともよく言う。",
+   "description": "理由やわけをたずねる言葉。「なぜ行かないの」のように質問で使う。会話では「どうして」「なんで」ともよく言う。理由を答えるときは「なぜなら〜からだ」と言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": []
@@ -34486,10 +34486,12 @@
     "grammar"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "最後の",
-   "alternatives": [],
-   "reading": "さいごの",
-   "romanization": "saigo no",
+   "text": "最後",
+   "alternatives": [
+    "最後の"
+   ],
+   "reading": "さいご",
+   "romanization": "saigo",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 977,
@@ -36020,13 +36022,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "自分の",
+   "text": "自分",
    "alternatives": [
     "自分の",
     "自身の"
    ],
-   "reading": "じぶんの",
-   "romanization": "jibun no",
+   "reading": "じぶん",
+   "romanization": "jibun",
    "class_real": "pronoun + の",
    "study_tier": "cedo",
    "study_priority": 990,
@@ -36935,10 +36937,12 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "確かな",
-   "alternatives": [],
-   "reading": "たしかな",
-   "romanization": "tashika na",
+   "text": "確か",
+   "alternatives": [
+    "確かな"
+   ],
+   "reading": "たしか",
+   "romanization": "tashika",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2397,
@@ -37375,12 +37379,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "無料の",
+   "text": "無料",
    "alternatives": [
+    "無料の",
     "ただ"
    ],
-   "reading": "むりょうの",
-   "romanization": "muryou no",
+   "reading": "むりょう",
+   "romanization": "muryou",
    "class_real": "noun + の",
    "study_priority": 3059,
    "user_hint": "",
@@ -37405,10 +37410,12 @@
     "time"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "二番目の",
-   "alternatives": [],
-   "reading": "にばんめの",
-   "romanization": "nibanme no",
+   "text": "二番目",
+   "alternatives": [
+    "二番目の"
+   ],
+   "reading": "にばんめ",
+   "romanization": "nibanme",
    "class_real": "noun + の",
    "study_priority": 3060,
    "description": "一番目の次の。",
@@ -37904,10 +37911,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "本当の",
-   "alternatives": [],
-   "reading": "ほんとうの",
-   "romanization": "hontou no",
+   "text": "本当",
+   "alternatives": [
+    "本当の"
+   ],
+   "reading": "ほんとう",
+   "romanization": "hontou",
    "class_real": "noun + の",
    "study_priority": 3074,
    "user_hint": "",
@@ -38327,10 +38336,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "公共の",
-   "alternatives": [],
-   "reading": "こうきょうの",
-   "romanization": "koukyou no",
+   "text": "公共",
+   "alternatives": [
+    "公共の"
+   ],
+   "reading": "こうきょう",
+   "romanization": "koukyou",
    "class_real": "noun + の",
    "study_priority": 3083,
    "user_hint": "",
@@ -38755,9 +38766,7 @@
    "description": "どんな物でも。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100146"
+   "antonyms": []
   },
   {
    "id": "ja:en:000000245",
@@ -39005,10 +39014,12 @@
     "quantities"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "十分な",
-   "alternatives": [],
-   "reading": "じゅうぶんな",
-   "romanization": "juubun na",
+   "text": "十分",
+   "alternatives": [
+    "十分な"
+   ],
+   "reading": "じゅうぶん",
+   "romanization": "juubun",
    "class_real": "na-adjective",
    "study_priority": 3098,
    "description": "必要なだけある。",
@@ -39060,10 +39071,12 @@
     "household_problems"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "いっぱいの",
-   "alternatives": [],
-   "reading": "いっぱいの",
-   "romanization": "ippai no",
+   "text": "いっぱい",
+   "alternatives": [
+    "いっぱいの"
+   ],
+   "reading": "いっぱい",
+   "romanization": "ippai",
    "class_real": "noun/adverb + の",
    "study_priority": 3100,
    "description": "物が中にたくさん入っている、または人などで場所が埋まっている状態を表す。",
@@ -40910,10 +40923,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "アメリカの",
-   "alternatives": [],
-   "reading": "アメリカの",
-   "romanization": "amerika no",
+   "text": "アメリカ",
+   "alternatives": [
+    "アメリカの"
+   ],
+   "reading": "アメリカ",
+   "romanization": "amerika",
    "class_real": "noun + の",
    "study_priority": 3132,
    "user_hint": "",
@@ -41590,10 +41605,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "一般の",
-   "alternatives": [],
-   "reading": "いっぱんの",
-   "romanization": "ippan no",
+   "text": "一般",
+   "alternatives": [
+    "一般の"
+   ],
+   "reading": "いっぱん",
+   "romanization": "ippan",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2398,
@@ -41822,13 +41839,14 @@
     "quantities"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "全部の",
+   "text": "全部",
    "alternatives": [
+    "全部の",
     "丸ごと",
     "全体の"
    ],
-   "reading": "ぜんぶの",
-   "romanization": "zenbu no",
+   "reading": "ぜんぶ",
+   "romanization": "zenbu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1010,
@@ -42213,13 +42231,14 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "大切な",
+   "text": "大切",
    "alternatives": [
+    "大切な",
     "大事な",
     "重要な"
    ],
-   "reading": "たいせつな",
-   "romanization": "taisetsu na",
+   "reading": "たいせつ",
+   "romanization": "taisetsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 87,
@@ -42891,10 +42910,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "社会の",
-   "alternatives": [],
-   "reading": "しゃかいの",
-   "romanization": "shakai no",
+   "text": "社会",
+   "alternatives": [
+    "社会の"
+   ],
+   "reading": "しゃかい",
+   "romanization": "shakai",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2403,
@@ -43283,13 +43304,14 @@
     "family_social"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "一つの",
+   "text": "一つ",
    "alternatives": [
+    "一つの",
     "たった一つの",
     "ただ一つの"
    ],
-   "reading": "ひとつの",
-   "romanization": "hitotsu no",
+   "reading": "ひとつ",
+   "romanization": "hitotsu",
    "class_real": "numeral + の",
    "study_tier": "inicial",
    "study_priority": 98,
@@ -43798,10 +43820,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "本当の",
-   "alternatives": [],
-   "reading": "ほんとうの",
-   "romanization": "hontou no",
+   "text": "本当",
+   "alternatives": [
+    "本当の"
+   ],
+   "reading": "ほんとう",
+   "romanization": "hontou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1030,
@@ -45249,10 +45273,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "国際的な",
-   "alternatives": [],
-   "reading": "こくさいてきな",
-   "romanization": "kokusaiteki na",
+   "text": "国際的",
+   "alternatives": [
+    "国際的な"
+   ],
+   "reading": "こくさいてき",
+   "romanization": "kokusaiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "expansão cotidiana",
    "study_priority": 2413,
@@ -45313,13 +45339,14 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "可能な",
+   "text": "可能",
    "alternatives": [
+    "可能な",
     "できる",
     "ありうる"
    ],
-   "reading": "かのうな",
-   "romanization": "kanou na",
+   "reading": "かのう",
+   "romanization": "kanou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 120,
@@ -45369,10 +45396,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "期限の",
-   "alternatives": [],
-   "reading": "きげんの",
-   "romanization": "kigen no",
+   "text": "期限",
+   "alternatives": [
+    "期限の"
+   ],
+   "reading": "きげん",
+   "romanization": "kigen",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2416,
@@ -45396,10 +45425,12 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "幸せな",
-   "alternatives": [],
-   "reading": "しあわせな",
-   "romanization": "shiawase na",
+   "text": "幸せ",
+   "alternatives": [
+    "幸せな"
+   ],
+   "reading": "しあわせ",
+   "romanization": "shiawase",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 121,
@@ -46151,10 +46182,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "特別な",
-   "alternatives": [],
-   "reading": "とくべつな",
-   "romanization": "tokubetsu na",
+   "text": "特別",
+   "alternatives": [
+    "特別な"
+   ],
+   "reading": "とくべつ",
+   "romanization": "tokubetsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "expansão cotidiana",
    "study_priority": 2423,
@@ -47124,10 +47157,12 @@
     "functional_grammar"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "三番目の",
-   "alternatives": [],
-   "reading": "さんばんめの",
-   "romanization": "sanbanme no",
+   "text": "三番目",
+   "alternatives": [
+    "三番目の"
+   ],
+   "reading": "さんばんめ",
+   "romanization": "sanbanme",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2436,
@@ -47864,10 +47899,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "主要な",
-   "alternatives": [],
-   "reading": "しゅような",
-   "romanization": "shuyou na",
+   "text": "主要",
+   "alternatives": [
+    "主要な"
+   ],
+   "reading": "しゅよう",
+   "romanization": "shuyou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "expansão cotidiana",
    "study_priority": 2452,
@@ -48043,13 +48080,14 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "簡単な",
+   "text": "簡単",
    "alternatives": [
+    "簡単な",
     "易しい",
     "楽な"
    ],
-   "reading": "かんたんな",
-   "romanization": "kantan na",
+   "reading": "かんたん",
+   "romanization": "kantan",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 138,
@@ -48172,10 +48210,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "政治の",
-   "alternatives": [],
-   "reading": "せいじの",
-   "romanization": "seiji no",
+   "text": "政治",
+   "alternatives": [
+    "政治の"
+   ],
+   "reading": "せいじ",
+   "romanization": "seiji",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2457,
@@ -48374,10 +48414,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最後の",
-   "alternatives": [],
-   "reading": "さいごの",
-   "romanization": "saigo no",
+   "text": "最後",
+   "alternatives": [
+    "最後の"
+   ],
+   "reading": "さいご",
+   "romanization": "saigo",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1041,
@@ -48735,12 +48777,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "現在の",
+   "text": "現在",
    "alternatives": [
+    "現在の",
     "今の"
    ],
-   "reading": "げんざいの",
-   "romanization": "genzai no",
+   "reading": "げんざい",
+   "romanization": "genzai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1044,
@@ -51561,10 +51604,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ありそうな",
-   "alternatives": [],
-   "reading": "ありそうな",
-   "romanization": "arisou na",
+   "text": "ありそう",
+   "alternatives": [
+    "ありそうな"
+   ],
+   "reading": "ありそう",
+   "romanization": "arisou",
    "class_real": "adjectival construction (ある + そう)",
    "study_tier": "expansão cotidiana",
    "study_priority": 2467,
@@ -51604,13 +51649,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "完璧な",
+   "text": "完璧",
    "alternatives": [
+    "完璧な",
     "完全な",
     "申し分ない"
    ],
-   "reading": "かんぺきな",
-   "romanization": "kanpeki na",
+   "reading": "かんぺき",
+   "romanization": "kanpeki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 180,
@@ -51629,10 +51675,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "個人の",
-   "alternatives": [],
-   "reading": "こじんの",
-   "romanization": "kojin no",
+   "text": "個人",
+   "alternatives": [
+    "個人の"
+   ],
+   "reading": "こじん",
+   "romanization": "kojin",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2469,
@@ -52276,13 +52324,14 @@
     "technology_common"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "オンラインの",
+   "text": "オンライン",
    "alternatives": [
+    "オンラインの",
     "ネット上の",
     "接続中の"
    ],
-   "reading": "オンラインの",
-   "romanization": "onrain no",
+   "reading": "オンライン",
+   "romanization": "onrain",
    "class_real": "loanword + の",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 189,
@@ -52332,13 +52381,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "プライベートな",
+   "text": "プライベート",
    "alternatives": [
+    "プライベートな",
     "私的な",
     "個人の"
    ],
-   "reading": "プライベートな",
-   "romanization": "puraibeeto na",
+   "reading": "プライベート",
+   "romanization": "puraibeeto",
    "class_real": "noun + の",
    "study_tier": "após reconciliar o sentido",
    "study_priority": 2475,
@@ -52707,10 +52757,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "イギリスの",
-   "alternatives": [],
-   "reading": "イギリスの",
-   "romanization": "igirisu no",
+   "text": "イギリス",
+   "alternatives": [
+    "イギリスの"
+   ],
+   "reading": "イギリス",
+   "romanization": "igirisu",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2478,
@@ -53643,10 +53695,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "平均の",
-   "alternatives": [],
-   "reading": "へいきんの",
-   "romanization": "heikin no",
+   "text": "平均",
+   "alternatives": [
+    "平均の"
+   ],
+   "reading": "へいきん",
+   "romanization": "heikin",
    "class_real": "noun + の",
    "study_tier": "após reconciliar o sentido",
    "study_priority": 2493,
@@ -53701,10 +53755,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "確かな",
-   "alternatives": [],
-   "reading": "たしかな",
-   "romanization": "tashika na",
+   "text": "確か",
+   "alternatives": [
+    "確かな"
+   ],
+   "reading": "たしか",
+   "romanization": "tashika",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "após reconciliar o sentido",
    "study_priority": 2494,
@@ -53891,10 +53947,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "医療の",
-   "alternatives": [],
-   "reading": "いりょうの",
-   "romanization": "iryou no",
+   "text": "医療",
+   "alternatives": [
+    "医療の"
+   ],
+   "reading": "いりょう",
+   "romanization": "iryou",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2496,
@@ -54883,10 +54941,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "公式の",
-   "alternatives": [],
-   "reading": "こうしきの",
-   "romanization": "koushiki no",
+   "text": "公式",
+   "alternatives": [
+    "公式の"
+   ],
+   "reading": "こうしき",
+   "romanization": "koushiki",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1083,
@@ -55934,10 +55994,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "連邦の",
-   "alternatives": [],
-   "reading": "れんぽうの",
-   "romanization": "renpou no",
+   "text": "連邦",
+   "alternatives": [
+    "連邦の"
+   ],
+   "reading": "れんぽう",
+   "romanization": "renpou",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2501,
@@ -56300,12 +56362,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "中心の",
+   "text": "中心",
    "alternatives": [
+    "中心の",
     "中央の"
    ],
-   "reading": "ちゅうしんの",
-   "romanization": "chuushin no",
+   "reading": "ちゅうしん",
+   "romanization": "chuushin",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1096,
@@ -56611,10 +56674,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "いろいろな",
-   "alternatives": [],
-   "reading": "いろいろな",
-   "romanization": "iroiro na",
+   "text": "いろいろ",
+   "alternatives": [
+    "いろいろな"
+   ],
+   "reading": "いろいろ",
+   "romanization": "iroiro",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1101,
@@ -56906,10 +56971,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "自然の",
-   "alternatives": [],
-   "reading": "しぜんの",
-   "romanization": "shizen no",
+   "text": "自然",
+   "alternatives": [
+    "自然の"
+   ],
+   "reading": "しぜん",
+   "romanization": "shizen",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1105,
@@ -57384,12 +57451,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "完全な",
+   "text": "完全",
    "alternatives": [
+    "完全な",
     "全部そろった"
    ],
-   "reading": "かんぜんな",
-   "romanization": "kanzen na",
+   "reading": "かんぜん",
+   "romanization": "kanzen",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1108,
@@ -57436,10 +57504,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "経済の",
-   "alternatives": [],
-   "reading": "けいざいの",
-   "romanization": "keizai no",
+   "text": "経済",
+   "alternatives": [
+    "経済の"
+   ],
+   "reading": "けいざい",
+   "romanization": "keizai",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2509,
@@ -57758,10 +57828,12 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "まじめな",
-   "alternatives": [],
-   "reading": "まじめな",
-   "romanization": "majime na",
+   "text": "まじめ",
+   "alternatives": [
+    "まじめな"
+   ],
+   "reading": "まじめ",
+   "romanization": "majime",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "após reconciliar o sentido",
    "study_priority": 2513,
@@ -58203,10 +58275,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "全体の",
-   "alternatives": [],
-   "reading": "ぜんたいの",
-   "romanization": "zentai no",
+   "text": "全体",
+   "alternatives": [
+    "全体の"
+   ],
+   "reading": "ぜんたい",
+   "romanization": "zentai",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2519,
@@ -58973,10 +59047,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ヨーロッパの",
-   "alternatives": [],
-   "reading": "ヨーロッパの",
-   "romanization": "yooroppa no",
+   "text": "ヨーロッパ",
+   "alternatives": [
+    "ヨーロッパの"
+   ],
+   "reading": "ヨーロッパ",
+   "romanization": "yooroppa",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2530,
@@ -58995,10 +59071,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "金銭の",
-   "alternatives": [],
-   "reading": "きんせんの",
-   "romanization": "kinsen no",
+   "text": "金銭",
+   "alternatives": [
+    "金銭の"
+   ],
+   "reading": "きんせん",
+   "romanization": "kinsen",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2531,
@@ -59019,10 +59097,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "外国の",
-   "alternatives": [],
-   "reading": "がいこくの",
-   "romanization": "gaikoku no",
+   "text": "外国",
+   "alternatives": [
+    "外国の"
+   ],
+   "reading": "がいこく",
+   "romanization": "gaikoku",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2532,
@@ -59193,10 +59273,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "合法の",
-   "alternatives": [],
-   "reading": "ごうほうの",
-   "romanization": "gouhou no",
+   "text": "合法",
+   "alternatives": [
+    "合法の"
+   ],
+   "reading": "ごうほう",
+   "romanization": "gouhou",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2534,
@@ -59570,10 +59652,12 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "簡単な",
-   "alternatives": [],
-   "reading": "かんたんな",
-   "romanization": "kantan na",
+   "text": "簡単",
+   "alternatives": [
+    "簡単な"
+   ],
+   "reading": "かんたん",
+   "romanization": "kantan",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 280,
@@ -59935,12 +60019,13 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "毎日の",
+   "text": "毎日",
    "alternatives": [
+    "毎日の",
     "日々の"
    ],
-   "reading": "まいにちの",
-   "romanization": "mainichi no",
+   "reading": "まいにち",
+   "romanization": "mainichi",
    "class_real": "noun + の",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 283,
@@ -60265,10 +60350,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "現代の",
-   "alternatives": [],
-   "reading": "げんだいの",
-   "romanization": "gendai no",
+   "text": "現代",
+   "alternatives": [
+    "現代の"
+   ],
+   "reading": "げんだい",
+   "romanization": "gendai",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2545,
@@ -60353,10 +60440,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "人気の",
-   "alternatives": [],
-   "reading": "にんきの",
-   "romanization": "ninki no",
+   "text": "人気",
+   "alternatives": [
+    "人気の"
+   ],
+   "reading": "にんき",
+   "romanization": "ninki",
    "class_real": "noun + の",
    "study_tier": "expansão cotidiana",
    "study_priority": 2546,
@@ -60414,10 +60503,12 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "安全な",
-   "alternatives": [],
-   "reading": "あんぜんな",
-   "romanization": "anzen na",
+   "text": "安全",
+   "alternatives": [
+    "安全な"
+   ],
+   "reading": "あんぜん",
+   "romanization": "anzen",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 290,
@@ -60750,12 +60841,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "巨大な",
+   "text": "巨大",
    "alternatives": [
+    "巨大な",
     "とても大きい"
    ],
-   "reading": "きょだいな",
-   "romanization": "kyodai na",
+   "reading": "きょだい",
+   "romanization": "kyodai",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "fala cotidiana inicial",
    "study_priority": 295,
@@ -61323,10 +61415,12 @@
     "household_problems"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "行方不明の",
-   "alternatives": [],
-   "reading": "ゆくえふめいの",
-   "romanization": "yukue fumei no",
+   "text": "行方不明",
+   "alternatives": [
+    "行方不明の"
+   ],
+   "reading": "ゆくえふめい",
+   "romanization": "yukue fumei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1115,
@@ -61481,10 +61575,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "プロの",
-   "alternatives": [],
-   "reading": "プロの",
-   "romanization": "puro no",
+   "text": "プロ",
+   "alternatives": [
+    "プロの"
+   ],
+   "reading": "プロ",
+   "romanization": "puro",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1118,
@@ -62199,10 +62295,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最近の",
-   "alternatives": [],
-   "reading": "さいきんの",
-   "romanization": "saikin no",
+   "text": "最近",
+   "alternatives": [
+    "最近の"
+   ],
+   "reading": "さいきん",
+   "romanization": "saikin",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1126,
@@ -62227,12 +62325,13 @@
     "travel_navigation"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "まっすぐな",
+   "text": "まっすぐ",
    "alternatives": [
+    "まっすぐな",
     "一直線の"
    ],
-   "reading": "まっすぐな",
-   "romanization": "massugu na",
+   "reading": "まっすぐ",
+   "romanization": "massugu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 310,
@@ -62833,7 +62932,7 @@
    "class_real": "noun",
    "study_tier": "cedo",
    "study_priority": 1134,
-   "description": "自然にできた硬く大きな石のかたまり。",
+   "description": "自然にできた、とても大きくて硬い石のかたまり。手で持てる小さな「石（いし）」とちがい、山や海岸にあるような大きなものを言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": []
@@ -63001,10 +63100,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "特定の",
-   "alternatives": [],
-   "reading": "とくていの",
-   "romanization": "tokutei no",
+   "text": "特定",
+   "alternatives": [
+    "特定の"
+   ],
+   "reading": "とくてい",
+   "romanization": "tokutei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1136,
@@ -63023,10 +63124,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "標準の",
-   "alternatives": [],
-   "reading": "ひょうじゅんの",
-   "romanization": "hyoujun no",
+   "text": "標準",
+   "alternatives": [
+    "標準の"
+   ],
+   "reading": "ひょうじゅん",
+   "romanization": "hyoujun",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1137,
@@ -63848,10 +63951,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "必要な",
-   "alternatives": [],
-   "reading": "ひつような",
-   "romanization": "hitsuyou na",
+   "text": "必要",
+   "alternatives": [
+    "必要な"
+   ],
+   "reading": "ひつよう",
+   "romanization": "hitsuyou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1147,
@@ -64372,12 +64477,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "茶色の",
+   "text": "茶色",
    "alternatives": [
+    "茶色の",
     "茶色い"
    ],
-   "reading": "ちゃいろの",
-   "romanization": "chairo no",
+   "reading": "ちゃいろ",
+   "romanization": "chairo",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 327,
@@ -64418,10 +64524,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "中国の",
-   "alternatives": [],
-   "reading": "ちゅうごくの",
-   "romanization": "chuugoku no",
+   "text": "中国",
+   "alternatives": [
+    "中国の"
+   ],
+   "reading": "ちゅうごく",
+   "romanization": "chuugoku",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1154,
@@ -64524,10 +64632,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "二倍の",
-   "alternatives": [],
-   "reading": "にばいの",
-   "romanization": "nibai no",
+   "text": "二倍",
+   "alternatives": [
+    "二倍の"
+   ],
+   "reading": "にばい",
+   "romanization": "nibai",
    "class_real": "counter + の",
    "study_tier": "cedo",
    "study_priority": 1155,
@@ -64722,12 +64832,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "普通の",
+   "text": "普通",
    "alternatives": [
+    "普通の",
     "平常の"
    ],
-   "reading": "ふつうの",
-   "romanization": "futsuu no",
+   "reading": "ふつう",
+   "romanization": "futsuu",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 330,
@@ -64856,10 +64967,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ロシアの",
-   "alternatives": [],
-   "reading": "ロシアの",
-   "romanization": "roshia no",
+   "text": "ロシア",
+   "alternatives": [
+    "ロシアの"
+   ],
+   "reading": "ロシア",
+   "romanization": "roshia",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1158,
@@ -65325,10 +65438,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "女性の",
-   "alternatives": [],
-   "reading": "じょせいの",
-   "romanization": "josei no",
+   "text": "女性",
+   "alternatives": [
+    "女性の"
+   ],
+   "reading": "じょせい",
+   "romanization": "josei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1166,
@@ -65560,12 +65675,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "個人の",
+   "text": "個人",
    "alternatives": [
+    "個人の",
     "個々の"
    ],
-   "reading": "こじんの",
-   "romanization": "kojin no",
+   "reading": "こじん",
+   "romanization": "kojin",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2560,
@@ -65809,10 +65925,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "特定の",
-   "alternatives": [],
-   "reading": "とくていの",
-   "romanization": "tokutei no",
+   "text": "特定",
+   "alternatives": [
+    "特定の"
+   ],
+   "reading": "とくてい",
+   "romanization": "tokutei",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2561,
@@ -66099,7 +66217,7 @@
    ],
    "study_tier": "inicial",
    "study_priority": 341,
-   "description": "遠くへ出かけて、いろいろな場所を見たり、すごしたりする。「海外を旅行する」のように使う。",
+   "description": "遠くへ出かけて、いろいろな場所を見たり、すごしたりする。「海外を旅行する」のように使う。名詞の「旅行」に「する」がついた動詞。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": []
@@ -66362,10 +66480,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "公平な",
-   "alternatives": [],
-   "reading": "こうへいな",
-   "romanization": "kouhei na",
+   "text": "公平",
+   "alternatives": [
+    "公平な"
+   ],
+   "reading": "こうへい",
+   "romanization": "kouhei",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "pendente",
    "study_priority": 2953,
@@ -66441,10 +66561,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "前向きな",
-   "alternatives": [],
-   "reading": "まえむきな",
-   "romanization": "maemuki na",
+   "text": "前向き",
+   "alternatives": [
+    "前向きな"
+   ],
+   "reading": "まえむき",
+   "romanization": "maemuki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1178,
@@ -66617,10 +66739,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "追加の",
-   "alternatives": [],
-   "reading": "ついかの",
-   "romanization": "tsuika no",
+   "text": "追加",
+   "alternatives": [
+    "追加の"
+   ],
+   "reading": "ついか",
+   "romanization": "tsuika",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1183,
@@ -66704,12 +66828,13 @@
     "shopping"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "余分な",
+   "text": "余分",
    "alternatives": [
+    "余分な",
     "追加の"
    ],
-   "reading": "よぶんな",
-   "romanization": "yobun na",
+   "reading": "よぶん",
+   "romanization": "yobun",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1185,
@@ -67005,10 +67130,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "重要な",
-   "alternatives": [],
-   "reading": "じゅうような",
-   "romanization": "juuyou na",
+   "text": "重要",
+   "alternatives": [
+    "重要な"
+   ],
+   "reading": "じゅうよう",
+   "romanization": "juuyou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2563,
@@ -67186,12 +67313,13 @@
     "routine"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "きれいな",
+   "text": "きれい",
    "alternatives": [
+    "きれいな",
     "清潔な"
    ],
-   "reading": "きれいな",
-   "romanization": "kirei na",
+   "reading": "きれい",
+   "romanization": "kirei",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 349,
@@ -67305,12 +67433,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "お気に入りの",
+   "text": "お気に入り",
    "alternatives": [
+    "お気に入りの",
     "大好きな"
    ],
-   "reading": "おきにいりの",
-   "romanization": "okiniiri no",
+   "reading": "おきにいり",
+   "romanization": "okiniiri",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 351,
@@ -68703,10 +68832,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ドイツの",
-   "alternatives": [],
-   "reading": "ドイツの",
-   "romanization": "doitsu no",
+   "text": "ドイツ",
+   "alternatives": [
+    "ドイツの"
+   ],
+   "reading": "ドイツ",
+   "romanization": "doitsu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1210,
@@ -68725,10 +68856,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "世界的な",
-   "alternatives": [],
-   "reading": "せかいてきな",
-   "romanization": "sekaiteki na",
+   "text": "世界的",
+   "alternatives": [
+    "世界的な"
+   ],
+   "reading": "せかいてき",
+   "romanization": "sekaiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1211,
@@ -69153,10 +69286,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "普通の",
-   "alternatives": [],
-   "reading": "ふつうの",
-   "romanization": "futsuu no",
+   "text": "普通",
+   "alternatives": [
+    "普通の"
+   ],
+   "reading": "ふつう",
+   "romanization": "futsuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1220,
@@ -69301,12 +69436,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "毎年の",
+   "text": "毎年",
    "alternatives": [
+    "毎年の",
     "年に一度の"
    ],
-   "reading": "まいとしの",
-   "romanization": "maitoshi no",
+   "reading": "まいとし",
+   "romanization": "maitoshi",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1222,
@@ -70063,12 +70199,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ばかな",
+   "text": "ばか",
    "alternatives": [
+    "ばかな",
     "馬鹿な"
    ],
-   "reading": "ばかな",
-   "romanization": "baka na",
+   "reading": "ばか",
+   "romanization": "baka",
    "class_real": "na-adjective (adnominal form)",
    "core_status": "search_only",
    "study_tier": "restrito",
@@ -70111,12 +70248,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "活発な",
+   "text": "活発",
    "alternatives": [
+    "活発な",
     "積極的な"
    ],
-   "reading": "かっぱつな",
-   "romanization": "kappatsu na",
+   "reading": "かっぱつ",
+   "romanization": "kappatsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1235,
@@ -70279,10 +70417,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "オーストラリアの",
-   "alternatives": [],
-   "reading": "オーストラリアの",
-   "romanization": "oosutoraria no",
+   "text": "オーストラリア",
+   "alternatives": [
+    "オーストラリアの"
+   ],
+   "reading": "オーストラリア",
+   "romanization": "oosutoraria",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1237,
@@ -70344,10 +70484,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "市民の",
-   "alternatives": [],
-   "reading": "しみんの",
-   "romanization": "shimin no",
+   "text": "市民",
+   "alternatives": [
+    "市民の"
+   ],
+   "reading": "しみん",
+   "romanization": "shimin",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2577,
@@ -70716,10 +70858,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最悪の",
-   "alternatives": [],
-   "reading": "さいあくの",
-   "romanization": "saiaku no",
+   "text": "最悪",
+   "alternatives": [
+    "最悪の"
+   ],
+   "reading": "さいあく",
+   "romanization": "saiaku",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2578,
@@ -71184,13 +71328,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最新の",
+   "text": "最新",
    "alternatives": [
+    "最新の",
     "新しい",
     "最近の"
    ],
-   "reading": "さいしんの",
-   "romanization": "saishin no",
+   "reading": "さいしん",
+   "romanization": "saishin",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1251,
@@ -71247,13 +71392,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "複数の",
+   "text": "複数",
    "alternatives": [
+    "複数の",
     "いくつもの",
     "多くの"
    ],
-   "reading": "ふくすうの",
-   "romanization": "fukusuu no",
+   "reading": "ふくすう",
+   "romanization": "fukusuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1253,
@@ -71272,10 +71418,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "年上の",
-   "alternatives": [],
-   "reading": "としうえの",
-   "romanization": "toshiue no",
+   "text": "年上",
+   "alternatives": [
+    "年上の"
+   ],
+   "reading": "としうえ",
+   "romanization": "toshiue",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2580,
@@ -71478,13 +71626,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "年上の",
+   "text": "年上",
    "alternatives": [
+    "年上の",
     "先輩の",
     "上級の"
    ],
-   "reading": "としうえの",
-   "romanization": "toshiue no",
+   "reading": "としうえ",
+   "romanization": "toshiue",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1256,
@@ -72058,13 +72207,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "直接の",
+   "text": "直接",
    "alternatives": [
+    "直接の",
     "直行の",
     "率直な"
    ],
-   "reading": "ちょくせつの",
-   "romanization": "chokusetsu no",
+   "reading": "ちょくせつ",
+   "romanization": "chokusetsu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1261,
@@ -72267,10 +72417,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "壮大な",
-   "alternatives": [],
-   "reading": "そうだいな",
-   "romanization": "soudai na",
+   "text": "壮大",
+   "alternatives": [
+    "壮大な"
+   ],
+   "reading": "そうだい",
+   "romanization": "soudai",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2582,
@@ -72311,10 +72463,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "インドの",
-   "alternatives": [],
-   "reading": "インドの",
-   "romanization": "indo no",
+   "text": "インド",
+   "alternatives": [
+    "インドの"
+   ],
+   "reading": "インド",
+   "romanization": "indo",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1264,
@@ -72426,13 +72580,14 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "必要な",
+   "text": "必要",
    "alternatives": [
+    "必要な",
     "不可欠な",
     "いる"
    ],
-   "reading": "ひつような",
-   "romanization": "hitsuyou na",
+   "reading": "ひつよう",
+   "romanization": "hitsuyou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1267,
@@ -72483,13 +72638,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "お金持ちの",
+   "text": "お金持ち",
    "alternatives": [
+    "お金持ちの",
     "裕福な",
     "豊かな"
    ],
-   "reading": "おかねもちの",
-   "romanization": "okanemochi no",
+   "reading": "おかねもち",
+   "romanization": "okanemochi",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 383,
@@ -73194,12 +73350,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ゲイの",
+   "text": "ゲイ",
    "alternatives": [
+    "ゲイの",
     "同性愛の"
    ],
-   "reading": "ゲイの",
-   "romanization": "gei no",
+   "reading": "ゲイ",
+   "romanization": "gei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1272,
@@ -73399,10 +73556,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最大の",
-   "alternatives": [],
-   "reading": "さいだいの",
-   "romanization": "saidai no",
+   "text": "最大",
+   "alternatives": [
+    "最大の"
+   ],
+   "reading": "さいだい",
+   "romanization": "saidai",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2591,
@@ -73563,13 +73722,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "全体の",
+   "text": "全体",
    "alternatives": [
+    "全体の",
     "総合的な",
     "全般の"
    ],
-   "reading": "ぜんたいの",
-   "romanization": "zentai no",
+   "reading": "ぜんたい",
+   "romanization": "zentai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1275,
@@ -73801,13 +73961,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "基本的な",
+   "text": "基本的",
    "alternatives": [
+    "基本的な",
     "基礎的な",
     "初歩の"
    ],
-   "reading": "きほんてきな",
-   "romanization": "kihonteki na",
+   "reading": "きほんてき",
+   "romanization": "kihonteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1277,
@@ -73990,13 +74151,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "効果的な",
+   "text": "効果的",
    "alternatives": [
+    "効果的な",
     "有効な",
     "効き目のある"
    ],
-   "reading": "こうかてきな",
-   "romanization": "koukateki na",
+   "reading": "こうかてき",
+   "romanization": "koukateki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1280,
@@ -74179,13 +74341,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "男性の",
+   "text": "男性",
    "alternatives": [
+    "男性の",
     "男の",
     "オスの"
    ],
-   "reading": "だんせいの",
-   "romanization": "dansei no",
+   "reading": "だんせい",
+   "romanization": "dansei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1283,
@@ -74522,10 +74685,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "キリスト教の",
-   "alternatives": [],
-   "reading": "きりすときょうの",
-   "romanization": "kirisutokyou no",
+   "text": "キリスト教",
+   "alternatives": [
+    "キリスト教の"
+   ],
+   "reading": "きりすときょう",
+   "romanization": "kirisutokyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1292,
@@ -74637,13 +74802,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "神聖な",
+   "text": "神聖",
    "alternatives": [
+    "神聖な",
     "聖なる",
     "清らかな"
    ],
-   "reading": "しんせいな",
-   "romanization": "shinsei na",
+   "reading": "しんせい",
+   "romanization": "shinsei",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1296,
@@ -74869,13 +75035,14 @@
     "body_health"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "病気の",
+   "text": "病気",
    "alternatives": [
+    "病気の",
     "具合が悪い",
     "病んでいる"
    ],
-   "reading": "びょうきの",
-   "romanization": "byouki no",
+   "reading": "びょうき",
+   "romanization": "byouki",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 402,
@@ -75956,10 +76123,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "複雑な",
-   "alternatives": [],
-   "reading": "ふくざつな",
-   "romanization": "fukuzatsu na",
+   "text": "複雑",
+   "alternatives": [
+    "複雑な"
+   ],
+   "reading": "ふくざつ",
+   "romanization": "fukuzatsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2596,
@@ -76468,13 +76637,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "実際の",
+   "text": "実際",
    "alternatives": [
+    "実際の",
     "現実の",
     "本当の"
    ],
-   "reading": "じっさいの",
-   "romanization": "jissai no",
+   "reading": "じっさい",
+   "romanization": "jissai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1325,
@@ -76639,12 +76809,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "金欠の",
+   "text": "金欠",
    "alternatives": [
+    "金欠の",
     "お金がない"
    ],
-   "reading": "きんけつの",
-   "romanization": "kinketsu no",
+   "reading": "きんけつ",
+   "romanization": "kinketsu",
    "lexical_type": "form",
    "lemma": "壊す",
    "lemma_id": "ja:en:000000647",
@@ -76883,13 +77054,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "強力な",
+   "text": "強力",
    "alternatives": [
+    "強力な",
     "有力な",
     "強大な"
    ],
-   "reading": "きょうりょくな",
-   "romanization": "kyouryoku na",
+   "reading": "きょうりょく",
+   "romanization": "kyouryoku",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1334,
@@ -77085,13 +77257,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "宗教の",
+   "text": "宗教",
    "alternatives": [
+    "宗教の",
     "信仰の",
     "信心深い"
    ],
-   "reading": "しゅうきょうの",
-   "romanization": "shuukyou no",
+   "reading": "しゅうきょう",
+   "romanization": "shuukyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1337,
@@ -77240,10 +77413,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "王室の",
-   "alternatives": [],
-   "reading": "おうしつの",
-   "romanization": "oushitsu no",
+   "text": "王室",
+   "alternatives": [
+    "王室の"
+   ],
+   "reading": "おうしつ",
+   "romanization": "oushitsu",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2601,
@@ -78015,13 +78190,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "有名な",
+   "text": "有名",
    "alternatives": [
+    "有名な",
     "名高い",
     "著名な"
    ],
-   "reading": "ゆうめいな",
-   "romanization": "yuumei na",
+   "reading": "ゆうめい",
+   "romanization": "yuumei",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 424,
@@ -78397,13 +78573,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "伝統的な",
+   "text": "伝統的",
    "alternatives": [
+    "伝統的な",
     "昔ながらの",
     "古くからの"
    ],
-   "reading": "でんとうてきな",
-   "romanization": "dentouteki na",
+   "reading": "でんとうてき",
+   "romanization": "dentouteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1350,
@@ -78820,13 +78997,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "重大な",
+   "text": "重大",
    "alternatives": [
+    "重大な",
     "決定的な",
     "危機的な"
    ],
-   "reading": "じゅうだいな",
-   "romanization": "juudai na",
+   "reading": "じゅうだい",
+   "romanization": "juudai",
    "class_real": "na-adjective",
    "study_tier": "cedo",
    "study_priority": 1353,
@@ -78845,13 +79023,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "デジタルの",
+   "text": "デジタル",
    "alternatives": [
+    "デジタルの",
     "電子の",
     "デジタル式の"
    ],
-   "reading": "デジタルの",
-   "romanization": "dejitaru no",
+   "reading": "デジタル",
+   "romanization": "dejitaru",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1354,
@@ -78875,12 +79054,13 @@
     "functional_grammar"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "四番目の",
+   "text": "四番目",
    "alternatives": [
+    "四番目の",
     "第四の"
    ],
-   "reading": "よんばんめの",
-   "romanization": "yonbanme no",
+   "reading": "よんばんめ",
+   "romanization": "yonbanme",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1355,
@@ -78899,13 +79079,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "新鮮な",
+   "text": "新鮮",
    "alternatives": [
+    "新鮮な",
     "フレッシュな",
     "とれたての"
    ],
-   "reading": "しんせんな",
-   "romanization": "shinsen na",
+   "reading": "しんせん",
+   "romanization": "shinsen",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 431,
@@ -79392,13 +79573,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "別々の",
+   "text": "別々",
    "alternatives": [
+    "別々の",
     "別の",
     "離れた"
    ],
-   "reading": "べつべつの",
-   "romanization": "betsubetsu no",
+   "reading": "べつべつ",
+   "romanization": "betsubetsu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1364,
@@ -79713,10 +79895,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "アフリカの",
-   "alternatives": [],
-   "reading": "アフリカの",
-   "romanization": "afurika no",
+   "text": "アフリカ",
+   "alternatives": [
+    "アフリカの"
+   ],
+   "reading": "アフリカ",
+   "romanization": "afurika",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1368,
@@ -81229,10 +81413,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "日本の",
-   "alternatives": [],
-   "reading": "にほんの",
-   "romanization": "nihon no",
+   "text": "日本",
+   "alternatives": [
+    "日本の"
+   ],
+   "reading": "にほん",
+   "romanization": "nihon",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1388,
@@ -81284,10 +81470,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "主要な",
-   "alternatives": [],
-   "reading": "しゅような",
-   "romanization": "shuyou na",
+   "text": "主要",
+   "alternatives": [
+    "主要な"
+   ],
+   "reading": "しゅよう",
+   "romanization": "shuyou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2608,
@@ -82072,14 +82260,15 @@
     "body_health"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "健康な",
+   "text": "健康",
    "alternatives": [
+    "健康な",
     "元気な",
     "丈夫な",
     "元気"
    ],
-   "reading": "けんこうな",
-   "romanization": "kenkou na",
+   "reading": "けんこう",
+   "romanization": "kenkou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 446,
@@ -82376,13 +82565,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "野生の",
+   "text": "野生",
    "alternatives": [
+    "野生の",
     "自然の",
     "荒れた"
    ],
-   "reading": "やせいの",
-   "romanization": "yasei no",
+   "reading": "やせい",
+   "romanization": "yasei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1404,
@@ -82862,10 +83052,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最も偉大な",
-   "alternatives": [],
-   "reading": "もっともいだいな",
-   "romanization": "mottomo idai na",
+   "text": "最も偉大",
+   "alternatives": [
+    "最も偉大な"
+   ],
+   "reading": "もっともいだい",
+   "romanization": "mottomo idai",
    "class_real": "adjective phrase",
    "study_tier": "herdado",
    "study_priority": 2615,
@@ -83091,13 +83283,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "否定的な",
+   "text": "否定的",
    "alternatives": [
+    "否定的な",
     "悪い",
     "マイナスの"
    ],
-   "reading": "ひていてきな",
-   "romanization": "hiteiteki na",
+   "reading": "ひていてき",
+   "romanization": "hiteiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1411,
@@ -83717,12 +83910,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "五番目の",
+   "text": "五番目",
    "alternatives": [
     "五番目の"
    ],
-   "reading": "ごばんめの",
-   "romanization": "gobanme no",
+   "reading": "ごばんめ",
+   "romanization": "gobanme",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1420,
@@ -83811,13 +84004,14 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "不可能な",
+   "text": "不可能",
    "alternatives": [
+    "不可能な",
     "無理な",
     "ありえない"
    ],
-   "reading": "ふかのうな",
-   "romanization": "fukanou na",
+   "reading": "ふかのう",
+   "romanization": "fukanou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 459,
@@ -85301,13 +85495,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "丈夫な",
+   "text": "丈夫",
    "alternatives": [
     "丈夫な",
     "きびしい"
    ],
-   "reading": "じょうぶな",
-   "romanization": "joubu na",
+   "reading": "じょうぶ",
+   "romanization": "joubu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1448,
@@ -85680,10 +85874,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "もっと簡単な",
-   "alternatives": [],
-   "reading": "もっとかんたんな",
-   "romanization": "motto kantan na",
+   "text": "もっと簡単",
+   "alternatives": [
+    "もっと簡単な"
+   ],
+   "reading": "もっとかんたん",
+   "romanization": "motto kantan",
    "class_real": "comparative phrase",
    "study_tier": "herdado",
    "study_priority": 2620,
@@ -86430,13 +86626,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "文化の",
+   "text": "文化",
    "alternatives": [
+    "文化の",
     "文化的な",
     "伝統の"
    ],
-   "reading": "ぶんかの",
-   "romanization": "bunka no",
+   "reading": "ぶんか",
+   "romanization": "bunka",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1465,
@@ -86611,13 +86808,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "既存の",
+   "text": "既存",
    "alternatives": [
+    "既存の",
     "現在の",
     "現行の"
    ],
-   "reading": "きぞんの",
-   "romanization": "kizon no",
+   "reading": "きぞん",
+   "romanization": "kizon",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1467,
@@ -87440,10 +87638,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "技術的な",
-   "alternatives": [],
-   "reading": "ぎじゅつてきな",
-   "romanization": "gijutsuteki na",
+   "text": "技術的",
+   "alternatives": [
+    "技術的な"
+   ],
+   "reading": "ぎじゅつてき",
+   "romanization": "gijutsuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2621,
@@ -87576,13 +87776,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "独特の",
+   "text": "独特",
    "alternatives": [
+    "独特の",
     "唯一の",
     "独特な"
    ],
-   "reading": "どくとくの",
-   "romanization": "dokutoku no",
+   "reading": "どくとく",
+   "romanization": "dokutoku",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1475,
@@ -87904,13 +88105,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "邪悪な",
+   "text": "邪悪",
    "alternatives": [
     "邪悪な",
     "悪い"
    ],
-   "reading": "じゃあくな",
-   "romanization": "jaaku na",
+   "reading": "じゃあく",
+   "romanization": "jaaku",
    "classifications": [
     {
      "system": "JLPT",
@@ -88095,13 +88296,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "素敵な",
+   "text": "素敵",
    "alternatives": [
+    "素敵な",
     "かわいらしい",
     "すばらしい"
    ],
-   "reading": "すてきな",
-   "romanization": "suteki na",
+   "reading": "すてき",
+   "romanization": "suteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 485,
@@ -88512,10 +88714,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "民主的な",
-   "alternatives": [],
-   "reading": "みんしゅてきな",
-   "romanization": "minshuteki na",
+   "text": "民主的",
+   "alternatives": [
+    "民主的な"
+   ],
+   "reading": "みんしゅてき",
+   "romanization": "minshuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "intermediário",
    "study_priority": 2628,
@@ -88736,13 +88940,14 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "正直な",
+   "text": "正直",
    "alternatives": [
+    "正直な",
     "誠実な",
     "素直な"
    ],
-   "reading": "しょうじきな",
-   "romanization": "shoujiki na",
+   "reading": "しょうじき",
+   "romanization": "shoujiki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 488,
@@ -89345,10 +89550,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "スペインの",
-   "alternatives": [],
-   "reading": "スペインの",
-   "romanization": "supein no",
+   "text": "スペイン",
+   "alternatives": [
+    "スペインの"
+   ],
+   "reading": "スペイン",
+   "romanization": "supein",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1498,
@@ -89595,13 +89802,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "定番の",
+   "text": "定番",
    "alternatives": [
     "定番の",
     "典型的な"
    ],
-   "reading": "ていばんの",
-   "romanization": "teiban no",
+   "reading": "ていばん",
+   "romanization": "teiban",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1501,
@@ -89649,13 +89856,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "電気の",
+   "text": "電気",
    "alternatives": [
     "電動の",
     "電気の"
    ],
-   "reading": "でんきの",
-   "romanization": "denki no",
+   "reading": "でんき",
+   "romanization": "denki",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1502,
@@ -89788,10 +89995,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "平らな",
-   "alternatives": [],
-   "reading": "たいらな",
-   "romanization": "taira na",
+   "text": "平ら",
+   "alternatives": [
+    "平らな"
+   ],
+   "reading": "たいら",
+   "romanization": "taira",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "pendente",
    "study_priority": 2986,
@@ -89856,7 +90065,7 @@
     "どうも"
    ],
    "reading": "こんにちは",
-   "romanization": "konnichiwa",
+   "romanization": "konnichi wa",
    "speech": "こんにちわ",
    "class_real": "interjection (greeting)",
    "study_tier": "inicial",
@@ -89881,13 +90090,13 @@
     "body_health"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "病気の",
+   "text": "病気",
    "alternatives": [
     "病気の",
     "具合が悪い"
    ],
-   "reading": "びょうきの",
-   "romanization": "byouki no",
+   "reading": "びょうき",
+   "romanization": "byouki",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1507,
@@ -89909,13 +90118,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最初の",
+   "text": "最初",
    "alternatives": [
     "最初の",
     "初めの"
    ],
-   "reading": "さいしょの",
-   "romanization": "saisho no",
+   "reading": "さいしょ",
+   "romanization": "saisho",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1508,
@@ -90126,13 +90335,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "巨大な",
+   "text": "巨大",
    "alternatives": [
     "巨大な",
     "大規模な"
    ],
-   "reading": "きょだいな",
-   "romanization": "kyodai na",
+   "reading": "きょだい",
+   "romanization": "kyodai",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1510,
@@ -90260,13 +90469,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "適切な",
+   "text": "適切",
    "alternatives": [
     "適切な",
     "きちんとした"
    ],
-   "reading": "てきせつな",
-   "romanization": "tekisetsu na",
+   "reading": "てきせつ",
+   "romanization": "tekisetsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1513,
@@ -90312,12 +90521,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "地方の",
+   "text": "地方",
    "alternatives": [
+    "地方の",
     "地域の"
    ],
-   "reading": "ちほうの",
-   "romanization": "chihou no",
+   "reading": "ちほう",
+   "romanization": "chihou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1515,
@@ -90810,13 +91020,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "上級の",
+   "text": "上級",
    "alternatives": [
     "上級の",
     "先進の"
    ],
-   "reading": "じょうきゅうの",
-   "romanization": "joukyuu no",
+   "reading": "じょうきゅう",
+   "romanization": "joukyuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1523,
@@ -90837,10 +91047,12 @@
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "代わりのもの",
-   "alternatives": [],
-   "reading": "かわりのもの",
-   "romanization": "kawari no mono",
+   "text": "代わりのも",
+   "alternatives": [
+    "代わりのもの"
+   ],
+   "reading": "かわりのも",
+   "romanization": "kawari no mo",
    "class_real": "noun phrase",
    "study_tier": "cedo",
    "study_priority": 1524,
@@ -91253,13 +91465,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "工業の",
+   "text": "工業",
    "alternatives": [
+    "工業の",
     "産業の",
     "工場の"
    ],
-   "reading": "こうぎょうの",
-   "romanization": "kougyou no",
+   "reading": "こうぎょう",
+   "romanization": "kougyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1531,
@@ -91280,13 +91493,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "共同の",
+   "text": "共同",
    "alternatives": [
     "共同の",
     "共有の"
    ],
-   "reading": "きょうどうの",
-   "romanization": "kyoudou no",
+   "reading": "きょうどう",
+   "romanization": "kyoudou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1532,
@@ -92243,10 +92456,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "カナダの",
-   "alternatives": [],
-   "reading": "カナダの",
-   "romanization": "kanada no",
+   "text": "カナダ",
+   "alternatives": [
+    "カナダの"
+   ],
+   "reading": "カナダ",
+   "romanization": "kanada",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1540,
@@ -92509,13 +92724,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "環境の",
+   "text": "環境",
    "alternatives": [
+    "環境の",
     "自然の",
     "エコの"
    ],
-   "reading": "かんきょうの",
-   "romanization": "kankyou no",
+   "reading": "かんきょう",
+   "romanization": "kankyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1546,
@@ -92860,10 +93076,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "アジアの",
-   "alternatives": [],
-   "reading": "アジアの",
-   "romanization": "ajia no",
+   "text": "アジア",
+   "alternatives": [
+    "アジアの"
+   ],
+   "reading": "アジア",
+   "romanization": "ajia",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1551,
@@ -92957,10 +93175,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "国内の",
-   "alternatives": [],
-   "reading": "こくないの",
-   "romanization": "kokunai no",
+   "text": "国内",
+   "alternatives": [
+    "国内の"
+   ],
+   "reading": "こくない",
+   "romanization": "kokunai",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2639,
@@ -93048,13 +93268,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "歴史的な",
+   "text": "歴史的",
    "alternatives": [
+    "歴史的な",
     "過去の",
     "昔の"
    ],
-   "reading": "れきしてきな",
-   "romanization": "rekishiteki na",
+   "reading": "れきしてき",
+   "romanization": "rekishiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1553,
@@ -93405,13 +93626,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ネイティブの",
+   "text": "ネイティブ",
    "alternatives": [
+    "ネイティブの",
     "生まれつきの",
     "地元の"
    ],
-   "reading": "ネイティブの",
-   "romanization": "neitibu no",
+   "reading": "ネイティブ",
+   "romanization": "neitibu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1558,
@@ -93546,10 +93768,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "最高の",
-   "alternatives": [],
-   "reading": "さいこうの",
-   "romanization": "saikou no",
+   "text": "最高",
+   "alternatives": [
+    "最高の"
+   ],
+   "reading": "さいこう",
+   "romanization": "saikou",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2640,
@@ -93727,10 +93951,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "年下の",
-   "alternatives": [],
-   "reading": "とししたの",
-   "romanization": "toshishita no",
+   "text": "年下",
+   "alternatives": [
+    "年下の"
+   ],
+   "reading": "としした",
+   "romanization": "toshishita",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2641,
@@ -93749,13 +93975,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "古代の",
+   "text": "古代",
    "alternatives": [
     "古代の",
     "大昔の"
    ],
-   "reading": "こだいの",
-   "romanization": "kodai no",
+   "reading": "こだい",
+   "romanization": "kodai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1566,
@@ -94255,13 +94481,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "違法の",
+   "text": "違法",
    "alternatives": [
     "違法の",
     "禁止の"
    ],
-   "reading": "いほうの",
-   "romanization": "ihou no",
+   "reading": "いほう",
+   "romanization": "ihou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1572,
@@ -94718,13 +94944,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "適切な",
+   "text": "適切",
    "alternatives": [
+    "適切な",
     "適した",
     "ふさわしい"
    ],
-   "reading": "てきせつな",
-   "romanization": "tekisetsu na",
+   "reading": "てきせつ",
+   "romanization": "tekisetsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1574,
@@ -95013,13 +95240,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "金色の",
+   "text": "金色",
    "alternatives": [
     "金の",
     "金色の"
    ],
-   "reading": "きんいろの",
-   "romanization": "kin'iro no",
+   "reading": "きんいろ",
+   "romanization": "kin'iro",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1581,
@@ -95152,12 +95379,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "大人の",
+   "text": "大人",
    "alternatives": [
+    "大人の",
     "成長した"
    ],
-   "reading": "おとなの",
-   "romanization": "otona no",
+   "reading": "おとな",
+   "romanization": "otona",
    "class_real": "past participle (成長する), attributive",
    "study_tier": "herdado",
    "study_priority": 2652,
@@ -95280,10 +95508,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "イスラム教の",
-   "alternatives": [],
-   "reading": "イスラムきょうの",
-   "romanization": "isuramukyou no",
+   "text": "イスラム教",
+   "alternatives": [
+    "イスラム教の"
+   ],
+   "reading": "イスラムきょう",
+   "romanization": "isuramukyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1585,
@@ -95490,13 +95720,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "科学的な",
+   "text": "科学的",
    "alternatives": [
+    "科学的な",
     "科学の",
     "論理的な"
    ],
-   "reading": "かがくてきな",
-   "romanization": "kagakuteki na",
+   "reading": "かがくてき",
+   "romanization": "kagakuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1590,
@@ -95806,13 +96037,14 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "快適な",
+   "text": "快適",
    "alternatives": [
+    "快適な",
     "楽な",
     "心地よい"
    ],
-   "reading": "かいてきな",
-   "romanization": "kaiteki na",
+   "reading": "かいてき",
+   "romanization": "kaiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 534,
@@ -95976,13 +96208,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "感情的な",
+   "text": "感情的",
    "alternatives": [
     "感情的な",
     "感動的な"
    ],
-   "reading": "かんじょうてきな",
-   "romanization": "kanjouteki na",
+   "reading": "かんじょうてき",
+   "romanization": "kanjouteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1596,
@@ -96114,13 +96346,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "内部の",
+   "text": "内部",
    "alternatives": [
     "内部の",
     "国内の"
    ],
-   "reading": "ないぶの",
-   "romanization": "naibu no",
+   "reading": "ないぶ",
+   "romanization": "naibu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1599,
@@ -96143,10 +96375,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "イタリアの",
-   "alternatives": [],
-   "reading": "イタリアの",
-   "romanization": "itaria no",
+   "text": "イタリア",
+   "alternatives": [
+    "イタリアの"
+   ],
+   "reading": "イタリア",
+   "romanization": "itaria",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1600,
@@ -96339,13 +96573,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "自由主義の",
+   "text": "自由主義",
    "alternatives": [
+    "自由主義の",
     "寛大な",
     "自由な"
    ],
-   "reading": "じゆうしゅぎの",
-   "romanization": "jiyuushugi no",
+   "reading": "じゆうしゅぎ",
+   "romanization": "jiyuushugi",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1602,
@@ -97185,13 +97420,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "献身的な",
+   "text": "献身的",
    "alternatives": [
+    "献身的な",
     "熱心な",
     "専念している"
    ],
-   "reading": "けんしんてきな",
-   "romanization": "kenshinteki na",
+   "reading": "けんしんてき",
+   "romanization": "kenshinteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1613,
@@ -97893,10 +98129,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "多数の",
-   "alternatives": [],
-   "reading": "たすうの",
-   "romanization": "tasuu no",
+   "text": "多数",
+   "alternatives": [
+    "多数の"
+   ],
+   "reading": "たすう",
+   "romanization": "tasuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1621,
@@ -97922,14 +98160,15 @@
     "household_problems"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "静かな",
+   "text": "静か",
    "alternatives": [
+    "静かな",
     "しずかな",
     "物静かな",
     "静か"
    ],
-   "reading": "しずかな",
-   "romanization": "shizuka na",
+   "reading": "しずか",
+   "romanization": "shizuka",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 549,
@@ -98187,12 +98426,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "都市の",
+   "text": "都市",
    "alternatives": [
+    "都市の",
     "都会の"
    ],
-   "reading": "としの",
-   "romanization": "toshi no",
+   "reading": "とし",
+   "romanization": "toshi",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1625,
@@ -98348,10 +98588,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "企業の",
-   "alternatives": [],
-   "reading": "きぎょうの",
-   "romanization": "kigyou no",
+   "text": "企業",
+   "alternatives": [
+    "企業の"
+   ],
+   "reading": "きぎょう",
+   "romanization": "kigyou",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2659,
@@ -99016,13 +99258,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "純粋な",
+   "text": "純粋",
    "alternatives": [
     "純粋な",
     "混じりけのない"
    ],
-   "reading": "じゅんすいな",
-   "romanization": "junsui na",
+   "reading": "じゅんすい",
+   "romanization": "junsui",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1634,
@@ -99122,13 +99364,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "安全な",
+   "text": "安全",
    "alternatives": [
     "安全な",
     "しっかりした"
    ],
-   "reading": "あんぜんな",
-   "romanization": "anzen na",
+   "reading": "あんぜん",
+   "romanization": "anzen",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1635,
@@ -100005,10 +100247,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "経験豊富な",
-   "alternatives": [],
-   "reading": "けいけんほうふな",
-   "romanization": "keiken houfu na",
+   "text": "経験豊富",
+   "alternatives": [
+    "経験豊富な"
+   ],
+   "reading": "けいけんほうふ",
+   "romanization": "keiken houfu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "herdado",
    "study_priority": 2672,
@@ -100029,12 +100273,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "うその",
+   "text": "うそ",
    "alternatives": [
+    "うその",
     "偽の"
    ],
-   "reading": "うその",
-   "romanization": "uso no",
+   "reading": "うそ",
+   "romanization": "uso",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 558,
@@ -100311,10 +100556,12 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "明らかな",
-   "alternatives": [],
-   "reading": "あきらかな",
-   "romanization": "akiraka na",
+   "text": "明らか",
+   "alternatives": [
+    "明らかな"
+   ],
+   "reading": "あきらか",
+   "romanization": "akiraka",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1647,
@@ -100333,10 +100580,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "残りの",
-   "alternatives": [],
-   "reading": "のこりの",
-   "romanization": "nokori no",
+   "text": "残り",
+   "alternatives": [
+    "残りの"
+   ],
+   "reading": "のこり",
+   "romanization": "nokori",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1648,
@@ -100547,10 +100796,12 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "心配な",
-   "alternatives": [],
-   "reading": "しんぱいな",
-   "romanization": "shinpai na",
+   "text": "心配",
+   "alternatives": [
+    "心配な"
+   ],
+   "reading": "しんぱい",
+   "romanization": "shinpai",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 565,
@@ -100707,10 +100958,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "推定の",
-   "alternatives": [],
-   "reading": "すいていの",
-   "romanization": "suitei no",
+   "text": "推定",
+   "alternatives": [
+    "推定の"
+   ],
+   "reading": "すいてい",
+   "romanization": "suitei",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2675,
@@ -100729,10 +100982,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "巨大な",
-   "alternatives": [],
-   "reading": "きょだいな",
-   "romanization": "kyodai na",
+   "text": "巨大",
+   "alternatives": [
+    "巨大な"
+   ],
+   "reading": "きょだい",
+   "romanization": "kyodai",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1655,
@@ -100874,10 +101129,12 @@
     "functional_grammar"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "反対の",
-   "alternatives": [],
-   "reading": "はんたいの",
-   "romanization": "hantai no",
+   "text": "反対",
+   "alternatives": [
+    "反対の"
+   ],
+   "reading": "はんたい",
+   "romanization": "hantai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1661,
@@ -101338,10 +101595,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "いつもの",
-   "alternatives": [],
-   "reading": "いつもの",
-   "romanization": "itsumo no",
+   "text": "いつも",
+   "alternatives": [
+    "いつもの"
+   ],
+   "reading": "いつも",
+   "romanization": "itsumo",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1671,
@@ -101618,10 +101877,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "有能な",
-   "alternatives": [],
-   "reading": "ゆうのうな",
-   "romanization": "yuunou na",
+   "text": "有能",
+   "alternatives": [
+    "有能な"
+   ],
+   "reading": "ゆうのう",
+   "romanization": "yuunou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1673,
@@ -101664,10 +101925,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "保守的な",
-   "alternatives": [],
-   "reading": "ほしゅてきな",
-   "romanization": "hoshuteki na",
+   "text": "保守的",
+   "alternatives": [
+    "保守的な"
+   ],
+   "reading": "ほしゅてき",
+   "romanization": "hoshuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1675,
@@ -101797,10 +102060,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "必要不可欠な",
-   "alternatives": [],
-   "reading": "ひつようふかけつな",
-   "romanization": "hitsuyou fukaketsu na",
+   "text": "必要不可欠",
+   "alternatives": [
+    "必要不可欠な"
+   ],
+   "reading": "ひつようふかけつ",
+   "romanization": "hitsuyou fukaketsu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1678,
@@ -101953,10 +102218,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "有罪の",
-   "alternatives": [],
-   "reading": "ゆうざいの",
-   "romanization": "yuuzai no",
+   "text": "有罪",
+   "alternatives": [
+    "有罪の"
+   ],
+   "reading": "ゆうざい",
+   "romanization": "yuuzai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1681,
@@ -102000,10 +102267,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ユダヤの",
-   "alternatives": [],
-   "reading": "ユダヤの",
-   "romanization": "yudaya no",
+   "text": "ユダヤ",
+   "alternatives": [
+    "ユダヤの"
+   ],
+   "reading": "ユダヤ",
+   "romanization": "yudaya",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1683,
@@ -102049,13 +102318,14 @@
     "shopping"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "中くらいの",
+   "text": "中くらい",
    "alternatives": [
+    "中くらいの",
     "中間の",
     "ふつうの"
    ],
-   "reading": "ちゅうくらいの",
-   "romanization": "chuu kurai no",
+   "reading": "ちゅうくらい",
+   "romanization": "chuu kurai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1685,
@@ -102581,10 +102851,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "創造的な",
-   "alternatives": [],
-   "reading": "そうぞうてきな",
-   "romanization": "souzouteki na",
+   "text": "創造的",
+   "alternatives": [
+    "創造的な"
+   ],
+   "reading": "そうぞうてき",
+   "romanization": "souzouteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1693,
@@ -102635,10 +102907,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "教育的な",
-   "alternatives": [],
-   "reading": "きょういくてきな",
-   "romanization": "kyouikuteki na",
+   "text": "教育的",
+   "alternatives": [
+    "教育的な"
+   ],
+   "reading": "きょういくてき",
+   "romanization": "kyouikuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1695,
@@ -102689,13 +102963,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "極端な",
+   "text": "極端",
    "alternatives": [
     "極端な",
     "きびしい"
    ],
-   "reading": "きょくたんな",
-   "romanization": "kyokutan na",
+   "reading": "きょくたん",
+   "romanization": "kyokutan",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1697,
@@ -104314,13 +104588,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "妥当な",
+   "text": "妥当",
    "alternatives": [
     "妥当な",
     "筋の通った"
    ],
-   "reading": "だとうな",
-   "romanization": "datou na",
+   "reading": "だとう",
+   "romanization": "datou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1719,
@@ -104468,10 +104742,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "田舎の",
-   "alternatives": [],
-   "reading": "いなかの",
-   "romanization": "inaka no",
+   "text": "田舎",
+   "alternatives": [
+    "田舎の"
+   ],
+   "reading": "いなか",
+   "romanization": "inaka",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1721,
@@ -104522,10 +104798,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "典型的な",
-   "alternatives": [],
-   "reading": "てんけいてきな",
-   "romanization": "tenkeiteki na",
+   "text": "典型的",
+   "alternatives": [
+    "典型的な"
+   ],
+   "reading": "てんけいてき",
+   "romanization": "tenkeiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1722,
@@ -104802,10 +105080,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "熱心な",
-   "alternatives": [],
-   "reading": "ねっしんな",
-   "romanization": "nesshin na",
+   "text": "熱心",
+   "alternatives": [
+    "熱心な"
+   ],
+   "reading": "ねっしん",
+   "romanization": "nesshin",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1728,
@@ -105293,10 +105573,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ランダムな",
-   "alternatives": [],
-   "reading": "ランダムな",
-   "romanization": "randamu na",
+   "text": "ランダム",
+   "alternatives": [
+    "ランダムな"
+   ],
+   "reading": "ランダム",
+   "romanization": "randamu",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1736,
@@ -105640,10 +105922,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "学問の",
-   "alternatives": [],
-   "reading": "がくもんの",
-   "romanization": "gakumon no",
+   "text": "学問",
+   "alternatives": [
+    "学問の"
+   ],
+   "reading": "がくもん",
+   "romanization": "gakumon",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1743,
@@ -105686,10 +105970,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "正確な",
-   "alternatives": [],
-   "reading": "せいかくな",
-   "romanization": "seikaku na",
+   "text": "正確",
+   "alternatives": [
+    "正確な"
+   ],
+   "reading": "せいかく",
+   "romanization": "seikaku",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1745,
@@ -106577,13 +106863,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "永久の",
+   "text": "永久",
    "alternatives": [
+    "永久の",
     "恒久的な",
     "永続的な"
    ],
-   "reading": "えいきゅうの",
-   "romanization": "eikyuu no",
+   "reading": "えいきゅう",
+   "romanization": "eikyuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1761,
@@ -106994,10 +107281,12 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "毎週の",
-   "alternatives": [],
-   "reading": "まいしゅうの",
-   "romanization": "maishuu no",
+   "text": "毎週",
+   "alternatives": [
+    "毎週の"
+   ],
+   "reading": "まいしゅう",
+   "romanization": "maishuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1773,
@@ -107528,13 +107817,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "限定の",
+   "text": "限定",
    "alternatives": [
     "限定の",
     "独占の"
    ],
-   "reading": "げんていの",
-   "romanization": "gentei no",
+   "reading": "げんてい",
+   "romanization": "gentei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1781,
@@ -108047,10 +108336,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "一流の",
-   "alternatives": [],
-   "reading": "いちりゅうの",
-   "romanization": "ichiryuu no",
+   "text": "一流",
+   "alternatives": [
+    "一流の"
+   ],
+   "reading": "いちりゅう",
+   "romanization": "ichiryuu",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2694,
@@ -108211,13 +108502,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "深刻な",
+   "text": "深刻",
    "alternatives": [
     "深刻な",
     "厳しい"
    ],
-   "reading": "しんこくな",
-   "romanization": "shinkoku na",
+   "reading": "しんこく",
+   "romanization": "shinkoku",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1794,
@@ -108761,10 +109052,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "カトリックの",
-   "alternatives": [],
-   "reading": "カトリックの",
-   "romanization": "katorikku no",
+   "text": "カトリック",
+   "alternatives": [
+    "カトリックの"
+   ],
+   "reading": "カトリック",
+   "romanization": "katorikku",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1802,
@@ -109168,10 +109461,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "電子の",
-   "alternatives": [],
-   "reading": "でんしの",
-   "romanization": "denshi no",
+   "text": "電子",
+   "alternatives": [
+    "電子の"
+   ],
+   "reading": "でんし",
+   "romanization": "denshi",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1807,
@@ -110051,13 +110346,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "絶対的な",
+   "text": "絶対的",
    "alternatives": [
+    "絶対的な",
     "絶対の",
     "完全な"
    ],
-   "reading": "ぜったいてきな",
-   "romanization": "zettaiteki na",
+   "reading": "ぜったいてき",
+   "romanization": "zettaiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1822,
@@ -110219,12 +110515,13 @@
     "feelings"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "穏やかな",
+   "text": "穏やか",
    "alternatives": [
+    "穏やかな",
     "落ち着いた"
    ],
-   "reading": "おだやかな",
-   "romanization": "odayaka na",
+   "reading": "おだやか",
+   "romanization": "odayaka",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "inicial",
    "study_priority": 615,
@@ -110293,13 +110590,14 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "一定の",
+   "text": "一定",
    "alternatives": [
+    "一定の",
     "絶え間ない",
     "不変の"
    ],
-   "reading": "いっていの",
-   "romanization": "ittei no",
+   "reading": "いってい",
+   "romanization": "ittei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1828,
@@ -110318,10 +110616,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ばかな",
-   "alternatives": [],
-   "reading": "ばかな",
-   "romanization": "baka na",
+   "text": "ばか",
+   "alternatives": [
+    "ばかな"
+   ],
+   "reading": "ばか",
+   "romanization": "baka",
    "class_real": "na-adjective (adnominal form)",
    "core_status": "search_only",
    "study_tier": "restrito",
@@ -110591,10 +110891,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "アイルランドの",
-   "alternatives": [],
-   "reading": "アイルランドの",
-   "romanization": "airurando no",
+   "text": "アイルランド",
+   "alternatives": [
+    "アイルランドの"
+   ],
+   "reading": "アイルランド",
+   "romanization": "airurando",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1834,
@@ -111279,10 +111581,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "世界中の",
-   "alternatives": [],
-   "reading": "せかいじゅうの",
-   "romanization": "sekaijuu no",
+   "text": "世界中",
+   "alternatives": [
+    "世界中の"
+   ],
+   "reading": "せかいじゅう",
+   "romanization": "sekaijuu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1840,
@@ -111325,10 +111629,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "魅力的な",
-   "alternatives": [],
-   "reading": "みりょくてきな",
-   "romanization": "miryokuteki na",
+   "text": "魅力的",
+   "alternatives": [
+    "魅力的な"
+   ],
+   "reading": "みりょくてき",
+   "romanization": "miryokuteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1842,
@@ -112329,13 +112635,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "二次的な",
+   "text": "二次的",
    "alternatives": [
     "第二の",
     "二次的な"
    ],
-   "reading": "にじてきな",
-   "romanization": "nijiteki na",
+   "reading": "にじてき",
+   "romanization": "nijiteki",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1859,
@@ -112356,10 +112662,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "太陽の",
-   "alternatives": [],
-   "reading": "たいようの",
-   "romanization": "taiyou no",
+   "text": "太陽",
+   "alternatives": [
+    "太陽の"
+   ],
+   "reading": "たいよう",
+   "romanization": "taiyou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1860,
@@ -112434,13 +112742,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "究極の",
+   "text": "究極",
    "alternatives": [
     "究極の",
     "最終の"
    ],
-   "reading": "きゅうきょくの",
-   "romanization": "kyuukyoku no",
+   "reading": "きゅうきょく",
+   "romanization": "kyuukyoku",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1863,
@@ -112459,10 +112767,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "不明の",
-   "alternatives": [],
-   "reading": "ふめいの",
-   "romanization": "fumei no",
+   "text": "不明",
+   "alternatives": [
+    "不明の"
+   ],
+   "reading": "ふめい",
+   "romanization": "fumei",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1864,
@@ -112939,10 +113249,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "外部の",
-   "alternatives": [],
-   "reading": "がいぶの",
-   "romanization": "gaibu no",
+   "text": "外部",
+   "alternatives": [
+    "外部の"
+   ],
+   "reading": "がいぶ",
+   "romanization": "gaibu",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1873,
@@ -113100,10 +113412,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "即座の",
-   "alternatives": [],
-   "reading": "そくざの",
-   "romanization": "sokuza no",
+   "text": "即座",
+   "alternatives": [
+    "即座の"
+   ],
+   "reading": "そくざ",
+   "romanization": "sokuza",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1876,
@@ -113238,12 +113552,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ピンクの",
+   "text": "ピンク",
    "alternatives": [
+    "ピンクの",
     "桃色"
    ],
-   "reading": "ピンクの",
-   "romanization": "pinku no",
+   "reading": "ピンク",
+   "romanization": "pinku",
    "class_real": "noun + の",
    "study_tier": "inicial",
    "study_priority": 630,
@@ -113262,10 +113577,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "大統領の",
-   "alternatives": [],
-   "reading": "だいとうりょうの",
-   "romanization": "daitouryou no",
+   "text": "大統領",
+   "alternatives": [
+    "大統領の"
+   ],
+   "reading": "だいとうりょう",
+   "romanization": "daitouryou",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2712,
@@ -113842,10 +114159,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "養子の",
-   "alternatives": [],
-   "reading": "ようしの",
-   "romanization": "youshi no",
+   "text": "養子",
+   "alternatives": [
+    "養子の"
+   ],
+   "reading": "ようし",
+   "romanization": "youshi",
    "class_real": "noun + の",
    "study_tier": "herdado",
    "study_priority": 2715,
@@ -113966,10 +114285,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "臨床の",
-   "alternatives": [],
-   "reading": "りんしょうの",
-   "romanization": "rinshou no",
+   "text": "臨床",
+   "alternatives": [
+    "臨床の"
+   ],
+   "reading": "りんしょう",
+   "romanization": "rinshou",
    "class_real": "noun + の",
    "study_tier": "intermediário",
    "study_priority": 2716,
@@ -114292,13 +114613,13 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "正確な",
+   "text": "正確",
    "alternatives": [
     "正確な",
     "ぴったりの"
    ],
-   "reading": "せいかくな",
-   "romanization": "seikaku na",
+   "reading": "せいかく",
+   "romanization": "seikaku",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1894,
@@ -114425,10 +114746,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "音楽の",
-   "alternatives": [],
-   "reading": "おんがくの",
-   "romanization": "ongaku no",
+   "text": "音楽",
+   "alternatives": [
+    "音楽の"
+   ],
+   "reading": "おんがく",
+   "romanization": "ongaku",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1896,
@@ -114485,10 +114808,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "反対の",
-   "alternatives": [],
-   "reading": "はんたいの",
-   "romanization": "hantai no",
+   "text": "反対",
+   "alternatives": [
+    "反対の"
+   ],
+   "reading": "はんたい",
+   "romanization": "hantai",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1897,
@@ -114871,10 +115196,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "貴重な",
-   "alternatives": [],
-   "reading": "きちょうな",
-   "romanization": "kichou na",
+   "text": "貴重",
+   "alternatives": [
+    "貴重な"
+   ],
+   "reading": "きちょう",
+   "romanization": "kichou",
    "class_real": "na-adjective (adnominal form)",
    "study_tier": "cedo",
    "study_priority": 1902,
@@ -115411,10 +115738,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "同等の",
-   "alternatives": [],
-   "reading": "どうとうの",
-   "romanization": "doutou no",
+   "text": "同等",
+   "alternatives": [
+    "同等の"
+   ],
+   "reading": "どうとう",
+   "romanization": "doutou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1911,
@@ -115630,10 +115959,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ギリシャの",
-   "alternatives": [],
-   "reading": "ギリシャの",
-   "romanization": "girisha no",
+   "text": "ギリシャ",
+   "alternatives": [
+    "ギリシャの"
+   ],
+   "reading": "ギリシャ",
+   "romanization": "girisha",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1914,
@@ -115652,10 +115983,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "内側の",
-   "alternatives": [],
-   "reading": "うちがわの",
-   "romanization": "uchigawa no",
+   "text": "内側",
+   "alternatives": [
+    "内側の"
+   ],
+   "reading": "うちがわ",
+   "romanization": "uchigawa",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1915,
@@ -115719,10 +116052,12 @@
     "daily_communication"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "毎月の",
-   "alternatives": [],
-   "reading": "まいつきの",
-   "romanization": "maitsuki no",
+   "text": "毎月",
+   "alternatives": [
+    "毎月の"
+   ],
+   "reading": "まいつき",
+   "romanization": "maitsuki",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1917,
@@ -116227,10 +116562,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "ローマの",
-   "alternatives": [],
-   "reading": "ローマの",
-   "romanization": "rooma no",
+   "text": "ローマ",
+   "alternatives": [
+    "ローマの"
+   ],
+   "reading": "ローマ",
+   "romanization": "rooma",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1925,
@@ -116381,10 +116718,12 @@
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "text": "視覚の",
-   "alternatives": [],
-   "reading": "しかくの",
-   "romanization": "shikaku no",
+   "text": "視覚",
+   "alternatives": [
+    "視覚の"
+   ],
+   "reading": "しかく",
+   "romanization": "shikaku",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1927,
@@ -116652,9 +116991,7 @@
    "user_hint": "",
    "description": "ドルのくだけた言い方。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100156"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003091",
@@ -116676,9 +117013,7 @@
    "user_hint": "",
    "description": "持っているお金や勝ち分を現金に換える。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100149"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003044",
@@ -116700,9 +117035,7 @@
    "user_hint": "",
    "description": "人の家に一晩とめてもらう。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100176"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003040",
@@ -116874,9 +117207,7 @@
    "user_hint": "",
    "description": "友だちとのんびり時間を過ごす。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100159"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003043",
@@ -117020,9 +117351,7 @@
    "user_hint": "",
    "description": "都市の地下を走る電車。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100057"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003016",
@@ -117252,9 +117581,7 @@
    "user_hint": "",
    "description": "あまくて泡の出る飲み物：「炭酸飲料の缶」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100005"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003027",
@@ -117348,9 +117675,7 @@
    "user_hint": "",
    "description": "買って持ち帰り、家で食べる料理。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100138"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003079",
@@ -117380,9 +117705,7 @@
    "user_hint": "",
    "description": "地下を走る電車。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100147"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003048",
@@ -118515,13 +118838,13 @@
     "technology_common"
    ],
    "vcu14_status": "provisional-editorial",
-   "text": "冷凍の",
+   "text": "冷凍",
    "alternatives": [
     "冷凍の",
     "凍った"
    ],
-   "reading": "れいとうの",
-   "romanization": "reitou no",
+   "reading": "れいとう",
+   "romanization": "reitou",
    "class_real": "noun + の",
    "study_tier": "cedo",
    "study_priority": 1953,
@@ -121081,9 +121404,7 @@
    "user_hint": "",
    "description": "当然そうだ、という気持ちを表す（「もちろん手伝うよ」）。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100006"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003206",
@@ -121094,11 +121415,13 @@
    "level": "B1",
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
+   "alternatives": [
+    "中古の"
+   ],
    "allocation": "ALLOC-001",
-   "text": "中古の",
-   "reading": "ちゅうこの",
-   "romanization": "chuuko no",
+   "text": "中古",
+   "reading": "ちゅうこ",
+   "romanization": "chuuko",
    "part_of_speech": "adj",
    "study_tier": "cedo",
    "study_priority": 1995,
@@ -121256,9 +121579,7 @@
    "description": "間をあけずに続けて（3日連続）。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100134"
+   "antonyms": []
   },
   {
    "id": "ja:en:000000703",
@@ -121774,9 +122095,7 @@
    "description": "決める前によく考える。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100135"
+   "antonyms": []
   },
   {
    "id": "ja:en:000001720",
@@ -121872,12 +122191,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Honest and direct in what you say.",
-   "text": "率直な",
-   "alternatives": [],
+   "text": "率直",
+   "alternatives": [
+    "率直な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "そっちょくな",
-   "romanization": "sotchoku na",
+   "reading": "そっちょく",
+   "romanization": "sotchoku",
    "study_tier": "pendente",
    "study_priority": 2977,
    "part_of_speech": "adj",
@@ -122554,9 +122875,7 @@
    "description": "数や量が多いこと。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100136"
+   "antonyms": []
   },
   {
    "id": "ja:en:000002493",
@@ -123401,9 +123720,7 @@
    "description": "服を身につける。ズボンやくつは「はく」、ぼうしは「かぶる」と言う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100008"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003220",
@@ -123426,9 +123743,7 @@
    "description": "着ている服や、身につけている物を取る。「コートを脱ぐ」のように使い、靴や帽子にも使う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100009"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003221",
@@ -123588,9 +123903,7 @@
    "description": "クリスマスの夜に、プレゼントを配るとされる、赤い服の白いひげのおじいさん。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100010"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003229",
@@ -123613,9 +123926,7 @@
    "description": "年のはじめの数日と、そのお祝い。「お正月を祝う」のように使い、日本では一月のはじめの行事を指す。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100011"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003230",
@@ -123638,9 +123949,7 @@
    "description": "クマの形をした、やわらかいおもちゃ。「ぬいぐるみを抱く」のように使い、子どもに人気がある。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100012"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003231",
@@ -123663,9 +123972,7 @@
    "description": "積み上げて遊ぶ、小さなおもちゃのブロック。「積み木で遊ぶ」のように使い、形や色がいろいろある。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100013"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003232",
@@ -123799,9 +124106,7 @@
    "description": "卵の黄身のような、あたたかい濃い黄色。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100140"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003234",
@@ -124115,9 +124420,7 @@
    "description": "卵の中の黄色い部分。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100014"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003241",
@@ -124524,9 +124827,7 @@
    "description": "えんぴつの先をとがらせる小さな道具。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100060"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003256",
@@ -125277,9 +125578,7 @@
    "description": "あらたまった場で履く革のくつ。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100064"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003278",
@@ -126267,9 +126566,7 @@
    "description": "服を身につける。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100018"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003319",
@@ -126541,9 +126838,7 @@
    "description": "人に声をかけてあいさつする。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100023"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003327",
@@ -126788,9 +127083,7 @@
    "description": "おなかをかかえて大笑いする。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100067"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003330",
@@ -126811,9 +127104,7 @@
    "description": "けんかのあと、また友だちにもどる。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100137"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003331",
@@ -127425,9 +127716,7 @@
    "description": "朝早く目をさます。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100028"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003346",
@@ -127789,9 +128078,7 @@
    "description": "牛乳などでつくる、冷たくて甘い食べ物。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100029"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003363",
@@ -127856,9 +128143,7 @@
    "description": "オレンジをしぼってつくる飲み物。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100030"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003366",
@@ -128238,9 +128523,7 @@
    "description": "使わずにお金をためておく。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100120"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003384",
@@ -128284,9 +128567,7 @@
    "description": "小さな子どもが最初に通う学校。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100031"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003386",
@@ -128374,9 +128655,7 @@
    "description": "学校の道具を入れて持ち歩くかばん。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100032"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003390",
@@ -128397,9 +128676,7 @@
    "description": "えんぴつやペンを入れる小さな箱。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100033"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003391",
@@ -128778,9 +129055,7 @@
    "description": "走る、跳ぶ、投げる競技の総称。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100073"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003408",
@@ -128822,9 +129097,7 @@
    "description": "中国の武術。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100141"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003410",
@@ -129434,9 +129707,7 @@
    "description": "旅行のときに背負う大きなかばん。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100155"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003437",
@@ -129546,9 +129817,7 @@
    "description": "先をとがらせて回して遊ぶおもちゃ。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100034"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003442",
@@ -129611,9 +129880,7 @@
    "description": "ひとりが、かくれた友だちをさがす遊び。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100035"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003445",
@@ -129655,9 +129922,7 @@
    "description": "二つの組が、綱を反対方向に引き合う競技。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100074"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003447",
@@ -129678,9 +129943,7 @@
    "description": "回るなわをとびこえる遊び。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100036"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003448",
@@ -130594,9 +130857,7 @@
    "description": "味を確かめるために、少し食べてみる。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100076"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003461",
@@ -132611,9 +132872,7 @@
    "description": "春に咲く、ピンクや白の花。木の名前でもある。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100091"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003524",
@@ -132739,9 +132998,7 @@
    "description": "卵を産む、メスのはち。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100092"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003530",
@@ -133400,9 +133657,7 @@
    "description": "人形を動かして見せる劇。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100094"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003561",
@@ -133530,9 +133785,7 @@
    "description": "旧暦の新年を祝う行事。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100142"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003567",
@@ -133553,9 +133806,7 @@
    "description": "夏に外で行う、日本の伝統的な祭り。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100188"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003568",
@@ -133576,9 +133827,7 @@
    "description": "数の10,000。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100046"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003569",
@@ -134380,9 +134629,7 @@
    "description": "二酸化炭素をこおらせたもの。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100126"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003607",
@@ -134637,9 +134884,7 @@
    "description": "物質が別の新しい物質にかわるはたらき。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100127"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003619",
@@ -134681,9 +134926,7 @@
    "description": "夜空に光の線を引いてすぐ消える星。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100047"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003621",
@@ -134767,9 +135010,7 @@
    "description": "太陽と、そのまわりを回る惑星など。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100095"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003625",
@@ -134958,9 +135199,7 @@
    "description": "まるく見える月。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100048"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003634",
@@ -135269,12 +135508,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Of the Middle Ages.",
-   "text": "中世の",
-   "alternatives": [],
+   "text": "中世",
+   "alternatives": [
+    "中世の"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "ちゅうせいの",
-   "romanization": "chuusei no",
+   "reading": "ちゅうせい",
+   "romanization": "chuusei",
    "study_tier": "cedo",
    "study_priority": 2136,
    "part_of_speech": "adj",
@@ -135605,9 +135846,7 @@
    "description": "すべての人が生まれながらにもつ、基本の権利。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100096"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003664",
@@ -135628,9 +135867,7 @@
    "description": "飛行機を使って守る軍隊。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100097"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003666",
@@ -135844,9 +136081,7 @@
    "description": "科学の論文をのせて出す刊行物。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100128"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003676",
@@ -136312,9 +136547,7 @@
    "description": "世界全体をえがいた地図。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100098"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003698",
@@ -136512,12 +136745,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Of the hot regions near the equator.",
-   "text": "熱帯の",
-   "alternatives": [],
+   "text": "熱帯",
+   "alternatives": [
+    "熱帯の"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "ねったいの",
-   "romanization": "nettai no",
+   "reading": "ねったい",
+   "romanization": "nettai",
    "study_tier": "cedo",
    "study_priority": 2160,
    "part_of_speech": "adj",
@@ -136533,12 +136768,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Like a desert; very dry.",
-   "text": "砂漠の",
-   "alternatives": [],
+   "text": "砂漠",
+   "alternatives": [
+    "砂漠の"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "さばくの",
-   "romanization": "sabaku no",
+   "reading": "さばく",
+   "romanization": "sabaku",
    "study_tier": "herdado",
    "study_priority": 2827,
    "part_of_speech": "adj",
@@ -136556,12 +136793,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Of the regions near the poles.",
-   "text": "極地の",
-   "alternatives": [],
+   "text": "極地",
+   "alternatives": [
+    "極地の"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "きょくちの",
-   "romanization": "kyokuchi no",
+   "reading": "きょくち",
+   "romanization": "kyokuchi",
    "study_tier": "cedo",
    "study_priority": 2161,
    "part_of_speech": "adj",
@@ -136577,14 +136816,15 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Having mild temperatures.",
-   "text": "温暖な",
+   "text": "温暖",
    "alternatives": [
+    "温暖な",
     "温帯の"
    ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "おんだんな",
-   "romanization": "ondan na",
+   "reading": "おんだん",
+   "romanization": "ondan",
    "study_tier": "intermediário",
    "study_priority": 2828,
    "part_of_speech": "adj",
@@ -137098,9 +137338,7 @@
    "description": "海の中を、一定の向きに流れる水の動き。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100099"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003733",
@@ -137163,9 +137401,7 @@
    "description": "アジアの南にある海。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100143"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003736",
@@ -137186,9 +137422,7 @@
    "description": "北極のまわりにある海。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100144"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003737",
@@ -137209,9 +137443,7 @@
    "description": "南極大陸のまわりにある海。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100145"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003738",
@@ -137699,9 +137931,7 @@
    "description": "絵や彫刻など、芸術としてつくられたもの。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100100"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003761",
@@ -138171,9 +138401,7 @@
    "description": "お金や投資の商品を売り買いする仕組み。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100129"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003783",
@@ -138194,9 +138422,7 @@
    "description": "会社の株を売り買いする場所。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100130"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003784",
@@ -138684,9 +138910,7 @@
    "description": "電気をつくる施設。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100101"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003806",
@@ -138707,9 +138931,7 @@
    "description": "風の力でつくるエネルギー。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100102"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003807",
@@ -138730,9 +138952,7 @@
    "description": "流れる水の力でつくるエネルギー。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100103"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003808",
@@ -138797,9 +139017,7 @@
    "description": "地下からとれる、燃料にする気体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100104"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003811",
@@ -139055,9 +139273,7 @@
    "description": "自然の中で、食べる、食べられるのつながり。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100131"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003823",
@@ -139574,12 +139790,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Able to continue without harming the environment.",
-   "text": "持続可能な",
-   "alternatives": [],
+   "text": "持続可能",
+   "alternatives": [
+    "持続可能な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "じぞくかのうな",
-   "romanization": "jizokukanou na",
+   "reading": "じぞくかのう",
+   "romanization": "jizokukanou",
    "study_tier": "cedo",
    "study_priority": 2226,
    "part_of_speech": "adj",
@@ -140005,9 +140223,7 @@
    "description": "人の暮らしや健康が、どれだけ満たされているかの度合い。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100132"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003867",
@@ -140902,12 +141118,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Showing courage.",
-   "text": "勇敢な",
-   "alternatives": [],
+   "text": "勇敢",
+   "alternatives": [
+    "勇敢な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "ゆうかんな",
-   "romanization": "yuukan na",
+   "reading": "ゆうかん",
+   "romanization": "yuukan",
    "study_tier": "inicial",
    "study_priority": 901,
    "part_of_speech": "adj",
@@ -140996,12 +141214,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Believing in ideals.",
-   "text": "理想主義的な",
-   "alternatives": [],
+   "text": "理想主義的",
+   "alternatives": [
+    "理想主義的な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "りそうしゅぎてきな",
-   "romanization": "risoushugiteki na",
+   "reading": "りそうしゅぎてき",
+   "romanization": "risoushugiteki",
    "study_tier": "intermediário",
    "study_priority": 2899,
    "part_of_speech": "adj",
@@ -141040,14 +141260,15 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Good at doing something with the hands.",
-   "text": "器用な",
+   "text": "器用",
    "alternatives": [
+    "器用な",
     "熟練した"
    ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "きような",
-   "romanization": "kiyou na",
+   "reading": "きよう",
+   "romanization": "kiyou",
    "study_tier": "intermediário",
    "study_priority": 2900,
    "part_of_speech": "adj",
@@ -141065,12 +141286,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Working with effort.",
-   "text": "勤勉な",
-   "alternatives": [],
+   "text": "勤勉",
+   "alternatives": [
+    "勤勉な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "きんべんな",
-   "romanization": "kinben na",
+   "reading": "きんべん",
+   "romanization": "kinben",
    "study_tier": "cedo",
    "study_priority": 2245,
    "part_of_speech": "adj",
@@ -141088,15 +141311,16 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Not wanting to work.",
-   "text": "怠け者の",
+   "text": "怠け者",
    "alternatives": [
+    "怠け者の",
     "怠惰な",
     "ぐうたらな"
    ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "なまけものの",
-   "romanization": "namakemono no",
+   "reading": "なまけもの",
+   "romanization": "namakemono",
    "study_tier": "inicial",
    "study_priority": 902,
    "part_of_speech": "adj",
@@ -141135,12 +141359,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Not taking responsibility.",
-   "text": "無責任な",
-   "alternatives": [],
+   "text": "無責任",
+   "alternatives": [
+    "無責任な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "むせきにんな",
-   "romanization": "musekinin na",
+   "reading": "むせきにん",
+   "romanization": "musekinin",
    "study_tier": "intermediário",
    "study_priority": 2902,
    "part_of_speech": "adj",
@@ -141314,9 +141540,7 @@
    "description": "これからの天気を、前もって知らせるもの。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100105"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003915",
@@ -141366,14 +141590,15 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "The most recent one before now (last week).",
-   "text": "この前の",
+   "text": "この前",
    "alternatives": [
+    "この前の",
     "先〜"
    ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "このまえの",
-   "romanization": "kono mae no",
+   "reading": "このまえ",
+   "romanization": "kono mae",
    "study_tier": "cedo",
    "study_priority": 2250,
    "part_of_speech": "adj",
@@ -141425,9 +141650,7 @@
    "description": "わずかな量。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100106"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003921",
@@ -141738,9 +141961,7 @@
    "description": "それより少なくはない、最低でも。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100107"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003932",
@@ -141859,12 +142080,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Friendly and liking to be with others.",
-   "text": "社交的な",
-   "alternatives": [],
+   "text": "社交的",
+   "alternatives": [
+    "社交的な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "しゃこうてきな",
-   "romanization": "shakouteki na",
+   "reading": "しゃこうてき",
+   "romanization": "shakouteki",
    "study_tier": "cedo",
    "study_priority": 2263,
    "part_of_speech": "adj",
@@ -142135,9 +142358,7 @@
    "description": "ほかの部分。使ったあとに残るもの。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100108"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003944",
@@ -142355,9 +142576,7 @@
    "description": "例をあげるときに使う言葉。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100109"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003950",
@@ -142970,9 +143189,7 @@
    "description": "ふだんより安い値段で売っている。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100110"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003972",
@@ -143014,9 +143231,7 @@
    "description": "A、B、Cのような、大きいほうの字。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100111"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003974",
@@ -143541,9 +143756,7 @@
    "description": "持ち歩ける電話。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100112"
+   "antonyms": []
   },
   {
    "id": "ja:en:000003997",
@@ -145851,12 +146064,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Simple, without decoration.",
-   "text": "シンプルな",
-   "alternatives": [],
+   "text": "シンプル",
+   "alternatives": [
+    "シンプルな"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "シンプルな",
-   "romanization": "shinpuru na",
+   "reading": "シンプル",
+   "romanization": "shinpuru",
    "study_tier": "cedo",
    "study_priority": 2344,
    "part_of_speech": "adj",
@@ -146291,12 +146506,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Nervous with other people.",
-   "text": "内気な",
-   "alternatives": [],
+   "text": "内気",
+   "alternatives": [
+    "内気な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "うちきな",
-   "romanization": "uchiki na",
+   "reading": "うちき",
+   "romanization": "uchiki",
    "study_tier": "inicial",
    "study_priority": 910,
    "part_of_speech": "adj",
@@ -146388,12 +146605,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Having the color of silver.",
-   "text": "銀色の",
-   "alternatives": [],
+   "text": "銀色",
+   "alternatives": [
+    "銀色の"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "ぎんいろの",
-   "romanization": "gin'iro no",
+   "reading": "ぎんいろ",
+   "romanization": "gin'iro",
    "study_tier": "inicial",
    "study_priority": 913,
    "part_of_speech": "adj",
@@ -146409,12 +146628,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Having an even surface.",
-   "text": "滑らかな",
-   "alternatives": [],
+   "text": "滑らか",
+   "alternatives": [
+    "滑らかな"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "なめらかな",
-   "romanization": "nameraka na",
+   "reading": "なめらか",
+   "romanization": "nameraka",
    "study_tier": "inicial",
    "study_priority": 914,
    "part_of_speech": "adj",
@@ -147646,9 +147867,7 @@
    "description": "スプーンなどを回して、食べ物や液体を混ぜる。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100114"
+   "antonyms": []
   },
   {
    "id": "ja:en:000004105",
@@ -148119,9 +148338,7 @@
    "description": "まちがいのない、正しい答え。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100115"
+   "antonyms": []
   },
   {
    "id": "ja:en:000004110",
@@ -148144,9 +148361,7 @@
    "description": "毎日の暮らしをえがく、テレビの連続もの。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100116"
+   "antonyms": []
   },
   {
    "id": "ja:en:000004111",
@@ -148406,9 +148621,7 @@
    "description": "ひとりで演奏する、いくつかの太鼓のセット。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100117"
+   "antonyms": []
   },
   {
    "id": "ja:en:000004123",
@@ -148984,9 +149197,7 @@
    "description": "太陽の光からえるエネルギー。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
-   "core_status": "retired",
-   "moved_to": "ja:x:100133"
+   "antonyms": []
   },
   {
    "id": "ja:en:000004150",
@@ -149149,12 +149360,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Giving help and support to others.",
-   "text": "協力的な",
-   "alternatives": [],
+   "text": "協力的",
+   "alternatives": [
+    "協力的な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "きょうりょくてきな",
-   "romanization": "kyouryokuteki na",
+   "reading": "きょうりょくてき",
+   "romanization": "kyouryokuteki",
    "study_tier": "intermediário",
    "study_priority": 2935,
    "part_of_speech": "adj",
@@ -149193,12 +149406,14 @@
    "english_sense_id": null,
    "kind": "word",
    "description_en": "Wanting to know or learn.",
-   "text": "好奇心旺盛な",
-   "alternatives": [],
+   "text": "好奇心旺盛",
+   "alternatives": [
+    "好奇心旺盛な"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
-   "reading": "こうきしんおうせいな",
-   "romanization": "koukishin'ousei na",
+   "reading": "こうきしんおうせい",
+   "romanization": "koukishin'ousei",
    "study_tier": "intermediário",
    "study_priority": 2937,
    "part_of_speech": "adj",
@@ -150224,7 +150439,7 @@
    "id": "ja:en:000004203",
    "english_id": "en:000004203",
    "english_sense_id": null,
-   "text": "透明な",
+   "text": "透明",
    "kind": "word",
    "description_en": "Transparent enough to see objects through, as with clear glass.",
    "level": "B1",
@@ -150236,9 +150451,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "とうめいな",
-   "romanization": "toumeina"
+   "alternatives": [
+    "透明な"
+   ],
+   "reading": "とうめい",
+   "romanization": "toumei"
   },
   {
    "id": "ja:en:000004204",
@@ -150408,7 +150625,7 @@
    "id": "ja:en:000004212",
    "english_id": "en:000004212",
    "english_sense_id": null,
-   "text": "深刻な",
+   "text": "深刻",
    "kind": "word",
    "description_en": "Severe or important enough to deserve immediate attention, as with a serious illness.",
    "level": "B1",
@@ -150420,9 +150637,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "しんこくな",
-   "romanization": "shinkokuna"
+   "alternatives": [
+    "深刻な"
+   ],
+   "reading": "しんこく",
+   "romanization": "shinkoku"
   },
   {
    "id": "ja:en:000004213",
@@ -151278,7 +151497,7 @@
    "id": "ja:en:000004255",
    "english_id": "en:000004255",
    "english_sense_id": null,
-   "text": "スマートな",
+   "text": "スマート",
    "kind": "word",
    "description_en": "Able to perform automated or connected functions, said of a device or system.",
    "level": "B2",
@@ -151290,9 +151509,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "スマートな",
-   "romanization": "sumaato na"
+   "alternatives": [
+    "スマートな"
+   ],
+   "reading": "スマート",
+   "romanization": "sumaato"
   },
   {
    "id": "ja:en:000004256",
@@ -151560,7 +151781,7 @@
    "id": "ja:en:000004269",
    "english_id": "en:000004269",
    "english_sense_id": null,
-   "text": "斬新な",
+   "text": "斬新",
    "kind": "word",
    "description_en": "New or original in a way that is unusual and has not been seen or used before.",
    "level": "C1",
@@ -151572,9 +151793,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "ざんしんな",
-   "romanization": "zanshin na"
+   "alternatives": [
+    "斬新な"
+   ],
+   "reading": "ざんしん",
+   "romanization": "zanshin"
   },
   {
    "id": "ja:en:000004270",
@@ -152230,7 +152453,7 @@
    "id": "ja:en:000004302",
    "english_id": "en:000004302",
    "english_sense_id": null,
-   "text": "自由な",
+   "text": "自由",
    "kind": "word",
    "description_en": "Not controlled by others; able to act as you choose.",
    "level": "B1",
@@ -152242,9 +152465,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "じゆうな",
-   "romanization": "jiyū na"
+   "alternatives": [
+    "自由な"
+   ],
+   "reading": "じゆう",
+   "romanization": "jiyū"
   },
   {
    "id": "ja:en:000004303",
@@ -154450,7 +154675,7 @@
    "id": "ja:en:000004413",
    "english_id": "en:000004413",
    "english_sense_id": null,
-   "text": "おしゃれな",
+   "text": "おしゃれ",
    "kind": "word",
    "description_en": "Looking fashionable and well chosen.",
    "level": "A2",
@@ -154462,9 +154687,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "おしゃれな",
-   "romanization": "osharena",
+   "alternatives": [
+    "おしゃれな"
+   ],
+   "reading": "おしゃれ",
+   "romanization": "oshare",
    "core_status": "search_only",
    "family_of": "en:000000791"
   },
@@ -154492,7 +154719,7 @@
    "id": "ja:en:000004415",
    "english_id": "en:000004415",
    "english_sense_id": null,
-   "text": "にぎやかな",
+   "text": "にぎやか",
    "kind": "word",
    "description_en": "Full of energy, people and activity.",
    "level": "A2",
@@ -154505,10 +154732,11 @@
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [
+    "にぎやかな",
     "にぎやか"
    ],
-   "reading": "にぎやかな",
-   "romanization": "nigiyakana"
+   "reading": "にぎやか",
+   "romanization": "nigiyaka"
   },
   {
    "id": "ja:en:000004416",
@@ -155018,7 +155246,7 @@
    "id": "ja:en:000004442",
    "english_id": "en:000004442",
    "english_sense_id": null,
-   "text": "意地悪な",
+   "text": "意地悪",
    "kind": "word",
    "description_en": "Unkind; cruel to others.",
    "level": "B1",
@@ -155030,9 +155258,11 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": [],
-   "reading": "いじわるな",
-   "romanization": "ijiwaru na"
+   "alternatives": [
+    "意地悪な"
+   ],
+   "reading": "いじわる",
+   "romanization": "ijiwaru"
   },
   {
    "id": "ja:en:000004443",
@@ -156846,8 +157076,9 @@
    "level": "A2",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
-   "text": "丁寧な",
+   "text": "丁寧",
    "alternatives": [
+    "丁寧な",
     "礼儀正しい"
    ],
    "study_tier": "fala cotidiana inicial",
@@ -156858,8 +157089,8 @@
    "antonyms": [],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
-   "reading": "ていねいな",
-   "romanization": "teineina",
+   "reading": "ていねい",
+   "romanization": "teinei",
    "vcu14_rank": 1080,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -156874,8 +157105,9 @@
    "level": "A2",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
-   "text": "失礼な",
+   "text": "失礼",
    "alternatives": [
+    "失礼な",
     "無礼な"
    ],
    "study_tier": "fala cotidiana inicial",
@@ -156886,8 +157118,8 @@
    "antonyms": [],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
-   "reading": "しつれいな",
-   "romanization": "shitsureina",
+   "reading": "しつれい",
+   "romanization": "shitsurei",
    "vcu14_rank": 1081,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -159170,8 +159402,9 @@
    "level": "A2",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
-   "text": "退屈な",
+   "text": "退屈",
    "alternatives": [
+    "退屈な",
     "つまらない"
    ],
    "study_tier": "fala cotidiana inicial",
@@ -159182,8 +159415,8 @@
    "antonyms": [],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
-   "reading": "たいくつな",
-   "romanization": "taikutsuna",
+   "reading": "たいくつ",
+   "romanization": "taikutsu",
    "vcu14_rank": 1167,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -160330,7 +160563,7 @@
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "こんばんは",
-   "romanization": "konbanha",
+   "romanization": "konban wa",
    "vcu14_rank": 1209,
    "vcu14_status": "provisional-editorial",
    "environments": [
