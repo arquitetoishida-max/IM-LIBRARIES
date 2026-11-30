@@ -9,11 +9,21 @@ G=json.load(open(HERE+'groups.json'))
 SL={'V':'verbo','A':'adjetivo','S':'substantivo','C':'contrario','G':'agente','Q':'qualidade','D':'adverbio','P':'pode'}
 fams={l:[] for l in L.values()}; used={l:{} for l in L.values()}; err=[]
 cur=None
-for ln in open(HERE+'decisions.txt',encoding='utf8'):
+G2={}
+import os as _os
+def lines():
+    for ln in open(HERE+'decisions.txt',encoding='utf8'): yield ln
+    if _os.path.exists(HERE+'decisions2.txt'):
+        for ln in open(HERE+'decisions2.txt',encoding='utf8'): yield ln
+GROUPS=G
+for ln in lines():
     ln=ln.strip()
     if not ln or ln.startswith('//'): continue
+    m2=re.match(r'@(\w+)#(\d+)\s*(.*)',ln)
+    if m2:
+        lk=m2.group(1); GROUPS=G2.setdefault(lk,json.load(open(HERE+f'groups2-{L[lk]}.json'))); cur=int(m2.group(2)); ln=lk+':'+m2.group(3)
     m=re.match(r'#(\d+)\s*(.*)',ln)
-    if m: cur=int(m.group(1)); ln=m.group(2).strip()
+    if m: cur=int(m.group(1)); ln=m.group(2).strip(); GROUPS=G
     if not ln: continue
     lg,_,body=ln.partition(':')
     langs=list(L.values()) if lg.strip()=='all' else [L[x] for x in lg.strip().split(',')]
@@ -24,7 +34,7 @@ for ln in open(HERE+'decisions.txt',encoding='utf8'):
             toks=re.findall(r'([VASCGQDP])([*=])(\d+)',fam)
             f={'base':None,'base_slot':None,'slots':{}}; texts=set()
             for s,k,n in toks:
-                eid=G[cur][int(n)-1]
+                eid=GROUPS[cur][int(n)-1]
                 if eid not in D[l]: err.append(f'#{cur} {l} row{n} ausente'); continue
                 t=D[l][eid]['text']
                 if t in texts: err.append(f'#{cur} {l} texto repetido {t}')
