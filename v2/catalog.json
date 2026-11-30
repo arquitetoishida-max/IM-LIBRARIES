@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "e0f57219227486b9462ff258d6c6ce8bdadb6425fd30455a6bae540264a67080",
-      "version": "2.7.3",
-      "size_bytes": 2531513
+      "sha256": "75d51672a512c903325b609691946eaf974be8ddff7834b92570fd5f6ba42ad1",
+      "version": "2.7.4",
+      "size_bytes": 2526201
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "5fe5112302d8c6ff398de1aff9fa2a4a79a85b1b06f2328a32d4e0d0d11739ae",
-      "version": "2.7.3",
-      "size_bytes": 2521329
+      "sha256": "912624c5d99e216e8548c4e643d948fc635bb865d6c2fcca03b0460439946fe6",
+      "version": "2.7.4",
+      "size_bytes": 2515737
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "c34b3c46ff794b46bc8339447074326cd611ccf23b262dd5d3b325a7a63c9fda",
-      "version": "2.7.3",
-      "size_bytes": 4623897
+      "sha256": "6bd25cb8626ee644fdf1a176da8450f71c4f5c9ac86c7c93948766063bac0496",
+      "version": "2.7.4",
+      "size_bytes": 4621999
     },
     {
       "id": "es-core-v2",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "49ac28c6ae9fb0eb616c133a91b658d39cdb65ec0a2b36902ad62174e32f841e",
-      "version": "2.7.3",
-      "size_bytes": 2904422
+      "sha256": "51b31c8ebcf77a9ac155b9dda549b8c2ac07fc3fb2debe6e08e487f3264f905a",
+      "version": "2.7.4",
+      "size_bytes": 2900878
     },
     {
       "id": "ko-core-v2",
@@ -746,7 +746,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 218,
+      "entry_count": 61,
       "has_ui": false,
       "flag": "🇧🇷",
       "locale": "pt-BR",
@@ -761,9 +761,9 @@
         "zh": "葡萄牙语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-expressions-v2.json",
-      "sha256": "c34ff34c310b5d2306b22841e332e4a2b4c398b2325fd75b917e172cce282d38",
-      "version": "1.0.0",
-      "size_bytes": 87009,
+      "sha256": "d5320842b7f572bf590058e03cdf83cab671b1c2b613eec9fbb88a735da2c488",
+      "version": "1.1.0",
+      "size_bytes": 26407,
       "description": {
         "pt": "Expressões e gírias em português: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Portuguese: studied only as a target language, with the explanation translated.",
@@ -779,7 +779,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 210,
+      "entry_count": 54,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -794,9 +794,9 @@
         "zh": "英语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-expressions-v2.json",
-      "sha256": "6e797a75e5ceee2dc3aa56284f50e05911ac5911d10f8fbe77247a8b73ece251",
-      "version": "1.0.0",
-      "size_bytes": 80447,
+      "sha256": "7fdd2af2a454c256438e7848efe5d311abbb1511c7803b8fdb58ecebd839b38a",
+      "version": "1.1.0",
+      "size_bytes": 22118,
       "description": {
         "pt": "Expressões e gírias em inglês: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in English: studied only as a target language, with the explanation translated.",
@@ -812,7 +812,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 200,
+      "entry_count": 59,
       "has_ui": false,
       "flag": "🇯🇵",
       "locale": "ja-JP",
@@ -827,9 +827,9 @@
         "zh": "日语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-expressions-v2.json",
-      "sha256": "68c6ca923f9b371863f7c6762ebc23bca8cbe18f7b30d897e619cd9f2b444984",
-      "version": "1.0.0",
-      "size_bytes": 91013,
+      "sha256": "75ec25894395e6e3f7fcc6f566260255cad5795d11309eb7ec09de7291831806",
+      "version": "1.1.0",
+      "size_bytes": 28548,
       "description": {
         "pt": "Expressões e gírias em japonês: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Japanese: studied only as a target language, with the explanation translated.",
@@ -845,7 +845,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 216,
+      "entry_count": 60,
       "has_ui": false,
       "flag": "🇨🇳",
       "locale": "zh-CN",
@@ -860,9 +860,9 @@
         "zh": "中文的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-expressions-v2.json",
-      "sha256": "840c79dc76eecc276de962227c5413dddc12a370f25ca3e5e15ab48a503bac2d",
-      "version": "1.0.0",
-      "size_bytes": 98038,
+      "sha256": "e939af196feb95a68d6f0c56646e3696b8185bd4b7a2299033c2a094e3ff4a9f",
+      "version": "1.1.0",
+      "size_bytes": 29341,
       "description": {
         "pt": "Expressões e gírias em mandarim: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Mandarin: studied only as a target language, with the explanation translated.",
@@ -943,6 +943,7 @@
     "1.6.0: core 2.7.0 — famílias de palavras (campo families, 7 posições fixas); anteriores em v2/previous/; membros (não-base) neutralizados: core_status=search_only, family_of=<base>.",
     "1.6.1: core 2.7.1 — famílias unificadas por english_id nos 4 idiomas (pt mestre); membros neutralizados igual em todos; anteriores em v2/previous/.",
     "1.6.2: core 2.7.2 — revisão de sentido das famílias unificadas (21 removidas), locução natural aceita, membros retirados reativados como search_only; anteriores em v2/previous/.",
-    "1.6.3: core 2.7.3 — english_explanations=false nos 4 núcleos (description já é do próprio idioma); description_en completada pelo núcleo inglês."
+    "1.6.3: core 2.7.3 — english_explanations=false nos 4 núcleos (description já é do próprio idioma); description_en completada pelo núcleo inglês.",
+    "1.6.4: core 2.7.4, expressões 1.1.0 — relatos 29–30/11: sem の/な/だ (ja) e 的 (zh) no verbete (forma antiga como alternativa); 93 palavras das expressões voltam ao núcleo, 64 frases livres saem; descrições 岩/なぜ/なぜなら/旅行する; konban wa."
   ]
 }
