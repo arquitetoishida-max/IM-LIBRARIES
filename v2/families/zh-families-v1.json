@@ -1,0 +1,83 @@
+{
+ "schema_version": 1,
+ "kind": "ishida-families",
+ "language": "zh",
+ "slot_order": [
+  "verbo",
+  "adjetivo",
+  "substantivo",
+  "contrario",
+  "agente",
+  "qualidade",
+  "adverbio",
+  "pode"
+ ],
+ "rules": "docs: familias/FAMILIAS.md",
+ "families": [
+  {
+   "base": "en:000000082",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000082",
+    "substantivo": "en:000001138"
+   }
+  },
+  {
+   "base": "en:000004423",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004423",
+    "agente": "en:000001176"
+   }
+  },
+  {
+   "base": "en:000000253",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000253",
+    "substantivo": "en:000001723"
+   }
+  },
+  {
+   "base": "en:000000333",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000001626",
+    "substantivo": "en:000000333"
+   }
+  },
+  {
+   "base": "en:000000335",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000335",
+    "qualidade": "en:000002644"
+   }
+  },
+  {
+   "base": "en:000000423",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000423",
+    "contrario": "en:000001688",
+    "qualidade": "en:000002550"
+   }
+  },
+  {
+   "base": "en:000000492",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000492",
+    "adverbio": "en:000001270"
+   }
+  },
+  {
+   "base": "en:000000617",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000617",
+    "adverbio": "en:000002419"
+   }
+  }
+ ]
+}

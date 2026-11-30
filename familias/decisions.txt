@@ -1,0 +1,48 @@
+// formato: #grupo idioma: SLOT*linha (base) SLOT=linha ; outra família
+// V verbo A adjetivo S substantivo C contrário G agente Q qualidade D advérbio P "que se pode"
+#1 pt: V*6 S=2 A=4 C=3
+en: V*1 S=2 A=4 C=3
+ja: V*1 S=2
+zh: V*1 S=2
+#3 pt: A*5 D=1 Q=2
+en: A*5 D=1 Q=2 ; A*3 D=6
+ja: A*5 D=1 ; S*2 A=4
+#4 pt: V*5 S=1 G=4
+en: V*5 G=4
+ja: V*5 S=2 G=4
+zh: V*5 G=4
+#6 pt: V*1 S=2
+#7 pt: V*4 S=2 G=3
+ja: V*4 S=2 G=3
+zh: V*4 S=2
+#9 pt: V*1 S=3 A=4
+en: V*1 S=3
+#11 all: S*1 A=2
+#12 pt: A*1 Q=3 V=6
+en: A*1 Q=3
+zh: A*1 Q=3
+#14 pt: V*1 S=2
+ja: V*1 S=2
+#16 pt,en,ja: V*1 S=2
+#18 pt: S*1 Q=3
+en: S*1 A=2 Q=3
+#19 pt,en: V*1 A=3
+#21 pt,en: A*1 C=2 D=3 Q=4
+ja,zh: A*1 C=2 Q=4
+#22 pt,en,ja: A*1 Q=2
+#23 pt: V*2 S=1
+#24 pt,ja: V*1 S=2
+#25 pt: V*1 S=6
+ja: V*1 S=2 ; S*6 V=3
+#27 all: A*1 D=2
+#28 pt: S*1 V=9
+ja: S*1 V=9
+#30 en: V*1 S=2
+#31 pt,en: V*1 G=2
+#32 pt,en: S*1 A=2
+#34 en: V*1 S=2
+#35 en: S*2 A=1
+ja: A*1 Q=2
+#36 all: A*1 D=2
+#37 pt,en,ja: S*2 A=1
+#39 pt,en,ja: V*1 A=2
