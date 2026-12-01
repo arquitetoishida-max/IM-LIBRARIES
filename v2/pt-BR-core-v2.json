@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.7.4",
+ "version": "2.8.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -48,7 +48,8 @@
   "2.6.0 (2026-11-26): passada de sentidos v2 — sentidos de cada idioma ligados (ex.: cara = rosto, expressão, moeda, homem informal), ~125 palavras do dia a dia que faltavam, 61 IDs duplicados e 206 flexões/contrações fora, 50 IDs regionais/britânicos e siglas fora, descrições só na própria língua.",
   "2.6.1 (27/11/2026): relatos de correção do dono aplicados (IM-LIBRARIES Community reports) e 49 palavras novas das importações por foto.",
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
-  "2.6.3: 218 expression/composite entries retired and moved to pt-BR-expressions-v2 (ids kept, core_status=retired, moved_to pointer)."
+  "2.6.3: 218 expression/composite entries retired and moved to pt-BR-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
+  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+67 membros, 51 famílias novas; 0 membros errados removidos). Nada apagado."
  ],
  "entries": [
   {
@@ -987,7 +988,9 @@
    "description": "Gostar de algo; achar agradável.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001887"
   },
   {
    "id": "pt-BR:en:000000041",
@@ -3162,7 +3165,9 @@
    "description": "O tempo em que alguém está vivo; o fato de viver.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000001744"
   },
   {
    "id": "pt-BR:en:000000130",
@@ -3421,7 +3426,9 @@
    "antonyms": [
     "en:000000780"
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000004426"
   },
   {
    "id": "pt-BR:en:000000142",
@@ -4215,7 +4222,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000004207"
   },
   {
    "id": "pt-BR:en:000000176",
@@ -4527,7 +4536,9 @@
     "en:000001034",
     "en:000001484"
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000000507"
   },
   {
    "id": "pt-BR:en:000000190",
@@ -7134,7 +7145,9 @@
    "user_hint": "",
    "description": "Um com o outro, ao mesmo tempo: “vamos juntos”. Também indica proximidade: “juntos na mesma mesa”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002296"
   },
   {
    "id": "pt-BR:en:000000320",
@@ -8262,7 +8275,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000000740"
   },
   {
    "id": "pt-BR:en:000000373",
@@ -14120,7 +14135,9 @@
    "antonyms": [
     "en:000001431"
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000002355"
   },
   {
    "id": "pt-BR:en:000000674",
@@ -15620,7 +15637,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000001238"
   },
   {
    "id": "pt-BR:en:000000752",
@@ -17816,7 +17835,9 @@
    "description": "Que acontece todos os dias: “rotina diária”. Também indica algo de uso cotidiano.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000116"
   },
   {
    "id": "pt-BR:en:000000871",
@@ -17890,7 +17911,9 @@
    "user_hint": "",
    "description": "Deixar de viver: “o peixe morreu”. Também indica sentir muito algo (“morrer de rir”) ou deixar de funcionar.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000371"
   },
   {
    "id": "pt-BR:en:000000874",
@@ -19081,7 +19104,9 @@
    "description": "Membro do governo responsável por uma área.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000002317"
   },
   {
    "id": "pt-BR:en:000000942",
@@ -19433,7 +19458,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "o/a,os/as"
+   "articles": "o/a,os/as",
+   "core_status": "search_only",
+   "family_of": "en:000000453"
   },
   {
    "id": "pt-BR:en:000000965",
@@ -19458,7 +19485,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000004448"
   },
   {
    "id": "pt-BR:en:000000968",
@@ -22128,7 +22157,9 @@
      "text": "limpa",
      "study_tier": "standard"
     }
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000004447"
   },
   {
    "id": "pt-BR:en:000001102",
@@ -22267,7 +22298,9 @@
    "description": "Tratamento justo diante da lei.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000001070"
   },
   {
    "id": "pt-BR:en:000001109",
@@ -23483,7 +23516,9 @@
    "user_hint": "",
    "description": "Que acontece uma vez por ano: “reunião anual”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000113"
   },
   {
    "id": "pt-BR:en:000001178",
@@ -26273,7 +26308,9 @@
    "user_hint": "",
    "description": "Muito, em alto nível: “altamente qualificado”. Também indica com grande respeito.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002799"
   },
   {
    "id": "pt-BR:en:000001336",
@@ -27735,7 +27772,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001791"
   },
   {
    "id": "pt-BR:en:000001419",
@@ -28882,7 +28921,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000003788"
   },
   {
    "id": "pt-BR:en:000001501",
@@ -31009,7 +31050,9 @@
    "description": "Lugar onde criminosos ficam presos.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000002672"
   },
   {
    "id": "pt-BR:en:000001638",
@@ -31456,7 +31499,9 @@
    "user_hint": "",
    "description": "Tornar ou ficar melhor.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000161"
   },
   {
    "id": "pt-BR:en:000001661",
@@ -32296,7 +32341,9 @@
      "text": "querida",
      "study_tier": "standard"
     }
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000094"
   },
   {
    "id": "pt-BR:en:000001721",
@@ -32958,7 +33005,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001255"
   },
   {
    "id": "pt-BR:en:000001754",
@@ -33665,7 +33714,9 @@
    "description": "Pessoa que mostra o lugar aos turistas.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "o/a,os/as"
+   "articles": "o/a,os/as",
+   "core_status": "search_only",
+   "family_of": "en:000004451"
   },
   {
    "id": "pt-BR:en:000001795",
@@ -33953,7 +34004,9 @@
    "description": "O tempo de ser jovem; também os jovens.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000000351"
   },
   {
    "id": "pt-BR:en:000001815",
@@ -34055,7 +34108,9 @@
      "text": "seca",
      "study_tier": "standard"
     }
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000004453"
   },
   {
    "id": "pt-BR:en:000001821",
@@ -34593,7 +34648,9 @@
    "description": "Palavras que explicam como algo é.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000002632"
   },
   {
    "id": "pt-BR:en:000001859",
@@ -34789,7 +34846,9 @@
    "user_hint": "",
    "description": "Relativo à energia atômica.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001855"
   },
   {
    "id": "pt-BR:en:000001876",
@@ -37668,7 +37727,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000000147"
   },
   {
    "id": "pt-BR:en:000002059",
@@ -38068,7 +38129,9 @@
    "description": "Dinheiro emprestado.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000003260"
   },
   {
    "id": "pt-BR:en:000002085",
@@ -39062,7 +39125,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001588"
   },
   {
    "id": "pt-BR:en:000002156",
@@ -41293,7 +41358,9 @@
    "description": "O modo como o noticiário trata um fato.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000004509"
   },
   {
    "id": "pt-BR:en:000002299",
@@ -41791,7 +41858,9 @@
    "description": "A capacidade de enxergar.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000000083"
   },
   {
    "id": "pt-BR:en:000002337",
@@ -41883,7 +41952,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000002737"
   },
   {
    "id": "pt-BR:en:000002344",
@@ -41959,7 +42030,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001622"
   },
   {
    "id": "pt-BR:en:000002349",
@@ -42762,7 +42835,9 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000002278"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000197"
   },
   {
    "id": "pt-BR:en:000002406",
@@ -42781,7 +42856,9 @@
    "user_hint": "",
    "description": "Que fez algo errado.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002257"
   },
   {
    "id": "pt-BR:en:000002409",
@@ -45476,7 +45553,9 @@
    "description": "O fato de ser contra algo.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000002360"
   },
   {
    "id": "pt-BR:en:000002597",
@@ -47334,7 +47413,9 @@
    "description": "Cuidar de algo para mantê-lo em bom estado.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000002221"
   },
   {
    "id": "pt-BR:en:000002701",
@@ -50758,7 +50839,9 @@
    "antonyms": [
     "en:000003849"
    ],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000001283"
   },
   {
    "id": "pt-BR:en:000002932",
@@ -50780,7 +50863,9 @@
    "user_hint": "",
    "description": "Que mostra bom julgamento: “uma escolha sábia”. Também indica pessoa experiente.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000082"
   },
   {
    "id": "pt-BR:en:000002934",
@@ -51048,7 +51133,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001623"
   },
   {
    "id": "pt-BR:en:000002949",
@@ -51581,7 +51668,9 @@
    "user_hint": "",
    "description": "Relativo ao ato de ver.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000083"
   },
   {
    "id": "pt-BR:en:000002992",
@@ -52697,7 +52786,9 @@
    "user_hint": "",
    "antonyms": [
     "en:000000365"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000001736"
   },
   {
    "id": "pt-BR:en:000003099",
@@ -53413,7 +53504,9 @@
    "antonyms": [
     "en:000004182"
    ],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000000440"
   },
   {
    "id": "pt-BR:en:000003124",
@@ -53883,7 +53976,9 @@
    "user_hint": "",
    "antonyms": [
     "en:000002610"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000828"
   },
   {
    "id": "pt-BR:en:000003141",
@@ -54504,7 +54599,9 @@
    "description": "Exatamente igual.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002643"
   },
   {
    "id": "pt-BR:en:000003169",
@@ -55162,7 +55259,9 @@
    "description": "Junto como um só grupo, com o mesmo objetivo.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000861"
   },
   {
    "id": "pt-BR:en:000000374",
@@ -56240,7 +56339,9 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000000549"
   },
   {
    "id": "pt-BR:en:000002407",
@@ -62947,7 +63048,9 @@
    "novrev_status": "reviewed",
    "level": "B1",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001760"
   },
   {
    "id": "pt-BR:en:000003501",
@@ -65137,7 +65240,9 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000003127"
   },
   {
    "id": "pt-BR:en:000003610",
@@ -65711,7 +65816,9 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000004634"
   },
   {
    "id": "pt-BR:en:000003639",
@@ -67075,7 +67182,9 @@
    "description": "Das regiões quentes perto do equador.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003703"
   },
   {
    "id": "pt-BR:en:000003708",
@@ -68165,7 +68274,9 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "articles": "o/a,os/as"
+   "articles": "o/a,os/as",
+   "core_status": "search_only",
+   "family_of": "en:000000791"
   },
   {
    "id": "pt-BR:en:000003763",
@@ -69749,7 +69860,9 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000004216"
   },
   {
    "id": "pt-BR:en:000003841",
@@ -70757,7 +70870,9 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000003890"
   },
   {
    "id": "pt-BR:en:000003890",
@@ -71201,7 +71316,9 @@
    "level": "C1",
    "antonyms": [
     "en:000002916"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000003270"
   },
   {
    "id": "pt-BR:en:000003911",
@@ -72692,7 +72809,9 @@
    "novrev_status": "reviewed",
    "level": "B1",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000004435"
   },
   {
    "id": "pt-BR:en:000003998",
@@ -74140,7 +74259,9 @@
    "description": "Da cor da prata.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001612"
   },
   {
    "id": "pt-BR:en:000004077",
@@ -74317,7 +74438,9 @@
    "novrev_status": "reviewed",
    "level": "B1",
    "antonyms": [],
-   "articles": "a,as"
+   "articles": "a,as",
+   "core_status": "search_only",
+   "family_of": "en:000004069"
   },
   {
    "id": "pt-BR:en:000004086",
@@ -76183,7 +76306,9 @@
    "alternatives": [
     "baixar"
    ],
-   "description": "Mover algo para baixo ou reduzir seu nível, valor ou intensidade."
+   "description": "Mover algo para baixo ou reduzir seu nível, valor ou intensidade.",
+   "core_status": "search_only",
+   "family_of": "en:000000450"
   },
   {
    "kind": "word",
@@ -76825,7 +76950,9 @@
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000004005"
   },
   {
    "id": "pt-BR:en:000004207",
@@ -77803,7 +77930,9 @@
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000001911"
   },
   {
    "id": "pt-BR:en:000004259",
@@ -81701,7 +81830,9 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": []
+   "alternatives": [],
+   "core_status": "search_only",
+   "family_of": "en:000000687"
   },
   {
    "id": "pt-BR:en:000004467",
@@ -85239,7 +85370,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "feelings"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000003590"
   },
   {
    "id": "pt-BR:en:000004618",
@@ -85318,7 +85451,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "feelings"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002720"
   },
   {
    "id": "pt-BR:en:000004621",
@@ -87651,6 +87786,7 @@
     "base": "en:000000371",
     "base_slot": "substantivo",
     "slots": {
+     "verbo": "en:000000873",
      "adjetivo": "en:000000629",
      "substantivo": "en:000000371"
     }
@@ -88232,6 +88368,7 @@
     "base": "en:000001887",
     "base_slot": "substantivo",
     "slots": {
+     "verbo": "en:000000040",
      "adjetivo": "en:000003312",
      "substantivo": "en:000001887"
     }
@@ -88379,6 +88516,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000507",
+     "substantivo": "en:000000188",
      "adverbio": "en:000000666"
     }
    },
@@ -88566,7 +88704,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000004413",
-     "substantivo": "en:000000791"
+     "substantivo": "en:000000791",
+     "agente": "en:000003762"
     }
    },
    {
@@ -89227,6 +89366,7 @@
     "base_slot": "substantivo",
     "slots": {
      "verbo": "en:000002291",
+     "adjetivo": "en:000002406",
      "substantivo": "en:000002257"
     }
    },
@@ -89372,6 +89512,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002643",
+     "adjetivo": "en:000003168",
      "substantivo": "en:000002216"
     }
    },
@@ -89404,7 +89545,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001911",
-     "substantivo": "en:000002857"
+     "substantivo": "en:000002857",
+     "agente": "en:000004258"
     }
    },
    {
@@ -89428,7 +89570,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000003270",
-     "adjetivo": "en:000002916"
+     "adjetivo": "en:000002916",
+     "contrario": "en:000003910"
     }
    },
    {
@@ -89484,7 +89627,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001070",
-     "contrario": "en:000003897"
+     "contrario": "en:000003897",
+     "qualidade": "en:000001107"
     }
    },
    {
@@ -89532,6 +89676,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000004453",
+     "adjetivo": "en:000001820",
      "substantivo": "en:000004113"
     }
    },
@@ -89557,6 +89702,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000004207",
+     "substantivo": "en:000000174",
      "agente": "en:000000637"
     }
    },
@@ -89743,7 +89889,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000002799",
-     "qualidade": "en:000002794"
+     "qualidade": "en:000002794",
+     "adverbio": "en:000001332"
     }
    },
    {
@@ -89959,7 +90106,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002296",
-     "substantivo": "en:000001127"
+     "substantivo": "en:000001127",
+     "adverbio": "en:000000319"
     }
    },
    {
@@ -89991,7 +90139,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001588",
-     "substantivo": "en:000001411"
+     "substantivo": "en:000001411",
+     "agente": "en:000002155"
     }
    },
    {
@@ -90063,7 +90212,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000147",
-     "adjetivo": "en:000001936"
+     "adjetivo": "en:000001936",
+     "agente": "en:000002057"
     }
    },
    {
@@ -90240,6 +90390,415 @@
     "slots": {
      "adjetivo": "en:000002236",
      "substantivo": "en:000000209"
+    }
+   },
+   {
+    "base": "en:000004426",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004426",
+     "substantivo": "en:000000141"
+    }
+   },
+   {
+    "base": "en:000000740",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000740",
+     "substantivo": "en:000000372"
+    }
+   },
+   {
+    "base": "en:000000549",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000549",
+     "substantivo": "en:000002396"
+    }
+   },
+   {
+    "base": "en:000004448",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004448",
+     "substantivo": "en:000000965"
+    }
+   },
+   {
+    "base": "en:000004447",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004447",
+     "adjetivo": "en:000001101"
+    }
+   },
+   {
+    "base": "en:000002221",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000002221",
+     "substantivo": "en:000002700"
+    }
+   },
+   {
+    "base": "en:000000161",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000001660",
+     "adjetivo": "en:000000161"
+    }
+   },
+   {
+    "base": "en:000000094",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000094",
+     "adjetivo": "en:000001717"
+    }
+   },
+   {
+    "base": "en:000000083",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000083",
+     "adjetivo": "en:000002991",
+     "substantivo": "en:000002335"
+    }
+   },
+   {
+    "base": "en:000002672",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000002672",
+     "substantivo": "en:000001634"
+    }
+   },
+   {
+    "base": "en:000004216",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004216",
+     "substantivo": "en:000003840"
+    }
+   },
+   {
+    "base": "en:000004509",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004509",
+     "substantivo": "en:000002298"
+    }
+   },
+   {
+    "base": "en:000004069",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004069",
+     "substantivo": "en:000004085"
+    }
+   },
+   {
+    "base": "en:000004451",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004451",
+     "substantivo": "en:000001793"
+    }
+   },
+   {
+    "base": "en:000004005",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004005",
+     "substantivo": "en:000004206"
+    }
+   },
+   {
+    "base": "en:000004435",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004435",
+     "substantivo": "en:000003997"
+    }
+   },
+   {
+    "base": "en:000001255",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000001255",
+     "substantivo": "en:000001753"
+    }
+   },
+   {
+    "base": "en:000000450",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000004175",
+     "adjetivo": "en:000000450"
+    }
+   },
+   {
+    "base": "en:000000687",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000004466",
+     "adjetivo": "en:000000687"
+    }
+   },
+   {
+    "base": "en:000001791",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000001791",
+     "substantivo": "en:000001418"
+    }
+   },
+   {
+    "base": "en:000000082",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000082",
+     "adjetivo": "en:000002932"
+    }
+   },
+   {
+    "base": "en:000003260",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000003260",
+     "substantivo": "en:000002080"
+    }
+   },
+   {
+    "base": "en:000002632",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000002632",
+     "substantivo": "en:000001857"
+    }
+   },
+   {
+    "base": "en:000002737",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000002737",
+     "agente": "en:000002342"
+    }
+   },
+   {
+    "base": "en:000003788",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000003788",
+     "agente": "en:000001497"
+    }
+   },
+   {
+    "base": "en:000003890",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000003890",
+     "agente": "en:000003889"
+    }
+   },
+   {
+    "base": "en:000000116",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000000870",
+     "substantivo": "en:000000116"
+    }
+   },
+   {
+    "base": "en:000000113",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000001177",
+     "substantivo": "en:000000113"
+    }
+   },
+   {
+    "base": "en:000000197",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000002403",
+     "substantivo": "en:000000197"
+    }
+   },
+   {
+    "base": "en:000001623",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000001623",
+     "agente": "en:000002948"
+    }
+   },
+   {
+    "base": "en:000004634",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000004634",
+     "substantivo": "en:000003638"
+    }
+   },
+   {
+    "base": "en:000002360",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000002360",
+     "substantivo": "en:000002596"
+    }
+   },
+   {
+    "base": "en:000001238",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000001238",
+     "substantivo": "en:000000751"
+    }
+   },
+   {
+    "base": "en:000003590",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000004617",
+     "substantivo": "en:000003590"
+    }
+   },
+   {
+    "base": "en:000003703",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000003707",
+     "substantivo": "en:000003703"
+    }
+   },
+   {
+    "base": "en:000000351",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000000351",
+     "qualidade": "en:000001814"
+    }
+   },
+   {
+    "base": "en:000000453",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000000453",
+     "agente": "en:000000964"
+    }
+   },
+   {
+    "base": "en:000001612",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000004076",
+     "substantivo": "en:000001612"
+    }
+   },
+   {
+    "base": "en:000001283",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000001283",
+     "qualidade": "en:000002931"
+    }
+   },
+   {
+    "base": "en:000001736",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000001736",
+     "adverbio": "en:000003098"
+    }
+   },
+   {
+    "base": "en:000000440",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000440",
+     "substantivo": "en:000003123"
+    }
+   },
+   {
+    "base": "en:000000828",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000828",
+     "adjetivo": "en:000003140"
+    }
+   },
+   {
+    "base": "en:000000861",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000000312",
+     "substantivo": "en:000000861"
+    }
+   },
+   {
+    "base": "en:000002720",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000004620",
+     "substantivo": "en:000002720"
+    }
+   },
+   {
+    "base": "en:000001744",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000001744",
+     "substantivo": "en:000000129"
+    }
+   },
+   {
+    "base": "en:000001760",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000001760",
+     "agente": "en:000003500"
+    }
+   },
+   {
+    "base": "en:000002317",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000002317",
+     "agente": "en:000000941"
+    }
+   },
+   {
+    "base": "en:000001622",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000001622",
+     "agente": "en:000002348"
+    }
+   },
+   {
+    "base": "en:000001855",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000001874",
+     "substantivo": "en:000001855"
+    }
+   },
+   {
+    "base": "en:000002355",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000002355",
+     "agente": "en:000000673"
+    }
+   },
+   {
+    "base": "en:000003127",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000003127",
+     "substantivo": "en:000003609"
     }
    }
   ]
