@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "中文 — 词汇",
- "version": "2.8.0",
+ "version": "2.9.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -49,7 +49,8 @@
   "2.6.1 (27/11/2026): relatos de correção do dono aplicados (IM-LIBRARIES Community reports) e 49 palavras novas das importações por foto.",
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 216 expression/composite entries retired and moved to zh-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
-  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+17 membros, 11 famílias novas; 0 membros errados removidos). Nada apagado."
+  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+17 membros, 11 famílias novas; 0 membros errados removidos). Nada apagado.",
+  "2.9.0: passada 4 das famílias — 41 palavras novas (15 entram direto em famílias), 8 substituições por uso real (campo marks por posição, com nota). Nada apagado."
  ],
  "entries": [
   {
@@ -10747,7 +10748,9 @@
    "description": "人们吃的东西。如“食物很好吃”“健康食品”。包括饭菜和原料。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000740"
   },
   {
    "id": "zh:en:000000373",
@@ -29804,7 +29807,9 @@
    "user_hint": "",
    "description": "写书的人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000977"
   },
   {
    "id": "zh:en:000001147",
@@ -34971,7 +34976,9 @@
    "description": "教别人知识或技能的人。如“语文老师”“向老师请教”。也用来尊称有学问的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002145"
   },
   {
    "id": "zh:en:000001377",
@@ -40567,7 +40574,9 @@
    "user_hint": "",
    "description": "获胜的人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000393"
   },
   {
    "id": "zh:en:000001647",
@@ -45587,7 +45596,9 @@
    "user_hint": "",
    "description": "获胜。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000393"
   },
   {
    "id": "zh:en:000001890",
@@ -51530,7 +51541,9 @@
    "description": "在电影或戏剧里表演的人。如“当演员”“电影演员”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002188"
   },
   {
    "id": "zh:en:000002202",
@@ -64420,7 +64433,9 @@
    "user_hint": "",
    "description": "驾驶飞机的人。如“飞行员”“当飞行员”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001791"
   },
   {
    "id": "zh:en:000002862",
@@ -90232,7 +90247,9 @@
    "description": "接受医疗的人。",
    "level": "B1",
    "antonyms": [],
-   "part_of_speech": "n"
+   "part_of_speech": "n",
+   "core_status": "search_only",
+   "family_of": "en:000001375"
   },
   {
    "id": "zh:en:000004011",
@@ -105649,6 +105666,1002 @@
    "description": "你出生或长大的地方，如“我的家乡是东京”。也说“你是哪里人”。",
    "reading": "jiāxiāng",
    "romanization": "jiāxiāng"
+  },
+  {
+   "id": "zh:en:000005001",
+   "english_id": "en:000005001",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not happy; feeling sad or bothered.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不开心",
+   "alternatives": [
+    "不快乐"
+   ],
+   "reading": "bù kāixīn",
+   "romanization": "bù kāixīn",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4149,
+   "user_hint": "",
+   "description": "心情不好，不高兴，觉得难过或烦恼。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005002",
+   "english_id": "en:000005002",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a happy way, with joy.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "高兴地",
+   "alternatives": [
+    "开心地",
+    "快乐地"
+   ],
+   "reading": "gāoxìng de",
+   "romanization": "gāoxìng de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4150,
+   "user_hint": "",
+   "description": "带着高兴的心情，开心地做某事。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000427"
+  },
+  {
+   "id": "zh:en:000005003",
+   "english_id": "en:000005003",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not good for the body or health.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不健康",
+   "alternatives": [
+    "不健康的"
+   ],
+   "reading": "bù jiànkāng",
+   "romanization": "bù jiànkāng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4151,
+   "user_hint": "",
+   "description": "对身体不好，或者身体状况不好。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000333"
+  },
+  {
+   "id": "zh:en:000005004",
+   "english_id": "en:000005004",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a calm way, waiting without getting upset.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "耐心地",
+   "alternatives": [
+    "有耐心地"
+   ],
+   "reading": "nàixīn de",
+   "romanization": "nàixīn de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4152,
+   "user_hint": "",
+   "description": "不着急、不发火，平静地等待或做事。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001733"
+  },
+  {
+   "id": "zh:en:000005005",
+   "english_id": "en:000005005",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not able to wait calmly; wanting things to happen fast.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不耐烦",
+   "alternatives": [
+    "不耐烦的",
+    "没耐心"
+   ],
+   "reading": "bù nàifán",
+   "romanization": "bù nàifán",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4153,
+   "user_hint": "",
+   "description": "没有耐心，等不及，容易觉得烦。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005006",
+   "english_id": "en:000005006",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not honest; telling lies or cheating.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不诚实",
+   "alternatives": [
+    "不诚实的"
+   ],
+   "reading": "bù chéngshí",
+   "romanization": "bù chéngshí",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4154,
+   "user_hint": "",
+   "description": "说谎或欺骗别人，不老实。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001864"
+  },
+  {
+   "id": "zh:en:000005007",
+   "english_id": "en:000005007",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not careful; making mistakes by not paying attention.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "粗心",
+   "alternatives": [
+    "粗心的",
+    "马虎"
+   ],
+   "reading": "cūxīn",
+   "romanization": "cūxīn",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4155,
+   "user_hint": "",
+   "description": "做事不仔细，不注意，容易出错。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005008",
+   "english_id": "en:000005008",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not useful; of no use.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "没用",
+   "alternatives": [
+    "没用的",
+    "无用"
+   ],
+   "reading": "méiyòng",
+   "romanization": "méiyòng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4156,
+   "user_hint": "",
+   "description": "没有用处，不能帮上忙。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005009",
+   "english_id": "en:000005009",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Having bad luck.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "倒霉",
+   "alternatives": [
+    "倒霉的",
+    "不走运"
+   ],
+   "reading": "dǎoméi",
+   "romanization": "dǎoméi",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4157,
+   "user_hint": "",
+   "description": "运气不好，总是遇到坏事。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005010",
+   "english_id": "en:000005010",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "By good luck; fortunately.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "幸好",
+   "alternatives": [
+    "幸亏",
+    "幸运的是"
+   ],
+   "reading": "xìnghǎo",
+   "romanization": "xìnghǎo",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4158,
+   "user_hint": "",
+   "description": "碰巧有好运气，避免了坏结果。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005011",
+   "english_id": "en:000005011",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not complete; missing some parts.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不完整",
+   "alternatives": [
+    "不完整的"
+   ],
+   "reading": "bù wánzhěng",
+   "romanization": "bù wánzhěng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4159,
+   "user_hint": "",
+   "description": "不齐全，缺少一些部分。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000797"
+  },
+  {
+   "id": "zh:en:000005012",
+   "english_id": "en:000005012",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not regular; not happening at the same times or in the same way.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不规则",
+   "alternatives": [
+    "不规则的"
+   ],
+   "reading": "bù guīzé",
+   "romanization": "bù guīzé",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4160,
+   "user_hint": "",
+   "description": "没有固定规律，时间或形状不整齐。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005013",
+   "english_id": "en:000005013",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not expected; coming as a surprise.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "意想不到",
+   "alternatives": [
+    "意想不到的",
+    "没想到"
+   ],
+   "reading": "yìxiǎng bú dào",
+   "romanization": "yìxiǎng bú dào",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4161,
+   "user_hint": "",
+   "description": "没有预料到，让人感到意外。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005014",
+   "english_id": "en:000005014",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To stop being seen; to go away from sight.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "消失",
+   "alternatives": [
+    "不见",
+    "消失不见"
+   ],
+   "reading": "xiāoshī",
+   "romanization": "xiāoshī",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4162,
+   "user_hint": "",
+   "description": "不再出现，看不见了。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005015",
+   "english_id": "en:000005015",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a quiet way, making little or no noise.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "安静地",
+   "alternatives": [
+    "静静地",
+    "悄悄地"
+   ],
+   "reading": "ānjìng de",
+   "romanization": "ānjìng de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4163,
+   "user_hint": "",
+   "description": "不发出声音，平静地做某事。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002228"
+  },
+  {
+   "id": "zh:en:000005016",
+   "english_id": "en:000005016",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a sad way, with sadness.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "难过地",
+   "alternatives": [
+    "伤心地"
+   ],
+   "reading": "nánguò de",
+   "romanization": "nánguò de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4164,
+   "user_hint": "",
+   "description": "带着难过的心情，伤心地做某事。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001501"
+  },
+  {
+   "id": "zh:en:000005017",
+   "english_id": "en:000005017",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a beautiful way; very well and nicely.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "美丽地",
+   "alternatives": [
+    "漂亮地"
+   ],
+   "reading": "měilì de",
+   "romanization": "měilì de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4165,
+   "user_hint": "",
+   "description": "用很美的方式，做得非常漂亮。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005018",
+   "english_id": "en:000005018",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With great force or power; very much.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "强烈地",
+   "alternatives": [
+    "强力地"
+   ],
+   "reading": "qiángliè de",
+   "romanization": "qiángliè de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4166,
+   "user_hint": "",
+   "description": "非常用力，程度很深。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005019",
+   "english_id": "en:000005019",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a kind way, being nice to others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "友好地",
+   "alternatives": [
+    "亲切地",
+    "和善地"
+   ],
+   "reading": "yǒuhǎo de",
+   "romanization": "yǒuhǎo de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4167,
+   "user_hint": "",
+   "description": "用友好、善意的态度对待别人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005020",
+   "english_id": "en:000005020",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a proud way, feeling pleased about oneself or others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "自豪地",
+   "alternatives": [
+    "骄傲地"
+   ],
+   "reading": "zìháo de",
+   "romanization": "zìháo de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4168,
+   "user_hint": "",
+   "description": "带着自豪的心情，满意地做某事。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005021",
+   "english_id": "en:000005021",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a way that reaches the goal; with success.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "成功地",
+   "alternatives": [
+    "顺利地"
+   ],
+   "reading": "chénggōng de",
+   "romanization": "chénggōng de",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4169,
+   "user_hint": "",
+   "description": "顺利地达到目的，取得成功。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000905"
+  },
+  {
+   "id": "zh:en:000005022",
+   "english_id": "en:000005022",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who dances.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "舞者",
+   "alternatives": [
+    "舞蹈演员"
+   ],
+   "reading": "wǔzhě",
+   "romanization": "wǔzhě",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4170,
+   "user_hint": "",
+   "description": "跳舞的人，爱好者或舞蹈表演者。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005023",
+   "english_id": "en:000005023",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who reads.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "读者",
+   "alternatives": [
+    "阅读者"
+   ],
+   "reading": "dúzhě",
+   "romanization": "dúzhě",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4171,
+   "user_hint": "",
+   "description": "阅读书、报纸或文章的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000256"
+  },
+  {
+   "id": "zh:en:000005024",
+   "english_id": "en:000005024",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who paints pictures.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "画家",
+   "alternatives": [
+    "画师"
+   ],
+   "reading": "huàjiā",
+   "romanization": "huàjiā",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4172,
+   "user_hint": "",
+   "description": "以画画为职业或专长的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001593"
+  },
+  {
+   "id": "zh:en:000005025",
+   "english_id": "en:000005025",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who listens.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "听众",
+   "alternatives": [
+    "听者"
+   ],
+   "reading": "tīngzhòng",
+   "romanization": "tīngzhòng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4173,
+   "user_hint": "",
+   "description": "听别人讲话、听广播或听音乐的人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005026",
+   "english_id": "en:000005026",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who sells things.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "卖家",
+   "alternatives": [
+    "卖主",
+    "卖方"
+   ],
+   "reading": "màijiā",
+   "romanization": "màijiā",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4174,
+   "user_hint": "",
+   "description": "出售东西的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001094"
+  },
+  {
+   "id": "zh:en:000005027",
+   "english_id": "en:000005027",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "旅行者",
+   "alternatives": [
+    "旅客",
+    "旅游者"
+   ],
+   "reading": "lǚxíngzhě",
+   "romanization": "lǚxíngzhě",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4175,
+   "user_hint": "",
+   "description": "去不同地方旅行的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001066"
+  },
+  {
+   "id": "zh:en:000005028",
+   "english_id": "en:000005028",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who helps others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "帮手",
+   "alternatives": [
+    "帮忙的人"
+   ],
+   "reading": "bāngshou",
+   "romanization": "bāngshou",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4176,
+   "user_hint": "",
+   "description": "帮别人做事的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000163"
+  },
+  {
+   "id": "zh:en:000005029",
+   "english_id": "en:000005029",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who plays or writes music as a job or hobby.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "音乐家",
+   "alternatives": [
+    "乐手",
+    "音乐人"
+   ],
+   "reading": "yīnyuèjiā",
+   "romanization": "yīnyuèjiā",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4177,
+   "user_hint": "",
+   "description": "演奏乐器或创作音乐的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000269"
+  },
+  {
+   "id": "zh:en:000005030",
+   "english_id": "en:000005030",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who swims.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "游泳者",
+   "alternatives": [
+    "泳者",
+    "游泳的人"
+   ],
+   "reading": "yóuyǒngzhě",
+   "romanization": "yóuyǒngzhě",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4178,
+   "user_hint": "",
+   "description": "在水里游泳的人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003237"
+  },
+  {
+   "id": "zh:en:000005031",
+   "english_id": "en:000005031",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who visits a place or a person.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "访客",
+   "alternatives": [
+    "来访者",
+    "客人"
+   ],
+   "reading": "fǎngkè",
+   "romanization": "fǎngkè",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4179,
+   "user_hint": "",
+   "description": "到某地方或某人家里来访问的人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005032",
+   "english_id": "en:000005032",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who works on a farm growing plants or animals.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "农民",
+   "alternatives": [
+    "农夫",
+    "种地的"
+   ],
+   "reading": "nóngmín",
+   "romanization": "nóngmín",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4180,
+   "user_hint": "",
+   "description": "在农村种地、养牲畜的人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005033",
+   "english_id": "en:000005033",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who steals things from others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "小偷",
+   "alternatives": [
+    "窃贼",
+    "贼"
+   ],
+   "reading": "xiǎotōu",
+   "romanization": "xiǎotōu",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4181,
+   "user_hint": "",
+   "description": "偷别人东西的人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005034",
+   "english_id": "en:000005034",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels to visit places for fun.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "游客",
+   "alternatives": [
+    "观光客",
+    "旅客"
+   ],
+   "reading": "yóukè",
+   "romanization": "yóukè",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4182,
+   "user_hint": "",
+   "description": "为了游览观光而去旅行的人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005035",
+   "english_id": "en:000005035",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To ask someone to come to a party or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "邀请",
+   "alternatives": [
+    "请",
+    "约"
+   ],
+   "reading": "yāoqǐng",
+   "romanization": "yāoqǐng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4183,
+   "user_hint": "",
+   "description": "请别人来参加聚会或活动。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005036",
+   "english_id": "en:000005036",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A request or card asking someone to come to an event.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "邀请函",
+   "alternatives": [
+    "请柬",
+    "请帖"
+   ],
+   "reading": "yāoqǐnghán",
+   "romanization": "yāoqǐnghán",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4184,
+   "user_hint": "",
+   "description": "请人参加聚会或活动的信或卡片。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005037",
+   "english_id": "en:000005037",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To do something special for a happy day or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "庆祝",
+   "alternatives": [
+    "庆贺"
+   ],
+   "reading": "qìngzhù",
+   "romanization": "qìngzhù",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4185,
+   "user_hint": "",
+   "description": "为喜事或纪念日举行活动，表示高兴。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005038",
+   "english_id": "en:000005038",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A special event or party for a happy occasion.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "庆典",
+   "alternatives": [
+    "庆祝活动"
+   ],
+   "reading": "qìngdiǎn",
+   "romanization": "qìngdiǎn",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4186,
+   "user_hint": "",
+   "description": "为喜事或节日举行的庆祝活动。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005039",
+   "english_id": "en:000005039",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With many clouds in the sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "多云",
+   "alternatives": [
+    "阴天",
+    "多云的"
+   ],
+   "reading": "duōyún",
+   "romanization": "duōyún",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4187,
+   "user_hint": "",
+   "description": "天空云很多，太阳不太明显。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005040",
+   "english_id": "en:000005040",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of sun and a clear sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "晴朗",
+   "alternatives": [
+    "晴天",
+    "晴朗的"
+   ],
+   "reading": "qínglǎng",
+   "romanization": "qínglǎng",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4188,
+   "user_hint": "",
+   "description": "天空明亮，阳光充足，没有什么云。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "zh:en:000005041",
+   "english_id": "en:000005041",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of wind blowing.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "风大",
+   "alternatives": [
+    "有风",
+    "刮风"
+   ],
+   "reading": "fēng dà",
+   "romanization": "fēng dà",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4189,
+   "user_hint": "",
+   "description": "风刮得很强。",
+   "novrev_status": "reviewed",
+   "antonyms": []
   }
  ],
  "third_party": [
@@ -105700,7 +106713,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000163",
-     "substantivo": "en:000001772"
+     "substantivo": "en:000001772",
+     "agente": "en:000005028"
     }
    },
    {
@@ -105726,7 +106740,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001626",
-     "substantivo": "en:000000333"
+     "substantivo": "en:000000333",
+     "contrario": "en:000005003"
     }
    },
    {
@@ -105786,7 +106801,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000427",
-     "qualidade": "en:000003864"
+     "qualidade": "en:000003864",
+     "adverbio": "en:000005002"
     }
    },
    {
@@ -106106,7 +107122,14 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000977",
-     "substantivo": "en:000000891"
+     "substantivo": "en:000000891",
+     "agente": "en:000001145"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
     }
    },
    {
@@ -106146,7 +107169,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001094",
-     "substantivo": "en:000001076"
+     "substantivo": "en:000001076",
+     "agente": "en:000005026"
     }
    },
    {
@@ -106235,7 +107259,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001375",
-     "substantivo": "en:000001296"
+     "substantivo": "en:000001296",
+     "agente": "en:000004010"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
     }
    },
    {
@@ -106251,7 +107282,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001501",
-     "qualidade": "en:000003414"
+     "qualidade": "en:000003414",
+     "adverbio": "en:000005016"
     }
    },
    {
@@ -106276,7 +107308,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001593",
-     "substantivo": "en:000002536"
+     "substantivo": "en:000002536",
+     "agente": "en:000005024"
     }
    },
    {
@@ -106310,6 +107343,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001864",
+     "contrario": "en:000005006",
      "qualidade": "en:000004095",
      "adverbio": "en:000002037"
     }
@@ -106351,7 +107385,14 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002145",
-     "substantivo": "en:000001932"
+     "substantivo": "en:000001932",
+     "agente": "en:000001376"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
     }
    },
    {
@@ -106376,7 +107417,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000002228",
-     "qualidade": "en:000004120"
+     "qualidade": "en:000004120",
+     "adverbio": "en:000005015"
     }
    },
    {
@@ -106434,7 +107476,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000003237",
-     "substantivo": "en:000004089"
+     "substantivo": "en:000004089",
+     "agente": "en:000005030"
     }
    },
    {
@@ -106718,7 +107761,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000256",
-     "substantivo": "en:000000728"
+     "substantivo": "en:000000728",
+     "agente": "en:000005023"
     }
    },
    {
@@ -106783,6 +107827,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000797",
+     "contrario": "en:000005011",
      "adverbio": "en:000001038"
     }
    },
@@ -107239,7 +108284,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001733",
-     "qualidade": "en:000003419"
+     "qualidade": "en:000003419",
+     "adverbio": "en:000005004"
     }
    },
    {
@@ -107621,7 +108667,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000002912",
-     "substantivo": "en:000000269"
+     "substantivo": "en:000000269",
+     "agente": "en:000005029"
     }
    },
    {
@@ -108152,7 +109199,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001204",
-     "substantivo": "en:000000905"
+     "substantivo": "en:000000905",
+     "adverbio": "en:000005021"
     }
    },
    {
@@ -108241,7 +109289,14 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002188",
-     "substantivo": "en:000000694"
+     "substantivo": "en:000000694",
+     "agente": "en:000002201"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
     }
    },
    {
@@ -108370,7 +109425,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001066",
-     "substantivo": "en:000001321"
+     "substantivo": "en:000001321",
+     "agente": "en:000005027"
     }
    },
    {
@@ -108540,7 +109596,47 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000740",
-     "adjetivo": "en:000004532"
+     "adjetivo": "en:000004532",
+     "substantivo": "en:000000372"
+    },
+    "marks": {
+     "substantivo": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
+    }
+   },
+   {
+    "base": "en:000000393",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000393",
+     "substantivo": "en:000001889",
+     "agente": "en:000001645"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     },
+     "substantivo": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
+    }
+   },
+   {
+    "base": "en:000001791",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000001791",
+     "agente": "en:000002861"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (regular form not used)"
+     }
     }
    }
   ]

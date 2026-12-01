@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -13,7 +13,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3828,
+      "entry_count": 3869,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "e7056f1a8f62dbd68b4a409f2495531f855837c6b455de35be229c7114bc00c5",
-      "version": "2.8.0",
-      "size_bytes": 2533245
+      "sha256": "9ba7573f350ee5b949b7a7e0f30865e48cb093ca6caf3d8f5ebee9bd842d8573",
+      "version": "2.9.0",
+      "size_bytes": 2561956
     },
     {
       "id": "pt-BR-core-v2",
@@ -35,7 +35,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3828,
+      "entry_count": 3869,
       "has_ui": false,
       "flag": "🇧🇷",
       "locale": "pt-BR",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "6cf0a88e9f2f0f172f19acc2636eced95e519f937fc3fb97f588f16cf1aba9cf",
-      "version": "2.8.0",
-      "size_bytes": 2528634
+      "sha256": "a97a812ae9df5a54f941e2499e6f9ea416e9c183b71b5b903d5b06f386bcfd3c",
+      "version": "2.9.0",
+      "size_bytes": 2557014
     },
     {
       "id": "pt-PT-core-v2",
@@ -80,7 +80,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3828,
+      "entry_count": 3869,
       "has_ui": false,
       "flag": "🇯🇵",
       "locale": "ja-JP",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "9165c434762a0030b96f3a961c106ccc00f30a268e5190f3841fb4cd60e0e323",
-      "version": "2.8.0",
-      "size_bytes": 4626693
+      "sha256": "857e1e2c94889a52d863274c5efcc2d3940ce5342ab2dc034cf0910e372f2e09",
+      "version": "2.9.0",
+      "size_bytes": 4658397
     },
     {
       "id": "es-core-v2",
@@ -194,7 +194,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3828,
+      "entry_count": 3869,
       "has_ui": false,
       "flag": "🇨🇳",
       "locale": "zh-CN",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "bf3e3cceec40354d539facd503e6f8d6c9a46c500eea0a7cde34bb5c67e6bbf2",
-      "version": "2.8.0",
-      "size_bytes": 2904006
+      "sha256": "6800f25cf8dc65d1ff9cc899453e90afdbba03a4a12fed264079db3b98e70c96",
+      "version": "2.9.0",
+      "size_bytes": 2934603
     },
     {
       "id": "ko-core-v2",
@@ -945,6 +945,7 @@
     "1.6.2: core 2.7.2 — revisão de sentido das famílias unificadas (21 removidas), locução natural aceita, membros retirados reativados como search_only; anteriores em v2/previous/.",
     "1.6.3: core 2.7.3 — english_explanations=false nos 4 núcleos (description já é do próprio idioma); description_en completada pelo núcleo inglês.",
     "1.6.4: core 2.7.4, expressões 1.1.0 — relatos 29–30/11: sem の/な/だ (ja) e 的 (zh) no verbete (forma antiga como alternativa); 93 palavras das expressões voltam ao núcleo, 64 frases livres saem; descrições 岩/なぜ/なぜなら/旅行する; konban wa.",
-    "1.7.0: core 2.8.0 — terceira passada de famílias, estrutura independente por idioma; anteriores em v2/previous/."
+    "1.7.0: core 2.8.0 — terceira passada de famílias, estrutura independente por idioma; anteriores em v2/previous/.",
+    "1.8.0: core 2.9.0 — 41 palavras novas para completar famílias e substituições por uso real marcadas (`marks`); anteriores em v2/previous/."
   ]
 }
