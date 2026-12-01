@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.9.0",
+ "version": "2.10.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -51,7 +51,8 @@
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 200 expression/composite entries retired and moved to ja-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
   "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+29 membros, 18 famílias novas; 4 membros errados removidos). Nada apagado.",
-  "2.9.0: passada 4 das famílias — 41 palavras novas (19 entram direto em famílias), 7 substituições por uso real (campo marks por posição, com nota). Nada apagado."
+  "2.9.0: passada 4 das famílias — 41 palavras novas (19 entram direto em famílias), 7 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
+  "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -29509,7 +29510,9 @@
    "description": "移動する方向や行き先を示す助詞。助詞のときは「え」と読む。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000024"
+   ]
   },
   {
    "id": "ja:en:000000003",
@@ -29666,7 +29669,9 @@
    "description": "話し手と聞き手の両方から離れた人や物を示し、名詞の前に置く。二人が知っていることにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000013"
+   ]
   },
   {
    "id": "ja:en:000000009",
@@ -29798,7 +29803,9 @@
    "description": "人や物と一緒に何かをする。「友だちと行く」。道具や手段（「はしで食べる」）にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000185"
+   ]
   },
   {
    "id": "ja:en:000000013",
@@ -29826,7 +29833,9 @@
    "description": "話し手に近いものを指し、名詞の前に置く。今の話題を言い直すときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000008"
+   ]
   },
   {
    "id": "ja:en:000000015",
@@ -30000,7 +30009,9 @@
    "description": "物を自分のものとして持っている。また、家族や才能、時間などがあるときにも使う。「兄がいる」のように、「いる」「ある」で表すことも多い。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004488"
+   ]
   },
   {
    "id": "ja:en:000000019",
@@ -30187,7 +30198,9 @@
    "description": "始まりや出どころを示す。「東京から来る」。時間の起点（「九時から」）や材料（「木から作る」）にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000002"
+   ]
   },
   {
    "id": "ja:en:000000025",
@@ -30341,7 +30354,9 @@
    "description": "集まりのうち、何も残さず全体を指す。「全部食べた」。人には「みんな」が自然。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001217"
+   ]
   },
   {
    "id": "ja:en:000000031",
@@ -30403,7 +30418,9 @@
    "description": "その男の人のもの。「彼の本」。名前を使って「〜の」とも言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000056"
+   ]
   },
   {
    "id": "ja:en:000000033",
@@ -30857,7 +30874,9 @@
    "description": "中から外へ向かう動き。「外へ出る」。消える、なくなる意味にも使う：「電気が消える」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000081"
+   ]
   },
   {
    "id": "ja:en:000000044",
@@ -31260,7 +31279,9 @@
    "description": "その女の人のもの。「彼女の帽子」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000032"
+   ]
   },
   {
    "id": "ja:en:000000057",
@@ -31567,7 +31588,8 @@
    "description": "最近つくられた、買ったばかりの。「新しい家」。経験のない、これまでになかった意味でも使う。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003206"
    ]
   },
   {
@@ -32146,7 +32168,9 @@
    "description": "男の人を、動作を受ける側として指す。「彼を見る」。「彼に」と使うことも多い。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000124"
+   ]
   },
   {
    "id": "ja:en:000000081",
@@ -32178,7 +32202,9 @@
    "description": "何かの中へ入る動き。「部屋の中へ入る」。変化の結果（「水が氷になる」）や、ぶつかる意味にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000043"
+   ]
   },
   {
    "id": "ja:en:000000082",
@@ -32878,7 +32904,9 @@
    "description": "話し手に近いものや、今示した複数のものをまとめて指す。後ろに名詞を置く形。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000128"
+   ]
   },
   {
    "id": "ja:en:000000093",
@@ -33167,7 +33195,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000154"
+    "en:000000154",
+    "en:000000455"
    ]
   },
   {
@@ -33200,7 +33229,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000004639"
    ],
    "core_status": "search_only",
    "family_of": "en:000003200"
@@ -33300,7 +33330,9 @@
    "description": "物の数や量が多いこと。水の量にも本の冊数にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000404"
+   ]
   },
   {
    "id": "ja:en:000000102",
@@ -33338,7 +33370,9 @@
    "description": "あとにくる形容詞や副詞の程度が強いことを表す。「とても大きい」「とても好き」のように使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004673"
+   ]
   },
   {
    "id": "ja:en:000000103",
@@ -33506,7 +33540,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000055"
+    "en:000000055",
+    "en:000004677"
    ]
   },
   {
@@ -33640,7 +33675,9 @@
    "description": "答えや考えかたにまちがいがなく、そのとおりである。「あなたの言うことは正しい」のように使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "ja:en:000000112",
@@ -33680,7 +33717,10 @@
    "description": "お金をかせぐためにする、日々のつとめ。職業や職場の意味でも使い、「仕事に行く」のようにも言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004029",
+    "en:000000574"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004423"
   },
@@ -34072,7 +34112,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000177"
+    "en:000000177",
+    "en:000000080"
    ]
   },
   {
@@ -34168,7 +34209,9 @@
    "description": "話し手や聞き手から離れた複数のものをまとめて指す。名詞の前に置く形。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000092"
+   ]
   },
   {
    "id": "ja:en:000000129",
@@ -34193,7 +34236,9 @@
    "user_hint": "",
    "description": "生きている間のこと。「人生は短い」。命や生活にも使う：「毎日の生活」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000371"
+   ]
   },
   {
    "id": "ja:en:000000130",
@@ -34437,7 +34482,9 @@
    "description": "とてもよく、人にほめられるほどだ。会話では、おどろきや感心した気持ちを表す「すごい」「すばらしい」として使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "ja:en:000000134",
@@ -35140,7 +35187,9 @@
    "description": "ふたつとも。「両方好きだ」。「どちらも」とも言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001731"
+   ]
   },
   {
    "id": "ja:en:000000152",
@@ -35881,7 +35930,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000192"
+    "en:000000192",
+    "en:000001916"
    ]
   },
   {
@@ -36273,7 +36323,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000124"
+    "en:000000124",
+    "en:000001461"
    ]
   },
   {
@@ -36439,7 +36490,9 @@
    "description": "このあとに来る、すぐ次の。「次の駅」。順番の次の人や物を指す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001059"
+   ]
   },
   {
    "id": "ja:en:000000183",
@@ -36497,7 +36550,10 @@
    "user_hint": "",
    "description": "男の人の名前のあとにつける呼び方。「田中さん」。公式な場では「氏」や「様」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001337",
+    "en:000002129"
+   ]
   },
   {
    "id": "ja:en:000000185",
@@ -36529,7 +36585,9 @@
    "description": "何かがない状態で。「砂糖なしで」。「〜なしに」「〜がなくて」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000012"
+   ]
   },
   {
    "id": "ja:en:000000186",
@@ -37484,7 +37542,9 @@
    "description": "ある人や場所から距離をおいた状態や位置を表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "ja:en:000000207",
@@ -37575,7 +37635,9 @@
    "description": "人がたくさん住む大きな町。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004636"
+   ]
   },
   {
    "id": "ja:en:000000211",
@@ -37596,7 +37658,10 @@
    "user_hint": "",
    "description": "数や量が多いこと：「たくさんの本」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001618",
+    "en:000000404"
+   ]
   },
   {
    "id": "ja:en:000000212",
@@ -37924,7 +37989,9 @@
    "user_hint": "",
    "description": "実際にある。にせ物ではない。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002212"
+   ]
   },
   {
    "id": "ja:en:000000223",
@@ -39358,7 +39425,9 @@
    "description": "文字や文章を見て意味を理解する。声に出して読むことや、相手の意図を推し量ることにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000977"
+   ]
   },
   {
    "id": "ja:en:000000259",
@@ -39950,7 +40019,9 @@
    "user_hint": "",
    "description": "あるものを一部として入れて。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000985"
+   ]
   },
   {
    "id": "ja:en:000000269",
@@ -40139,7 +40210,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000000837"
    ]
   },
   {
@@ -40310,7 +40382,9 @@
    "description": "本当だと思うこと。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "ja:en:000000277",
@@ -40430,7 +40504,9 @@
    "description": "電話を使って相手に連絡する。「家に電話する」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004633"
+   ]
   },
   {
    "id": "ja:en:000000278",
@@ -40464,7 +40540,9 @@
    "description": "体の上にあり、顔や脳がある部分。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003536"
+   ]
   },
   {
    "id": "ja:en:000000280",
@@ -40487,7 +40565,9 @@
    "user_hint": "",
    "description": "国全体の。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000420"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001365"
   },
@@ -40651,7 +40731,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000495"
+    "en:000000495",
+    "en:000002704"
    ]
   },
   {
@@ -40847,7 +40928,9 @@
    "description": "うまくいくかやってみること。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002946"
+   ]
   },
   {
    "id": "ja:en:000000291",
@@ -40969,7 +41052,9 @@
    "description": "少し時間がたってから。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000352"
+   ]
   },
   {
    "id": "ja:en:000000295",
@@ -41623,7 +41708,10 @@
    "user_hint": "",
    "description": "細かいことではなく、全体についての。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000974",
+    "en:000001058"
+   ]
   },
   {
    "id": "ja:en:000000314",
@@ -41738,7 +41826,9 @@
    "user_hint": "",
    "description": "次に来る。「次の日」。次に述べる内容も指す。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001059"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000722"
   },
@@ -41794,7 +41884,9 @@
    "user_hint": "",
    "description": "人や物が、おたがいにそろって。「いっしょに行こう」のように、誘うときにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001675"
+   ]
   },
   {
    "id": "ja:en:000000320",
@@ -42189,7 +42281,9 @@
    "user_hint": "",
    "description": "体と心の状態。「健康に気をつける」のように、病気がなく元気なことも表す。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001296"
+   ]
   },
   {
    "id": "ja:en:000000334",
@@ -42576,7 +42670,9 @@
    "user_hint": "",
    "description": "住んでいる土地や出身地、関係する場所について使う。「地元の店」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001154"
+   ]
   },
   {
    "id": "ja:en:000000347",
@@ -42852,7 +42948,8 @@
    "description": "生まれてから、あまり年がたっていない。人生のはじめのころで、「若い人」のように使う。気持ちや見た目にも使える。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003427"
    ]
   },
   {
@@ -42877,7 +42974,9 @@
    "user_hint": "",
    "description": "今から、ある時間さかのぼった時を指す。「二日前」のように時間の言葉のあとにつける。「前」だけだと「家の前」のように正面・前方の意味になる。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000294"
+   ]
   },
   {
    "id": "ja:en:000000353",
@@ -43050,7 +43149,9 @@
    "description": "人と言葉を交わして、考えや気持ちを伝える。「友だちと話す」のように使い、「話す」は会話にも、一人でのスピーチにも使える。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "ja:en:000000356",
@@ -43253,7 +43354,9 @@
    "description": "人の内側で感じたり考えたりするはたらき。気持ち、考え、意志や思いやりも表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000368"
+   ]
   },
   {
    "id": "ja:en:000000365",
@@ -43324,7 +43427,9 @@
    "description": "数が一つだけで、ほかにないことを表す。「一つの理由」のように名詞の前に置き、「一人の」「たった一つの」ともいう。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001243"
+   ]
   },
   {
    "id": "ja:en:000000367",
@@ -43384,7 +43489,9 @@
    "description": "人や動物の、頭から足までの全体。「体を動かす」のように使い、健康のことを言うときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000364"
+   ]
   },
   {
    "id": "ja:en:000000370",
@@ -43526,7 +43633,8 @@
    "description": "生きることが終わること。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001709"
+    "en:000001709",
+    "en:000000129"
    ]
   },
   {
@@ -43741,7 +43849,9 @@
    "description": "料金や代金などを相手に渡す。「代金を払う」。ほかに、邪魔なものを取り除く意味にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003966"
+   ]
   },
   {
    "id": "ja:en:000000377",
@@ -44290,7 +44400,8 @@
    "description": "試合や競争で、相手に勝って一番になる。「試合に勝つ」のように使い、くじや賞を得る意味もある。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000850"
+    "en:000000850",
+    "en:000004215"
    ]
   },
   {
@@ -44323,7 +44434,10 @@
    "description": "答えややり方がまちがっていて、正しくない。「答えが間違っている」のように使い、道徳的によくないという意味もある。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000111",
+    "en:000001653"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002128"
   },
@@ -44679,7 +44793,10 @@
    "user_hint": "",
    "description": "ごくわずかな量や部分。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000101",
+    "en:000000211"
+   ]
   },
   {
    "id": "ja:en:000000405",
@@ -45293,7 +45410,9 @@
    "user_hint": "",
    "description": "いくつかの国のあいだの。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000280"
+   ]
   },
   {
    "id": "ja:en:000000422",
@@ -45446,7 +45565,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001501"
+    "en:000001501",
+    "en:000005001"
    ]
   },
   {
@@ -45758,7 +45878,9 @@
    "description": "何かが起こったり来たりするまで、その場や状態にいる。「友だちを待つ」のように使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004624"
+   ]
   },
   {
    "id": "ja:en:000000435",
@@ -45912,7 +46034,10 @@
    "description": "知りたいことがあって、人にたずねる。耳で音を聞き取る場合にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002815",
+    "en:000002977"
+   ]
   },
   {
    "id": "ja:en:000000437",
@@ -46018,7 +46143,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000342"
+    "en:000000342",
+    "en:000003909"
    ]
   },
   {
@@ -46442,7 +46568,10 @@
    "description": "目で感じられ、物が見えるようにする明るさ。日光や電球などが出すもの。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004075",
+    "en:000003307"
+   ]
   },
   {
    "id": "ja:en:000000450",
@@ -46789,7 +46918,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000431"
+    "en:000000431",
+    "en:000000096"
    ]
   },
   {
@@ -47812,7 +47942,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002597"
+    "en:000002597",
+    "en:000001618"
    ]
   },
   {
@@ -47843,7 +47974,9 @@
    "user_hint": "",
    "description": "物がもえるときの炎と熱。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001048"
+   ]
   },
   {
    "id": "ja:en:000000483",
@@ -48442,7 +48575,9 @@
    "user_hint": "",
    "description": "いちばん最後の。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001910"
+   ]
   },
   {
    "id": "ja:en:000000508",
@@ -50433,7 +50568,9 @@
    "user_hint": "",
    "description": "体をやすめる時間。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000112"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004461"
   },
@@ -50630,7 +50767,9 @@
    "user_hint": "",
    "description": "見た目や音、心が、とてもきれいで、人を感動させる。「美しい景色」のように使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001773"
   },
@@ -51471,7 +51610,9 @@
    "user_hint": "",
    "description": "しばしば見られる。多くの人に共通の。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001736"
+   ]
   },
   {
    "id": "ja:en:000000611",
@@ -51608,7 +51749,9 @@
    "description": "集団の先頭に立って、進む方向や行動を決める。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000722"
+   ]
   },
   {
    "id": "ja:en:000000615",
@@ -52268,7 +52411,9 @@
    "description": "手でものをささえて持つ。「かばんを持つ」のように、持っている状態を表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "ja:en:000000633",
@@ -52761,7 +52906,9 @@
    "description": "ものを、ばらばらにしたり、使えなくしたりする。「コップを壊す」のように、人が原因のときに使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001790"
+   ]
   },
   {
    "id": "ja:en:000000648",
@@ -54460,7 +54607,10 @@
    "description": "時刻や量などが基準や予想とぴったり合うことを表す。「ちょうど三時」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002242",
+    "en:000004192"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002901"
   },
@@ -54945,7 +55095,9 @@
    "description": "人や物のあとから、同じほうへ進む。「先生についていく」のように使い、規則や考えにしたがう意味でも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000614"
+   ]
   },
   {
    "id": "ja:en:000000724",
@@ -55281,7 +55433,9 @@
    "description": "危険や苦しみから人などを助け出す。「命を救う」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000824"
+   ]
   },
   {
    "id": "ja:en:000000731",
@@ -55398,7 +55552,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001320"
+    "en:000001320",
+    "en:000001495"
    ]
   },
   {
@@ -56370,7 +56525,9 @@
    "description": "相手が誠実で頼りになると考える。物事が確かで安心して任せられると考えることにもいう。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "ja:en:000000756",
@@ -56507,7 +56664,9 @@
    "description": "自分の母親を、親しみをこめて呼ぶ言葉。「お母さん」は呼びかけにも、他人の母にも使え、家では「ママ」とも言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001148"
+   ]
   },
   {
    "id": "ja:en:000000764",
@@ -56954,7 +57113,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000141"
+    "en:000000141",
+    "en:000004426"
    ]
   },
   {
@@ -57204,7 +57364,9 @@
    "description": "物や知らせを、別の場所にいる人へ届ける。「手紙を送る」のように使い、メールにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001461"
+   ]
   },
   {
    "id": "ja:en:000000791",
@@ -57484,7 +57646,9 @@
    "user_hint": "",
    "description": "終わっている。全部そろっている。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005011"
+   ]
   },
   {
    "id": "ja:en:000000798",
@@ -57568,7 +57732,9 @@
    "study_priority": 3203,
    "user_hint": "",
    "description": "死んだあとに苦しむとされる場所。",
-   "antonyms": []
+   "antonyms": [
+    "en:000002542"
+   ]
   },
   {
    "id": "ja:en:000000801",
@@ -58466,7 +58632,9 @@
    "user_hint": "",
    "description": "人や動物の命をうばう。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000730"
+   ]
   },
   {
    "id": "ja:en:000000826",
@@ -58672,7 +58840,10 @@
    "user_hint": "",
    "description": "自由にする。はなしてやる。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002854",
+    "en:000000632"
+   ]
   },
   {
    "id": "ja:en:000000829",
@@ -58950,7 +59121,10 @@
    "user_hint": "",
    "description": "やっていることを、やめないでそのまま進める。「勉強を続ける」のように使い、話や状態が続くことにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000273",
+    "en:000002764"
+   ]
   },
   {
    "id": "ja:en:000000838",
@@ -59281,7 +59455,10 @@
    "user_hint": "",
    "description": "数や量が大きくなる。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001879",
+    "en:000004440"
+   ]
   },
   {
    "id": "ja:en:000000849",
@@ -60228,7 +60405,10 @@
    "user_hint": "",
    "description": "生きることが終わる。「祖父が死んだ」のように使う。ていねいに言うときは「亡くなる」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004635",
+    "en:000002877"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000371"
   },
@@ -60384,7 +60564,10 @@
    "user_hint": "",
    "description": "新しい。今の時代の。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002061",
+    "en:000001510"
+   ]
   },
   {
    "id": "ja:en:000000880",
@@ -60820,7 +61003,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000402"
+    "en:000000402",
+    "en:000004197"
    ]
   },
   {
@@ -60876,7 +61060,9 @@
    "user_hint": "",
    "description": "ふつうよりずっと大きい。「巨大な建物」のように使い、規模や力が大きいことを表す。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "ja:en:000000898",
@@ -61033,7 +61219,10 @@
    "description": "音や声に、注意して耳をかたむける。「音楽を聞く」。「道を聞く」のように、人にたずねる意味もある。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000973",
+    "en:000000355"
+   ]
   },
   {
    "id": "ja:en:000000900",
@@ -61765,7 +61954,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001771"
+    "en:000001771",
+    "en:000004632"
    ]
   },
   {
@@ -62146,7 +62336,9 @@
    "user_hint": "",
    "description": "光が少なくて、はっきり見えない。「暗い部屋」のように使い、気持ちや性格が沈んでいることにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002388"
+   ]
   },
   {
    "id": "ja:en:000000936",
@@ -62775,7 +62967,9 @@
    "description": "夫や妻がいる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003936"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001278"
   },
@@ -62841,7 +63035,9 @@
    "description": "けがや病気、体にかかった負担などが原因で感じる、つらい感覚。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004448"
   },
@@ -63114,7 +63310,9 @@
    "description": "声に出して言葉を使う。言語の名前とともに使うと、その言語で会話ができることも表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "ja:en:000000974",
@@ -63138,7 +63336,9 @@
    "user_hint": "",
    "description": "はっきり決まった。具体的な。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "ja:en:000000975",
@@ -63307,7 +63507,10 @@
    "description": "紙や画面などに、文字や言葉をしるす。「手紙を書く」のように使い、文章や絵をかくときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000256",
+    "en:000004539"
+   ]
   },
   {
    "id": "ja:en:000000978",
@@ -63659,7 +63862,9 @@
    "user_hint": "",
    "description": "新しい物を生み出すこと。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002845"
+   ]
   },
   {
    "id": "ja:en:000000983",
@@ -63757,7 +63962,9 @@
    "description": "それを含めないで。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000268"
+   ]
   },
   {
    "id": "ja:en:000000986",
@@ -63933,7 +64140,8 @@
    "description": "戦争がなく、おだやかな状態。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000320"
+    "en:000000320",
+    "en:000001811"
    ]
   },
   {
@@ -64096,7 +64304,9 @@
    "description": "今日の次の日。「明日の朝」のように使い、近い未来のことを話すときに使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001290"
+   ]
   },
   {
    "id": "ja:en:000001001",
@@ -64356,7 +64566,9 @@
    "user_hint": "",
    "description": "人がそのことをしてもよいと認めること。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002674"
+   ]
   },
   {
    "id": "ja:en:000001009",
@@ -64871,7 +65083,10 @@
    "user_hint": "",
    "description": "いつもどおりで、変わったところがない。「普通の日」のように使い、健康や状態にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001617",
+    "en:000002278"
+   ]
   },
   {
    "id": "ja:en:000001024",
@@ -65476,7 +65691,9 @@
    "user_hint": "",
    "description": "赤ちゃんを産むほうの性。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001336"
+   ]
   },
   {
    "id": "ja:en:000001045",
@@ -65689,7 +65906,9 @@
    "description": "水がこおって、固まったもの。「氷を入れる」のように使い、飲み物を冷やすときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000482"
+   ]
   },
   {
    "id": "ja:en:000001049",
@@ -65777,7 +65996,9 @@
    "description": "心をひかれて、もっと知りたい、見たいと思う。「おもしろい話」のように使い、「興味深い」はていねいに言うとき。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004616"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000671"
   },
@@ -65963,7 +66184,9 @@
    "user_hint": "",
    "description": "特に決まった。特別な。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "ja:en:000001059",
@@ -65990,7 +66213,10 @@
    "description": "今話しているものより先にあったものを指す。特に、すぐ一つ前のものに使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000182",
+    "en:000000316"
+   ]
   },
   {
    "id": "ja:en:000001060",
@@ -66639,7 +66865,9 @@
    "description": "商品などを代金と引き換えに売ること。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001777"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -67028,7 +67256,9 @@
    "user_hint": "",
    "description": "時間がかからず、動きに無駄がない。「速い返事」「素早い動き」のように、行動やしかたの速さを表す。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001469"
+   ]
   },
   {
    "id": "ja:en:000001094",
@@ -67145,7 +67375,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000458"
+    "en:000000458",
+    "en:000001974"
    ]
   },
   {
@@ -67791,7 +68022,10 @@
    "description": "品物やサービスなどにお金を使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003953",
+    "en:000002688"
+   ]
   },
   {
    "id": "ja:en:000001119",
@@ -68047,7 +68281,9 @@
    "user_hint": "",
    "description": "そうなると思われていた。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005013"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -68475,7 +68711,9 @@
    "user_hint": "",
    "description": "横の長さが大きい。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "ja:en:000001144",
@@ -68674,7 +68912,9 @@
    "description": "自分の父親を、親しみをこめて呼ぶ言葉。「お父さん」は呼びかけにも、他人の父を指すときにも使い、家では「パパ」とも言う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000763"
+   ]
   },
   {
    "id": "ja:en:000001150",
@@ -68702,7 +68942,9 @@
    "description": "危険に直面したり、悪いことが起きそうだと考えたりして感じる怖さ。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003418"
+   ]
   },
   {
    "id": "ja:en:000001151",
@@ -68896,7 +69138,9 @@
    "user_hint": "",
    "description": "世界全体の。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000346"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003696"
   },
@@ -69056,7 +69300,9 @@
    "description": "もっと知りたいと思う気持ちがある。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004615"
+   ]
   },
   {
    "id": "ja:en:000001159",
@@ -69249,7 +69495,9 @@
    "user_hint": "",
    "description": "よいめぐりあわせ。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002467"
+   ]
   },
   {
    "id": "ja:en:000001168",
@@ -69328,7 +69576,9 @@
    "user_hint": "",
    "description": "ふつうの。決まった時に行われる。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005012"
+   ]
   },
   {
    "id": "ja:en:000001172",
@@ -69835,7 +70085,9 @@
    "user_hint": "",
    "description": "体や心に痛みをあたえる。体のどこかが痛む意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004642"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004542"
   },
@@ -69930,7 +70182,9 @@
    "user_hint": "",
    "description": "ものごとのはじめ。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002070"
+   ]
   },
   {
    "id": "ja:en:000001196",
@@ -70244,7 +70498,9 @@
    "study_priority": 3416,
    "user_hint": "",
    "description": "頭が悪い、おろかな（乱暴な言い方）。",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "ja:en:000001204",
@@ -70293,7 +70549,9 @@
    "user_hint": "",
    "description": "よく動き回る。元気いっぱいの。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003906"
+   ]
   },
   {
    "id": "ja:en:000001206",
@@ -70761,7 +71019,9 @@
    "description": "ひとつもない。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000030"
+   ]
   },
   {
    "id": "ja:en:000001220",
@@ -71346,7 +71606,9 @@
    "user_hint": "",
    "description": "必要な分が足りないこと。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001922"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004488"
   },
@@ -71438,7 +71700,9 @@
    "user_hint": "",
    "description": "いくつもの。「複数の選択肢」。いくつかの部分からできていることにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000366"
+   ]
   },
   {
    "id": "ja:en:000001244",
@@ -71707,7 +71971,9 @@
    "description": "冬のあとにくる、あたたかくなる季節。日本では三月から五月ごろで、桜がさく。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003182"
+   ]
   },
   {
    "id": "ja:en:000001253",
@@ -72226,7 +72492,8 @@
    "description": "勝ちをめざして争う催し。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000003885"
+    "en:000003885",
+    "en:000003886"
    ]
   },
   {
@@ -72436,7 +72703,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000001484"
    ]
   },
   {
@@ -72798,7 +73066,9 @@
    "description": "砂糖やはちみつのような、あまい味がする。「甘いお菓子」のように使い、考えや態度がきびしくないときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004531"
+   ]
   },
   {
    "id": "ja:en:000001288",
@@ -72988,7 +73258,9 @@
    "description": "今日の前の日。「昨日の夜」のように使い、すこし前の過去を話すときに使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001000"
+   ]
   },
   {
    "id": "ja:en:000001292",
@@ -73020,7 +73292,8 @@
    "description": "開いていない。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000303"
+    "en:000000303",
+    "en:000004427"
    ],
    "core_status": "search_only",
    "family_of": "en:000000416"
@@ -73126,7 +73399,9 @@
    "user_hint": "",
    "description": "体や心の具合が悪くなること。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000333"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001375"
   },
@@ -73182,7 +73457,9 @@
    "user_hint": "",
    "description": "本当かどうか確かでない気持ち。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004481"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004490"
   },
@@ -74007,7 +74284,9 @@
    "user_hint": "",
    "description": "かんたんな。いちばんの土台になる。「基本的なルール」。最低限の意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001943"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000911"
   },
@@ -74389,7 +74668,9 @@
    "user_hint": "",
    "description": "男のほうの性。「男性の医者」。動物のオスにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001044"
+   ]
   },
   {
    "id": "ja:en:000001337",
@@ -74414,7 +74695,9 @@
    "user_hint": "",
    "description": "結婚している女の人の名前のあとにつける。「田中さん」。ほかの人の奥さんを呼ぶときにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000184"
+   ],
    "core_status": null
   },
   {
@@ -74463,7 +74746,9 @@
    "user_hint": "",
    "description": "実際にあること。本当の暮らし。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002852"
+   ]
   },
   {
    "id": "ja:en:000001342",
@@ -74600,7 +74885,9 @@
    "user_hint": "",
    "description": "意見が同じこと。取り決め。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002246"
+   ]
   },
   {
    "id": "ja:en:000001350",
@@ -74621,7 +74908,9 @@
    "user_hint": "",
    "description": "すぐれた人にあたえられる、ほうび。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003506"
+   ]
   },
   {
    "id": "ja:en:000001351",
@@ -76229,7 +76518,9 @@
    "description": "ある数を等しく分けたときの一つ分の大きさや、いくつ分になるかを求める計算。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003570"
+   ]
   },
   {
    "id": "ja:en:000001417",
@@ -76657,7 +76948,9 @@
    "user_hint": "",
    "description": "差し出された物や話をうけとる。「贈り物を受け入れる」。提案を認める意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002765"
+   ]
   },
   {
    "id": "ja:en:000001439",
@@ -76806,7 +77099,9 @@
    "user_hint": "",
    "description": "姿を見せる。見えるようになる。「画面に現れる」。そう見える意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005014"
+   ]
   },
   {
    "id": "ja:en:000001441",
@@ -77277,7 +77572,10 @@
    "description": "人からもらったり届いたりした物をうける。「手紙を受け取る」。客を迎える意味にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000790",
+    "en:000000177"
+   ]
   },
   {
    "id": "ja:en:000001462",
@@ -77668,7 +77966,8 @@
    "description": "スピードが出ていなくて、時間がかかる。「遅い電車」のように使い、反応や成長が遅いときにも使う。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000742"
+    "en:000000742",
+    "en:000001093"
    ]
   },
   {
@@ -77917,7 +78216,9 @@
    "user_hint": "",
    "description": "出来ばえや経験などがとてもよく、感心したときに使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "ja:en:000001481",
@@ -78085,7 +78386,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000188"
+    "en:000000188",
+    "en:000001271"
    ]
   },
   {
@@ -78236,7 +78538,9 @@
    "user_hint": "",
    "description": "多くの人に、名前や顔が知られている。「有名な歌手」のように使い、場所や店にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002828"
+   ]
   },
   {
    "id": "ja:en:000001493",
@@ -78383,7 +78687,9 @@
    "description": "ベッドなどに体を横にすること。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000731"
+   ]
   },
   {
    "id": "ja:en:000001497",
@@ -78619,7 +78925,9 @@
    "user_hint": "",
    "description": "昔からの習わしを守る。「伝統的な料理」。いつものやり方にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000879"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002989"
   },
@@ -79619,7 +79927,10 @@
    "user_hint": "",
    "description": "一緒になっていない。「別々の部屋」。動詞では、わけること。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001965",
+    "en:000002066"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004495"
   },
@@ -79684,7 +79995,10 @@
    "description": "かしこくて、よく考えられる。「頭がいい」と言い、人の性格に使う。人を表す形容詞に「賢い」もある。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001203",
+    "en:000002747"
+   ]
   },
   {
    "id": "ja:en:000001544",
@@ -79713,7 +80027,9 @@
    "user_hint": "",
    "description": "外がわや上の面。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001855"
+   ]
   },
   {
    "id": "ja:en:000001545",
@@ -81267,7 +81583,9 @@
    "description": "ある場所や建物の、内側へ進んで入る。「部屋に入る」のように使い、学校や会に参加する意味でも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004628"
+   ]
   },
   {
    "id": "ja:en:000001597",
@@ -81658,7 +81976,8 @@
    "description": "高いほうへ動く。「日が昇る」。増える意味にも使う：「物価が上がる」。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000741"
+    "en:000000741",
+    "en:000004631"
    ]
   },
   {
@@ -82093,7 +82412,9 @@
    "description": "ふつうと違っていて、おかしい。「変な音」のように使い、人や出来事に対して、少し気味が悪いときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001022"
+   ]
   },
   {
    "id": "ja:en:000001618",
@@ -82119,7 +82440,10 @@
    "description": "十分に成長した人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000481",
+    "en:000000211"
+   ]
   },
   {
    "id": "ja:en:000001619",
@@ -82308,7 +82632,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000005003"
    ],
    "core_status": "search_only",
    "family_of": "en:000000333"
@@ -82960,7 +83285,9 @@
    "description": "まちがいがなく、正しい。「正しい答え」のように使い、「正確な」は数字や情報に使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "ja:en:000001654",
@@ -83050,7 +83377,9 @@
    "user_hint": "",
    "description": "ものすごく。「非常に暑い」。気持ちを強める。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001803"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002444"
   },
@@ -83611,7 +83940,9 @@
    "user_hint": "",
    "description": "距離をおいて離れている。「二メートル離れて」。ばらばらになる意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000319"
+   ]
   },
   {
    "id": "ja:en:000001676",
@@ -84912,7 +85243,9 @@
    "description": "家や催しなどに招いた客を迎え、もてなす人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002540"
+   ]
   },
   {
    "id": "ja:en:000001723",
@@ -85105,7 +85438,9 @@
    "user_hint": "",
    "description": "運にめぐまれていて、よいことが起こる。「運がいい人」のように使い、「ラッキーな」とも言う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005009"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -85140,7 +85475,9 @@
    "description": "ふたつのどちらも〜ない。「どちらの答えも正しくない」。「〜も〜も〜ない」の形でも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000151"
+   ]
   },
   {
    "id": "ja:en:000001732",
@@ -85232,7 +85569,9 @@
    "description": "落ち着いて待てる。「辛抱強い」。医者にかかっている人（患者）にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005005"
+   ]
   },
   {
    "id": "ja:en:000001734",
@@ -85438,7 +85777,9 @@
    "user_hint": "",
    "description": "めったにない。「めずらしい鳥」。肉が生に近い焼き加減（「レア」）にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000609"
+   ]
   },
   {
    "id": "ja:en:000001737",
@@ -87035,7 +87376,9 @@
    "description": "こわれた物や悪いところを、使えるように、またはよい状態にする。「自転車を直す」のように使い、「修理する」は機械に使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000647"
+   ]
   },
   {
    "id": "ja:en:000001791",
@@ -87153,7 +87496,9 @@
    "description": "鳥や虫、飛行機などが空中を進む。物が空中を移動する場合にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004462"
+   ]
   },
   {
    "id": "ja:en:000001793",
@@ -87520,7 +87865,9 @@
    "user_hint": "",
    "description": "少し。「ちょっと疲れた」。程度が小さいことにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001656"
+   ]
   },
   {
    "id": "ja:en:000001804",
@@ -87871,7 +88218,9 @@
    "study_priority": 3420,
    "user_hint": "",
    "description": "力を使って人をきずつけること。",
-   "antonyms": []
+   "antonyms": [
+    "en:000000992"
+   ]
   },
   {
    "id": "ja:en:000001814",
@@ -88100,7 +88449,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002772"
+    "en:000002772",
+    "en:000003713"
    ],
    "core_status": "search_only",
    "family_of": "en:000004453"
@@ -88516,7 +88866,9 @@
    "description": "はっきりわからない、ある場所。「どこかに行く」のように使い、あとに場所を表す言葉がくる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "ja:en:000001844",
@@ -88742,7 +89094,9 @@
    "user_hint": "",
    "description": "真ん中の大事な部分。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001544"
+   ]
   },
   {
    "id": "ja:en:000001856",
@@ -88994,7 +89348,9 @@
    "description": "うそをつかず、本当のことを言う。「正直な人」のように使い、人の性格に使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005006"
+   ]
   },
   {
    "id": "ja:en:000001871",
@@ -89174,7 +89530,9 @@
    "description": "まわりの土地より、高く盛り上がった地形。「山に登る」のように使い、山の名前にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "ja:en:000001874",
@@ -89401,7 +89759,9 @@
    "user_hint": "",
    "description": "小さくする。「費用を減らす」。煮つめて濃くする意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000848"
+   ]
   },
   {
    "id": "ja:en:000001880",
@@ -90115,7 +90475,9 @@
    "description": "人に会ったときや、昼間に使う、あいさつ。「こんにちは」は朝や夜には使わず、昼ごろ使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "ja:en:000001909",
@@ -90173,7 +90535,9 @@
    "user_hint": "",
    "description": "はじめの。「最初の段階」。頭文字の意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000507"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001195"
   },
@@ -90390,7 +90754,9 @@
    "user_hint": "",
    "description": "とても大きい。「巨大な木」。量や影響が大きい意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000165"
+   ]
   },
   {
    "id": "ja:en:000001918",
@@ -90470,7 +90836,9 @@
    "user_hint": "",
    "description": "たくさん、十分に。「時間はたっぷりある」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001240"
+   ]
   },
   {
    "id": "ja:en:000001923",
@@ -90499,7 +90867,9 @@
    "user_hint": "",
    "description": "王や女王の息子。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002808"
+   ]
   },
   {
    "id": "ja:en:000001924",
@@ -90932,7 +91302,9 @@
    "description": "使うと助けになって、価値がある。「役に立つ情報」のように使い、「便利な」は使いやすいときに使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005008"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000147"
   },
@@ -90969,7 +91341,10 @@
    "description": "山と山のあいだの低い土地。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002805",
+    "en:000001873"
+   ]
   },
   {
    "id": "ja:en:000001939",
@@ -91075,7 +91450,9 @@
    "user_hint": "",
    "description": "程度が高い。「上級コース」。進んだ意味にも使う：「先進的な技術」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001323"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002202"
   },
@@ -91548,7 +91925,9 @@
    "user_hint": "",
    "description": "ふたり以上で共有する。「共同口座」。体の関節の意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001541"
+   ]
   },
   {
    "id": "ja:en:000001966",
@@ -91673,7 +92052,9 @@
    "description": "二つ以上の物を合わせて、互いに入り交じるようにする。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004495"
+   ]
   },
   {
    "id": "ja:en:000001967",
@@ -92009,7 +92390,9 @@
    "user_hint": "",
    "description": "買う（かたい言い方）。「切符を購入する」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001094"
+   ]
   },
   {
    "id": "ja:en:000001975",
@@ -92231,7 +92614,10 @@
    "user_hint": "",
    "description": "とてもよくない、ひどい状態である。「ひどい天気」のように使い、気持ちや出来事に強く使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001479",
+    "en:000000133"
+   ]
   },
   {
    "id": "ja:en:000001984",
@@ -92401,7 +92787,9 @@
    "description": "おそろしいと思い、こわがっている。「犬が怖い」のように使い、人や物、これから起こることに感じる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003898"
+   ]
   },
   {
    "id": "ja:en:000001990",
@@ -93655,7 +94043,8 @@
    "description": "これより少なくならない、最小の量。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002452"
+    "en:000002452",
+    "en:000002184"
    ]
   },
   {
@@ -94028,7 +94417,9 @@
    "user_hint": "",
    "description": "とても古い。「古代ローマ」。ずっと昔のものにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000879"
+   ]
   },
   {
    "id": "ja:en:000002064",
@@ -94099,7 +94490,9 @@
    "user_hint": "",
    "description": "つながっている。ネットにつながった意味もある。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001541"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004522"
   },
@@ -94276,7 +94669,8 @@
    "description": "物語や映画のおわりの部分。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001034"
+    "en:000001034",
+    "en:000001195"
    ]
   },
   {
@@ -94509,7 +94903,9 @@
    "user_hint": "",
    "description": "勇気ある行いで、人にたたえられる人。「英雄」は歴史や物語に出てくることが多い。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003496"
+   ]
   },
   {
    "id": "ja:en:000002077",
@@ -95097,7 +95493,9 @@
    "user_hint": "",
    "description": "入る所。名簿や大会への登録の意味もある。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003123"
+   ]
   },
   {
    "id": "ja:en:000002115",
@@ -95536,7 +95934,9 @@
    "user_hint": "",
    "description": "女の人の名前のあとにつける呼び方。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000184"
+   ]
   },
   {
    "id": "ja:en:000002130",
@@ -96037,7 +96437,9 @@
    "description": "強くいやだと思って、腹を立てている。「怒った顔」のように使い、人に対する強い不満を表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002736"
+   ]
   },
   {
    "id": "ja:en:000002155",
@@ -96290,7 +96692,9 @@
    "description": "どこにでも、すべての場所に。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "ja:en:000002166",
@@ -96682,7 +97086,9 @@
    "user_hint": "",
    "description": "いちばん多い、いちばん大きい量。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002043"
+   ],
    "core_status": "search_only"
   },
   {
@@ -97779,7 +98185,9 @@
    "user_hint": "",
    "description": "本物ではない。「偽の身分証」。ニセ情報や模造品にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000221"
+   ]
   },
   {
    "id": "ja:en:000002213",
@@ -98252,7 +98660,9 @@
    "user_hint": "",
    "description": "かくれていたことを知らせる。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002753"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -98574,7 +98984,9 @@
    "description": "だいたいの数。書き言葉で数の前につける（約10人）。話し言葉では「〜ぐらい」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000709"
+   ]
   },
   {
    "id": "ja:en:000002243",
@@ -98620,7 +99032,9 @@
    "user_hint": "",
    "description": "意見や利害がぶつかる、深い争い。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001348"
+   ]
   },
   {
    "id": "ja:en:000002248",
@@ -99089,7 +99503,9 @@
    "description": "人に対して打ち解けた態度で接し、相手が気軽に話せるような。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000405"
   },
@@ -99361,7 +99777,10 @@
    "user_hint": "",
    "description": "そこに住んでいる人。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005034",
+    "en:000005031"
+   ],
    "core_status": "search_only",
    "forms": [],
    "family_of": "en:000000253"
@@ -99570,7 +99989,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002403"
+    "en:000002403",
+    "en:000001022"
    ]
   },
   {
@@ -101038,7 +101458,9 @@
    "user_hint": "",
    "description": "とても大きい。物語に出る巨人の意味もある。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "ja:en:000002353",
@@ -101581,7 +102003,10 @@
    "user_hint": "",
    "description": "とても小さい。「ちっちゃい手」のように使い、「ごく小さい」「ちっぽけな」ともいう。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000897",
+    "en:000002351"
+   ]
   },
   {
    "id": "ja:en:000002375",
@@ -101627,7 +102052,9 @@
    "user_hint": "",
    "description": "残念なことに。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005010"
+   ]
   },
   {
    "id": "ja:en:000002378",
@@ -101909,7 +102336,9 @@
    "user_hint": "",
    "description": "光がたくさんあって、よく見える。色や性格が明るいという意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000935"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000935"
   },
@@ -101935,7 +102364,9 @@
    "user_hint": "",
    "description": "物ごとをうまくこなせる力がある。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002430"
+   ]
   },
   {
    "id": "ja:en:000002393",
@@ -102024,7 +102455,9 @@
    "description": "店で買い物をしたり、サービスを受けたりする人。「お客さん」と言い、お金を払って利用する人を指す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005026"
+   ]
   },
   {
    "id": "ja:en:000002397",
@@ -102223,7 +102656,8 @@
    "description": "成功しない。「試験に落ちる」。機械が動かなくなる意味にも使う。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000921"
+    "en:000000921",
+    "en:000003962"
    ]
   },
   {
@@ -102400,7 +102834,9 @@
    "user_hint": "",
    "description": "まちがいなく。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004639"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000617"
   },
@@ -102783,7 +103219,8 @@
    "description": "することができない。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000340"
+    "en:000000340",
+    "en:000002390"
    ],
    "core_status": "search_only",
    "family_of": "en:000000340"
@@ -103337,7 +103774,9 @@
    "user_hint": "",
    "description": "王ではなく、選ばれた代表が治める国。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003662"
+   ]
   },
   {
    "id": "ja:en:000002457",
@@ -103660,7 +104099,9 @@
    "user_hint": "",
    "description": "危険なもの。相手に害を加えると言っておどすこと。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001167"
+   ]
   },
   {
    "id": "ja:en:000002471",
@@ -103809,7 +104250,9 @@
    "user_hint": "",
    "description": "役目に正式につける。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004507"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -104149,7 +104592,9 @@
    "description": "あぶないことやまちがいがないよう、気をつけている。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005007"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004303"
   },
@@ -105323,7 +105768,9 @@
    "description": "家や行事、番組などに招かれた人。「結婚式の招待客」のように使い、ホテルに泊まるお客にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001722"
+   ]
   },
   {
    "id": "ja:en:000002541",
@@ -105367,7 +105814,9 @@
    "user_hint": "",
    "description": "神がいるとされる場所。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000800"
+   ]
   },
   {
    "id": "ja:en:000002543",
@@ -106870,7 +107319,9 @@
    "user_hint": "",
    "description": "あることに反対すること。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001981"
+   ]
   },
   {
    "id": "ja:en:000002597",
@@ -106984,7 +107435,10 @@
    "user_hint": "",
    "description": "うれしく楽しい気持ち。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000965",
+    "en:000002823"
+   ]
   },
   {
    "id": "ja:en:000002601",
@@ -107314,7 +107768,9 @@
    "user_hint": "",
    "description": "〜とちがって。「私とちがって」。その人らしくない意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004421"
+   ]
   },
   {
    "id": "ja:en:000002614",
@@ -107972,7 +108428,9 @@
    "description": "よく。「しばしば訪れる」。短い間をおいて、の意味にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003098"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003597"
   },
@@ -109035,7 +109493,9 @@
    "user_hint": "",
    "description": "正式に禁じる。「喫煙を禁止する」。禁止そのものにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001007"
+   ]
   },
   {
    "id": "ja:en:000002675",
@@ -109497,7 +109957,9 @@
    "user_hint": "",
    "description": "働いてお金をえる。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001118"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -109733,7 +110195,9 @@
    "user_hint": "",
    "description": "とてもうれしい気持ち。「喜びを感じる」のように使い、生きる楽しさの意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003414"
+   ]
   },
   {
    "id": "ja:en:000002699",
@@ -109831,7 +110295,9 @@
    "description": "遠くない。「近くの店」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000285"
+   ]
   },
   {
    "id": "ja:en:000002705",
@@ -109855,7 +110321,9 @@
    "user_hint": "",
    "description": "大きくて、不快な音。「騒音がうるさい」のように使い、静かさをじゃまする音を指す。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004120"
+   ]
   },
   {
    "id": "ja:en:000002706",
@@ -110111,7 +110579,9 @@
    "user_hint": "",
    "description": "心配がなくなってほっとする気持ち。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003863"
+   ]
   },
   {
    "id": "ja:en:000002715",
@@ -110258,7 +110728,9 @@
    "user_hint": "",
    "description": "悪いことをしたと恥ずかしく思う気持ち。「残念だ」という意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004094"
+   ]
   },
   {
    "id": "ja:en:000002722",
@@ -110578,7 +111050,10 @@
    "description": "落ち着いていて、心配がなく、静かだ。「穏やかな海」のように使い、人の性格や、天気にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004617",
+    "en:000002153"
+   ]
   },
   {
    "id": "ja:en:000002737",
@@ -110678,7 +111153,9 @@
    "study_priority": 3435,
    "user_hint": "",
    "description": "おろかな（くだけた、乱暴な言い方）。",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "ja:en:000002748",
@@ -110726,7 +111203,9 @@
    "user_hint": "",
    "description": "わくわくさせる。「おもしろい試合」。新しくて刺激的な意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004616"
+   ]
   },
   {
    "id": "ja:en:000002750",
@@ -110906,7 +111385,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000191"
+    "en:000000191",
+    "en:000002229"
    ]
   },
   {
@@ -111325,7 +111805,9 @@
    "user_hint": "",
    "description": "していることをやめる。仕事を辞める。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000837"
+   ]
   },
   {
    "id": "ja:en:000002765",
@@ -111356,7 +111838,9 @@
    "user_hint": "",
    "description": "いやだと言ってうけない。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001438"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -111691,7 +112175,9 @@
    "user_hint": "",
    "description": "人の心をひきつける。見た目がよい。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002105"
   },
@@ -111783,7 +112269,9 @@
    "user_hint": "",
    "description": "はばが広い。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "ja:en:000002780",
@@ -112374,7 +112862,9 @@
    "user_hint": "",
    "description": "山のいちばん上。いちばん高い所。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "ja:en:000002806",
@@ -112426,7 +112916,9 @@
    "user_hint": "",
    "description": "王や女王の娘。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001923"
+   ]
   },
   {
    "id": "ja:en:000002809",
@@ -112618,7 +113110,9 @@
    "user_hint": "",
    "description": "答える、反応する。「手紙に返事をする」。治療に反応する意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000436"
+   ]
   },
   {
    "id": "ja:en:000002816",
@@ -112778,7 +113272,9 @@
    "user_hint": "",
    "description": "つらい痛みや苦しさ。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002876"
   },
@@ -112830,7 +113326,8 @@
    "description": "知られていない。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000384"
+    "en:000000384",
+    "en:000001491"
    ],
    "core_status": "search_only",
    "family_of": "en:000004422"
@@ -113070,7 +113567,9 @@
    "user_hint": "",
    "description": "時間があまり続かない、距離や物の長さが小さいという意味。文や話の分量が少ない場合にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002899"
+   ]
   },
   {
    "id": "ja:en:000002841",
@@ -113260,7 +113759,8 @@
    "description": "完全にこわす。「家を壊す」。希望をうばう意味にも使う。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000932"
+    "en:000000932",
+    "en:000000982"
    ]
   },
   {
@@ -113312,7 +113812,8 @@
    "description": "外がわの。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002171"
+    "en:000002171",
+    "en:000002960"
    ]
   },
   {
@@ -113335,7 +113836,9 @@
    "user_hint": "",
    "description": "想像の世界。魔法などが出てくる物語。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001340"
+   ]
   },
   {
    "id": "ja:en:000002854",
@@ -113450,7 +113953,9 @@
    "user_hint": "",
    "description": "さっとつかむ。「かばんをつかむ」。手早く手に入れる意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "ja:en:000002856",
@@ -114063,7 +114568,9 @@
    "user_hint": "",
    "description": "生き残る。「事故を生きのびる」。残る意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000873"
+   ]
   },
   {
    "id": "ja:en:000002878",
@@ -114562,7 +115069,9 @@
    "user_hint": "",
    "description": "国民が投票で政治を決める制度。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003661"
+   ]
   },
   {
    "id": "ja:en:000002899",
@@ -114624,7 +115133,9 @@
    "user_hint": "",
    "description": "細かい点まで述べている。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002839"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002582"
   },
@@ -115746,7 +116257,9 @@
    "description": "会社で働いている人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000289"
+   ]
   },
   {
    "id": "ja:en:000002948",
@@ -116045,7 +116558,9 @@
    "user_hint": "",
    "description": "中のほうの。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002851"
+   ]
   },
   {
    "id": "ja:en:000002963",
@@ -116085,7 +116600,9 @@
    "description": "持ち上げる。「箱を持ち上げる」。禁止を解く、気分を上げる意味にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004175"
+   ]
   },
   {
    "id": "ja:en:000002967",
@@ -116483,7 +117000,9 @@
    "user_hint": "",
    "description": "答える。「メッセージに返信する」。返事そのものにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000436"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000969"
   },
@@ -116600,7 +117119,9 @@
    "user_hint": "",
    "description": "捨てる、取り除く。「古い服を処分する」。やっかいなものから解放される意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003924"
+   ]
   },
   {
    "id": "ja:en:000002980",
@@ -118027,7 +118548,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000365"
+    "en:000000365",
+    "en:000002639"
    ]
   },
   {
@@ -118783,7 +119305,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000004182"
+    "en:000004182",
+    "en:000002114"
    ]
   },
   {
@@ -119315,7 +119838,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002610"
+    "en:000002610",
+    "en:000004007"
    ]
   },
   {
@@ -120346,7 +120870,10 @@
    "description": "どの場所にも〜ない。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002163",
+    "en:000001842"
+   ]
   },
   {
    "id": "ja:en:000003172",
@@ -120743,7 +121270,9 @@
    "description": "夏の次の季節。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001252"
+   ]
   },
   {
    "id": "ja:en:000003183",
@@ -121482,7 +122011,9 @@
    "user_hint": "",
    "description": "新品でなく、前に人が使った（「中古車」）。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000063"
+   ]
   },
   {
    "id": "ja:en:000000311",
@@ -122214,7 +122745,9 @@
    "description": "買った物。買うこと。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001076"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000458"
   },
@@ -122434,7 +122967,9 @@
    "description": "人を助けたり、はげましたりすること。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002596"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000266"
   },
@@ -123820,7 +124355,10 @@
    "description": "わかれのあいさつ。「じゃあね」「バイバイ」と、友だちや家族に言う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001907",
+    "en:000000206"
+   ]
   },
   {
    "id": "ja:en:000003222",
@@ -125909,7 +126447,9 @@
    "description": "にわとりのオス。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004546"
+   ]
   },
   {
    "id": "ja:en:000003291",
@@ -126270,7 +126810,9 @@
    "description": "物が光をさえぎってできる暗い形。「影がのびる」。目立たない部分の意味でも使う。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000449"
+   ]
   },
   {
    "id": "ja:en:000003308",
@@ -126415,7 +126957,9 @@
    "description": "味がよい。「このケーキは美味しい」。食べ物や飲み物をほめるときに使う。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001887"
   },
@@ -126470,7 +127014,10 @@
    "description": "見た目やにおい、味がとてもいやな。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004532",
+    "en:000003312"
+   ]
   },
   {
    "id": "ja:en:000003314",
@@ -129263,7 +129810,8 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [
-    "en:000003864"
+    "en:000003864",
+    "en:000002697"
    ],
    "core_status": "search_only",
    "family_of": "en:000001501"
@@ -129356,7 +129904,9 @@
    "description": "危険やおそれに立ち向かう心。「勇気を出す」。「勇気がいる」は難しい決断にも使う。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001150"
+   ]
   },
   {
    "id": "ja:en:000003419",
@@ -129570,7 +130120,9 @@
    "description": "年れいが高い。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000351"
+   ]
   },
   {
    "id": "ja:en:000003428",
@@ -131727,7 +132279,9 @@
    "description": "針と糸で布をつなぎ合わせる。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004062"
+   ]
   },
   {
    "id": "ja:en:000003481",
@@ -132353,7 +132907,9 @@
    "description": "物語に出てくる、悪い人物。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002076"
+   ]
   },
   {
    "id": "ja:en:000003497",
@@ -132441,7 +132997,9 @@
    "description": "物語に出てくる、魔法の力をもつ男の人。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003501"
+   ]
   },
   {
    "id": "ja:en:000003501",
@@ -132462,7 +133020,9 @@
    "description": "物語に出てくる、魔法の力をもつ女の人。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003500"
+   ]
   },
   {
    "id": "ja:en:000003502",
@@ -132569,7 +133129,9 @@
    "description": "悪いことをした人にあたえる、こらしめ。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001350"
+   ]
   },
   {
    "id": "ja:en:000003507",
@@ -132716,7 +133278,9 @@
    "description": "ふだんは乾いている土地を、大量の水がおおうこと。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004113"
+   ]
   },
   {
    "id": "ja:en:000003514",
@@ -133201,7 +133765,9 @@
    "description": "動物の体のうしろの端にある部分。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000278"
+   ]
   },
   {
    "id": "ja:en:000003537",
@@ -133411,7 +133977,9 @@
    "description": "大きくて高い声。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003547"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004625"
   },
@@ -133436,7 +134004,9 @@
    "description": "とても小さな声で話すこと。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003546"
+   ]
   },
   {
    "id": "ja:en:000003548",
@@ -133923,7 +134493,9 @@
    "description": "同じ数を何回も足す計算を、短く行う方法。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001416"
+   ]
   },
   {
    "id": "ja:en:000003571",
@@ -134704,7 +135276,9 @@
    "description": "液体が気体にかわること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003608"
+   ]
   },
   {
    "id": "ja:en:000003608",
@@ -134725,7 +135299,9 @@
    "description": "気体が液体にかわること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003607"
+   ]
   },
   {
    "id": "ja:en:000003609",
@@ -134748,7 +135324,9 @@
    "description": "冷えて、液体が固体にかわること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003610"
+   ]
   },
   {
    "id": "ja:en:000003610",
@@ -134769,7 +135347,9 @@
    "description": "熱で、固体が液体にかわること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003609"
+   ]
   },
   {
    "id": "ja:en:000003611",
@@ -135858,7 +136438,9 @@
    "description": "ひとりの支配者が全権をにぎる政治。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002898"
+   ]
   },
   {
    "id": "ja:en:000003662",
@@ -135879,7 +136461,9 @@
    "description": "王や女王が治める政治のしくみ。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002456"
+   ]
   },
   {
    "id": "ja:en:000003663",
@@ -135963,7 +136547,9 @@
    "description": "ほかの国から来て、新しい国に住みつくこと。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003668"
+   ]
   },
   {
    "id": "ja:en:000003668",
@@ -135984,7 +136570,9 @@
    "description": "自分の国を出て、ほかの国へ住みかえること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003667"
+   ]
   },
   {
    "id": "ja:en:000003669",
@@ -136769,7 +137357,9 @@
    "description": "北極のまわりの地域。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003706"
+   ]
   },
   {
    "id": "ja:en:000003706",
@@ -136790,7 +137380,9 @@
    "description": "南極をふくむ、氷におおわれた大陸。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003705"
+   ],
    "core_status": "search_only"
   },
   {
@@ -136814,7 +137406,9 @@
    "description": "赤道に近い、暑い地域の。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003709"
+   ]
   },
   {
    "id": "ja:en:000003708",
@@ -136862,7 +137456,9 @@
    "description": "北極や南極に近い地域の。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003707"
+   ]
   },
   {
    "id": "ja:en:000003710",
@@ -136964,7 +137560,9 @@
    "description": "雨がたくさん降る。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005040"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001975"
   },
@@ -136989,7 +137587,9 @@
    "description": "空気が水分を多くふくんでいる。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001820"
+   ]
   },
   {
    "id": "ja:en:000003714",
@@ -139348,7 +139948,9 @@
    "description": "植物だけを食べる動物。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003824"
+   ]
   },
   {
    "id": "ja:en:000003824",
@@ -139369,7 +139971,9 @@
    "description": "肉を食べる動物。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003823"
+   ]
   },
   {
    "id": "ja:en:000003825",
@@ -139579,7 +140183,9 @@
    "description": "森の木を切りたおして、森がなくなること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003835"
+   ]
   },
   {
    "id": "ja:en:000003835",
@@ -139600,7 +140206,9 @@
    "description": "木が切られた土地に、また木を植えること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003834"
+   ]
   },
   {
    "id": "ja:en:000003836",
@@ -139709,7 +140317,9 @@
    "description": "育てた作物をとり入れること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003841"
+   ]
   },
   {
    "id": "ja:en:000003841",
@@ -139730,7 +140340,9 @@
    "description": "苗や種を土に植えること。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003840"
+   ]
   },
   {
    "id": "ja:en:000003842",
@@ -140207,7 +140819,9 @@
    "description": "心配で落ち着かない気持ち。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002713"
+   ]
   },
   {
    "id": "ja:en:000003864",
@@ -140887,7 +141501,9 @@
    "description": "ともに何かをつくり出すため、いっしょに働くこと。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001266"
+   ]
   },
   {
    "id": "ja:en:000003887",
@@ -141188,7 +141804,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003899"
+    "en:000003899",
+    "en:000001989"
    ],
    "core_status": "search_only",
    "family_of": "en:000003418"
@@ -141283,7 +141900,9 @@
    "description": "理想を大切にして、それを求める。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004159"
+   ]
   },
   {
    "id": "ja:en:000003903",
@@ -141383,7 +142002,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003905"
+    "en:000003905",
+    "en:000001205"
    ]
   },
   {
@@ -141453,7 +142073,9 @@
    "description": "決めた時刻をきちんと守る。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000439"
+   ]
   },
   {
    "id": "ja:en:000003910",
@@ -141529,7 +142151,9 @@
    "description": "実際の場面で役に立つ。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004162"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000901"
   },
@@ -141878,7 +142502,9 @@
    "description": "物を捨てずに、あとのためにしまっておく。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002979"
+   ]
   },
   {
    "id": "ja:en:000003925",
@@ -141973,7 +142599,9 @@
    "description": "思いやりがあって、人に親切な。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004442"
+   ]
   },
   {
    "id": "ja:en:000003929",
@@ -142149,7 +142777,9 @@
    "description": "人とつき合うのが好きで、親しみやすい。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004073"
+   ]
   },
   {
    "id": "ja:en:000003934",
@@ -142191,7 +142821,9 @@
    "description": "結婚していない。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000963"
+   ]
   },
   {
    "id": "ja:en:000003937",
@@ -142838,7 +143470,9 @@
    "description": "お金を使わずに、のちのためにとっておく。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001118"
+   ]
   },
   {
    "id": "ja:en:000003954",
@@ -143006,7 +143640,9 @@
    "user_hint": "",
    "description": "試験に合格する。",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002402"
+   ],
    "part_of_speech": "v"
   },
   {
@@ -143180,7 +143816,9 @@
    "description": "物やサービスの代金を、相手に求める。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000376"
+   ]
   },
   {
    "id": "ja:en:000003967",
@@ -144223,7 +144861,9 @@
    "description": "かたくて、動かしにくい。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003140"
+   ]
   },
   {
    "id": "ja:en:000004008",
@@ -145093,7 +145733,9 @@
    "description": "仕事や学校を休んですごす期間。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000112"
+   ]
   },
   {
    "id": "ja:en:000004030",
@@ -146089,7 +146731,9 @@
    "description": "手で引っぱって、ふたつに分ける。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003480"
+   ]
   },
   {
    "id": "ja:en:000004063",
@@ -146607,7 +147251,9 @@
    "description": "人の前で、はずかしがって話しにくい。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003933"
+   ]
   },
   {
    "id": "ja:en:000004074",
@@ -146649,7 +147295,9 @@
    "description": "光がまったくないこと。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000449"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000935"
   },
@@ -147518,7 +148166,9 @@
    "description": "自分の成果を、うれしく誇らしく思う気持ち。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002720"
+   ]
   },
   {
    "id": "ja:en:000004095",
@@ -148484,7 +149134,9 @@
    "description": "長いあいだ、雨がふらないこと。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003513"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004453"
   },
@@ -148633,7 +149285,9 @@
    "description": "音がなく、しんとしていること。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002705"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002228"
   },
@@ -149454,7 +150108,9 @@
    "description": "物ごとを、ありのままに見る。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003902"
+   ]
   },
   {
    "id": "ja:en:000004160",
@@ -149553,7 +150209,9 @@
    "description": "実際ではなく、理屈にもとづく。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003911"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001377"
   },
@@ -149572,7 +150230,9 @@
    "english_id": "en:000004163",
    "english_sense_id": null,
    "description_en": "A brother who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004164"
+   ],
    "study_priority": 248,
    "novrev_status": "reviewed",
    "text": "兄",
@@ -149598,7 +150258,9 @@
    "english_id": "en:000004164",
    "english_sense_id": null,
    "description_en": "A brother who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004163"
+   ],
    "study_priority": 249,
    "novrev_status": "reviewed",
    "text": "弟",
@@ -149624,7 +150286,9 @@
    "english_id": "en:000004165",
    "english_sense_id": null,
    "description_en": "A sister who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004166"
+   ],
    "study_priority": 250,
    "novrev_status": "reviewed",
    "text": "姉",
@@ -149650,7 +150314,9 @@
    "english_id": "en:000004166",
    "english_sense_id": null,
    "description_en": "A sister who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004165"
+   ],
    "study_priority": 251,
    "novrev_status": "reviewed",
    "text": "妹",
@@ -149876,7 +150542,8 @@
    "part_of_speech": "v",
    "level": "A2",
    "antonyms": [
-    "en:000001800"
+    "en:000001800",
+    "en:000002963"
    ],
    "novrev_status": "reviewed",
    "t7_key": "lower-verb",
@@ -150278,7 +150945,9 @@
    "id": "ja:en:000004192",
    "english_id": "en:000004192",
    "english_sense_id": null,
-   "antonyms": [],
+   "antonyms": [
+    "en:000000709"
+   ],
    "novrev_status": "reviewed",
    "t7_key": "about-amount",
    "forms": [],
@@ -150385,7 +151054,9 @@
    "description": "覚えていたことが再び頭に浮かぶ。または、それを意識して記憶から取り出す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000895"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "おもいだす",
@@ -150755,7 +151426,9 @@
    "description": "試合や勝負、選挙などで相手に勝てない。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000393"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "まける",
@@ -152341,7 +153014,9 @@
    "description": "商品を買いたいと思う人の多さ。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004512"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "じゅよう",
@@ -153203,7 +153878,9 @@
    "description": "作りだされた話で、本当のことではないもの。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004337"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "フィクション",
@@ -153223,7 +153900,9 @@
    "description": "本当にあったことや事実を書いたもの。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004336"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "ノンフィクション",
@@ -154767,7 +155446,10 @@
    "description": "横のはばが小さい。ゆとりがない。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001143",
+    "en:000002779"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "せまい",
@@ -154890,7 +155572,9 @@
    "description": "ほかの物ににている。「鳥のような」。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002613"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "のような",
@@ -154930,7 +155614,9 @@
    "description": "仕事をする。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004461"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "はたらく",
@@ -154990,7 +155676,9 @@
    "description": "人や物をとても大切に思う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000780"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "あいする",
@@ -155012,7 +155700,9 @@
    "description": "閉まっていなくて、入ったり使ったりできる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001292"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "あいている",
@@ -155276,7 +155966,9 @@
    "description": "数や量を少なくする。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000848"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "へらす",
@@ -155316,7 +156008,9 @@
    "description": "人にわざとつらく当たる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003928"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [
     "意地悪な"
@@ -155662,7 +156356,9 @@
    "description": "飛行機や船、電車などの中に入って乗る。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "のりこむ",
@@ -155702,7 +156398,9 @@
    "description": "仕事や動きをやめて、体や心をやすめる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004423"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "やすむ",
@@ -155722,7 +156420,9 @@
    "description": "飛行機などが、空から地面におりる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001791"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "ちゃくりくする",
@@ -156102,7 +156802,9 @@
    "description": "その人はうそをつかず、たよれると信じる気持ち。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001298"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "しんらい",
@@ -156246,7 +156948,9 @@
    "description": "必要なものが足りない。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000018"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "かける",
@@ -156286,7 +156990,10 @@
    "description": "本当かどうか、あやしいと思う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000754",
+    "en:000000276"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "うたがう",
@@ -156390,7 +157097,9 @@
    "description": "一つのものを、いくつかに分ける。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001966"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "わける",
@@ -156630,7 +157339,9 @@
    "description": "仕事をしている人に、やめるように命じる。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002472"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "かいこする",
@@ -156730,7 +157441,9 @@
    "description": "必要なものを、使えるように用意してあること。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004293"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "きょうきゅう",
@@ -156873,7 +157586,9 @@
    "user_hint": "",
    "description": "電気や機械を動くようにする。「テレビをつける」「電気をつける」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004519"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "つける",
@@ -156899,7 +157614,9 @@
    "user_hint": "",
    "description": "電気や機械を止める。「電気を消す」「テレビを消す」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004518"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "けす",
@@ -157148,7 +157865,9 @@
    "user_hint": "",
    "description": "人に対して礼儀があり、やさしい言い方をする。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "ていねい",
@@ -157177,7 +157896,10 @@
    "user_hint": "",
    "description": "人に対して礼儀がない。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004528",
+    "en:000002261"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "しつれい",
@@ -157229,7 +157951,9 @@
    "user_hint": "",
    "description": "コーヒーや薬のような味。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001287"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "にがい",
@@ -157257,7 +157981,9 @@
    "user_hint": "",
    "description": "食べ物や飲み物の味がいい。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "おいしい",
@@ -157443,7 +158169,9 @@
    "user_hint": "",
    "description": "書いたものをなくす。「字を消す」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000977"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "けす",
@@ -157629,7 +158357,9 @@
    "user_hint": "",
    "description": "たまごを産む、めすのにわとり。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003290"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "めんどり",
@@ -159474,7 +160204,9 @@
    "user_hint": "",
    "description": "することがなくて、おもしろくない。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001158"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "たいくつ",
@@ -159502,7 +160234,10 @@
    "user_hint": "",
    "description": "おもしろくない。「つまらない映画」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001050",
+    "en:000002749"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "つまらない",
@@ -159530,7 +160265,9 @@
    "user_hint": "",
    "description": "大事なことの前に心配になる。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002736"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "きんちょうした",
@@ -159666,7 +160403,10 @@
    "user_hint": "",
    "description": "見た目がよくない。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000583",
+    "en:000002777"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "みにくい",
@@ -159720,7 +160460,9 @@
    "user_hint": "",
    "description": "時間がないので早くする。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000434"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "いそぐ",
@@ -159776,7 +160518,9 @@
    "user_hint": "",
    "description": "夜の十二時ごろ。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004627"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "まよなか",
@@ -159804,7 +160548,9 @@
    "user_hint": "",
    "description": "昼の十二時。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004626"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "しょうご",
@@ -159832,7 +160578,10 @@
    "user_hint": "",
    "description": "家を出てどこかへ行く。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001596",
+    "en:000004629"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "でかける",
@@ -159861,7 +160610,9 @@
    "user_hint": "",
    "description": "元の場所にまた来る。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004628"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "かえってくる",
@@ -159887,7 +160638,10 @@
    "user_hint": "",
    "description": "バスや電車から出る。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004646",
+    "en:000004459"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "おりる",
@@ -159916,7 +160670,9 @@
    "user_hint": "",
    "description": "上から下へ行く。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001609"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "おりる",
@@ -159944,7 +160700,9 @@
    "user_hint": "",
    "description": "ねむりから起きる。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000926"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "めがさめる",
@@ -159972,7 +160730,9 @@
    "user_hint": "",
    "description": "電話の話を終える。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000277"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "でんわをきる",
@@ -160026,7 +160786,9 @@
    "user_hint": "",
    "description": "この世に生きて出てくる。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000873"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "うまれる",
@@ -160052,7 +160814,9 @@
    "user_hint": "",
    "description": "町から離れた、畑や自然の多い所。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000209"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "いなか",
@@ -160134,7 +160898,10 @@
    "user_hint": "",
    "description": "よくないやり方で。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002419",
+    "en:000000097"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "へたに",
@@ -160220,7 +160987,9 @@
    "user_hint": "",
    "description": "病気やけがをよくする。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001190"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "なおす",
@@ -160326,7 +161095,9 @@
    "user_hint": "",
    "description": "バスや電車などに入る。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "のる",
@@ -161052,7 +161823,9 @@
    "user_hint": "",
    "description": "あとに「ない」をつけて、程度が低いことを表す。「あまり好きではない」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000102"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "あまり",
@@ -161160,7 +161933,9 @@
    "user_hint": "",
    "description": "話す人からも聞く人からも遠い場所。「駅はあそこです」。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000107"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "あそこ",
@@ -161876,7 +162651,9 @@
    "user_hint": "",
    "description": "幸せではないこと。悲しい気持ちや、運が悪い状態をいう。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000427"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -161901,7 +162678,9 @@
    "user_hint": "",
    "description": "幸せな気持ちで。うれしそうに、楽しく過ごすようすをいう。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005016"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -161926,7 +162705,9 @@
    "user_hint": "",
    "description": "体や心によくないこと。健康ではない状態や習慣をいう。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001626"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000333"
   },
@@ -161976,7 +162757,9 @@
    "user_hint": "",
    "description": "待つのが苦手で、何でもすぐにしたがる性格。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001733"
+   ]
   },
   {
    "id": "ja:en:000005006",
@@ -161999,7 +162782,9 @@
    "user_hint": "",
    "description": "うそをついたり、人をだましたりして、正直でないこと。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001864"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001864"
   },
@@ -162024,7 +162809,9 @@
    "user_hint": "",
    "description": "よく気をつけないで、うっかりまちがえるようす。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002480"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000773"
   },
@@ -162050,7 +162837,9 @@
    "user_hint": "",
    "description": "役に立たないこと。使っても意味がないようす。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001936"
+   ]
   },
   {
    "id": "ja:en:000005009",
@@ -162073,7 +162862,9 @@
    "user_hint": "",
    "description": "運が悪いこと。よくないことが偶然起こるようす。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001730"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -162098,7 +162889,9 @@
    "user_hint": "",
    "description": "運がよくて。偶然、うまくいったときに使う。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002377"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -162123,7 +162916,9 @@
    "user_hint": "",
    "description": "全部そろっていないこと。足りない部分があるようす。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000797"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000797"
   },
@@ -162148,7 +162943,9 @@
    "user_hint": "",
    "description": "きまりや順番がなく、ふぞろいなこと。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001171"
+   ]
   },
   {
    "id": "ja:en:000005013",
@@ -162171,7 +162968,9 @@
    "user_hint": "",
    "description": "考えてもいなかった。予想しなかったことが起こるようす。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001132"
+   ]
   },
   {
    "id": "ja:en:000005014",
@@ -162194,7 +162993,9 @@
    "user_hint": "",
    "description": "見えなくなる。そこにあったものが、なくなること。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001440"
+   ]
   },
   {
    "id": "ja:en:000005015",
@@ -162242,7 +163043,9 @@
    "user_hint": "",
    "description": "悲しい気持ちがあらわれているようすで。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005002"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001501"
   },
@@ -162484,7 +163287,9 @@
    "user_hint": "",
    "description": "ものを売る人。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002395"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -162609,7 +163414,9 @@
    "user_hint": "",
    "description": "ある場所や人のところをたずねてくる人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "ja:en:000005032",
@@ -162681,7 +163488,9 @@
    "user_hint": "",
    "description": "楽しみのために、名所などを見にきた旅行者。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "ja:en:000005035",
@@ -162799,7 +163608,9 @@
    "user_hint": "",
    "description": "空に雲が多く、太陽があまり見えない天気。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005040"
+   ]
   },
   {
    "id": "ja:en:000005040",
@@ -162823,7 +163634,10 @@
    "user_hint": "",
    "description": "空に雲が少なく、太陽が出ている天気。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005039",
+    "en:000003712"
+   ]
   },
   {
    "id": "ja:en:000005041",
