@@ -46,7 +46,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000163",
-    "substantivo": "en:000001772"
+    "substantivo": "en:000001772",
+    "agente": "en:000005028"
    }
   },
   {
@@ -72,7 +73,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000001626",
-    "substantivo": "en:000000333"
+    "substantivo": "en:000000333",
+    "contrario": "en:000005003"
    }
   },
   {
@@ -132,7 +134,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000427",
-    "qualidade": "en:000003864"
+    "qualidade": "en:000003864",
+    "adverbio": "en:000005002"
    }
   },
   {
@@ -452,7 +455,14 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000977",
-    "substantivo": "en:000000891"
+    "substantivo": "en:000000891",
+    "agente": "en:000001145"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
    }
   },
   {
@@ -492,7 +502,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001094",
-    "substantivo": "en:000001076"
+    "substantivo": "en:000001076",
+    "agente": "en:000005026"
    }
   },
   {
@@ -581,7 +592,14 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001375",
-    "substantivo": "en:000001296"
+    "substantivo": "en:000001296",
+    "agente": "en:000004010"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
    }
   },
   {
@@ -597,7 +615,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001501",
-    "qualidade": "en:000003414"
+    "qualidade": "en:000003414",
+    "adverbio": "en:000005016"
    }
   },
   {
@@ -622,7 +641,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001593",
-    "substantivo": "en:000002536"
+    "substantivo": "en:000002536",
+    "agente": "en:000005024"
    }
   },
   {
@@ -656,6 +676,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001864",
+    "contrario": "en:000005006",
     "qualidade": "en:000004095",
     "adverbio": "en:000002037"
    }
@@ -697,7 +718,14 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002145",
-    "substantivo": "en:000001932"
+    "substantivo": "en:000001932",
+    "agente": "en:000001376"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
    }
   },
   {
@@ -722,7 +750,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000002228",
-    "qualidade": "en:000004120"
+    "qualidade": "en:000004120",
+    "adverbio": "en:000005015"
    }
   },
   {
@@ -780,7 +809,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000003237",
-    "substantivo": "en:000004089"
+    "substantivo": "en:000004089",
+    "agente": "en:000005030"
    }
   },
   {
@@ -1064,7 +1094,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000256",
-    "substantivo": "en:000000728"
+    "substantivo": "en:000000728",
+    "agente": "en:000005023"
    }
   },
   {
@@ -1129,6 +1160,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000797",
+    "contrario": "en:000005011",
     "adverbio": "en:000001038"
    }
   },
@@ -1585,7 +1617,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001733",
-    "qualidade": "en:000003419"
+    "qualidade": "en:000003419",
+    "adverbio": "en:000005004"
    }
   },
   {
@@ -1967,7 +2000,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000002912",
-    "substantivo": "en:000000269"
+    "substantivo": "en:000000269",
+    "agente": "en:000005029"
    }
   },
   {
@@ -2498,7 +2532,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000001204",
-    "substantivo": "en:000000905"
+    "substantivo": "en:000000905",
+    "adverbio": "en:000005021"
    }
   },
   {
@@ -2587,7 +2622,14 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002188",
-    "substantivo": "en:000000694"
+    "substantivo": "en:000000694",
+    "agente": "en:000002201"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
    }
   },
   {
@@ -2716,7 +2758,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001066",
-    "substantivo": "en:000001321"
+    "substantivo": "en:000001321",
+    "agente": "en:000005027"
    }
   },
   {
@@ -2886,7 +2929,47 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000740",
-    "adjetivo": "en:000004532"
+    "adjetivo": "en:000004532",
+    "substantivo": "en:000000372"
+   },
+   "marks": {
+    "substantivo": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
+   }
+  },
+  {
+   "base": "en:000000393",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000393",
+    "substantivo": "en:000001889",
+    "agente": "en:000001645"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    },
+    "substantivo": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
+   }
+  },
+  {
+   "base": "en:000001791",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000001791",
+    "agente": "en:000002861"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Replaced by real usage (regular form not used)"
+    }
    }
   }
  ]

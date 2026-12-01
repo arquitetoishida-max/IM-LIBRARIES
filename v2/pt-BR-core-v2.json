@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.8.0",
+ "version": "2.9.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -49,7 +49,8 @@
   "2.6.1 (27/11/2026): relatos de correção do dono aplicados (IM-LIBRARIES Community reports) e 49 palavras novas das importações por foto.",
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 218 expression/composite entries retired and moved to pt-BR-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
-  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+67 membros, 51 famílias novas; 0 membros errados removidos). Nada apagado."
+  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+67 membros, 51 famílias novas; 0 membros errados removidos). Nada apagado.",
+  "2.9.0: passada 4 das famílias — 41 palavras novas (24 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado."
  ],
  "entries": [
   {
@@ -18831,7 +18832,9 @@
    "user_hint": "",
    "antonyms": [
     "en:000001771"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002662"
   },
   {
    "id": "pt-BR:en:000000927",
@@ -26958,7 +26961,9 @@
      "study_tier": "standard"
     }
    ],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000002145"
   },
   {
    "id": "pt-BR:en:000001377",
@@ -27824,7 +27829,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "articles": "o,os"
+   "articles": "o,os",
+   "core_status": "search_only",
+   "family_of": "en:000000687"
   },
   {
    "id": "pt-BR:en:000001423",
@@ -44325,7 +44332,9 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000002236"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000004636"
   },
   {
    "id": "pt-BR:en:000002520",
@@ -87580,6 +87589,918 @@
     "cidade natal"
    ],
    "description": "Lugar de onde a pessoa vem, onde nasceu ou cresceu: “Minha terra natal é Tóquio”. Também a escola ou o grupo de onde alguém veio."
+  },
+  {
+   "id": "pt-BR:en:000005001",
+   "english_id": "en:000005001",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not happy; feeling sad or bothered.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "infeliz",
+   "alternatives": [
+    "triste"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4149,
+   "user_hint": "",
+   "description": "Que não está feliz; que se sente triste ou incomodado com a vida.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000427"
+  },
+  {
+   "id": "pt-BR:en:000005002",
+   "english_id": "en:000005002",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a happy way, with joy.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "felizmente",
+   "alternatives": [
+    "alegremente"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4150,
+   "user_hint": "",
+   "description": "De modo feliz, com alegria e contentamento.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000427"
+  },
+  {
+   "id": "pt-BR:en:000005003",
+   "english_id": "en:000005003",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not good for the body or health.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "pouco saudável",
+   "alternatives": [
+    "insalubre",
+    "nada saudável"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4151,
+   "user_hint": "",
+   "description": "Que não faz bem à saúde, como uma comida ou um hábito ruins para o corpo.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005004",
+   "english_id": "en:000005004",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a calm way, waiting without getting upset.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "pacientemente",
+   "alternatives": [
+    "com paciência"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4152,
+   "user_hint": "",
+   "description": "De modo paciente, esperando com calma, sem se irritar.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001733"
+  },
+  {
+   "id": "pt-BR:en:000005005",
+   "english_id": "en:000005005",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not able to wait calmly; wanting things to happen fast.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "impaciente",
+   "alternatives": [
+    "ansioso"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4153,
+   "user_hint": "",
+   "description": "Que não consegue esperar com calma e quer que as coisas aconteçam logo.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001733"
+  },
+  {
+   "id": "pt-BR:en:000005006",
+   "english_id": "en:000005006",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not honest; telling lies or cheating.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "desonesto",
+   "alternatives": [
+    "mentiroso"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4154,
+   "user_hint": "",
+   "description": "Que não é honesto; que mente ou engana os outros.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001864"
+  },
+  {
+   "id": "pt-BR:en:000005007",
+   "english_id": "en:000005007",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not careful; making mistakes by not paying attention.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "descuidado",
+   "alternatives": [
+    "desatento",
+    "relaxado"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4155,
+   "user_hint": "",
+   "description": "Que não presta atenção e comete erros por falta de cuidado.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005008",
+   "english_id": "en:000005008",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not useful; of no use.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "inútil",
+   "alternatives": [
+    "sem utilidade"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4156,
+   "user_hint": "",
+   "description": "Que não serve para nada; que não tem utilidade.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000147"
+  },
+  {
+   "id": "pt-BR:en:000005009",
+   "english_id": "en:000005009",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Having bad luck.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "azarado",
+   "alternatives": [
+    "sem sorte"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4157,
+   "user_hint": "",
+   "description": "Que tem azar; a quem as coisas ruins acontecem com frequência.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005010",
+   "english_id": "en:000005010",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "By good luck; fortunately.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "por sorte",
+   "alternatives": [
+    "com sorte"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4158,
+   "user_hint": "",
+   "description": "Por boa sorte; por acaso, de um jeito que acabou bem.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005011",
+   "english_id": "en:000005011",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not complete; missing some parts.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "incompleto",
+   "alternatives": [
+    "inacabado"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4159,
+   "user_hint": "",
+   "description": "Que não está completo; a que faltam algumas partes.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000797"
+  },
+  {
+   "id": "pt-BR:en:000005012",
+   "english_id": "en:000005012",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not regular; not happening at the same times or in the same way.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "irregular",
+   "alternatives": [
+    "desigual"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4160,
+   "user_hint": "",
+   "description": "Que não é regular; que não acontece sempre no mesmo ritmo ou do mesmo jeito.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001171"
+  },
+  {
+   "id": "pt-BR:en:000005013",
+   "english_id": "en:000005013",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not expected; coming as a surprise.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "inesperado",
+   "alternatives": [
+    "imprevisto"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4161,
+   "user_hint": "",
+   "description": "Que ninguém esperava; que aparece de surpresa.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001018"
+  },
+  {
+   "id": "pt-BR:en:000005014",
+   "english_id": "en:000005014",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To stop being seen; to go away from sight.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "desaparecer",
+   "alternatives": [
+    "sumir"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4162,
+   "user_hint": "",
+   "description": "Deixar de ser visto; sair de onde estava e não ser mais encontrado.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001440"
+  },
+  {
+   "id": "pt-BR:en:000005015",
+   "english_id": "en:000005015",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a quiet way, making little or no noise.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "silenciosamente",
+   "alternatives": [
+    "baixinho"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4163,
+   "user_hint": "",
+   "description": "De modo silencioso, sem fazer barulho.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005016",
+   "english_id": "en:000005016",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a sad way, with sadness.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "tristemente",
+   "alternatives": [
+    "com tristeza"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4164,
+   "user_hint": "",
+   "description": "De modo triste, com tristeza.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001501"
+  },
+  {
+   "id": "pt-BR:en:000005017",
+   "english_id": "en:000005017",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a beautiful way; very well and nicely.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "belamente",
+   "alternatives": [
+    "lindamente"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4165,
+   "user_hint": "",
+   "description": "De modo belo, de um jeito muito bonito e agradável.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001773"
+  },
+  {
+   "id": "pt-BR:en:000005018",
+   "english_id": "en:000005018",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With great force or power; very much.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "fortemente",
+   "alternatives": [
+    "com força"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4166,
+   "user_hint": "",
+   "description": "De modo forte, com muita força ou intensidade.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000593"
+  },
+  {
+   "id": "pt-BR:en:000005019",
+   "english_id": "en:000005019",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a kind way, being nice to others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "gentilmente",
+   "alternatives": [
+    "amavelmente"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4167,
+   "user_hint": "",
+   "description": "De modo gentil, tratando os outros com bondade.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003928"
+  },
+  {
+   "id": "pt-BR:en:000005020",
+   "english_id": "en:000005020",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a proud way, feeling pleased about oneself or others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "orgulhosamente",
+   "alternatives": [
+    "com orgulho"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4168,
+   "user_hint": "",
+   "description": "De modo orgulhoso, sentindo satisfação por si ou por alguém.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004094"
+  },
+  {
+   "id": "pt-BR:en:000005021",
+   "english_id": "en:000005021",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a way that reaches the goal; with success.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "com sucesso",
+   "alternatives": [
+    "bem-sucedidamente"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4169,
+   "user_hint": "",
+   "description": "De um jeito que alcança o objetivo; tendo sucesso.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005022",
+   "english_id": "en:000005022",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who dances.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "dançarino",
+   "alternatives": [
+    "bailarino"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4170,
+   "user_hint": "",
+   "description": "Pessoa que dança, por hobby ou como profissão.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001212"
+  },
+  {
+   "id": "pt-BR:en:000005023",
+   "english_id": "en:000005023",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who reads.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "leitor",
+   "alternatives": [
+    "leitora"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4171,
+   "user_hint": "",
+   "description": "Pessoa que lê livros, jornais ou outros textos.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000256"
+  },
+  {
+   "id": "pt-BR:en:000005024",
+   "english_id": "en:000005024",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who paints pictures.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "pintor",
+   "alternatives": [
+    "pintora"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4172,
+   "user_hint": "",
+   "description": "Pessoa que pinta quadros ou paredes como atividade ou profissão.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004053"
+  },
+  {
+   "id": "pt-BR:en:000005025",
+   "english_id": "en:000005025",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who listens.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ouvinte",
+   "alternatives": [
+    "ouvidor"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4173,
+   "user_hint": "",
+   "description": "Pessoa que ouve alguém falar ou que escuta rádio ou música.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000568"
+  },
+  {
+   "id": "pt-BR:en:000005026",
+   "english_id": "en:000005026",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who sells things.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "vendedor",
+   "alternatives": [
+    "vendedora"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4174,
+   "user_hint": "",
+   "description": "Pessoa que vende produtos, em loja ou na rua.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001094"
+  },
+  {
+   "id": "pt-BR:en:000005027",
+   "english_id": "en:000005027",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "viajante",
+   "alternatives": [
+    "viajor"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4175,
+   "user_hint": "",
+   "description": "Pessoa que viaja para lugares diferentes.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001066"
+  },
+  {
+   "id": "pt-BR:en:000005028",
+   "english_id": "en:000005028",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who helps others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ajudante",
+   "alternatives": [
+    "auxiliar"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4176,
+   "user_hint": "",
+   "description": "Pessoa que ajuda outra a fazer um trabalho.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000163"
+  },
+  {
+   "id": "pt-BR:en:000005029",
+   "english_id": "en:000005029",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who plays or writes music as a job or hobby.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "músico",
+   "alternatives": [
+    "música"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4177,
+   "user_hint": "",
+   "description": "Pessoa que toca um instrumento ou compõe música, por hobby ou profissão.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000269"
+  },
+  {
+   "id": "pt-BR:en:000005030",
+   "english_id": "en:000005030",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who swims.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "nadador",
+   "alternatives": [
+    "nadadora"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4178,
+   "user_hint": "",
+   "description": "Pessoa que nada, por esporte ou lazer.",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003237"
+  },
+  {
+   "id": "pt-BR:en:000005031",
+   "english_id": "en:000005031",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who visits a place or a person.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "visitante",
+   "alternatives": [
+    "visita"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4179,
+   "user_hint": "",
+   "description": "Pessoa que vai a um lugar ou à casa de alguém para visitar.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005032",
+   "english_id": "en:000005032",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who works on a farm growing plants or animals.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "agricultor",
+   "alternatives": [
+    "fazendeiro",
+    "lavrador"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4180,
+   "user_hint": "",
+   "description": "Pessoa que trabalha no campo, plantando ou criando animais.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005033",
+   "english_id": "en:000005033",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who steals things from others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ladrão",
+   "alternatives": [
+    "gatuno"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4181,
+   "user_hint": "",
+   "description": "Pessoa que rouba coisas dos outros.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005034",
+   "english_id": "en:000005034",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels to visit places for fun.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "turista",
+   "alternatives": [
+    "viajante de passeio"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4182,
+   "user_hint": "",
+   "description": "Pessoa que viaja para conhecer lugares, por diversão.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005035",
+   "english_id": "en:000005035",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To ask someone to come to a party or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "convidar",
+   "alternatives": [
+    "chamar"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4183,
+   "user_hint": "",
+   "description": "Pedir a alguém que venha a uma festa ou a um evento.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005036",
+   "english_id": "en:000005036",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A request or card asking someone to come to an event.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "convite",
+   "alternatives": [
+    "chamado"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4184,
+   "user_hint": "",
+   "description": "Pedido ou cartão em que se convida alguém para uma festa ou evento.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005037",
+   "english_id": "en:000005037",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To do something special for a happy day or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "comemorar",
+   "alternatives": [
+    "celebrar"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4185,
+   "user_hint": "",
+   "description": "Fazer algo especial por um dia ou fato feliz, como aniversário ou vitória.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005038",
+   "english_id": "en:000005038",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A special event or party for a happy occasion.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "comemoração",
+   "alternatives": [
+    "celebração"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4186,
+   "user_hint": "",
+   "description": "Festa ou evento especial por um dia ou fato feliz.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005039",
+   "english_id": "en:000005039",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With many clouds in the sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "nublado",
+   "alternatives": [
+    "encoberto"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4187,
+   "user_hint": "",
+   "description": "Com muitas nuvens no céu, sem sol aparecendo.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005040",
+   "english_id": "en:000005040",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of sun and a clear sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ensolarado",
+   "alternatives": [
+    "de sol"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4188,
+   "user_hint": "",
+   "description": "Com muito sol e céu claro.",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "pt-BR:en:000005041",
+   "english_id": "en:000005041",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of wind blowing.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ventoso",
+   "alternatives": [
+    "com vento"
+   ],
+   "study_tier": "expansão estruturante",
+   "study_priority": 4189,
+   "user_hint": "",
+   "description": "Com muito vento soprando.",
+   "novrev_status": "reviewed",
+   "antonyms": []
   }
  ],
  "families": {
@@ -87628,7 +88549,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000163",
-     "substantivo": "en:000001772"
+     "substantivo": "en:000001772",
+     "agente": "en:000005028"
     }
    },
    {
@@ -87714,7 +88636,9 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000427",
-     "qualidade": "en:000003864"
+     "contrario": "en:000005001",
+     "qualidade": "en:000003864",
+     "adverbio": "en:000005002"
     }
    },
    {
@@ -88074,7 +88998,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001094",
-     "substantivo": "en:000001076"
+     "substantivo": "en:000001076",
+     "agente": "en:000005026"
     }
    },
    {
@@ -88098,6 +89023,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001171",
+     "contrario": "en:000005012",
      "adverbio": "en:000002868"
     }
    },
@@ -88106,7 +89032,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001212",
-     "substantivo": "en:000002943"
+     "substantivo": "en:000002943",
+     "agente": "en:000005022"
     }
    },
    {
@@ -88179,7 +89106,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001501",
-     "qualidade": "en:000003414"
+     "qualidade": "en:000003414",
+     "adverbio": "en:000005016"
     }
    },
    {
@@ -88238,6 +89166,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001864",
+     "contrario": "en:000005006",
      "qualidade": "en:000004095",
      "adverbio": "en:000002037"
     }
@@ -88279,7 +89208,14 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002145",
-     "substantivo": "en:000001932"
+     "substantivo": "en:000001932",
+     "agente": "en:000001376"
+    },
+    "marks": {
+     "agente": {
+      "kind": "usage-substitute",
+      "note": "Real-use agent of 'ensinar' (professor)"
+     }
     }
    },
    {
@@ -88361,7 +89297,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000003237",
-     "substantivo": "en:000004089"
+     "substantivo": "en:000004089",
+     "agente": "en:000005030"
     }
    },
    {
@@ -88647,7 +89584,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000256",
-     "substantivo": "en:000000728"
+     "substantivo": "en:000000728",
+     "agente": "en:000005023"
     }
    },
    {
@@ -88713,6 +89651,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000797",
+     "contrario": "en:000005011",
      "adverbio": "en:000001038"
     }
    },
@@ -89073,7 +90012,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001440",
-     "substantivo": "en:000002020"
+     "substantivo": "en:000002020",
+     "contrario": "en:000005014"
     }
    },
    {
@@ -89161,7 +90101,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001699",
-     "substantivo": "en:000004094"
+     "substantivo": "en:000004094",
+     "adverbio": "en:000005020"
     }
    },
    {
@@ -89169,7 +90110,9 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001733",
-     "qualidade": "en:000003419"
+     "contrario": "en:000005005",
+     "qualidade": "en:000003419",
+     "adverbio": "en:000005004"
     }
    },
    {
@@ -89407,7 +90350,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000004053",
-     "substantivo": "en:000002455"
+     "substantivo": "en:000002455",
+     "agente": "en:000005024"
     }
    },
    {
@@ -89496,7 +90440,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001018",
-     "adjetivo": "en:000001132"
+     "adjetivo": "en:000001132",
+     "contrario": "en:000005013"
     }
    },
    {
@@ -89554,7 +90499,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000002912",
-     "substantivo": "en:000000269"
+     "substantivo": "en:000000269",
+     "agente": "en:000005029"
     }
    },
    {
@@ -89579,7 +90525,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000003928",
-     "qualidade": "en:000003420"
+     "qualidade": "en:000003420",
+     "adverbio": "en:000005019"
     }
    },
    {
@@ -89986,7 +90933,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000568",
-     "substantivo": "en:000001566"
+     "substantivo": "en:000001566",
+     "agente": "en:000005025"
     }
    },
    {
@@ -89994,7 +90942,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000000583",
-     "substantivo": "en:000001773"
+     "substantivo": "en:000001773",
+     "adverbio": "en:000005017"
     }
    },
    {
@@ -90041,8 +90990,15 @@
     "base": "en:000002662",
     "base_slot": "substantivo",
     "slots": {
+     "verbo": "en:000000926",
      "adjetivo": "en:000003215",
      "substantivo": "en:000002662"
+    },
+    "marks": {
+     "verbo": {
+      "kind": "usage-substitute",
+      "note": "Real-use verb of 'sono' (dormir, not a regular derivation)"
+     }
     }
    },
    {
@@ -90213,6 +91169,7 @@
     "slots": {
      "verbo": "en:000000147",
      "adjetivo": "en:000001936",
+     "contrario": "en:000005008",
      "agente": "en:000002057"
     }
    },
@@ -90293,7 +91250,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000593",
-     "qualidade": "en:000001641"
+     "qualidade": "en:000001641",
+     "adverbio": "en:000005018"
     }
    },
    {
@@ -90309,7 +91267,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001066",
-     "substantivo": "en:000001321"
+     "substantivo": "en:000001321",
+     "agente": "en:000005027"
     }
    },
    {
@@ -90542,7 +91501,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "verbo": "en:000004466",
-     "adjetivo": "en:000000687"
+     "adjetivo": "en:000000687",
+     "qualidade": "en:000001421"
+    },
+    "marks": {
+     "qualidade": {
+      "kind": "usage-substitute",
+      "note": "Real-use noun of 'quente' (calor)"
+     }
     }
    },
    {
@@ -90799,6 +91765,20 @@
     "slots": {
      "adjetivo": "en:000003127",
      "substantivo": "en:000003609"
+    }
+   },
+   {
+    "base": "en:000004636",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000002516",
+     "substantivo": "en:000004636"
+    },
+    "marks": {
+     "adjetivo": {
+      "kind": "usage-substitute",
+      "note": "Real-use adjective of 'campo' (rural)"
+     }
     }
    }
   ]

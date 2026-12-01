@@ -46,7 +46,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000163",
-    "substantivo": "en:000001772"
+    "substantivo": "en:000001772",
+    "agente": "en:000005028"
    }
   },
   {
@@ -132,7 +133,9 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000427",
-    "qualidade": "en:000003864"
+    "contrario": "en:000005001",
+    "qualidade": "en:000003864",
+    "adverbio": "en:000005002"
    }
   },
   {
@@ -492,7 +495,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001094",
-    "substantivo": "en:000001076"
+    "substantivo": "en:000001076",
+    "agente": "en:000005026"
    }
   },
   {
@@ -516,6 +520,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001171",
+    "contrario": "en:000005012",
     "adverbio": "en:000002868"
    }
   },
@@ -524,7 +529,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001212",
-    "substantivo": "en:000002943"
+    "substantivo": "en:000002943",
+    "agente": "en:000005022"
    }
   },
   {
@@ -597,7 +603,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001501",
-    "qualidade": "en:000003414"
+    "qualidade": "en:000003414",
+    "adverbio": "en:000005016"
    }
   },
   {
@@ -656,6 +663,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001864",
+    "contrario": "en:000005006",
     "qualidade": "en:000004095",
     "adverbio": "en:000002037"
    }
@@ -697,7 +705,14 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002145",
-    "substantivo": "en:000001932"
+    "substantivo": "en:000001932",
+    "agente": "en:000001376"
+   },
+   "marks": {
+    "agente": {
+     "kind": "usage-substitute",
+     "note": "Real-use agent of 'ensinar' (professor)"
+    }
    }
   },
   {
@@ -779,7 +794,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000003237",
-    "substantivo": "en:000004089"
+    "substantivo": "en:000004089",
+    "agente": "en:000005030"
    }
   },
   {
@@ -1065,7 +1081,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000256",
-    "substantivo": "en:000000728"
+    "substantivo": "en:000000728",
+    "agente": "en:000005023"
    }
   },
   {
@@ -1131,6 +1148,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000797",
+    "contrario": "en:000005011",
     "adverbio": "en:000001038"
    }
   },
@@ -1491,7 +1509,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001440",
-    "substantivo": "en:000002020"
+    "substantivo": "en:000002020",
+    "contrario": "en:000005014"
    }
   },
   {
@@ -1579,7 +1598,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000001699",
-    "substantivo": "en:000004094"
+    "substantivo": "en:000004094",
+    "adverbio": "en:000005020"
    }
   },
   {
@@ -1587,7 +1607,9 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001733",
-    "qualidade": "en:000003419"
+    "contrario": "en:000005005",
+    "qualidade": "en:000003419",
+    "adverbio": "en:000005004"
    }
   },
   {
@@ -1825,7 +1847,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000004053",
-    "substantivo": "en:000002455"
+    "substantivo": "en:000002455",
+    "agente": "en:000005024"
    }
   },
   {
@@ -1914,7 +1937,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001018",
-    "adjetivo": "en:000001132"
+    "adjetivo": "en:000001132",
+    "contrario": "en:000005013"
    }
   },
   {
@@ -1972,7 +1996,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000002912",
-    "substantivo": "en:000000269"
+    "substantivo": "en:000000269",
+    "agente": "en:000005029"
    }
   },
   {
@@ -1997,7 +2022,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000003928",
-    "qualidade": "en:000003420"
+    "qualidade": "en:000003420",
+    "adverbio": "en:000005019"
    }
   },
   {
@@ -2404,7 +2430,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000568",
-    "substantivo": "en:000001566"
+    "substantivo": "en:000001566",
+    "agente": "en:000005025"
    }
   },
   {
@@ -2412,7 +2439,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000000583",
-    "substantivo": "en:000001773"
+    "substantivo": "en:000001773",
+    "adverbio": "en:000005017"
    }
   },
   {
@@ -2459,8 +2487,15 @@
    "base": "en:000002662",
    "base_slot": "substantivo",
    "slots": {
+    "verbo": "en:000000926",
     "adjetivo": "en:000003215",
     "substantivo": "en:000002662"
+   },
+   "marks": {
+    "verbo": {
+     "kind": "usage-substitute",
+     "note": "Real-use verb of 'sono' (dormir, not a regular derivation)"
+    }
    }
   },
   {
@@ -2631,6 +2666,7 @@
    "slots": {
     "verbo": "en:000000147",
     "adjetivo": "en:000001936",
+    "contrario": "en:000005008",
     "agente": "en:000002057"
    }
   },
@@ -2711,7 +2747,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000593",
-    "qualidade": "en:000001641"
+    "qualidade": "en:000001641",
+    "adverbio": "en:000005018"
    }
   },
   {
@@ -2727,7 +2764,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001066",
-    "substantivo": "en:000001321"
+    "substantivo": "en:000001321",
+    "agente": "en:000005027"
    }
   },
   {
@@ -2960,7 +2998,14 @@
    "base_slot": "adjetivo",
    "slots": {
     "verbo": "en:000004466",
-    "adjetivo": "en:000000687"
+    "adjetivo": "en:000000687",
+    "qualidade": "en:000001421"
+   },
+   "marks": {
+    "qualidade": {
+     "kind": "usage-substitute",
+     "note": "Real-use noun of 'quente' (calor)"
+    }
    }
   },
   {
@@ -3217,6 +3262,20 @@
    "slots": {
     "adjetivo": "en:000003127",
     "substantivo": "en:000003609"
+   }
+  },
+  {
+   "base": "en:000004636",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000002516",
+    "substantivo": "en:000004636"
+   },
+   "marks": {
+    "adjetivo": {
+     "kind": "usage-substitute",
+     "note": "Real-use adjective of 'campo' (rural)"
+    }
    }
   }
  ]

@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.8.0",
+ "version": "2.9.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -50,7 +50,8 @@
   "2.6.1 (27/11/2026): relatos de correção do dono aplicados (IM-LIBRARIES Community reports) e 49 palavras novas das importações por foto.",
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 200 expression/composite entries retired and moved to ja-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
-  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+29 membros, 18 famílias novas; 4 membros errados removidos). Nada apagado."
+  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+29 membros, 18 famílias novas; 4 membros errados removidos). Nada apagado.",
+  "2.9.0: passada 4 das famílias — 41 palavras novas (19 entram direto em famílias), 7 substituições por uso real (campo marks por posição, com nota). Nada apagado."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -39555,7 +39556,9 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000000492"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000492"
   },
   {
    "id": "ja:en:000000264",
@@ -40555,7 +40558,9 @@
    "antonyms": [
     "en:000000192",
     "en:000000385"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000192"
   },
   {
    "id": "ja:en:000000283",
@@ -46661,7 +46666,9 @@
    "antonyms": [
     "en:000000144",
     "en:000002878"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000144"
   },
   {
    "id": "ja:en:000000455",
@@ -97190,7 +97197,9 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000000593"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000000593"
   },
   {
    "id": "ja:en:000002201",
@@ -101900,7 +101909,9 @@
    "user_hint": "",
    "description": "光がたくさんあって、よく見える。色や性格が明るいという意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000935"
   },
   {
    "id": "ja:en:000002390",
@@ -121193,7 +121204,9 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000001136"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000001004"
   },
   {
    "id": "ja:en:000003196",
@@ -150746,7 +150759,9 @@
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "まける",
-   "romanization": "makeru"
+   "romanization": "makeru",
+   "core_status": "search_only",
+   "family_of": "en:000000393"
   },
   {
    "id": "ja:en:000004216",
@@ -161839,6 +161854,999 @@
    "description": "生まれ育った土地や、出た学校・所属。「東京出身です」「ご出身はどちらですか」。",
    "reading": "しゅっしん",
    "romanization": "shusshin"
+  },
+  {
+   "id": "ja:en:000005001",
+   "english_id": "en:000005001",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not happy; feeling sad or bothered.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不幸",
+   "alternatives": [
+    "不幸せ"
+   ],
+   "reading": "ふこう",
+   "romanization": "fukou",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4149,
+   "user_hint": "",
+   "description": "幸せではないこと。悲しい気持ちや、運が悪い状態をいう。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000427"
+  },
+  {
+   "id": "ja:en:000005002",
+   "english_id": "en:000005002",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a happy way, with joy.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "幸せに",
+   "alternatives": [
+    "楽しく"
+   ],
+   "reading": "しあわせに",
+   "romanization": "shiawase ni",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4150,
+   "user_hint": "",
+   "description": "幸せな気持ちで。うれしそうに、楽しく過ごすようすをいう。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000427"
+  },
+  {
+   "id": "ja:en:000005003",
+   "english_id": "en:000005003",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not good for the body or health.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不健康",
+   "alternatives": [
+    "不健康な"
+   ],
+   "reading": "ふけんこう",
+   "romanization": "fukenkou",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4151,
+   "user_hint": "",
+   "description": "体や心によくないこと。健康ではない状態や習慣をいう。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000333"
+  },
+  {
+   "id": "ja:en:000005004",
+   "english_id": "en:000005004",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a calm way, waiting without getting upset.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "我慢強く",
+   "alternatives": [
+    "辛抱強く"
+   ],
+   "reading": "がまんづよく",
+   "romanization": "gamanzuyoku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4152,
+   "user_hint": "",
+   "description": "あせったり怒ったりせず、じっと待ったり続けたりするようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001733"
+  },
+  {
+   "id": "ja:en:000005005",
+   "english_id": "en:000005005",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not able to wait calmly; wanting things to happen fast.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "せっかち",
+   "alternatives": [
+    "せっかちな"
+   ],
+   "reading": "せっかち",
+   "romanization": "sekkachi",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4153,
+   "user_hint": "",
+   "description": "待つのが苦手で、何でもすぐにしたがる性格。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005006",
+   "english_id": "en:000005006",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not honest; telling lies or cheating.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不正直",
+   "alternatives": [
+    "不正直な"
+   ],
+   "reading": "ふしょうじき",
+   "romanization": "fushoujiki",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4154,
+   "user_hint": "",
+   "description": "うそをついたり、人をだましたりして、正直でないこと。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001864"
+  },
+  {
+   "id": "ja:en:000005007",
+   "english_id": "en:000005007",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not careful; making mistakes by not paying attention.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不注意",
+   "alternatives": [
+    "不注意な"
+   ],
+   "reading": "ふちゅうい",
+   "romanization": "fuchuui",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4155,
+   "user_hint": "",
+   "description": "よく気をつけないで、うっかりまちがえるようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000773"
+  },
+  {
+   "id": "ja:en:000005008",
+   "english_id": "en:000005008",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not useful; of no use.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "無駄",
+   "alternatives": [
+    "無駄な",
+    "役に立たない"
+   ],
+   "reading": "むだ",
+   "romanization": "muda",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4156,
+   "user_hint": "",
+   "description": "役に立たないこと。使っても意味がないようす。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005009",
+   "english_id": "en:000005009",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Having bad luck.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不運",
+   "alternatives": [
+    "不運な"
+   ],
+   "reading": "ふうん",
+   "romanization": "fuun",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4157,
+   "user_hint": "",
+   "description": "運が悪いこと。よくないことが偶然起こるようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001277"
+  },
+  {
+   "id": "ja:en:000005010",
+   "english_id": "en:000005010",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "By good luck; fortunately.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "運よく",
+   "alternatives": [
+    "幸運にも"
+   ],
+   "reading": "うんよく",
+   "romanization": "unyoku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4158,
+   "user_hint": "",
+   "description": "運がよくて。偶然、うまくいったときに使う。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001277"
+  },
+  {
+   "id": "ja:en:000005011",
+   "english_id": "en:000005011",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not complete; missing some parts.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不完全",
+   "alternatives": [
+    "不完全な"
+   ],
+   "reading": "ふかんぜん",
+   "romanization": "fukanzen",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4159,
+   "user_hint": "",
+   "description": "全部そろっていないこと。足りない部分があるようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000797"
+  },
+  {
+   "id": "ja:en:000005012",
+   "english_id": "en:000005012",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not regular; not happening at the same times or in the same way.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "不規則",
+   "alternatives": [
+    "不規則な"
+   ],
+   "reading": "ふきそく",
+   "romanization": "fukisoku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4160,
+   "user_hint": "",
+   "description": "きまりや順番がなく、ふぞろいなこと。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005013",
+   "english_id": "en:000005013",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "Not expected; coming as a surprise.",
+   "level": "B1",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "思いがけない",
+   "alternatives": [
+    "予想外の"
+   ],
+   "reading": "おもいがけない",
+   "romanization": "omoigakenai",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4161,
+   "user_hint": "",
+   "description": "考えてもいなかった。予想しなかったことが起こるようす。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005014",
+   "english_id": "en:000005014",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To stop being seen; to go away from sight.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "消える",
+   "alternatives": [
+    "なくなる"
+   ],
+   "reading": "きえる",
+   "romanization": "kieru",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4162,
+   "user_hint": "",
+   "description": "見えなくなる。そこにあったものが、なくなること。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005015",
+   "english_id": "en:000005015",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a quiet way, making little or no noise.",
+   "level": "A2",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "静かに",
+   "alternatives": [
+    "そっと"
+   ],
+   "reading": "しずかに",
+   "romanization": "shizuka ni",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4163,
+   "user_hint": "",
+   "description": "音を立てないで。おとなしく、落ち着いたようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002228"
+  },
+  {
+   "id": "ja:en:000005016",
+   "english_id": "en:000005016",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a sad way, with sadness.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "悲しそうに",
+   "alternatives": [
+    "悲しげに"
+   ],
+   "reading": "かなしそうに",
+   "romanization": "kanashisou ni",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4164,
+   "user_hint": "",
+   "description": "悲しい気持ちがあらわれているようすで。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001501"
+  },
+  {
+   "id": "ja:en:000005017",
+   "english_id": "en:000005017",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a beautiful way; very well and nicely.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "美しく",
+   "alternatives": [
+    "きれいに"
+   ],
+   "reading": "うつくしく",
+   "romanization": "utsukushiku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4165,
+   "user_hint": "",
+   "description": "見て美しいと思えるようすで。きれいに。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005018",
+   "english_id": "en:000005018",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With great force or power; very much.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "強く",
+   "alternatives": [
+    "力強く"
+   ],
+   "reading": "つよく",
+   "romanization": "tsuyoku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4166,
+   "user_hint": "",
+   "description": "力をこめて。気持ちや力が強いようすで。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000593"
+  },
+  {
+   "id": "ja:en:000005019",
+   "english_id": "en:000005019",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a kind way, being nice to others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "優しく",
+   "alternatives": [
+    "親切に"
+   ],
+   "reading": "やさしく",
+   "romanization": "yasashiku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4167,
+   "user_hint": "",
+   "description": "思いやりをもって。人にやわらかく接するようす。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003928"
+  },
+  {
+   "id": "ja:en:000005020",
+   "english_id": "en:000005020",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a proud way, feeling pleased about oneself or others.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "誇らしげに",
+   "alternatives": [
+    "堂々と"
+   ],
+   "reading": "ほこらしげに",
+   "romanization": "hokorashige ni",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4168,
+   "user_hint": "",
+   "description": "自慢に思っているようすで。胸をはって。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004094"
+  },
+  {
+   "id": "ja:en:000005021",
+   "english_id": "en:000005021",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "In a way that reaches the goal; with success.",
+   "level": "B1",
+   "part_of_speech": "adv",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "うまく",
+   "alternatives": [
+    "見事に",
+    "無事に"
+   ],
+   "reading": "うまく",
+   "romanization": "umaku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4169,
+   "user_hint": "",
+   "description": "ねらいどおりに。問題なく成功するようすで。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005022",
+   "english_id": "en:000005022",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who dances.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "ダンサー",
+   "alternatives": [
+    "踊り手"
+   ],
+   "reading": "だんさー",
+   "romanization": "dansaa",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4170,
+   "user_hint": "",
+   "description": "おどる人。趣味や仕事としてダンスをする人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005023",
+   "english_id": "en:000005023",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who reads.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "読者",
+   "alternatives": [
+    "読み手"
+   ],
+   "reading": "どくしゃ",
+   "romanization": "dokusha",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4171,
+   "user_hint": "",
+   "description": "本や新聞、記事などを読む人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005024",
+   "english_id": "en:000005024",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who paints pictures.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "画家",
+   "alternatives": [
+    "絵描き"
+   ],
+   "reading": "がか",
+   "romanization": "gaka",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4172,
+   "user_hint": "",
+   "description": "絵をかくことを仕事や生きがいにしている人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005025",
+   "english_id": "en:000005025",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who listens.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "聞き手",
+   "alternatives": [
+    "聞く人"
+   ],
+   "reading": "ききて",
+   "romanization": "kikite",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4173,
+   "user_hint": "",
+   "description": "話や音楽、ラジオなどを聞く人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000899"
+  },
+  {
+   "id": "ja:en:000005026",
+   "english_id": "en:000005026",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who sells things.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "売り手",
+   "alternatives": [
+    "売る人",
+    "販売者"
+   ],
+   "reading": "うりて",
+   "romanization": "urite",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4174,
+   "user_hint": "",
+   "description": "ものを売る人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001094"
+  },
+  {
+   "id": "ja:en:000005027",
+   "english_id": "en:000005027",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "旅行者",
+   "alternatives": [
+    "旅人"
+   ],
+   "reading": "りょこうしゃ",
+   "romanization": "ryokousha",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4175,
+   "user_hint": "",
+   "description": "旅行をしている人。いろいろな場所へ行く人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001066"
+  },
+  {
+   "id": "ja:en:000005028",
+   "english_id": "en:000005028",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who helps others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "助っ人",
+   "alternatives": [
+    "手伝い"
+   ],
+   "reading": "すけっと",
+   "romanization": "sukketto",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4176,
+   "user_hint": "",
+   "description": "人の仕事を手伝う人。困っているときに助けにくる人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005029",
+   "english_id": "en:000005029",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who plays or writes music as a job or hobby.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "音楽家",
+   "alternatives": [
+    "ミュージシャン"
+   ],
+   "reading": "おんがくか",
+   "romanization": "ongakuka",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4177,
+   "user_hint": "",
+   "description": "楽器をひいたり、曲を作ったりする人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000269"
+  },
+  {
+   "id": "ja:en:000005030",
+   "english_id": "en:000005030",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who swims.",
+   "level": "B1",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "スイマー",
+   "alternatives": [
+    "泳ぐ人",
+    "水泳選手"
+   ],
+   "reading": "すいまー",
+   "romanization": "suimaa",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4178,
+   "user_hint": "",
+   "description": "泳ぐ人。水泳をする人。",
+   "novrev_status": "reviewed",
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000003237"
+  },
+  {
+   "id": "ja:en:000005031",
+   "english_id": "en:000005031",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who visits a place or a person.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "訪問者",
+   "alternatives": [
+    "訪れる人",
+    "来訪者"
+   ],
+   "reading": "ほうもんしゃ",
+   "romanization": "houmonsha",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4179,
+   "user_hint": "",
+   "description": "ある場所や人のところをたずねてくる人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005032",
+   "english_id": "en:000005032",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who works on a farm growing plants or animals.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "農家",
+   "alternatives": [
+    "農民",
+    "農家の人"
+   ],
+   "reading": "のうか",
+   "romanization": "nouka",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4180,
+   "user_hint": "",
+   "description": "畑で作物を育てたり、動物を飼ったりする仕事の人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005033",
+   "english_id": "en:000005033",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who steals things from others.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "泥棒",
+   "alternatives": [
+    "どろぼう",
+    "盗人"
+   ],
+   "reading": "どろぼう",
+   "romanization": "dorobou",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4181,
+   "user_hint": "",
+   "description": "人のものをぬすむ人。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005034",
+   "english_id": "en:000005034",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A person who travels to visit places for fun.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "観光客",
+   "alternatives": [
+    "旅行客",
+    "ツーリスト"
+   ],
+   "reading": "かんこうきゃく",
+   "romanization": "kankoukyaku",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4182,
+   "user_hint": "",
+   "description": "楽しみのために、名所などを見にきた旅行者。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005035",
+   "english_id": "en:000005035",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To ask someone to come to a party or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "招待する",
+   "alternatives": [
+    "誘う",
+    "呼ぶ"
+   ],
+   "reading": "しょうたいする",
+   "romanization": "shoutai suru",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4183,
+   "user_hint": "",
+   "description": "パーティーや行事に来てほしいと人にたのむ。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005036",
+   "english_id": "en:000005036",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A request or card asking someone to come to an event.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "招待状",
+   "alternatives": [
+    "招待",
+    "お誘い"
+   ],
+   "reading": "しょうたいじょう",
+   "romanization": "shoutaijou",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4184,
+   "user_hint": "",
+   "description": "パーティーや行事に来てほしいと伝える手紙やカード。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005037",
+   "english_id": "en:000005037",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "To do something special for a happy day or event.",
+   "level": "A2",
+   "part_of_speech": "v",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "祝う",
+   "alternatives": [
+    "お祝いする"
+   ],
+   "reading": "いわう",
+   "romanization": "iwau",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4185,
+   "user_hint": "",
+   "description": "うれしいことや記念日を、みんなでよろこぶ。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005038",
+   "english_id": "en:000005038",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "A special event or party for a happy occasion.",
+   "level": "A2",
+   "part_of_speech": "n",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "お祝い",
+   "alternatives": [
+    "祝賀"
+   ],
+   "reading": "おいわい",
+   "romanization": "oiwai",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4186,
+   "user_hint": "",
+   "description": "うれしいことや記念日をよろこぶ集まりや行事。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005039",
+   "english_id": "en:000005039",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With many clouds in the sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "曇り",
+   "alternatives": [
+    "くもり",
+    "曇った"
+   ],
+   "reading": "くもり",
+   "romanization": "kumori",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4187,
+   "user_hint": "",
+   "description": "空に雲が多く、太陽があまり見えない天気。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005040",
+   "english_id": "en:000005040",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of sun and a clear sky.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "晴れ",
+   "alternatives": [
+    "晴れた",
+    "はれ"
+   ],
+   "reading": "はれ",
+   "romanization": "hare",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4188,
+   "user_hint": "",
+   "description": "空に雲が少なく、太陽が出ている天気。",
+   "novrev_status": "reviewed",
+   "antonyms": []
+  },
+  {
+   "id": "ja:en:000005041",
+   "english_id": "en:000005041",
+   "english_sense_id": null,
+   "kind": "word",
+   "description_en": "With a lot of wind blowing.",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "text": "風が強い",
+   "alternatives": [
+    "風の強い"
+   ],
+   "reading": "かぜがつよい",
+   "romanization": "kaze ga tsuyoi",
+   "study_tier": "expansão estruturante",
+   "study_priority": 4189,
+   "user_hint": "",
+   "description": "風がたくさんふいている天気やようす。",
+   "novrev_status": "reviewed",
+   "antonyms": []
   }
  ],
  "families": {
@@ -161911,7 +162919,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001626",
-     "substantivo": "en:000000333"
+     "substantivo": "en:000000333",
+     "contrario": "en:000005003"
     }
    },
    {
@@ -161971,7 +162980,9 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000427",
-     "qualidade": "en:000003864"
+     "contrario": "en:000005001",
+     "qualidade": "en:000003864",
+     "adverbio": "en:000005002"
     }
    },
    {
@@ -162004,7 +163015,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000492",
+     "contrario": "en:000000263",
      "adverbio": "en:000001270"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -162259,7 +163277,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000899",
-     "substantivo": "en:000002180"
+     "substantivo": "en:000002180",
+     "agente": "en:000005025"
     }
    },
    {
@@ -162283,7 +163302,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000935",
+     "contrario": "en:000002388",
      "qualidade": "en:000004075"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -162331,7 +163357,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001094",
-     "substantivo": "en:000001076"
+     "substantivo": "en:000001076",
+     "agente": "en:000005026"
     }
    },
    {
@@ -162387,7 +163414,9 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001730",
-     "substantivo": "en:000001277"
+     "substantivo": "en:000001277",
+     "contrario": "en:000005009",
+     "adverbio": "en:000005010"
     }
    },
    {
@@ -162436,7 +163465,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001501",
-     "qualidade": "en:000003414"
+     "qualidade": "en:000003414",
+     "adverbio": "en:000005016"
     }
    },
    {
@@ -162495,6 +163525,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001864",
+     "contrario": "en:000005006",
      "qualidade": "en:000004095",
      "adverbio": "en:000002037"
     }
@@ -162561,7 +163592,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000002228",
-     "qualidade": "en:000004120"
+     "qualidade": "en:000004120",
+     "adverbio": "en:000005015"
     }
    },
    {
@@ -162619,7 +163651,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000003237",
-     "substantivo": "en:000004089"
+     "substantivo": "en:000004089",
+     "agente": "en:000005030"
     }
    },
    {
@@ -162683,7 +163716,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000144",
+     "contrario": "en:000000454",
      "qualidade": "en:000001729"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -162945,6 +163985,7 @@
     "slots": {
      "adjetivo": "en:000004161",
      "substantivo": "en:000000773",
+     "contrario": "en:000005007",
      "adverbio": "en:000002783"
     }
    },
@@ -162969,6 +164010,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000797",
+     "contrario": "en:000005011",
      "adverbio": "en:000001038"
     }
    },
@@ -163419,7 +164461,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001699",
-     "substantivo": "en:000004094"
+     "substantivo": "en:000004094",
+     "adverbio": "en:000005020"
     }
    },
    {
@@ -163427,7 +164470,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000001733",
-     "qualidade": "en:000003419"
+     "qualidade": "en:000003419",
+     "adverbio": "en:000005004"
     }
    },
    {
@@ -163809,7 +164853,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000002912",
-     "substantivo": "en:000000269"
+     "substantivo": "en:000000269",
+     "agente": "en:000005029"
     }
    },
    {
@@ -163833,7 +164878,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000003928",
-     "qualidade": "en:000003420"
+     "qualidade": "en:000003420",
+     "adverbio": "en:000005019"
     }
    },
    {
@@ -164127,7 +165173,14 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001136",
-     "substantivo": "en:000001004"
+     "substantivo": "en:000001004",
+     "contrario": "en:000003195"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -164535,7 +165588,15 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000593",
-     "qualidade": "en:000001641"
+     "contrario": "en:000002199",
+     "qualidade": "en:000001641",
+     "adverbio": "en:000005018"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -164551,7 +165612,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001066",
-     "substantivo": "en:000001321"
+     "substantivo": "en:000001321",
+     "agente": "en:000005027"
     }
    },
    {
@@ -164655,7 +165717,14 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000192",
+     "contrario": "en:000000281",
      "qualidade": "en:000000752"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
@@ -164720,7 +165789,14 @@
     "slots": {
      "verbo": "en:000000393",
      "substantivo": "en:000001889",
+     "contrario": "en:000004215",
      "agente": "en:000001645"
+    },
+    "marks": {
+     "contrario": {
+      "kind": "usage-substitute",
+      "note": "Replaced by real usage (no regular negative form; opposite word used)"
+     }
     }
    },
    {
