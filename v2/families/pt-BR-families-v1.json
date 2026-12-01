@@ -204,6 +204,7 @@
    "base": "en:000000371",
    "base_slot": "substantivo",
    "slots": {
+    "verbo": "en:000000873",
     "adjetivo": "en:000000629",
     "substantivo": "en:000000371"
    }
@@ -785,6 +786,7 @@
    "base": "en:000001887",
    "base_slot": "substantivo",
    "slots": {
+    "verbo": "en:000000040",
     "adjetivo": "en:000003312",
     "substantivo": "en:000001887"
    }
@@ -932,6 +934,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000507",
+    "substantivo": "en:000000188",
     "adverbio": "en:000000666"
    }
   },
@@ -1119,7 +1122,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000004413",
-    "substantivo": "en:000000791"
+    "substantivo": "en:000000791",
+    "agente": "en:000003762"
    }
   },
   {
@@ -1780,6 +1784,7 @@
    "base_slot": "substantivo",
    "slots": {
     "verbo": "en:000002291",
+    "adjetivo": "en:000002406",
     "substantivo": "en:000002257"
    }
   },
@@ -1925,6 +1930,7 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002643",
+    "adjetivo": "en:000003168",
     "substantivo": "en:000002216"
    }
   },
@@ -1957,7 +1963,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001911",
-    "substantivo": "en:000002857"
+    "substantivo": "en:000002857",
+    "agente": "en:000004258"
    }
   },
   {
@@ -1981,7 +1988,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000003270",
-    "adjetivo": "en:000002916"
+    "adjetivo": "en:000002916",
+    "contrario": "en:000003910"
    }
   },
   {
@@ -2037,7 +2045,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000001070",
-    "contrario": "en:000003897"
+    "contrario": "en:000003897",
+    "qualidade": "en:000001107"
    }
   },
   {
@@ -2085,6 +2094,7 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000004453",
+    "adjetivo": "en:000001820",
     "substantivo": "en:000004113"
    }
   },
@@ -2110,6 +2120,7 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000004207",
+    "substantivo": "en:000000174",
     "agente": "en:000000637"
    }
   },
@@ -2296,7 +2307,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000002799",
-    "qualidade": "en:000002794"
+    "qualidade": "en:000002794",
+    "adverbio": "en:000001332"
    }
   },
   {
@@ -2512,7 +2524,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002296",
-    "substantivo": "en:000001127"
+    "substantivo": "en:000001127",
+    "adverbio": "en:000000319"
    }
   },
   {
@@ -2544,7 +2557,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000001588",
-    "substantivo": "en:000001411"
+    "substantivo": "en:000001411",
+    "agente": "en:000002155"
    }
   },
   {
@@ -2616,7 +2630,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000000147",
-    "adjetivo": "en:000001936"
+    "adjetivo": "en:000001936",
+    "agente": "en:000002057"
    }
   },
   {
@@ -2793,6 +2808,415 @@
    "slots": {
     "adjetivo": "en:000002236",
     "substantivo": "en:000000209"
+   }
+  },
+  {
+   "base": "en:000004426",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004426",
+    "substantivo": "en:000000141"
+   }
+  },
+  {
+   "base": "en:000000740",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000740",
+    "substantivo": "en:000000372"
+   }
+  },
+  {
+   "base": "en:000000549",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000549",
+    "substantivo": "en:000002396"
+   }
+  },
+  {
+   "base": "en:000004448",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004448",
+    "substantivo": "en:000000965"
+   }
+  },
+  {
+   "base": "en:000004447",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004447",
+    "adjetivo": "en:000001101"
+   }
+  },
+  {
+   "base": "en:000002221",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000002221",
+    "substantivo": "en:000002700"
+   }
+  },
+  {
+   "base": "en:000000161",
+   "base_slot": "adjetivo",
+   "slots": {
+    "verbo": "en:000001660",
+    "adjetivo": "en:000000161"
+   }
+  },
+  {
+   "base": "en:000000094",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000094",
+    "adjetivo": "en:000001717"
+   }
+  },
+  {
+   "base": "en:000000083",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000083",
+    "adjetivo": "en:000002991",
+    "substantivo": "en:000002335"
+   }
+  },
+  {
+   "base": "en:000002672",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000002672",
+    "substantivo": "en:000001634"
+   }
+  },
+  {
+   "base": "en:000004216",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004216",
+    "substantivo": "en:000003840"
+   }
+  },
+  {
+   "base": "en:000004509",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004509",
+    "substantivo": "en:000002298"
+   }
+  },
+  {
+   "base": "en:000004069",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004069",
+    "substantivo": "en:000004085"
+   }
+  },
+  {
+   "base": "en:000004451",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004451",
+    "substantivo": "en:000001793"
+   }
+  },
+  {
+   "base": "en:000004005",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004005",
+    "substantivo": "en:000004206"
+   }
+  },
+  {
+   "base": "en:000004435",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004435",
+    "substantivo": "en:000003997"
+   }
+  },
+  {
+   "base": "en:000001255",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000001255",
+    "substantivo": "en:000001753"
+   }
+  },
+  {
+   "base": "en:000000450",
+   "base_slot": "adjetivo",
+   "slots": {
+    "verbo": "en:000004175",
+    "adjetivo": "en:000000450"
+   }
+  },
+  {
+   "base": "en:000000687",
+   "base_slot": "adjetivo",
+   "slots": {
+    "verbo": "en:000004466",
+    "adjetivo": "en:000000687"
+   }
+  },
+  {
+   "base": "en:000001791",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000001791",
+    "substantivo": "en:000001418"
+   }
+  },
+  {
+   "base": "en:000000082",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000082",
+    "adjetivo": "en:000002932"
+   }
+  },
+  {
+   "base": "en:000003260",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000003260",
+    "substantivo": "en:000002080"
+   }
+  },
+  {
+   "base": "en:000002632",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000002632",
+    "substantivo": "en:000001857"
+   }
+  },
+  {
+   "base": "en:000002737",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000002737",
+    "agente": "en:000002342"
+   }
+  },
+  {
+   "base": "en:000003788",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000003788",
+    "agente": "en:000001497"
+   }
+  },
+  {
+   "base": "en:000003890",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000003890",
+    "agente": "en:000003889"
+   }
+  },
+  {
+   "base": "en:000000116",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000000870",
+    "substantivo": "en:000000116"
+   }
+  },
+  {
+   "base": "en:000000113",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000001177",
+    "substantivo": "en:000000113"
+   }
+  },
+  {
+   "base": "en:000000197",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000002403",
+    "substantivo": "en:000000197"
+   }
+  },
+  {
+   "base": "en:000001623",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000001623",
+    "agente": "en:000002948"
+   }
+  },
+  {
+   "base": "en:000004634",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000004634",
+    "substantivo": "en:000003638"
+   }
+  },
+  {
+   "base": "en:000002360",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000002360",
+    "substantivo": "en:000002596"
+   }
+  },
+  {
+   "base": "en:000001238",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000001238",
+    "substantivo": "en:000000751"
+   }
+  },
+  {
+   "base": "en:000003590",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000004617",
+    "substantivo": "en:000003590"
+   }
+  },
+  {
+   "base": "en:000003703",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000003707",
+    "substantivo": "en:000003703"
+   }
+  },
+  {
+   "base": "en:000000351",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000351",
+    "qualidade": "en:000001814"
+   }
+  },
+  {
+   "base": "en:000000453",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000000453",
+    "agente": "en:000000964"
+   }
+  },
+  {
+   "base": "en:000001612",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000004076",
+    "substantivo": "en:000001612"
+   }
+  },
+  {
+   "base": "en:000001283",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000001283",
+    "qualidade": "en:000002931"
+   }
+  },
+  {
+   "base": "en:000001736",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000001736",
+    "adverbio": "en:000003098"
+   }
+  },
+  {
+   "base": "en:000000440",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000440",
+    "substantivo": "en:000003123"
+   }
+  },
+  {
+   "base": "en:000000828",
+   "base_slot": "verbo",
+   "slots": {
+    "verbo": "en:000000828",
+    "adjetivo": "en:000003140"
+   }
+  },
+  {
+   "base": "en:000000861",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000000312",
+    "substantivo": "en:000000861"
+   }
+  },
+  {
+   "base": "en:000002720",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000004620",
+    "substantivo": "en:000002720"
+   }
+  },
+  {
+   "base": "en:000001744",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000001744",
+    "substantivo": "en:000000129"
+   }
+  },
+  {
+   "base": "en:000001760",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000001760",
+    "agente": "en:000003500"
+   }
+  },
+  {
+   "base": "en:000002317",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000002317",
+    "agente": "en:000000941"
+   }
+  },
+  {
+   "base": "en:000001622",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000001622",
+    "agente": "en:000002348"
+   }
+  },
+  {
+   "base": "en:000001855",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000001874",
+    "substantivo": "en:000001855"
+   }
+  },
+  {
+   "base": "en:000002355",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000002355",
+    "agente": "en:000000673"
+   }
+  },
+  {
+   "base": "en:000003127",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000003127",
+    "substantivo": "en:000003609"
    }
   }
  ]

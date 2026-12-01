@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.7.4",
+ "version": "2.8.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -49,7 +49,8 @@
   "2.6.0 (2026-11-26): passada de sentidos v2 — sentidos de cada idioma ligados (ex.: cara = rosto, expressão, moeda, homem informal), ~125 palavras do dia a dia que faltavam, 61 IDs duplicados e 206 flexões/contrações fora, 50 IDs regionais/britânicos e siglas fora, descrições só na própria língua.",
   "2.6.1 (27/11/2026): relatos de correção do dono aplicados (IM-LIBRARIES Community reports) e 49 palavras novas das importações por foto.",
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
-  "2.6.3: 200 expression/composite entries retired and moved to ja-expressions-v2 (ids kept, core_status=retired, moved_to pointer)."
+  "2.6.3: 200 expression/composite entries retired and moved to ja-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
+  "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+29 membros, 18 famílias novas; 4 membros errados removidos). Nada apagado."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -43558,7 +43559,9 @@
    "description": "人が食べるもの全部。「食べ物」は、料理も、材料も指し、「食事」は食べる行いを指す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000740"
   },
   {
    "id": "ja:en:000000373",
@@ -47743,7 +47746,9 @@
    "user_hint": "",
    "description": "何かを行う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000537"
   },
   {
    "id": "ja:en:000000479",
@@ -47860,7 +47865,9 @@
    "description": "楽しい気持ち。楽しいこと。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000820"
   },
   {
    "id": "ja:en:000000484",
@@ -47974,7 +47981,9 @@
    "description": "遠くにいる人と話すための機械。「電話をかける」のように使い、スマートフォンや携帯電話も指す。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000277"
   },
   {
    "id": "ja:en:000000489",
@@ -56129,7 +56138,9 @@
    "user_hint": "",
    "description": "ふたつのチームや人が勝ち負けを争うこと。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004207"
   },
   {
    "id": "ja:en:000000750",
@@ -56210,7 +56221,9 @@
    "description": "物や人が、どのくらい大きいかを表すこと。「サイズが合わない」のように、服や靴にも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000192"
   },
   {
    "id": "ja:en:000000753",
@@ -60208,7 +60221,9 @@
    "user_hint": "",
    "description": "生きることが終わる。「祖父が死んだ」のように使う。ていねいに言うときは「亡くなる」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000371"
   },
   {
    "id": "ja:en:000000874",
@@ -62783,7 +62798,9 @@
    "description": "警察に所属し、法律に基づいて人々の安全や秩序を守る仕事をする人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000453"
   },
   {
    "id": "ja:en:000000965",
@@ -62817,7 +62834,9 @@
    "description": "けがや病気、体にかかった負担などが原因で感じる、つらい感覚。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004448"
   },
   {
    "id": "ja:en:000000968",
@@ -66099,7 +66118,9 @@
    "user_hint": "",
    "description": "どのくらい速く動くかの程度。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000742"
   },
   {
    "id": "ja:en:000001066",
@@ -68180,9 +68201,7 @@
    "user_hint": "",
    "description": "知っていること。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "search_only",
-   "family_of": "en:000004422"
+   "antonyms": []
   },
   {
    "id": "ja:en:000001139",
@@ -68497,7 +68516,9 @@
    "user_hint": "",
    "description": "本を書く人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000982"
   },
   {
    "id": "ja:en:000001147",
@@ -69050,7 +69071,9 @@
    "user_hint": "",
    "description": "法廷で裁きを下す人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001406"
   },
   {
    "id": "ja:en:000001160",
@@ -69805,7 +69828,9 @@
    "user_hint": "",
    "description": "体や心に痛みをあたえる。体のどこかが痛む意味でも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004542"
   },
   {
    "id": "ja:en:000001191",
@@ -74277,7 +74302,9 @@
    "description": "相手にわかるように、くわしく話して伝える。「理由を説明する」のように使い、先生が教えるときにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001857"
   },
   {
    "id": "ja:en:000001331",
@@ -74429,9 +74456,7 @@
    "user_hint": "",
    "description": "実際にあること。本当の暮らし。",
    "novrev_status": "reviewed",
-   "antonyms": [],
-   "core_status": "search_only",
-   "family_of": "en:000000221"
+   "antonyms": []
   },
   {
    "id": "ja:en:000001342",
@@ -82644,7 +82669,9 @@
    "user_hint": "",
    "description": "勝った人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000393"
   },
   {
    "id": "ja:en:000001647",
@@ -86133,7 +86160,9 @@
    "user_hint": "",
    "description": "車やバス、トラックなど、人や物を運ぶもの。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001463"
   },
   {
    "id": "ja:en:000001770",
@@ -88065,7 +88094,9 @@
    "user_hint": "",
    "antonyms": [
     "en:000002772"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000004453"
   },
   {
    "id": "ja:en:000001821",
@@ -88332,7 +88363,9 @@
    "user_hint": "",
    "description": "おこっている。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000004093"
   },
   {
    "id": "ja:en:000001832",
@@ -89683,7 +89716,9 @@
    "user_hint": "",
    "description": "勝つこと。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000393"
   },
   {
    "id": "ja:en:000001890",
@@ -93858,9 +93893,7 @@
    "description": "アプリや機器のソフトウェアを新しくすること。また、そのための変更や新版。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
-   "core_status": "search_only",
-   "family_of": "en:000000519"
+   "antonyms": []
   },
   {
    "id": "ja:en:000002057",
@@ -96857,7 +96890,9 @@
    "user_hint": "",
    "description": "ほかとくらべて。「比較的安い」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001233"
   },
   {
    "id": "ja:en:000002191",
@@ -103406,7 +103441,9 @@
    "user_hint": "",
    "description": "席や部屋を予約する。「テーブルを予約する」。とっておく意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002996"
   },
   {
    "id": "ja:en:000002459",
@@ -103727,7 +103764,9 @@
    "user_hint": "",
    "description": "変える、影響をあたえる。「健康に影響する」。感情に響く意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001239"
   },
   {
    "id": "ja:en:000002472",
@@ -111915,7 +111954,9 @@
    "user_hint": "",
    "description": "注意深く、すぐ近くで。「じっくり見る」。親しい関係の意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000000773"
   },
   {
    "id": "ja:en:000002784",
@@ -112084,9 +112125,7 @@
    "description": "下から上までの長さ。「高さを測る」のように使い、山や建物、人の背たけにも使う。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
-   "core_status": "search_only",
-   "family_of": "en:000002799"
+   "antonyms": []
   },
   {
    "id": "ja:en:000002795",
@@ -119353,7 +119392,9 @@
    "description": "乗り物に乗る、運転しない人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000001463"
   },
   {
    "id": "ja:en:000003144",
@@ -147978,7 +148019,9 @@
    "description": "短い文章を、携帯などで送る。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "search_only",
+   "family_of": "en:000002069"
   },
   {
    "id": "ja:en:000004106",
@@ -154936,7 +154979,9 @@
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "あいする",
-   "romanization": "aisuru"
+   "romanization": "aisuru",
+   "core_status": "search_only",
+   "family_of": "en:000000141"
   },
   {
    "id": "ja:en:000004427",
@@ -155302,7 +155347,9 @@
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "けいえいする",
-   "romanization": "keiei suru"
+   "romanization": "keiei suru",
+   "core_status": "search_only",
+   "family_of": "en:000000748"
   },
   {
    "id": "ja:en:000004445",
@@ -159557,7 +159604,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "feelings"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002720"
   },
   {
    "id": "ja:en:000004621",
@@ -160782,7 +160831,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "food"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002209"
   },
   {
    "id": "ja:en:000004666",
@@ -161809,7 +161860,6 @@
     "slots": {
      "verbo": "en:000004422",
      "adjetivo": "en:000000384",
-     "substantivo": "en:000001138",
      "contrario": "en:000002828"
     }
    },
@@ -161818,7 +161868,6 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000221",
-     "qualidade": "en:000001340",
      "adverbio": "en:000000109"
     }
    },
@@ -161994,6 +162043,7 @@
     "base": "en:000000371",
     "base_slot": "substantivo",
     "slots": {
+     "verbo": "en:000000873",
      "adjetivo": "en:000000629",
      "substantivo": "en:000000371"
     }
@@ -162077,6 +162127,7 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000742",
+     "qualidade": "en:000001065",
      "adverbio": "en:000001060"
     }
    },
@@ -162160,7 +162211,6 @@
     "slots": {
      "verbo": "en:000004214",
      "adjetivo": "en:000000519",
-     "substantivo": "en:000002056",
      "adverbio": "en:000000840"
     }
    },
@@ -162502,6 +162552,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000002209",
+     "substantivo": "en:000004665",
      "agente": "en:000004087"
     }
    },
@@ -162893,7 +162944,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000004161",
-     "substantivo": "en:000000773"
+     "substantivo": "en:000000773",
+     "adverbio": "en:000002783"
     }
    },
    {
@@ -162992,7 +163044,8 @@
     "slots": {
      "verbo": "en:000000982",
      "adjetivo": "en:000002437",
-     "substantivo": "en:000002625"
+     "substantivo": "en:000002625",
+     "agente": "en:000001145"
     }
    },
    {
@@ -163181,7 +163234,8 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000001233",
-     "substantivo": "en:000002893"
+     "substantivo": "en:000002893",
+     "adverbio": "en:000002190"
     }
    },
    {
@@ -163875,6 +163929,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000004453",
+     "adjetivo": "en:000001820",
      "substantivo": "en:000004113"
     }
    },
@@ -163900,6 +163955,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000004207",
+     "substantivo": "en:000000749",
      "agente": "en:000000637"
     }
    },
@@ -164014,6 +164070,7 @@
     "base_slot": "verbo",
     "slots": {
      "verbo": "en:000000277",
+     "substantivo": "en:000000487",
      "contrario": "en:000004633"
     }
    },
@@ -164079,14 +164136,6 @@
     "slots": {
      "substantivo": "en:000002453",
      "agente": "en:000003673"
-    }
-   },
-   {
-    "base": "en:000002799",
-    "base_slot": "adjetivo",
-    "slots": {
-     "adjetivo": "en:000002799",
-     "qualidade": "en:000002794"
     }
    },
    {
@@ -164583,6 +164632,152 @@
     "slots": {
      "adjetivo": "en:000002236",
      "substantivo": "en:000000209"
+    }
+   },
+   {
+    "base": "en:000000141",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000004426",
+     "substantivo": "en:000000141"
+    }
+   },
+   {
+    "base": "en:000000537",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000000478",
+     "substantivo": "en:000000537"
+    }
+   },
+   {
+    "base": "en:000000192",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000000192",
+     "qualidade": "en:000000752"
+    }
+   },
+   {
+    "base": "en:000004448",
+    "base_slot": "adjetivo",
+    "slots": {
+     "adjetivo": "en:000004448",
+     "substantivo": "en:000000965"
+    }
+   },
+   {
+    "base": "en:000000820",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000820",
+     "substantivo": "en:000000483"
+    }
+   },
+   {
+    "base": "en:000001857",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000001330",
+     "substantivo": "en:000001857"
+    }
+   },
+   {
+    "base": "en:000002069",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000004105",
+     "substantivo": "en:000002069"
+    }
+   },
+   {
+    "base": "en:000002996",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000002457",
+     "substantivo": "en:000002996"
+    }
+   },
+   {
+    "base": "en:000001239",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000002471",
+     "substantivo": "en:000001239"
+    }
+   },
+   {
+    "base": "en:000000748",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000004444",
+     "substantivo": "en:000000748"
+    }
+   },
+   {
+    "base": "en:000000393",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000393",
+     "substantivo": "en:000001889",
+     "agente": "en:000001645"
+    }
+   },
+   {
+    "base": "en:000000740",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000000740",
+     "substantivo": "en:000000372"
+    }
+   },
+   {
+    "base": "en:000001463",
+    "base_slot": "verbo",
+    "slots": {
+     "verbo": "en:000001463",
+     "substantivo": "en:000001769",
+     "agente": "en:000003143"
+    }
+   },
+   {
+    "base": "en:000004093",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000001831",
+     "substantivo": "en:000004093"
+    }
+   },
+   {
+    "base": "en:000002720",
+    "base_slot": "substantivo",
+    "slots": {
+     "adjetivo": "en:000004620",
+     "substantivo": "en:000002720"
+    }
+   },
+   {
+    "base": "en:000004542",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000001190",
+     "substantivo": "en:000004542"
+    }
+   },
+   {
+    "base": "en:000000453",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000000453",
+     "agente": "en:000000964"
+    }
+   },
+   {
+    "base": "en:000001406",
+    "base_slot": "substantivo",
+    "slots": {
+     "substantivo": "en:000001406",
+     "agente": "en:000001159"
     }
    }
   ]
