@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.9.0",
+ "version": "2.10.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -50,7 +50,8 @@
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 218 expression/composite entries retired and moved to pt-BR-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
   "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+67 membros, 51 famílias novas; 0 membros errados removidos). Nada apagado.",
-  "2.9.0: passada 4 das famílias — 41 palavras novas (24 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado."
+  "2.9.0: passada 4 das famílias — 41 palavras novas (24 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
+  "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado."
  ],
  "entries": [
   {
@@ -78,7 +79,9 @@
    "description": "Indica direção ou destino, como em “ir para casa”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000024"
+   ]
   },
   {
    "id": "pt-BR:en:000000003",
@@ -209,7 +212,9 @@
    "description": "Indica pessoa ou coisa mais distante, ou retoma algo já identificado no contexto.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000013"
+   ]
   },
   {
    "id": "pt-BR:en:000000009",
@@ -321,7 +326,9 @@
    "description": "Indica companhia ou participação conjunta, como em “sair com um amigo”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000185"
+   ]
   },
   {
    "id": "pt-BR:en:000000013",
@@ -350,7 +357,9 @@
    "description": "Indica pessoa, coisa ou situação próxima de quem fala.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000008"
+   ]
   },
   {
    "id": "pt-BR:en:000000015",
@@ -427,7 +436,9 @@
    "description": "Possuir algo, ou ter família, tempo, capacidade ou uma característica. Ex.: “tenho um carro”, “ele tem dois filhos”. Também forma tempos compostos, como “tenho estudado”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004488"
+   ]
   },
   {
    "id": "pt-BR:en:000000019",
@@ -577,7 +588,9 @@
    "description": "Indica onde ou quando algo começa: “desde São Paulo”, “desde as nove”. Também indica origem (“de madeira”) e, em “vim de São Paulo”, o ponto de partida.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000002"
+   ]
   },
   {
    "id": "pt-BR:en:000000025",
@@ -712,7 +725,9 @@
    "description": "Todas as pessoas ou coisas do grupo, sem exceção.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001217"
+   ]
   },
   {
    "id": "pt-BR:en:000000031",
@@ -765,7 +780,9 @@
    "description": "Que pertence a ele: “o livro dele”. Também pode usar “seu” quando o contexto deixa claro.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000056"
+   ]
   },
   {
    "id": "pt-BR:en:000000033",
@@ -1077,7 +1094,9 @@
    "description": "Na parte externa ou em direção a ela, como em “jogar para fora”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000081"
+   ]
   },
   {
    "id": "pt-BR:en:000000044",
@@ -1321,7 +1340,9 @@
    "description": "Que pertence a ela: “a bolsa dela”. Também “sua”, quando o contexto deixa claro.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000032"
+   ]
   },
   {
    "id": "pt-BR:en:000000057",
@@ -1479,7 +1500,8 @@
    "description": "Feito ou comprado há pouco; não é velho.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003206"
    ],
    "forms": [
     {
@@ -1965,7 +1987,9 @@
    "description": "Um homem ou menino, como objeto (\"ligue para ele\").",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000124"
+   ]
   },
   {
    "id": "pt-BR:en:000000081",
@@ -1993,7 +2017,9 @@
    "description": "Movendo-se para dentro de algo: “entrar na sala”. Também indica transformação: “virar pó”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000043"
+   ]
   },
   {
    "id": "pt-BR:en:000000082",
@@ -2294,7 +2320,9 @@
    "description": "Indica várias pessoas ou coisas próximas de quem fala, ou várias já identificadas na conversa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000128"
+   ]
   },
   {
    "id": "pt-BR:en:000000093",
@@ -2398,7 +2426,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000154"
+    "en:000000154",
+    "en:000000455"
    ]
   },
   {
@@ -2428,7 +2457,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000004639"
    ],
    "core_status": "search_only",
    "family_of": "en:000003200"
@@ -2516,7 +2546,9 @@
    "description": "Uma quantidade grande, como em “muita água”. Com adjetivos e verbos, também pode intensificar, como em “muito cedo” ou “gostei muito”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000404"
+   ],
    "forms": [
     {
      "form_id": "en:000000101:f:FEM",
@@ -2549,7 +2581,9 @@
    "description": "Em grande grau (\"muito grande\").",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004673"
+   ]
   },
   {
    "id": "pt-BR:en:000000103",
@@ -2681,7 +2715,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000055"
+    "en:000000055",
+    "en:000004677"
    ]
   },
   {
@@ -2767,7 +2802,9 @@
    "description": "Correto, sem erro: “a resposta está certa”. Também indica algo seguro ou adequado: “no lugar certo”, “tenho certeza”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "pt-BR:en:000000112",
@@ -2793,7 +2830,10 @@
    "description": "Emprego; o que se faz para ganhar dinheiro.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004029",
+    "en:000000574"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000004423"
@@ -3056,7 +3096,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000177"
+    "en:000000177",
+    "en:000000080"
    ]
   },
   {
@@ -3146,7 +3187,9 @@
    "description": "Aponta para várias pessoas ou coisas distantes, ou para as que já foram identificadas.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000092"
+   ]
   },
   {
    "id": "pt-BR:en:000000129",
@@ -3165,7 +3208,9 @@
    "user_hint": "",
    "description": "O tempo em que alguém está vivo; o fato de viver.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000371"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000001744"
@@ -3270,7 +3315,9 @@
    "description": "Muito bom, maravilhoso: “um filme ótimo”. Também responde com aprovação: “ótimo!”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "pt-BR:en:000000134",
@@ -3668,7 +3715,9 @@
    "description": "Os dois juntos: “gosto dos dois”. Também “ambos”, em textos mais formais.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001731"
+   ]
   },
   {
    "id": "pt-BR:en:000000152",
@@ -4025,7 +4074,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000192"
+    "en:000000192",
+    "en:000001916"
    ]
   },
   {
@@ -4276,7 +4326,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000124"
+    "en:000000124",
+    "en:000001461"
    ]
   },
   {
@@ -4409,7 +4460,9 @@
    "description": "O que vem logo depois deste: “o próximo trem”. Também indica proximidade: “na casa ao lado”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001059"
+   ]
   },
   {
    "id": "pt-BR:en:000000183",
@@ -4460,7 +4513,10 @@
    "user_hint": "",
    "description": "Título antes do nome de um homem (Sr. Silva).",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001337",
+    "en:000002129"
+   ]
   },
   {
    "id": "pt-BR:en:000000185",
@@ -4487,7 +4543,9 @@
    "description": "Não tendo algo: “café sem açúcar”. Também indica falta de ajuda ou condição.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000012"
+   ]
   },
   {
    "id": "pt-BR:en:000000186",
@@ -4986,7 +5044,9 @@
    "description": "A distância; não aqui.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "pt-BR:en:000000207",
@@ -5072,7 +5132,9 @@
    "description": "Povoação grande.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004636"
+   ],
    "articles": "a,as"
   },
   {
@@ -5093,7 +5155,10 @@
    "user_hint": "",
    "description": "Grande quantidade: “muito dinheiro”, “um monte de coisas”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001618",
+    "en:000000404"
+   ]
   },
   {
    "id": "pt-BR:en:000000212",
@@ -5283,7 +5348,9 @@
    "user_hint": "",
    "description": "Que existe de verdade; não é falso.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002212"
+   ]
   },
   {
    "id": "pt-BR:en:000000223",
@@ -5966,7 +6033,9 @@
    "description": "Olhar para palavras e entendê-las.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000977"
+   ]
   },
   {
    "id": "pt-BR:en:000000259",
@@ -6171,7 +6240,9 @@
    "user_hint": "",
    "description": "Tendo como parte de um grupo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000985"
+   ]
   },
   {
    "id": "pt-BR:en:000000269",
@@ -6251,7 +6322,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000000837"
    ]
   },
   {
@@ -6319,7 +6391,9 @@
    "description": "Considerar que algo é verdade.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "pt-BR:en:000000277",
@@ -6347,7 +6421,9 @@
    "description": "Telefonar para alguém: “ligar para casa”. Também chamar alguém pelo nome ou pedir que venha.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004633"
+   ]
   },
   {
    "id": "pt-BR:en:000000278",
@@ -6371,7 +6447,9 @@
    "description": "Parte de cima do corpo, com o rosto e o cérebro.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003536"
+   ],
    "articles": "a,as"
   },
   {
@@ -6390,7 +6468,9 @@
    "user_hint": "",
    "description": "De um país inteiro.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000420"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001365"
   },
@@ -6482,7 +6562,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000495"
+    "en:000000495",
+    "en:000002704"
    ]
   },
   {
@@ -6587,7 +6668,9 @@
    "description": "Fazer uma tentativa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002946"
+   ]
   },
   {
    "id": "pt-BR:en:000000291",
@@ -6698,7 +6781,9 @@
    "description": "Depois de algum tempo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000352"
+   ]
   },
   {
    "id": "pt-BR:en:000000295",
@@ -7025,7 +7110,10 @@
    "user_hint": "",
    "description": "Sobre o todo, sem detalhes.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000974",
+    "en:000001058"
+   ]
   },
   {
    "id": "pt-BR:en:000000314",
@@ -7100,7 +7188,9 @@
    "user_hint": "",
    "description": "O que vem depois: “o dia seguinte”. Também indica o que será dito a seguir.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001059"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000722"
   },
@@ -7146,7 +7236,9 @@
    "user_hint": "",
    "description": "Um com o outro, ao mesmo tempo: “vamos juntos”. Também indica proximidade: “juntos na mesma mesa”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001675"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002296"
   },
@@ -7455,7 +7547,9 @@
    "user_hint": "",
    "description": "A condição do corpo e da mente.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001296"
+   ],
    "articles": "a,as"
   },
   {
@@ -7704,7 +7798,9 @@
    "user_hint": "",
    "description": "Relativo ao lugar ou à região de que se fala, como em “comércio local”. “Local” também pode ser o substantivo que indica um lugar.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001154"
+   ]
   },
   {
    "id": "pt-BR:en:000000347",
@@ -7835,7 +7931,8 @@
    "description": "Que não é velho; no início da vida.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003427"
    ]
   },
   {
@@ -7858,7 +7955,9 @@
    "user_hint": "",
    "description": "Antes de agora: \"há dois dias\".",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000294"
+   ]
   },
   {
    "id": "pt-BR:en:000000353",
@@ -7933,7 +8032,9 @@
    "description": "Falar com alguém, trocar ideias: “conversar com amigos”. Também indica papo informal e discussão de um assunto.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "pt-BR:en:000000356",
@@ -8100,7 +8201,9 @@
    "description": "Conjunto das capacidades de pensar, lembrar e prestar atenção. Também se refere à atividade interior do pensamento.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000368"
+   ],
    "articles": "a,as"
   },
   {
@@ -8156,7 +8259,9 @@
    "description": "Que é apenas um dentro do conjunto considerado, como em 'um único ingresso'.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001243"
+   ]
   },
   {
    "id": "pt-BR:en:000000367",
@@ -8202,7 +8307,9 @@
    "description": "A forma física inteira de uma pessoa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000364"
+   ],
    "articles": "o,os"
   },
   {
@@ -8245,7 +8352,8 @@
    "description": "O fim da vida.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001709"
+    "en:000001709",
+    "en:000000129"
    ],
    "articles": "a,as"
   },
@@ -8355,7 +8463,9 @@
    "description": "Entregar dinheiro ou usar outro meio para quitar preço, dívida, conta ou serviço.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003966"
+   ]
   },
   {
    "id": "pt-BR:en:000000377",
@@ -8721,7 +8831,8 @@
    "description": "Ser o melhor em um jogo ou competição.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000850"
+    "en:000000850",
+    "en:000004215"
    ]
   },
   {
@@ -8751,7 +8862,10 @@
    "description": "Que não está correto: “resposta errada”. Também indica algo inadequado ou fora do lugar: “número errado”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000111",
+    "en:000001653"
+   ],
    "forms": [
     {
      "form_id": "en:000000394:f:FEM",
@@ -8988,7 +9102,10 @@
    "user_hint": "",
    "description": "Uma pequena parte ou quantidade (\"um pouquinho\").",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000101",
+    "en:000000211"
+   ]
   },
   {
    "id": "pt-BR:en:000000405",
@@ -9255,7 +9372,9 @@
    "user_hint": "",
    "description": "Entre vários países.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000280"
+   ]
   },
   {
    "id": "pt-BR:en:000000422",
@@ -9375,7 +9494,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001501"
+    "en:000001501",
+    "en:000005001"
    ]
   },
   {
@@ -9484,7 +9604,9 @@
    "description": "Ficar até que algo aconteça: “esperar o ônibus”. Também significa ter esperança ou aguardar um resultado.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004624"
+   ]
   },
   {
    "id": "pt-BR:en:000000435",
@@ -9535,7 +9657,10 @@
    "description": "Fazer uma pergunta para obter uma resposta ou informação.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002815",
+    "en:000002977"
+   ]
   },
   {
    "id": "pt-BR:en:000000437",
@@ -9604,7 +9729,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000342"
+    "en:000000342",
+    "en:000003909"
    ]
   },
   {
@@ -9805,7 +9931,10 @@
    "description": "Radiação que os olhos percebem e que permite enxergar. Também pode indicar claridade ou sua fonte.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004075",
+    "en:000003307"
+   ],
    "articles": "a,as"
   },
   {
@@ -9968,7 +10097,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000431"
+    "en:000000431",
+    "en:000000096"
    ]
   },
   {
@@ -10531,7 +10661,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002597"
+    "en:000002597",
+    "en:000001618"
    ],
    "articles": "a,as"
   },
@@ -10554,7 +10685,9 @@
    "user_hint": "",
    "description": "Chamas e calor de algo que queima.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001048"
+   ],
    "articles": "o,os"
   },
   {
@@ -11065,7 +11198,9 @@
    "user_hint": "",
    "description": "O último: “a final do campeonato”. Também indica o que decide algo: “decisão final”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001910"
+   ]
   },
   {
    "id": "pt-BR:en:000000508",
@@ -12350,7 +12485,9 @@
    "user_hint": "",
    "description": "Uma pausa para relaxar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000112"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000004461"
@@ -12480,7 +12617,9 @@
    "user_hint": "",
    "description": "Muito bonito, agradável de ver ou ouvir: “uma paisagem bonita”. Também se aplica a atitudes: “um gesto bonito”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001773"
   },
@@ -12969,7 +13108,9 @@
    "user_hint": "",
    "description": "Que acontece muitas vezes; compartilhado por muitos.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001736"
+   ]
   },
   {
    "id": "pt-BR:en:000000611",
@@ -13022,7 +13163,9 @@
    "description": "Comandar ou orientar um grupo ou uma atividade, definindo o que deve ser feito.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000722"
+   ]
   },
   {
    "id": "pt-BR:en:000000615",
@@ -13366,7 +13509,9 @@
    "description": "Ter nas mãos: “segurar a corda”. Também significa conter ou apoiar: “segurar o choro”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "pt-BR:en:000000633",
@@ -13643,7 +13788,9 @@
    "description": "Fazer algo se partir em pedaços.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001790"
+   ]
   },
   {
    "id": "pt-BR:en:000000648",
@@ -14752,7 +14899,10 @@
    "description": "Com precisão, sem aproximação. Como resposta, pode indicar concordância total.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002242",
+    "en:000004192"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002901"
   },
@@ -15019,7 +15169,9 @@
    "description": "Ir atrás de alguém ou algo: “seguir o guia”. Também significa obedecer, acompanhar um perfil ou continuar um caminho.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000614"
+   ]
   },
   {
    "id": "pt-BR:en:000000724",
@@ -15197,7 +15349,9 @@
    "description": "Tirar alguém ou algo de um perigo ou evitar sua perda. Em outros contextos, pode indicar gravar um arquivo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000824"
+   ]
   },
   {
    "id": "pt-BR:en:000000731",
@@ -15224,7 +15378,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001320"
+    "en:000001320",
+    "en:000001495"
    ]
   },
   {
@@ -15717,7 +15872,9 @@
    "description": "Acreditar na honestidade ou na capacidade de alguém. Também contar com a segurança de algo, como um método ou equipamento.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "pt-BR:en:000000756",
@@ -15843,7 +16000,9 @@
    "description": "Forma carinhosa de se referir à própria mãe: “mãe, vem cá!”. A forma “mamãe” é mais infantil.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001148"
+   ],
    "articles": "a,as"
   },
   {
@@ -16205,7 +16364,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000141"
+    "en:000000141",
+    "en:000004426"
    ]
   },
   {
@@ -16341,7 +16501,9 @@
    "description": "Fazer algo ir para outro lugar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001461"
+   ]
   },
   {
    "id": "pt-BR:en:000000791",
@@ -16477,7 +16639,9 @@
    "user_hint": "",
    "description": "Terminado, com todas as partes: “uma lista completa”. Também indica total: “um fracasso completo”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005011"
+   ]
   },
   {
    "id": "pt-BR:en:000000798",
@@ -16546,7 +16710,9 @@
    "study_priority": 3215,
    "user_hint": "",
    "description": "Lugar de sofrimento depois da morte.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002542"
+   ],
    "articles": "o,os"
   },
   {
@@ -17016,7 +17182,9 @@
    "user_hint": "",
    "description": "Fazer uma pessoa ou animal morrer.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000730"
+   ]
   },
   {
    "id": "pt-BR:en:000000826",
@@ -17084,7 +17252,10 @@
    "user_hint": "",
    "description": "Libertar; deixar sair.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002854",
+    "en:000000632"
+   ]
   },
   {
    "id": "pt-BR:en:000000829",
@@ -17221,7 +17392,10 @@
    "user_hint": "",
    "description": "Seguir fazendo algo, sem parar: “continuar estudando”. Também significa prolongar-se ou retomar.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000273",
+    "en:000002764"
+   ]
   },
   {
    "id": "pt-BR:en:000000838",
@@ -17433,7 +17607,10 @@
    "user_hint": "",
    "description": "Tornar maior ou ficar maior.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001879",
+    "en:000004440"
+   ]
   },
   {
    "id": "pt-BR:en:000000849",
@@ -17912,7 +18089,10 @@
    "user_hint": "",
    "description": "Deixar de viver: “o peixe morreu”. Também indica sentir muito algo (“morrer de rir”) ou deixar de funcionar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004635",
+    "en:000002877"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000371"
   },
@@ -18008,7 +18188,10 @@
    "user_hint": "",
    "description": "Novo; do tempo de hoje.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002061",
+    "en:000001510"
+   ]
   },
   {
    "id": "pt-BR:en:000000880",
@@ -18294,7 +18477,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000402"
+    "en:000000402",
+    "en:000004197"
    ]
   },
   {
@@ -18337,7 +18521,9 @@
    "user_hint": "",
    "description": "Muito grande, de tamanho ou intensidade acima do normal: “uma casa enorme”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "pt-BR:en:000000898",
@@ -18391,7 +18577,10 @@
    "description": "Prestar atenção aos sons: “escutar música”. Também significa dar atenção ao que alguém diz: “escutar um conselho”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000973",
+    "en:000000355"
+   ]
   },
   {
    "id": "pt-BR:en:000000900",
@@ -18831,7 +19020,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001771"
+    "en:000001771",
+    "en:000004632"
    ],
    "core_status": "search_only",
    "family_of": "en:000002662"
@@ -19037,7 +19227,9 @@
    "user_hint": "",
    "description": "Com pouca luz: “um quarto escuro”. Também indica cores fechadas (“azul escuro”) ou algo sombrio.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002388"
+   ]
   },
   {
    "id": "pt-BR:en:000000936",
@@ -19424,7 +19616,9 @@
    "description": "Que tem marido ou esposa: “um homem casado”. Também indica a união de duas pessoas.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003936"
+   ],
    "forms": [
     {
      "form_id": "en:000000963:f:FEM",
@@ -19487,7 +19681,9 @@
    "description": "Sensação física desagradável provocada por lesão, doença ou outro esforço sobre o corpo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000004448"
@@ -19635,7 +19831,9 @@
    "description": "Dizer palavras em voz alta. Com o nome de um idioma, também significa saber usá-lo para se comunicar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "pt-BR:en:000000974",
@@ -19657,7 +19855,9 @@
    "user_hint": "",
    "description": "Particular, exato: “um objetivo específico”. Também indica algo próprio de um caso.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "pt-BR:en:000000975",
@@ -19729,7 +19929,10 @@
    "description": "Pôr palavras no papel ou na tela.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000256",
+    "en:000004539"
+   ]
   },
   {
    "id": "pt-BR:en:000000978",
@@ -19855,7 +20058,9 @@
    "user_hint": "",
    "description": "Fazer algo novo: “criar uma música”. Também indica criar filhos ou animais.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002845"
+   ]
   },
   {
    "id": "pt-BR:en:000000983",
@@ -19930,7 +20135,9 @@
    "description": "Sem incluir: “todos, exceto ele”. Também indica o que fica de fora.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000268"
+   ]
   },
   {
    "id": "pt-BR:en:000000986",
@@ -20053,7 +20260,8 @@
    "description": "Tempo sem guerra; calma.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000320"
+    "en:000000320",
+    "en:000001811"
    ],
    "articles": "a,as"
   },
@@ -20190,7 +20398,9 @@
    "description": "O dia depois de hoje: “amanhã tem aula”. Também indica um futuro próximo ou vago: “o amanhã”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001290"
+   ]
   },
   {
    "id": "pt-BR:en:000001001",
@@ -20342,7 +20552,9 @@
    "user_hint": "",
    "description": "Deixar alguém fazer algo: “permitir a entrada”. Também indica tornar possível.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002674"
+   ]
   },
   {
    "id": "pt-BR:en:000001009",
@@ -20628,7 +20840,10 @@
    "user_hint": "",
    "description": "Habitual, comum: “um dia normal”. Também indica algo dentro do padrão, sem problema.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001617",
+    "en:000002278"
+   ]
   },
   {
    "id": "pt-BR:en:000001024",
@@ -21080,7 +21295,9 @@
    "user_hint": "",
    "description": "Do sexo que pode ter filhotes: “um animal fêmea”. Também indica o gênero feminino.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001336"
+   ]
   },
   {
    "id": "pt-BR:en:000001045",
@@ -21182,7 +21399,9 @@
    "description": "Água em estado sólido: “cubos de gelo”. Também indica frio intenso ou pessoa distante.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000482"
+   ],
    "articles": "o,os"
   },
   {
@@ -21231,7 +21450,9 @@
    "description": "Que prende a atenção: “um livro interessante”. Também indica algo útil, curioso ou vantajoso.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004616"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000671"
   },
@@ -21330,7 +21551,9 @@
    "user_hint": "",
    "description": "Específico; especial.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "pt-BR:en:000001059",
@@ -21357,7 +21580,10 @@
    "description": "Que veio antes: “o capítulo anterior”. Também indica o que existia antes: “experiência anterior”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000182",
+    "en:000000316"
+   ]
   },
   {
    "id": "pt-BR:en:000001060",
@@ -21694,7 +21920,9 @@
    "description": "Ato de vender um bem ou serviço, ou a negociação pela qual ele é vendido.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001777"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000001094"
@@ -22008,7 +22236,9 @@
    "user_hint": "",
    "description": "Que leva pouco tempo: “uma resposta rápida”. Também indica movimento veloz ou pessoa ágil.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001469"
+   ],
    "forms": [
     {
      "form_id": "en:000001093:f:FEM",
@@ -22042,7 +22272,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000458"
+    "en:000000458",
+    "en:000001974"
    ]
   },
   {
@@ -22453,7 +22684,10 @@
    "description": "Usar dinheiro para comprar ou pagar algo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003953",
+    "en:000002688"
+   ]
   },
   {
    "id": "pt-BR:en:000001119",
@@ -22644,7 +22878,9 @@
    "user_hint": "",
    "description": "Que se acredita que vai acontecer.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005013"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -22871,7 +23107,9 @@
    "user_hint": "",
    "description": "Grande de um lado ao outro: “uma rua larga”. Também indica amplo: “uma escolha ampla”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "pt-BR:en:000001144",
@@ -22969,7 +23207,9 @@
    "description": "Forma carinhosa de se referir ao próprio pai: “pai, olha isso!”. A forma “papai” é mais infantil.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000763"
+   ],
    "articles": "o,os"
   },
   {
@@ -22994,7 +23234,9 @@
    "description": "Sensação desagradável diante de uma ameaça ou da possibilidade de que algo ruim aconteça.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003418"
+   ],
    "articles": "o,os"
   },
   {
@@ -23099,7 +23341,9 @@
    "user_hint": "",
    "description": "Do mundo todo: “aquecimento global”. Também indica abrangente.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000346"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003696"
   },
@@ -23156,7 +23400,9 @@
    "description": "Querendo saber mais: “interessado em música”. Também indica quem tem proveito num caso.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004615"
+   ]
   },
   {
    "id": "pt-BR:en:000001159",
@@ -23316,7 +23562,9 @@
    "user_hint": "",
    "description": "Uma boa chance.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002467"
+   ],
    "articles": "a,as"
   },
   {
@@ -23393,7 +23641,9 @@
    "user_hint": "",
    "description": "Normal: “tamanho regular”. Também indica em horários fixos: “aulas regulares”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005012"
+   ]
   },
   {
    "id": "pt-BR:en:000001172",
@@ -23728,7 +23978,9 @@
    "user_hint": "",
    "description": "Causar dor ou ferimento em alguém; também sentir dor em alguma parte do corpo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004642"
+   ]
   },
   {
    "id": "pt-BR:en:000001191",
@@ -23809,7 +24061,9 @@
    "user_hint": "",
    "description": "O começo de algo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002070"
+   ],
    "articles": "o,os"
   },
   {
@@ -23997,7 +24251,9 @@
    "study_priority": 3428,
    "user_hint": "",
    "description": "Pouco inteligente; bobo (grosseiro).",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "pt-BR:en:000001204",
@@ -24043,7 +24299,9 @@
    "user_hint": "",
    "description": "Ocupado e cheio de energia: “uma criança ativa”. Também indica em funcionamento: “conta ativa”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003906"
+   ]
   },
   {
    "id": "pt-BR:en:000001206",
@@ -24291,7 +24549,9 @@
    "description": "Nenhum: “nenhum deles”. Também indica nenhuma quantidade.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000030"
+   ],
    "forms": [
     {
      "form_id": "en:000001217:f:FEM",
@@ -24676,7 +24936,9 @@
    "user_hint": "",
    "description": "Não ter o suficiente de algo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001922"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000004488"
@@ -24749,7 +25011,9 @@
    "user_hint": "",
    "description": "Muitos: “várias opções”. Também indica diversas partes.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000366"
+   ]
   },
   {
    "id": "pt-BR:en:000001244",
@@ -24889,7 +25153,9 @@
    "description": "A estação que vem depois do inverno.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003182"
+   ],
    "articles": "a,as"
   },
   {
@@ -25132,7 +25398,8 @@
    "description": "Evento em que as pessoas tentam vencer.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000003885"
+    "en:000003885",
+    "en:000003886"
    ],
    "articles": "a,as"
   },
@@ -25231,7 +25498,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000001484"
    ]
   },
   {
@@ -25520,7 +25788,9 @@
    "description": "Com sabor semelhante ao de açúcar ou mel.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004531"
+   ]
   },
   {
    "id": "pt-BR:en:000001288",
@@ -25593,7 +25863,9 @@
    "description": "O dia antes de hoje: “ontem choveu”. Também indica um passado recente: “até ontem”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001000"
+   ]
   },
   {
    "id": "pt-BR:en:000001292",
@@ -25613,7 +25885,8 @@
    "description": "Que não está aberto.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000303"
+    "en:000000303",
+    "en:000004427"
    ],
    "forms": [
     {
@@ -25710,7 +25983,9 @@
    "user_hint": "",
    "description": "Mal que afeta a saúde de um ser vivo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000333"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000001375"
@@ -25770,7 +26045,9 @@
    "user_hint": "",
    "description": "Sensação de não ter certeza.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004481"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000004490"
@@ -26139,7 +26416,9 @@
    "user_hint": "",
    "description": "Simples, os primeiros passos importantes: “regras básicas”. Também indica nível mínimo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001943"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000911"
   },
@@ -26334,7 +26613,9 @@
    "user_hint": "",
    "description": "Do sexo que produz espermatozoides; também um homem ou menino.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001044"
+   ]
   },
   {
    "id": "pt-BR:en:000001337",
@@ -26355,7 +26636,9 @@
    "user_hint": "",
    "description": "Título antes do nome de uma mulher casada.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000184"
+   ],
    "core_status": null
   },
   {
@@ -26403,7 +26686,9 @@
    "user_hint": "",
    "description": "O que realmente existe; a vida real.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002852"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000000221"
@@ -26516,7 +26801,9 @@
    "user_hint": "",
    "description": "Ter a mesma opinião; um acordo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002246"
+   ],
    "articles": "o,os"
   },
   {
@@ -26536,7 +26823,9 @@
    "user_hint": "",
    "description": "Um prêmio.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003506"
+   ],
    "articles": "o,os"
   },
   {
@@ -27714,7 +28003,9 @@
    "description": "Operação aritmética usada para descobrir quantas partes iguais cabem numa quantidade ou qual é o tamanho de cada parte.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003570"
+   ],
    "articles": "a,as"
   },
   {
@@ -27998,7 +28289,9 @@
    "user_hint": "",
    "description": "Concordar em receber: “aceitar um presente”. Também indica aprovar um plano ou admitir culpa.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002765"
+   ]
   },
   {
    "id": "pt-BR:en:000001439",
@@ -28042,7 +28335,9 @@
    "user_hint": "",
    "description": "Ficar visível: “aparecer na tela”. Também indica parecer: “parece cansado”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005014"
+   ]
   },
   {
    "id": "pt-BR:en:000001441",
@@ -28362,7 +28657,10 @@
    "description": "Obter algo dado ou enviado: “receber uma carta”. Também indica acolher: “receber visitas”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000790",
+    "en:000000177"
+   ]
   },
   {
    "id": "pt-BR:en:000001462",
@@ -28499,7 +28797,8 @@
    "description": "Que não é rápido: “um carro lento”. Também indica pessoa que demora para entender ou agir.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000742"
+    "en:000000742",
+    "en:000001093"
    ]
   },
   {
@@ -28658,7 +28957,9 @@
    "user_hint": "",
    "description": "Muito bom ou agradável, a ponto de causar admiração.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "pt-BR:en:000001481",
@@ -28713,7 +29014,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000188"
+    "en:000000188",
+    "en:000001271"
    ]
   },
   {
@@ -28838,7 +29140,9 @@
    "user_hint": "",
    "description": "Conhecido por muita gente: “um cantor famoso”. Também vale para lugares e marcas.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002828"
+   ],
    "forms": [
     {
      "form_id": "en:000001491:f:FEM",
@@ -28894,7 +29198,9 @@
    "description": "Ficar na horizontal, como numa cama.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000731"
+   ]
   },
   {
    "id": "pt-BR:en:000001497",
@@ -29065,7 +29371,9 @@
    "user_hint": "",
    "description": "Que segue costumes antigos.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000879"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002989"
   },
@@ -29607,7 +29915,10 @@
    "user_hint": "",
    "description": "Não junto: “quartos separados”. Como verbo, indica dividir: “separar os ovos”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001965",
+    "en:000002066"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004495"
   },
@@ -29635,7 +29946,10 @@
    "description": "Com muita capacidade de pensar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001203",
+    "en:000002747"
+   ]
   },
   {
    "id": "pt-BR:en:000001544",
@@ -29654,7 +29968,9 @@
    "user_hint": "",
    "description": "A parte de fora ou de cima.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001855"
+   ],
    "articles": "a,as"
   },
   {
@@ -30425,7 +30741,9 @@
    "description": "Ir para dentro de um lugar: “entrar em casa”. Também significa passar a fazer parte de algo: “entrar numa empresa”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004628"
+   ]
   },
   {
    "id": "pt-BR:en:000001597",
@@ -30615,7 +30933,8 @@
    "description": "Ir para cima: “o sol sobe”. Também indica aumentar: “os preços sobem”.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000741"
+    "en:000000741",
+    "en:000004631"
    ]
   },
   {
@@ -30751,7 +31070,9 @@
    "description": "Diferente do normal, de um jeito estranho.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001022"
+   ]
   },
   {
    "id": "pt-BR:en:000001618",
@@ -30775,7 +31096,10 @@
    "description": "Pessoa crescida, que já é madura.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000481",
+    "en:000000211"
+   ],
    "forms": [
     {
      "form_id": "en:000001618:f:FEM",
@@ -30923,7 +31247,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000005003"
    ],
    "core_status": "search_only",
    "family_of": "en:000000333"
@@ -31352,7 +31677,9 @@
    "description": "Sem erros, certo: “uma resposta correta”. Também indica comportamento adequado ou educado.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "pt-BR:en:000001654",
@@ -31414,7 +31741,9 @@
    "user_hint": "",
    "description": "Muito, muitíssimo: “extremamente quente”. Também reforça um sentimento.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001803"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002444"
   },
@@ -31739,7 +32068,9 @@
    "user_hint": "",
    "description": "Separado por distância: “a dois metros de distância”. Também indica em pedaços: “desmoronar”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000319"
+   ]
   },
   {
    "id": "pt-BR:en:000001676",
@@ -32401,7 +32732,9 @@
    "description": "Pessoa que recebe convidados em casa ou num evento.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002540"
+   ],
    "articles": "o,os"
   },
   {
@@ -32539,7 +32872,9 @@
    "user_hint": "",
    "description": "Que tem boa sorte: “ele é sortudo”. Também indica algo ocorrido por acaso, para o bem.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005009"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -32570,7 +32905,9 @@
    "description": "Nem um nem outro: “nenhuma das respostas está certa”. Também aparece com “nem”: “nem ele nem ela”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000151"
+   ]
   },
   {
    "id": "pt-BR:en:000001732",
@@ -32624,7 +32961,9 @@
    "description": "Que espera com calma: “seja paciente”. Também indica a pessoa que recebe atendimento médico.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005005"
+   ]
   },
   {
    "id": "pt-BR:en:000001734",
@@ -32692,7 +33031,9 @@
    "user_hint": "",
    "description": "Pouco comum: “um pássaro raro”. Também indica carne malpassada: “bife ao ponto para mal passado”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000609"
+   ]
   },
   {
    "id": "pt-BR:en:000001737",
@@ -33676,7 +34017,9 @@
    "description": "Fazer algo quebrado voltar a funcionar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000647"
+   ]
   },
   {
    "id": "pt-BR:en:000001791",
@@ -33701,7 +34044,9 @@
    "description": "Deslocar-se pelo ar, como faz uma ave, um inseto ou uma aeronave.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004462"
+   ]
   },
   {
    "id": "pt-BR:en:000001793",
@@ -33833,7 +34178,9 @@
    "user_hint": "",
    "description": "Um pouco: “levemente cansado”. Também indica em pequeno grau.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001656"
+   ]
   },
   {
    "id": "pt-BR:en:000001804",
@@ -33990,7 +34337,9 @@
    "study_priority": 3432,
    "user_hint": "",
    "description": "Usar a força para machucar pessoas.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000992"
+   ],
    "articles": "a,as"
   },
   {
@@ -34105,7 +34454,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002772"
+    "en:000002772",
+    "en:000003713"
    ],
    "forms": [
     {
@@ -34426,7 +34776,9 @@
    "description": "Em um lugar que você não sabe exatamente qual é.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "pt-BR:en:000001844",
@@ -34613,7 +34965,9 @@
    "user_hint": "",
    "description": "A parte central.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001544"
+   ],
    "articles": "o,os"
   },
   {
@@ -34758,7 +35112,9 @@
    "description": "Que diz a verdade: “uma pessoa honesta”. Também indica quem age de forma justa, sem enganar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005006"
+   ]
   },
   {
    "id": "pt-BR:en:000001871",
@@ -34833,7 +35189,9 @@
    "description": "Grande elevação natural do terreno em relação à área ao redor.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001937"
+   ],
    "articles": "a,as"
   },
   {
@@ -34937,7 +35295,9 @@
    "user_hint": "",
    "description": "Tornar menor: “reduzir custos”. Também indica engrossar um molho no fogo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000848"
+   ]
   },
   {
    "id": "pt-BR:en:000001880",
@@ -35444,7 +35804,9 @@
    "description": "Cumprimento usado ao encontrar alguém.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "pt-BR:en:000001909",
@@ -35496,7 +35858,9 @@
    "user_hint": "",
    "description": "No começo: “o passo inicial”. Também indica a primeira letra: “as iniciais”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000507"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001195"
   },
@@ -35589,7 +35953,9 @@
    "user_hint": "",
    "description": "Muito grande: “uma árvore enorme”. Também indica grande em quantidade ou efeito.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000165"
+   ]
   },
   {
    "id": "pt-BR:en:000001918",
@@ -35661,7 +36027,9 @@
    "user_hint": "",
    "description": "Muito, mais que suficiente: “bastante tempo”. Também indica quantidade suficiente.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001240"
+   ]
   },
   {
    "id": "pt-BR:en:000001923",
@@ -35680,7 +36048,9 @@
    "user_hint": "",
    "description": "Filho de um rei ou rainha.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002808"
+   ],
    "articles": "o,os"
   },
   {
@@ -35890,7 +36260,9 @@
    "description": "Que ajuda ou é bom de usar: “uma ferramenta útil”. Também indica algo vantajoso.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005008"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000147"
   },
@@ -35917,7 +36289,10 @@
    "description": "Terreno baixo entre colinas ou montanhas.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002805",
+    "en:000001873"
+   ],
    "articles": "o,os"
   },
   {
@@ -36004,7 +36379,9 @@
    "user_hint": "",
    "description": "De nível alto: “um curso avançado”. Também indica moderno: “tecnologia avançada”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001323"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002202"
   },
@@ -36357,7 +36734,9 @@
    "user_hint": "",
    "description": "Partilhado por duas ou mais pessoas: “conta conjunta”. Também indica articulação do corpo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001541"
+   ]
   },
   {
    "id": "pt-BR:en:000001966",
@@ -36381,7 +36760,9 @@
    "description": "Juntar duas ou mais coisas de modo que se combinem ou se distribuam umas entre as outras.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004495"
+   ]
   },
   {
    "id": "pt-BR:en:000001967",
@@ -36508,7 +36889,9 @@
    "user_hint": "",
    "description": "Comprar, em uso formal: “adquirir um bilhete”. Também indica o que foi comprado.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001094"
+   ]
   },
   {
    "id": "pt-BR:en:000001975",
@@ -36605,7 +36988,10 @@
    "user_hint": "",
    "description": "Muito ruim: “um clima terrível”. Também indica algo assustador ou muito grave.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001479",
+    "en:000000133"
+   ]
   },
   {
    "id": "pt-BR:en:000001984",
@@ -36698,7 +37084,9 @@
    "description": "Sentindo medo: “estou com medo do escuro”. Também indica preocupação com algo que pode acontecer.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003898"
+   ]
   },
   {
    "id": "pt-BR:en:000001990",
@@ -37500,7 +37888,8 @@
    "description": "A menor quantidade possível.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002452"
+    "en:000002452",
+    "en:000002184"
    ]
   },
   {
@@ -37807,7 +38196,9 @@
    "user_hint": "",
    "description": "Muito antigo: “a Roma antiga”. Também indica coisas de tempos distantes.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000879"
+   ]
   },
   {
    "id": "pt-BR:en:000002064",
@@ -37867,7 +38258,9 @@
    "user_hint": "",
    "description": "Ligado; também online.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001541"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004522"
   },
@@ -37947,7 +38340,8 @@
    "description": "O fim de uma história ou filme.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001034"
+    "en:000001034",
+    "en:000001195"
    ],
    "articles": "o,os"
   },
@@ -38064,7 +38458,9 @@
    "user_hint": "",
    "description": "Pessoa corajosa admirada por grandes feitos.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003496"
+   ],
    "articles": "o,os"
   },
   {
@@ -38510,7 +38906,9 @@
    "user_hint": "",
    "description": "Um lugar por onde se entra; também um item numa lista ou concurso.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003123"
+   ],
    "articles": "a,as"
   },
   {
@@ -38743,7 +39141,9 @@
    "user_hint": "",
    "description": "Título antes do nome de uma mulher, casada ou não.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000184"
+   ]
   },
   {
    "id": "pt-BR:en:000002130",
@@ -39103,7 +39503,9 @@
    "description": "Sentindo forte desagrado: “ficar bravo”. Também indica algo agitado: “mar bravo”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002736"
+   ]
   },
   {
    "id": "pt-BR:en:000002155",
@@ -39255,7 +39657,9 @@
    "description": "Em todos os lugares.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "pt-BR:en:000002166",
@@ -39522,7 +39926,9 @@
    "user_hint": "",
    "description": "Máximo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002043"
+   ],
    "core_status": "search_only"
   },
   {
@@ -40050,7 +40456,9 @@
    "user_hint": "",
    "description": "Que não é real: “documento falso”. Também indica notícia falsa ou imitação.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000221"
+   ]
   },
   {
    "id": "pt-BR:en:000002213",
@@ -40303,7 +40711,9 @@
    "user_hint": "",
    "description": "Tornar conhecido algo que era segredo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002753"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -40492,7 +40902,9 @@
    "description": "Cerca de; não exatamente.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000709"
+   ]
   },
   {
    "id": "pt-BR:en:000002243",
@@ -40533,7 +40945,9 @@
    "user_hint": "",
    "description": "Desacordo ou luta séria.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001348"
+   ],
    "articles": "o,os"
   },
   {
@@ -40752,7 +41166,9 @@
    "description": "Cordial e agradável no trato com os outros, fazendo com que se sintam bem recebidos.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000405"
   },
@@ -40904,7 +41320,10 @@
    "user_hint": "",
    "description": "Pessoa que mora num lugar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005034",
+    "en:000005031"
+   ],
    "core_status": "search_only",
    "forms": [],
    "articles": "o,os",
@@ -41002,7 +41421,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002403"
+    "en:000002403",
+    "en:000001022"
    ]
   },
   {
@@ -42077,7 +42497,9 @@
    "user_hint": "",
    "description": "Muito grande; também um ser enorme das histórias.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "pt-BR:en:000002353",
@@ -42449,7 +42871,10 @@
    "user_hint": "",
    "description": "Muito pequeno: “uma formiga minúscula”. Também indica algo quase invisível, por seu tamanho.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000897",
+    "en:000002351"
+   ]
   },
   {
    "id": "pt-BR:en:000002375",
@@ -42489,7 +42914,9 @@
    "user_hint": "",
    "description": "Triste, mas é assim.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005010"
+   ]
   },
   {
    "id": "pt-BR:en:000002378",
@@ -42625,7 +43052,9 @@
    "user_hint": "",
    "description": "Cheio de luz ou cor intensa: “um quarto brilhante”. Também indica algo inteligente: “uma ideia brilhante”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000935"
+   ]
   },
   {
    "id": "pt-BR:en:000002390",
@@ -42644,7 +43073,9 @@
    "user_hint": "",
    "description": "Que consegue fazer algo bem.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002430"
+   ]
   },
   {
    "id": "pt-BR:en:000002393",
@@ -42713,7 +43144,9 @@
    "description": "Pessoa que compra em uma loja.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005026"
+   ],
    "articles": "o/a,os/as"
   },
   {
@@ -42817,7 +43250,8 @@
    "description": "Não ter sucesso: “reprovar na prova”. Também indica parar de funcionar.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000921"
+    "en:000000921",
+    "en:000003962"
    ]
   },
   {
@@ -42975,7 +43409,9 @@
    "user_hint": "",
    "description": "Sem erros.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004639"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000617"
   },
@@ -43129,7 +43565,8 @@
    "description": "Que não consegue.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000340"
+    "en:000000340",
+    "en:000002390"
    ],
    "core_status": "search_only",
    "family_of": "en:000000340"
@@ -43501,7 +43938,9 @@
    "user_hint": "",
    "description": "País com líder eleito, sem rei.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003662"
+   ],
    "articles": "a,as"
   },
   {
@@ -43683,7 +44122,9 @@
    "user_hint": "",
    "description": "Um perigo; dizer que vai machucar alguém.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001167"
+   ],
    "articles": "a,as"
   },
   {
@@ -43725,7 +44166,9 @@
    "user_hint": "",
    "description": "Escolher alguém oficialmente para um cargo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004507"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -43911,7 +44354,9 @@
    "description": "Atento para evitar perigo ou erros.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005007"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004303"
   },
@@ -44684,7 +45129,9 @@
    "description": "Pessoa convidada para ir à casa de alguém, a um evento ou a um programa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001722"
+   ],
    "articles": "o,os"
   },
   {
@@ -44727,7 +45174,9 @@
    "user_hint": "",
    "description": "Lugar onde se acredita que Deus vive.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000800"
+   ],
    "articles": "o,os"
   },
   {
@@ -45561,7 +46010,9 @@
    "user_hint": "",
    "description": "O fato de ser contra algo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001981"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000002360"
@@ -45658,7 +46109,10 @@
    "user_hint": "",
    "description": "Sensação de felicidade.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000965",
+    "en:000002823"
+   ],
    "articles": "o,os"
   },
   {
@@ -45913,7 +46367,9 @@
    "user_hint": "",
    "description": "Diferente de: “ao contrário de mim”. Também indica o que não é típico de alguém.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004421"
+   ]
   },
   {
    "id": "pt-BR:en:000002614",
@@ -46383,7 +46839,9 @@
    "description": "Muitas vezes: “visitar com frequência”. Também indica a intervalos curtos.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003098"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003597"
   },
@@ -46919,7 +47377,9 @@
    "user_hint": "",
    "description": "Proibir oficialmente: “proibir fumar”. Também indica a regra em si.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001007"
+   ]
   },
   {
    "id": "pt-BR:en:000002675",
@@ -47204,7 +47664,9 @@
    "user_hint": "",
    "description": "Receber dinheiro pelo trabalho.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001118"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -47381,7 +47843,9 @@
    "user_hint": "",
    "description": "Grande felicidade: “chorar de alegria”. Também indica o que traz prazer.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003414"
+   ],
    "articles": "a,as"
   },
   {
@@ -47471,7 +47935,9 @@
    "description": "Não longe: “uma loja perto”. Também indica lugares próximos.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000285"
+   ]
   },
   {
    "id": "pt-BR:en:000002705",
@@ -47493,7 +47959,9 @@
    "user_hint": "",
    "description": "Som alto ou desagradável: “fazer barulho”. Também indica confusão ou agitação.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004120"
+   ],
    "articles": "o,os"
   },
   {
@@ -47621,7 +48089,9 @@
    "user_hint": "",
    "description": "Sensação boa quando a preocupação acaba.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003863"
+   ],
    "articles": "o,os"
   },
   {
@@ -47734,7 +48204,9 @@
    "user_hint": "",
    "description": "Sentimento ruim por algo errado que se fez; também pena, em \"que pena\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004094"
+   ],
    "articles": "a,as"
   },
   {
@@ -48013,7 +48485,10 @@
    "description": "Tranquilo e sem preocupação: “mar calmo”. Também indica pessoa serena, ou período sem agitação.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004617",
+    "en:000002153"
+   ]
   },
   {
    "id": "pt-BR:en:000002737",
@@ -48102,7 +48577,9 @@
    "study_priority": 3447,
    "user_hint": "",
    "description": "Burro (informal, grosseiro).",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "pt-BR:en:000002748",
@@ -48144,7 +48621,9 @@
    "user_hint": "",
    "description": "Que deixa empolgado: “um jogo emocionante”. Também indica algo novo e vibrante.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004616"
+   ]
   },
   {
    "id": "pt-BR:en:000002750",
@@ -48213,7 +48692,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000191"
+    "en:000000191",
+    "en:000002229"
    ]
   },
   {
@@ -48344,7 +48824,9 @@
    "user_hint": "",
    "description": "Parar de fazer algo; deixar um emprego.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000837"
+   ]
   },
   {
    "id": "pt-BR:en:000002765",
@@ -48363,7 +48845,9 @@
    "user_hint": "",
    "description": "Dizer não a algo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001438"
+   ],
    "core_status": null,
    "forms": []
   },
@@ -48575,7 +49059,9 @@
    "user_hint": "",
    "description": "Bonito; interessante.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002105"
   },
@@ -48626,7 +49112,9 @@
    "user_hint": "",
    "description": "Largo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "pt-BR:en:000002780",
@@ -49015,7 +49503,9 @@
    "user_hint": "",
    "description": "O topo de uma montanha; o ponto mais alto.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001937"
+   ],
    "articles": "o,os"
   },
   {
@@ -49057,7 +49547,9 @@
    "user_hint": "",
    "description": "A filha de um rei ou rainha.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001923"
+   ],
    "articles": "a,as"
   },
   {
@@ -49151,7 +49643,9 @@
    "user_hint": "",
    "description": "Responder ou reagir: “responder a uma carta”. Também indica reagir a um tratamento.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000436"
+   ]
   },
   {
    "id": "pt-BR:en:000002816",
@@ -49282,7 +49776,9 @@
    "user_hint": "",
    "description": "Dor.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000002876"
@@ -49327,7 +49823,8 @@
    "description": "Que não se conhece.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000384"
+    "en:000000384",
+    "en:000001491"
    ],
    "core_status": "search_only",
    "family_of": "en:000004422"
@@ -49486,7 +49983,9 @@
    "user_hint": "",
    "description": "De pouca duração ou extensão: “uma pausa curta”, “um caminho curto”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002899"
+   ]
   },
   {
    "id": "pt-BR:en:000002841",
@@ -49577,7 +50076,8 @@
    "description": "Danificar por completo: “destruir uma casa”. Também indica acabar com: “destruir a esperança”.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000932"
+    "en:000000932",
+    "en:000000982"
    ]
   },
   {
@@ -49629,7 +50129,8 @@
    "description": "Que está fora.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002171"
+    "en:000002171",
+    "en:000002960"
    ]
   },
   {
@@ -49649,7 +50150,9 @@
    "user_hint": "",
    "description": "Imaginação; histórias com magia.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001340"
+   ],
    "articles": "a,as"
   },
   {
@@ -49672,7 +50175,9 @@
    "user_hint": "",
    "description": "Pegar rápido: “agarrar uma bolsa”. Também indica conseguir algo rápido: “comer algo rápido”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "pt-BR:en:000002856",
@@ -50040,7 +50545,9 @@
    "user_hint": "",
    "description": "Continuar vivo: “sobreviver a um acidente”. Também indica durar: “a tradição sobrevive”.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000873"
+   ]
   },
   {
    "id": "pt-BR:en:000002878",
@@ -50372,7 +50879,9 @@
    "user_hint": "",
    "description": "Governo do povo, por meio do voto.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003661"
+   ],
    "articles": "a,as"
   },
   {
@@ -50392,7 +50901,9 @@
    "user_hint": "",
    "description": "Com muitos detalhes.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002839"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002582"
   },
@@ -51103,7 +51614,9 @@
    "description": "Pessoa que trabalha para uma empresa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000289"
+   ],
    "forms": [
     {
      "form_id": "en:000002946:f:FEM",
@@ -51300,7 +51813,9 @@
    "user_hint": "",
    "description": "Que está dentro.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002851"
+   ]
   },
   {
    "id": "pt-BR:en:000002963",
@@ -51329,7 +51844,9 @@
    "description": "Levantar algo: “levantar uma caixa”. Também indica suspender uma proibição ou animar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004175"
+   ]
   },
   {
    "id": "pt-BR:en:000002967",
@@ -51514,7 +52031,9 @@
    "user_hint": "",
    "description": "Responder: “responder a uma mensagem”. Também indica a resposta em si.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000436"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000969"
   },
@@ -51538,7 +52057,9 @@
    "user_hint": "",
    "description": "Jogar fora ou remover: “livrar-se de roupas velhas”. Também indica acabar com um problema.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003924"
+   ]
   },
   {
    "id": "pt-BR:en:000002980",
@@ -52794,7 +53315,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000365"
+    "en:000000365",
+    "en:000002639"
    ],
    "core_status": "search_only",
    "family_of": "en:000001736"
@@ -53511,7 +54033,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000004182"
+    "en:000004182",
+    "en:000002114"
    ],
    "articles": "a,as",
    "core_status": "search_only",
@@ -53984,7 +54507,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002610"
+    "en:000002610",
+    "en:000004007"
    ],
    "core_status": "search_only",
    "family_of": "en:000000828"
@@ -54687,7 +55211,10 @@
    "description": "Em nenhum lugar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002163",
+    "en:000001842"
+   ]
   },
   {
    "id": "pt-BR:en:000003172",
@@ -54985,7 +55512,9 @@
    "description": "Estação do ano depois do verão.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001252"
+   ],
    "articles": "o,os"
   },
   {
@@ -55821,7 +56350,9 @@
    "description": "Algo que se comprou; o ato de comprar.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001076"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000000458"
@@ -56026,7 +56557,9 @@
    "description": "Ajuda ou incentivo dado a alguém.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002596"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000000266"
@@ -57096,7 +57629,9 @@
    "description": "Que não é novo; já teve dono: \"carro usado\".",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000063"
+   ]
   },
   {
    "id": "pt-BR:en:000003207",
@@ -57420,7 +57955,10 @@
    "description": "Adeus, de modo informal: “tchau, até mais!”. Usado entre amigos e conhecidos.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001907",
+    "en:000000206"
+   ]
   },
   {
    "id": "pt-BR:en:000003222",
@@ -58774,7 +59312,9 @@
    "description": "Galinha macho.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004546"
+   ],
    "articles": "o,os"
   },
   {
@@ -59114,7 +59654,9 @@
    "description": "Forma escura feita quando algo bloqueia a luz.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000449"
+   ],
    "articles": "a,as"
   },
   {
@@ -59221,7 +59763,9 @@
    "description": "Com bom sabor: “um bolo gostoso”. Também indica algo agradável: “uma conversa gostosa”.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001887"
   },
@@ -59242,7 +59786,10 @@
    "description": "Muito desagradável de ver, cheirar ou provar.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004532",
+    "en:000003312"
+   ]
   },
   {
    "id": "pt-BR:en:000003314",
@@ -61285,7 +61832,8 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [
-    "en:000003864"
+    "en:000003864",
+    "en:000002697"
    ],
    "articles": "a,as",
    "core_status": "search_only",
@@ -61370,7 +61918,9 @@
    "description": "Capacidade de enfrentar o perigo ou o medo.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001150"
+   ],
    "articles": "a,as"
   },
   {
@@ -61564,7 +62114,9 @@
    "description": "Velho; pessoas mais velhas.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000351"
+   ]
   },
   {
    "id": "pt-BR:en:000003428",
@@ -62645,7 +63197,9 @@
    "description": "Unir tecidos com agulha e linha.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004062"
+   ]
   },
   {
    "id": "pt-BR:en:000003481",
@@ -62974,7 +63528,9 @@
    "description": "O personagem mau de uma história.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002076"
+   ],
    "articles": "o,os"
   },
   {
@@ -63056,7 +63612,9 @@
    "description": "Homem das histórias com poderes mágicos.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003501"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000001760"
@@ -63078,7 +63636,9 @@
    "description": "Mulher das histórias com poderes mágicos.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003500"
+   ],
    "articles": "a,as"
   },
   {
@@ -63180,7 +63740,9 @@
    "description": "O que se faz a alguém porque errou.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001350"
+   ],
    "articles": "o,os"
   },
   {
@@ -63320,7 +63882,9 @@
    "description": "Muita água cobrindo terra normalmente seca.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004113"
+   ],
    "articles": "a,as"
   },
   {
@@ -63784,7 +64348,9 @@
    "description": "A parte no fim do corpo de um animal.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000278"
+   ],
    "articles": "a,as"
   },
   {
@@ -63986,7 +64552,9 @@
    "description": "Som alto e agudo emitido com a voz.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003547"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000004625"
@@ -64008,7 +64576,9 @@
    "description": "Falar bem baixinho.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003546"
+   ],
    "articles": "o,os"
   },
   {
@@ -64466,7 +65036,9 @@
    "description": "A operação matemática de multiplicar.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001416"
+   ],
    "articles": "a,as"
   },
   {
@@ -65208,7 +65780,9 @@
    "description": "A mudança de líquido para gás.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003608"
+   ],
    "articles": "a,as"
   },
   {
@@ -65228,7 +65802,9 @@
    "description": "A mudança de gás para líquido.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003607"
+   ],
    "articles": "a,as"
   },
   {
@@ -65248,7 +65824,9 @@
    "description": "A mudança de líquido para sólido pelo frio.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003610"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000003127"
@@ -65270,7 +65848,9 @@
    "description": "A mudança de sólido para líquido pelo calor.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003609"
+   ],
    "articles": "o,os"
   },
   {
@@ -66288,7 +66868,9 @@
    "description": "Governo de um só governante com poder total.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002898"
+   ],
    "articles": "a,as"
   },
   {
@@ -66308,7 +66890,9 @@
    "description": "Sistema de governo comandado por um rei ou rainha.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002456"
+   ],
    "articles": "a,as"
   },
   {
@@ -66388,7 +66972,9 @@
    "description": "Chegar para viver em um novo país.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003668"
+   ],
    "articles": "a,as"
   },
   {
@@ -66408,7 +66994,9 @@
    "description": "Deixar o seu país para morar em outro.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003667"
+   ],
    "articles": "a,as"
   },
   {
@@ -67152,7 +67740,9 @@
    "description": "A região em volta do Polo Norte.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003706"
+   ]
   },
   {
    "id": "pt-BR:en:000003706",
@@ -67171,7 +67761,9 @@
    "description": "O continente em volta do Polo Sul.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003705"
+   ],
    "core_status": "search_only"
   },
   {
@@ -67191,7 +67783,9 @@
    "description": "Das regiões quentes perto do equador.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003709"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003703"
   },
@@ -67233,7 +67827,9 @@
    "description": "Das regiões perto dos polos.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003707"
+   ]
   },
   {
    "id": "pt-BR:en:000003710",
@@ -67292,7 +67888,9 @@
    "description": "Com muita chuva.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005040"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001975"
   },
@@ -67313,7 +67911,9 @@
    "description": "Quente e molhado (falando do ar).",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001820"
+   ]
   },
   {
    "id": "pt-BR:en:000003714",
@@ -69524,7 +70124,9 @@
    "description": "Animal que come só plantas.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003824"
+   ],
    "articles": "o,os"
   },
   {
@@ -69544,7 +70146,9 @@
    "description": "Animal que come carne.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003823"
+   ],
    "articles": "o,os"
   },
   {
@@ -69744,7 +70348,9 @@
    "description": "O corte de florestas.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003835"
+   ],
    "articles": "o,os"
   },
   {
@@ -69764,7 +70370,9 @@
    "description": "Plantar árvores onde havia floresta cortada.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003834"
+   ],
    "articles": "o,os"
   },
   {
@@ -69868,7 +70476,9 @@
    "description": "Ato de colher as plantações.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003841"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000004216"
@@ -69890,7 +70500,9 @@
    "description": "Pôr plantas ou sementes na terra.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003840"
+   ],
    "articles": "o,os"
   },
   {
@@ -70341,7 +70953,9 @@
    "description": "Sensação de preocupação e nervosismo.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002713"
+   ],
    "articles": "a,as"
   },
   {
@@ -70816,7 +71430,9 @@
    "description": "Trabalhar junto para criar algo.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001266"
+   ],
    "articles": "a,as"
   },
   {
@@ -71071,7 +71687,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003899"
+    "en:000003899",
+    "en:000001989"
    ],
    "core_status": "search_only",
    "family_of": "en:000003418"
@@ -71156,7 +71773,9 @@
    "description": "Que acredita em ideais.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004159"
+   ]
   },
   {
    "id": "pt-BR:en:000003903",
@@ -71242,7 +71861,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003905"
+    "en:000003905",
+    "en:000001205"
    ]
   },
   {
@@ -71304,7 +71924,9 @@
    "description": "Que chega na hora.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000439"
+   ]
   },
   {
    "id": "pt-BR:en:000003910",
@@ -71346,7 +71968,9 @@
    "description": "Útil em situações reais.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004162"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000901"
   },
@@ -71582,7 +72206,9 @@
    "description": "Ficar com algo, sem dar nem jogar fora.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002979"
+   ]
   },
   {
    "id": "pt-BR:en:000003925",
@@ -71640,7 +72266,9 @@
    "description": "Amigável e atencioso com os outros.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004442"
+   ]
   },
   {
    "id": "pt-BR:en:000003929",
@@ -71716,7 +72344,9 @@
    "description": "Amigável e que gosta de estar com os outros.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004073"
+   ]
   },
   {
    "id": "pt-BR:en:000003934",
@@ -71755,7 +72385,9 @@
    "description": "Que não é casado.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000963"
+   ]
   },
   {
    "id": "pt-BR:en:000003937",
@@ -72070,7 +72702,9 @@
    "description": "Guardar dinheiro para depois.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001118"
+   ]
   },
   {
    "id": "pt-BR:en:000003954",
@@ -72222,7 +72856,9 @@
    "user_hint": "",
    "description": "Ser aprovado em uma prova.",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002402"
+   ],
    "part_of_speech": "v"
   },
   {
@@ -72300,7 +72936,9 @@
    "description": "Pedir um preço por algo.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000376"
+   ]
   },
   {
    "id": "pt-BR:en:000003967",
@@ -73015,7 +73653,9 @@
    "description": "Sólido e difícil de mover.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003140"
+   ]
   },
   {
    "id": "pt-BR:en:000004008",
@@ -73412,7 +74052,9 @@
    "description": "Período de descanso longe do trabalho ou da escola.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000112"
+   ],
    "articles": "as,as"
   },
   {
@@ -74008,7 +74650,9 @@
    "description": "Separar algo puxando.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003480"
+   ]
   },
   {
    "id": "pt-BR:en:000004063",
@@ -74205,7 +74849,9 @@
    "description": "Nervoso com outras pessoas.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003933"
+   ]
   },
   {
    "id": "pt-BR:en:000004074",
@@ -74246,7 +74892,9 @@
    "description": "A ausência de luz.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000449"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000000935"
@@ -74634,7 +75282,9 @@
    "description": "Sensação de satisfação por conquistas.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002720"
+   ],
    "articles": "o,os"
   },
   {
@@ -75027,7 +75677,9 @@
    "description": "Longo período sem chuva.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003513"
+   ],
    "articles": "a,as",
    "core_status": "search_only",
    "family_of": "en:000004453"
@@ -75171,7 +75823,9 @@
    "description": "A ausência de som.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002705"
+   ],
    "articles": "o,os",
    "core_status": "search_only",
    "family_of": "en:000002228"
@@ -75950,7 +76604,9 @@
    "description": "Que vê as coisas como são.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003902"
+   ]
   },
   {
    "id": "pt-BR:en:000004160",
@@ -76009,7 +76665,9 @@
    "description": "Baseado na teoria, não na prática.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003911"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001377"
   },
@@ -76028,7 +76686,9 @@
    "english_id": "en:000004163",
    "english_sense_id": null,
    "description_en": "A brother who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004164"
+   ],
    "study_priority": 3157,
    "novrev_status": "reviewed",
    "text": "irmão mais velho",
@@ -76052,7 +76712,9 @@
    "english_id": "en:000004164",
    "english_sense_id": null,
    "description_en": "A brother who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004163"
+   ],
    "study_priority": 3158,
    "novrev_status": "reviewed",
    "text": "irmão mais novo",
@@ -76076,7 +76738,9 @@
    "english_id": "en:000004165",
    "english_sense_id": null,
    "description_en": "A sister who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004166"
+   ],
    "study_priority": 3159,
    "novrev_status": "reviewed",
    "text": "irmã mais velha",
@@ -76100,7 +76764,9 @@
    "english_id": "en:000004166",
    "english_sense_id": null,
    "description_en": "A sister who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004165"
+   ],
    "study_priority": 3160,
    "novrev_status": "reviewed",
    "text": "irmã mais nova",
@@ -76305,7 +76971,8 @@
    "part_of_speech": "v",
    "level": "A2",
    "antonyms": [
-    "en:000001800"
+    "en:000001800",
+    "en:000002963"
    ],
    "novrev_status": "reviewed",
    "t7_key": "lower-verb",
@@ -76685,7 +77352,9 @@
    "id": "pt-BR:en:000004192",
    "english_id": "en:000004192",
    "english_sense_id": null,
-   "antonyms": [],
+   "antonyms": [
+    "en:000000709"
+   ],
    "novrev_status": "reviewed",
    "t7_key": "about-amount",
    "forms": [],
@@ -76787,7 +77456,9 @@
    "description": "Trazer de volta à memória um nome, uma informação ou algo que aconteceu.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000895"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -77126,7 +77797,9 @@
    "description": "Ser derrotado numa partida, disputa ou eleição.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000393"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -78613,7 +79286,9 @@
    "description": "O quanto as pessoas querem comprar algo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004512"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [
     "procura"
@@ -79427,7 +80102,9 @@
    "description": "Histórias inventadas, que não são verdadeiras.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004337"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "articles": "a,as"
@@ -79446,7 +80123,9 @@
    "description": "Textos sobre fatos reais e acontecimentos verdadeiros.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004336"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "articles": "a,as"
@@ -80903,7 +81582,10 @@
    "description": "De pouca largura, de um lado ao outro.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001143",
+    "en:000002779"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81015,7 +81697,9 @@
    "description": "Parecido com outra coisa.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002613"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81051,7 +81735,9 @@
    "description": "Ter um emprego ou fazer o seu trabalho.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004461"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81105,7 +81791,9 @@
    "description": "Sentir um afeto forte por alguém ou algo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000780"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81123,7 +81811,9 @@
    "description": "Que não está fechado; pronto para entrar ou usar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001292"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "core_status": "search_only",
@@ -81363,7 +82053,9 @@
    "description": "Diminuir uma quantidade, como em “reduzir custos”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000848"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81399,7 +82091,9 @@
    "description": "Que trata os outros com crueldade.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003928"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81711,7 +82405,9 @@
    "description": "Entrar em um avião, navio ou trem.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81747,7 +82443,9 @@
    "description": "Parar de trabalhar ou de se mexer para relaxar.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004423"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -81765,7 +82463,9 @@
    "description": "Descer até o chão, como faz um avião.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001791"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -82113,7 +82813,9 @@
    "description": "Crença de que alguém é honesto e confiável.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001298"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "articles": "a,as",
@@ -82246,7 +82948,9 @@
    "description": "Não ter o bastante de algo.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000018"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -82282,7 +82986,10 @@
    "description": "Não ter certeza de que algo é verdade.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000754",
+    "en:000000276"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -82377,7 +83084,9 @@
    "description": "Dividir ou afastar coisas.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001966"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -82596,7 +83305,9 @@
    "description": "Fazer alguém perder o emprego.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002472"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": []
   },
@@ -82689,7 +83400,9 @@
    "description": "Quantidade de algo guardada para ser usada.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004293"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "articles": "o,os"
@@ -82825,7 +83538,9 @@
    "user_hint": "",
    "description": "Fazer um aparelho, uma luz ou uma máquina começar a funcionar: “ligar a TV”, “acender a luz”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004519"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1070,
@@ -82851,7 +83566,9 @@
    "user_hint": "",
    "description": "Fazer um aparelho, uma luz ou uma máquina parar de funcionar: “desligar o celular”, “apagar a luz”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004518"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1071,
@@ -83088,7 +83805,9 @@
    "user_hint": "",
    "description": "Que trata os outros com respeito e boas maneiras.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1080,
@@ -83115,7 +83834,10 @@
    "user_hint": "",
    "description": "Que fala ou age sem respeito com os outros.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004528",
+    "en:000002261"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1081,
@@ -83165,7 +83887,9 @@
    "user_hint": "",
    "description": "Com gosto forte e desagradável, como o do café sem açúcar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001287"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1083,
@@ -83191,7 +83915,9 @@
    "user_hint": "",
    "description": "Muito bom de comer ou beber.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1084,
@@ -83371,7 +84097,9 @@
    "user_hint": "",
    "description": "Tirar o que está escrito ou desenhado.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000977"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1091,
@@ -83551,7 +84279,9 @@
    "user_hint": "",
    "description": "Ave fêmea que bota ovos.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003290"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1098,
@@ -85320,7 +86050,9 @@
    "user_hint": "",
    "description": "Sem vontade, porque não há nada interessante para fazer.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001158"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1167,
@@ -85346,7 +86078,10 @@
    "user_hint": "",
    "description": "Que não tem graça e cansa: “um filme chato”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001050",
+    "en:000002749"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1168,
@@ -85372,7 +86107,9 @@
    "user_hint": "",
    "description": "Preocupado ou com medo antes de algo importante.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002736"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1169,
@@ -85503,7 +86240,10 @@
    "user_hint": "",
    "description": "Que não é bonito de ver.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000583",
+    "en:000002777"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1174,
@@ -85553,7 +86293,9 @@
    "user_hint": "",
    "description": "Fazer algo rápido porque falta tempo: “corre, estamos atrasados”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000434"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1176,
@@ -85603,7 +86345,9 @@
    "user_hint": "",
    "description": "Meio da noite, às 24 horas.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004627"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1178,
@@ -85628,7 +86372,9 @@
    "user_hint": "",
    "description": "As 12 horas do dia.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004626"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1179,
@@ -85653,7 +86399,10 @@
    "user_hint": "",
    "description": "Deixar a casa para passear ou se divertir: “sair à noite”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001596",
+    "en:000004629"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1180,
@@ -85679,7 +86428,9 @@
    "user_hint": "",
    "description": "Vir de novo ao lugar de onde saiu: “volto já”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004628"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1181,
@@ -85705,7 +86456,10 @@
    "user_hint": "",
    "description": "Sair de um ônibus, trem ou carro.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004646",
+    "en:000004459"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1182,
@@ -85731,7 +86485,9 @@
    "user_hint": "",
    "description": "Ir para baixo: “descer a escada”. Também diminuir: “o preço desceu”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001609"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1183,
@@ -85757,7 +86513,9 @@
    "user_hint": "",
    "description": "Parar de dormir.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000926"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1184,
@@ -85781,7 +86539,9 @@
    "user_hint": "",
    "description": "Terminar uma ligação de telefone.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000277"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1185,
@@ -85833,7 +86593,9 @@
    "user_hint": "",
    "description": "Começar a viver, saindo da barriga da mãe.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000873"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1187,
@@ -85860,7 +86622,9 @@
    "user_hint": "",
    "description": "Região fora da cidade, com sítios e plantações.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000209"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1188,
@@ -85939,7 +86703,10 @@
    "user_hint": "",
    "description": "De modo ruim: “dormi mal”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002419",
+    "en:000000097"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1191,
@@ -86022,7 +86789,9 @@
    "user_hint": "",
    "description": "Fazer uma doença ou ferida passar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001190"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1194,
@@ -86126,7 +86895,9 @@
    "user_hint": "",
    "description": "Entrar num ônibus, trem ou avião: “embarcar no trem”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1198,
@@ -86843,7 +87614,9 @@
    "user_hint": "",
    "description": "Usado com negação: “não gosto muito”, “não é muito caro”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000102"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1225,
@@ -86950,7 +87723,9 @@
    "user_hint": "",
    "description": "Lugar longe de quem fala e de quem ouve: “o banheiro é lá”.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000107"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 1229,
@@ -87609,7 +88384,9 @@
    "user_hint": "",
    "description": "Que não está feliz; que se sente triste ou incomodado com a vida.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000427"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -87632,7 +88409,9 @@
    "user_hint": "",
    "description": "De modo feliz, com alegria e contentamento.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005016"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -87656,7 +88435,9 @@
    "user_hint": "",
    "description": "Que não faz bem à saúde, como uma comida ou um hábito ruins para o corpo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001626"
+   ]
   },
   {
    "id": "pt-BR:en:000005004",
@@ -87700,7 +88481,9 @@
    "user_hint": "",
    "description": "Que não consegue esperar com calma e quer que as coisas aconteçam logo.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001733"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001733"
   },
@@ -87723,7 +88506,9 @@
    "user_hint": "",
    "description": "Que não é honesto; que mente ou engana os outros.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001864"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001864"
   },
@@ -87747,7 +88532,9 @@
    "user_hint": "",
    "description": "Que não presta atenção e comete erros por falta de cuidado.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002480"
+   ]
   },
   {
    "id": "pt-BR:en:000005008",
@@ -87768,7 +88555,9 @@
    "user_hint": "",
    "description": "Que não serve para nada; que não tem utilidade.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001936"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000147"
   },
@@ -87791,7 +88580,9 @@
    "user_hint": "",
    "description": "Que tem azar; a quem as coisas ruins acontecem com frequência.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001730"
+   ]
   },
   {
    "id": "pt-BR:en:000005010",
@@ -87812,7 +88603,9 @@
    "user_hint": "",
    "description": "Por boa sorte; por acaso, de um jeito que acabou bem.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002377"
+   ]
   },
   {
    "id": "pt-BR:en:000005011",
@@ -87833,7 +88626,9 @@
    "user_hint": "",
    "description": "Que não está completo; a que faltam algumas partes.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000797"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000797"
   },
@@ -87856,7 +88651,9 @@
    "user_hint": "",
    "description": "Que não é regular; que não acontece sempre no mesmo ritmo ou do mesmo jeito.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001171"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001171"
   },
@@ -87879,7 +88676,9 @@
    "user_hint": "",
    "description": "Que ninguém esperava; que aparece de surpresa.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001132"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -87902,7 +88701,9 @@
    "user_hint": "",
    "description": "Deixar de ser visto; sair de onde estava e não ser mais encontrado.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001440"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001440"
   },
@@ -87946,7 +88747,9 @@
    "user_hint": "",
    "description": "De modo triste, com tristeza.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005002"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001501"
   },
@@ -88174,7 +88977,9 @@
    "user_hint": "",
    "description": "Pessoa que vende produtos, em loja ou na rua.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002395"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -88289,7 +89094,9 @@
    "user_hint": "",
    "description": "Pessoa que vai a um lugar ou à casa de alguém para visitar.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "pt-BR:en:000005032",
@@ -88353,7 +89160,9 @@
    "user_hint": "",
    "description": "Pessoa que viaja para conhecer lugares, por diversão.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "pt-BR:en:000005035",
@@ -88458,7 +89267,9 @@
    "user_hint": "",
    "description": "Com muitas nuvens no céu, sem sol aparecendo.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005040"
+   ]
   },
   {
    "id": "pt-BR:en:000005040",
@@ -88479,7 +89290,10 @@
    "user_hint": "",
    "description": "Com muito sol e céu claro.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005039",
+    "en:000003712"
+   ]
   },
   {
    "id": "pt-BR:en:000005041",

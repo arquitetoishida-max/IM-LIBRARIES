@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "中文 — 词汇",
- "version": "2.9.0",
+ "version": "2.10.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -50,7 +50,8 @@
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 216 expression/composite entries retired and moved to zh-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
   "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+17 membros, 11 famílias novas; 0 membros errados removidos). Nada apagado.",
-  "2.9.0: passada 4 das famílias — 41 palavras novas (15 entram direto em famílias), 8 substituições por uso real (campo marks por posição, com nota). Nada apagado."
+  "2.9.0: passada 4 das famílias — 41 palavras novas (15 entram direto em famílias), 8 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
+  "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado."
  ],
  "entries": [
   {
@@ -88,7 +89,9 @@
    "description": "用在地点前，表示到达的目的地，如“到学校去”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000024"
+   ]
   },
   {
    "id": "zh:en:000000003",
@@ -264,7 +267,9 @@
    "description": "指离说话人较远或上文已经提到的人或事物。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000013"
+   ]
   },
   {
    "id": "zh:en:000000009",
@@ -411,7 +416,9 @@
    "description": "表示和某人一起做事：“跟朋友出门”。也引出对象：“跟他说”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000185"
+   ]
   },
   {
    "id": "zh:en:000000013",
@@ -448,7 +455,9 @@
    "description": "指离说话人较近或当前谈到的人、事物或情况。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000008"
+   ]
   },
   {
    "id": "zh:en:000000015",
@@ -558,7 +567,9 @@
    "description": "拥有某物，或有家人、时间、能力等。如“我有一本书”“他有两个孩子”。表示存在时也可用“有”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004488"
+   ]
   },
   {
    "id": "zh:en:000000019",
@@ -771,7 +782,9 @@
    "description": "表示起点或来源：“从北京来”。也表示时间起点：“从九点开始”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000002"
+   ]
   },
   {
    "id": "zh:en:000000025",
@@ -943,7 +956,9 @@
    "description": "指范围里的全部，没有例外：“所有人”。说“都”时放在动词前：“都来了”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001217"
+   ]
   },
   {
    "id": "zh:en:000000031",
@@ -1009,7 +1024,9 @@
    "description": "属于他的。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000056"
+   ]
   },
   {
    "id": "zh:en:000000033",
@@ -1426,7 +1443,9 @@
    "description": "从里面到外面：“出去”。也表示离开当前的地方：“出门”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000081"
+   ]
   },
   {
    "id": "zh:en:000000044",
@@ -1737,7 +1756,9 @@
    "description": "属于她的。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000032"
+   ]
   },
   {
    "id": "zh:en:000000057",
@@ -1947,7 +1968,8 @@
    "description": "刚做出或刚买的，不旧：“新手机”。也指不熟悉的：“新同学”。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003206"
    ]
   },
   {
@@ -2484,7 +2506,9 @@
    "description": "指男性，作宾语（“叫他”）。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000124"
+   ]
   },
   {
    "id": "zh:en:000000081",
@@ -2522,7 +2546,9 @@
    "description": "进入某物里面：“进房间”。也表示变成：“变成”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000043"
+   ]
   },
   {
    "id": "zh:en:000000082",
@@ -2921,7 +2947,9 @@
    "description": "指离说话者较近或刚提到的一些人或事物。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000128"
+   ]
   },
   {
    "id": "zh:en:000000093",
@@ -3055,7 +3083,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000154"
+    "en:000000154",
+    "en:000000455"
    ]
   },
   {
@@ -3095,7 +3124,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000004639"
    ],
    "core_status": "search_only",
    "family_of": "en:000003200"
@@ -3197,7 +3227,9 @@
    "description": "表示数量或用量大，既可说“很多水”，也可说“很多书”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000404"
+   ]
   },
   {
    "id": "zh:en:000000102",
@@ -3234,7 +3266,9 @@
    "description": "放在形容词或动词前，表示程度高，如“很大”“很好”“很喜欢”。口语中很常用。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004673"
+   ]
   },
   {
    "id": "zh:en:000000103",
@@ -3423,7 +3457,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000055"
+    "en:000000055",
+    "en:000004677"
    ]
   },
   {
@@ -3531,7 +3566,9 @@
    "description": "正确，没有错。如“你说得对”“答案对了”。也可表示同意，如“对，就是这样”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "zh:en:000000112",
@@ -3570,7 +3607,10 @@
    "description": "为了赚钱或完成任务做的事，也指职业或工作的地方。如“我的工作很忙”“去上班”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004029",
+    "en:000000574"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004423"
   },
@@ -3906,7 +3946,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000177"
+    "en:000000177",
+    "en:000000080"
    ]
   },
   {
@@ -4018,7 +4059,9 @@
    "description": "指较远或先前已经提到的一些人或事物。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000092"
+   ]
   },
   {
    "id": "zh:en:000000129",
@@ -4050,7 +4093,9 @@
    "user_hint": "",
    "description": "一个人活着的时间；生活，生命。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000371"
+   ]
   },
   {
    "id": "zh:en:000000130",
@@ -4172,7 +4217,9 @@
    "description": "用来称赞人或事物很出色，也可以表示对某件事很满意。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "zh:en:000000134",
@@ -4675,7 +4722,9 @@
    "description": "两个都。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001731"
+   ]
   },
   {
    "id": "zh:en:000000152",
@@ -5134,7 +5183,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000192"
+    "en:000000192",
+    "en:000001916"
    ]
   },
   {
@@ -5431,7 +5481,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000124"
+    "en:000000124",
+    "en:000001461"
    ]
   },
   {
@@ -5608,7 +5659,9 @@
    "description": "紧接着这个之后的：“下一站”。也指下次：“下次见”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001059"
+   ]
   },
   {
    "id": "zh:en:000000183",
@@ -5671,7 +5724,10 @@
    "user_hint": "",
    "description": "放在男士姓后面的称呼：“王先生”。也指丈夫或老师。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001337",
+    "en:000002129"
+   ]
   },
   {
    "id": "zh:en:000000185",
@@ -5708,7 +5764,9 @@
    "description": "没有某物。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000012"
+   ]
   },
   {
    "id": "zh:en:000000186",
@@ -6360,7 +6418,9 @@
    "description": "从原先所在的地方走开，或与某人、某地拉开距离。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "zh:en:000000207",
@@ -6468,7 +6528,9 @@
    "description": "人口众多的大型居住地。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004636"
+   ]
   },
   {
    "id": "zh:en:000000211",
@@ -6490,7 +6552,10 @@
    "user_hint": "",
    "description": "数量很大，比如“很多书”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001618",
+    "en:000000404"
+   ]
   },
   {
    "id": "zh:en:000000212",
@@ -6746,7 +6811,9 @@
    "user_hint": "",
    "description": "真实存在，不是假的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002212"
+   ]
   },
   {
    "id": "zh:en:000000223",
@@ -7667,7 +7734,9 @@
    "description": "看文字并理解它的意思。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000977"
+   ]
   },
   {
    "id": "zh:en:000000259",
@@ -7945,7 +8014,9 @@
    "user_hint": "",
    "description": "把某事物算作其中一部分。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000985"
+   ]
   },
   {
    "id": "zh:en:000000269",
@@ -8054,7 +8125,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000000837"
    ]
   },
   {
@@ -8155,7 +8227,9 @@
    "description": "认为某事是真的。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "zh:en:000000277",
@@ -8193,7 +8267,9 @@
    "description": "用电话联系某人或某处。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004633"
+   ]
   },
   {
    "id": "zh:en:000000278",
@@ -8227,7 +8303,9 @@
    "description": "身体的上部，有脸和大脑。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003536"
+   ]
   },
   {
    "id": "zh:en:000000280",
@@ -8250,7 +8328,9 @@
    "user_hint": "",
    "description": "整个国家的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000420"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001365"
   },
@@ -8356,7 +8436,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000495"
+    "en:000000495",
+    "en:000002704"
    ]
   },
   {
@@ -8498,7 +8579,9 @@
    "description": "做一次尝试。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002946"
+   ]
   },
   {
    "id": "zh:en:000000291",
@@ -8636,7 +8719,9 @@
    "description": "过一段时间之后。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000352"
+   ]
   },
   {
    "id": "zh:en:000000295",
@@ -9077,7 +9162,10 @@
    "user_hint": "",
    "description": "针对整体而不涉及细节。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000974",
+    "en:000001058"
+   ]
   },
   {
    "id": "zh:en:000000314",
@@ -9167,7 +9255,9 @@
    "user_hint": "",
    "description": "紧接着出现的：“下面的内容”。也指接下来的：“第二天”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001059"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000722"
   },
@@ -9230,7 +9320,9 @@
    "user_hint": "",
    "description": "互相在一起，共同做某事。如“我们一起去”。也用来邀请，如“一起吃饭吧”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001675"
+   ]
   },
   {
    "id": "zh:en:000000320",
@@ -9647,7 +9739,9 @@
    "user_hint": "",
    "description": "身体和精神的状况。如“身体健康”“保持健康”。也指没有生病的状态。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001296"
+   ]
   },
   {
    "id": "zh:en:000000334",
@@ -9980,7 +10074,9 @@
    "user_hint": "",
    "description": "属于某个地区的：“本地人”。也指当地的特色：“本地菜”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001154"
+   ]
   },
   {
    "id": "zh:en:000000347",
@@ -10159,7 +10255,8 @@
    "description": "年纪小，处于人生早期。如“年轻人”“她很年轻”。也可表示看起来或感觉很年轻。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003427"
    ]
   },
   {
@@ -10191,7 +10288,9 @@
    "user_hint": "",
    "description": "从现在往前推的一段时间。如“两天前”“三年前”。也可以说“以前”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000294"
+   ]
   },
   {
    "id": "zh:en:000000353",
@@ -10282,7 +10381,9 @@
    "description": "和某人用语言交流。如“和朋友说话”“他说话很慢”。也指开口表达。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "zh:en:000000356",
@@ -10512,7 +10613,9 @@
    "description": "指人的思考能力或思路，如“头脑清楚”。也可指带头的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000368"
+   ]
   },
   {
    "id": "zh:en:000000365",
@@ -10579,7 +10682,9 @@
    "description": "只涉及一个人或一件东西，强调是一个个体。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001243"
+   ]
   },
   {
    "id": "zh:en:000000367",
@@ -10648,7 +10753,9 @@
    "description": "人从头到脚的整体。如“身体好”“锻炼身体”。也指健康状况。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000364"
+   ]
   },
   {
    "id": "zh:en:000000370",
@@ -10710,7 +10817,8 @@
    "description": "生命的终结。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001709"
+    "en:000001709",
+    "en:000000129"
    ]
   },
   {
@@ -10846,7 +10954,9 @@
    "description": "为商品或服务把应付的钱交给对方。如“付钱”“付账”。也可以说“支付”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003966"
+   ]
   },
   {
    "id": "zh:en:000000377",
@@ -11306,7 +11416,8 @@
    "description": "在比赛或竞争中取得第一，或打败对手。如“赢了比赛”“他赢了我”。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000850"
+    "en:000000850",
+    "en:000004215"
    ]
   },
   {
@@ -11346,7 +11457,10 @@
    "description": "不正确，有错误。如“答案错了”“拨错号码”。也指不对的行为。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000111",
+    "en:000001653"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002128"
   },
@@ -11644,7 +11758,10 @@
    "user_hint": "",
    "description": "一小块或一点点的量。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000101",
+    "en:000000211"
+   ]
   },
   {
    "id": "zh:en:000000405",
@@ -12003,7 +12120,9 @@
    "user_hint": "",
    "description": "几个国家之间的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000280"
+   ]
   },
   {
    "id": "zh:en:000000422",
@@ -12168,7 +12287,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001501"
+    "en:000001501",
+    "en:000005001"
    ]
   },
   {
@@ -12316,7 +12436,9 @@
    "description": "留在原地，直到某事发生。如“等车”“请等一下”。也可表示期待某事。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004624"
+   ]
   },
   {
    "id": "zh:en:000000435",
@@ -12389,7 +12511,10 @@
    "description": "为了得到答案或消息，向别人提出问题。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002815",
+    "en:000002977"
+   ]
   },
   {
    "id": "zh:en:000000437",
@@ -12486,7 +12611,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000342"
+    "en:000000342",
+    "en:000003909"
    ]
   },
   {
@@ -12747,7 +12873,10 @@
    "description": "使眼睛能看见事物的亮光，也可指日光、灯光等。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004075",
+    "en:000003307"
+   ]
   },
   {
    "id": "zh:en:000000450",
@@ -12954,7 +13083,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000431"
+    "en:000000431",
+    "en:000000096"
    ]
   },
   {
@@ -13672,7 +13802,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002597"
+    "en:000002597",
+    "en:000001618"
    ]
   },
   {
@@ -13704,7 +13835,9 @@
    "user_hint": "",
    "description": "燃烧产生的火焰和热量。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001048"
+   ]
   },
   {
    "id": "zh:en:000000483",
@@ -14351,7 +14484,9 @@
    "user_hint": "",
    "description": "最后的，在末尾的：“最后一场”。也表示最终决定：“最终的结果”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001910"
+   ]
   },
   {
    "id": "zh:en:000000508",
@@ -16036,7 +16171,9 @@
    "user_hint": "",
    "description": "为放松而停下来。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000112"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004461"
   },
@@ -16210,7 +16347,9 @@
    "user_hint": "",
    "description": "非常好看，令人感到愉快。如“美丽的风景”“她很美丽”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001773"
   },
@@ -16872,7 +17011,9 @@
    "user_hint": "",
    "description": "经常发生；许多人共有。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001736"
+   ]
   },
   {
    "id": "zh:en:000000611",
@@ -16945,7 +17086,9 @@
    "description": "负责指挥一个团队或一项工作，决定行动方向。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000722"
+   ]
   },
   {
    "id": "zh:en:000000615",
@@ -17357,7 +17500,9 @@
    "description": "用手拿住，抓在手里。如“手里拿着书”“请拿好”。也可表示保持。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "zh:en:000000633",
@@ -17726,7 +17871,9 @@
    "description": "把东西弄成碎片，或使它不能使用。如“打破杯子”“手机坏了”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001790"
+   ]
   },
   {
    "id": "zh:en:000000648",
@@ -19160,7 +19307,10 @@
    "description": "情况、时间或数量恰好合适或吻合，如“正好三点”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002242",
+    "en:000004192"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002901"
   },
@@ -19510,7 +19660,9 @@
    "description": "在某人或某物后面行走，或按别人的做法去做。如“跟我来”“跟着他走”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000614"
+   ]
   },
   {
    "id": "zh:en:000000724",
@@ -19718,7 +19870,9 @@
    "description": "帮助人或动物脱离危险：“救人”。也指节省：“省钱”，保存：“保存文件”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000824"
+   ]
   },
   {
    "id": "zh:en:000000731",
@@ -19755,7 +19909,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001320"
+    "en:000001320",
+    "en:000001495"
    ]
   },
   {
@@ -20407,7 +20562,9 @@
    "description": "相信某人诚实可靠：“信任朋友”。也指相信某事物可以依靠：“信任这个方法”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004490"
+   ]
   },
   {
    "id": "zh:en:000000756",
@@ -20565,7 +20722,9 @@
    "description": "对母亲的亲切称呼。如“妈妈，我回来了”。孩子常用来称呼自己的母亲。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001148"
+   ]
   },
   {
    "id": "zh:en:000000764",
@@ -21045,7 +21204,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000141"
+    "en:000000141",
+    "en:000004426"
    ]
   },
   {
@@ -21218,7 +21378,9 @@
    "description": "让物品或消息到达另一个地方。如“发邮件”“寄信”。也可表示送出。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001461"
+   ]
   },
   {
    "id": "zh:en:000000791",
@@ -21389,7 +21551,9 @@
    "user_hint": "",
    "description": "已完成，各部分齐全：“完整的名单”。也指彻底：“完全”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005011"
+   ]
   },
   {
    "id": "zh:en:000000798",
@@ -21479,7 +21643,9 @@
    "study_priority": 3172,
    "user_hint": "",
    "description": "死后受苦的地方。",
-   "antonyms": []
+   "antonyms": [
+    "en:000002542"
+   ]
   },
   {
    "id": "zh:en:000000801",
@@ -22073,7 +22239,9 @@
    "user_hint": "",
    "description": "使人或动物死亡。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000730"
+   ]
   },
   {
    "id": "zh:en:000000826",
@@ -22173,7 +22341,10 @@
    "user_hint": "",
    "description": "放开，使自由。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002854",
+    "en:000000632"
+   ]
   },
   {
    "id": "zh:en:000000829",
@@ -22360,7 +22531,10 @@
    "user_hint": "",
    "description": "不停止，接着做某事。如“继续学习”“请继续”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000273",
+    "en:000002764"
+   ]
   },
   {
    "id": "zh:en:000000838",
@@ -22632,7 +22806,10 @@
    "user_hint": "",
    "description": "变多或变大。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001879",
+    "en:000004440"
+   ]
   },
   {
    "id": "zh:en:000000849",
@@ -23280,7 +23457,10 @@
    "user_hint": "",
    "description": "生命结束，不再活着。如“他死了”“花死了”。较委婉的说法是“去世”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004635",
+    "en:000002877"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000371"
   },
@@ -23408,7 +23588,10 @@
    "user_hint": "",
    "description": "新的；属于当代的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002061",
+    "en:000001510"
+   ]
   },
   {
    "id": "zh:en:000000880",
@@ -23777,7 +23960,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000402"
+    "en:000000402",
+    "en:000004197"
    ]
   },
   {
@@ -23832,7 +24016,9 @@
    "user_hint": "",
    "description": "非常大，比一般大得多。如“巨大的房子”“巨大的变化”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "zh:en:000000898",
@@ -23906,7 +24092,10 @@
    "description": "留心去听声音或别人说的话。如“听音乐”“听老师讲”。强调主动去听。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000973",
+    "en:000000355"
+   ]
   },
   {
    "id": "zh:en:000000900",
@@ -24488,7 +24677,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001771"
+    "en:000001771",
+    "en:000004632"
    ]
   },
   {
@@ -24777,7 +24967,9 @@
    "user_hint": "",
    "description": "光线很少，看不清。如“黑暗的房间”“天黑了”。也可形容颜色深。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002388"
+   ]
   },
   {
    "id": "zh:en:000000936",
@@ -25257,7 +25449,9 @@
    "description": "有丈夫或妻子：“已婚的人”。也指两人是夫妻关系。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003936"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001278"
   },
@@ -25322,7 +25516,9 @@
    "description": "因受伤、生病或身体负荷等引起的不舒服的感觉。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004448"
   },
@@ -25525,7 +25721,9 @@
    "description": "用声音说出话来。后面接语言名称时，也表示会用这种语言交流。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000899"
+   ]
   },
   {
    "id": "zh:en:000000974",
@@ -25550,7 +25748,9 @@
    "user_hint": "",
    "description": "特定的，具体的：“具体时间”。也指不笼统的细节。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "zh:en:000000975",
@@ -25639,7 +25839,10 @@
    "description": "把文字、符号写在纸上或屏幕上。如“写字”“写信”。也指写作。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000256",
+    "en:000004539"
+   ]
   },
   {
    "id": "zh:en:000000978",
@@ -25806,7 +26009,9 @@
    "user_hint": "",
    "description": "制作出新的东西：“创造新产品”。也指创建：“创建账号”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002845"
+   ]
   },
   {
    "id": "zh:en:000000983",
@@ -25910,7 +26115,9 @@
    "description": "不包括在内：“除了他以外”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000268"
+   ]
   },
   {
    "id": "zh:en:000000986",
@@ -26077,7 +26284,8 @@
    "description": "没有战争的时期；平静。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000320"
+    "en:000000320",
+    "en:000001811"
    ]
   },
   {
@@ -26253,7 +26461,9 @@
    "description": "今天的下一天。如“明天见”“明天早上”。也指不远的将来。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001290"
+   ]
   },
   {
    "id": "zh:en:000001001",
@@ -26445,7 +26655,9 @@
    "user_hint": "",
    "description": "让某人做某事：“允许孩子玩”。也指使成为可能：“让他进来”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002674"
+   ]
   },
   {
    "id": "zh:en:000001009",
@@ -26841,7 +27053,10 @@
    "user_hint": "",
    "description": "没有特别，和平常一样。如“正常的天气”“一切正常”。也指身体状况。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001617",
+    "en:000002278"
+   ]
   },
   {
    "id": "zh:en:000001024",
@@ -27435,7 +27650,9 @@
    "user_hint": "",
    "description": "属于能生育后代的那一性别：“女性”。也指雌性动物。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001336"
+   ]
   },
   {
    "id": "zh:en:000001045",
@@ -27570,7 +27787,9 @@
    "description": "冻成固体的水。如“冰块”“结冰”。也指冷饮里的冰。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000482"
+   ]
   },
   {
    "id": "zh:en:000001049",
@@ -27632,7 +27851,9 @@
    "description": "能吸引人的注意，让人想了解。如“有意思的故事”“很有意思”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004616"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000671"
   },
@@ -27764,7 +27985,9 @@
    "user_hint": "",
    "description": "特定的；特别的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "zh:en:000001059",
@@ -27794,7 +28017,10 @@
    "description": "在前面的，之前的：“以前的工作”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000182",
+    "en:000000316"
+   ]
   },
   {
    "id": "zh:en:000001060",
@@ -28234,7 +28460,9 @@
    "description": "把商品或服务卖给顾客。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001777"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -28633,7 +28861,9 @@
    "user_hint": "",
    "description": "花时间少，动作迅速。如“快速的回答”“快点儿”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001469"
+   ]
   },
   {
    "id": "zh:en:000001094",
@@ -28670,7 +28900,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000458"
+    "en:000000458",
+    "en:000001974"
    ]
   },
   {
@@ -29197,7 +29428,10 @@
    "description": "用钱购买商品、支付费用：“花钱”。也指消耗时间：“花时间”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003953",
+    "en:000002688"
+   ]
   },
   {
    "id": "zh:en:000001119",
@@ -29452,7 +29686,9 @@
    "user_hint": "",
    "description": "被认为会发生的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005013"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -29747,7 +29983,9 @@
    "user_hint": "",
    "description": "从一边到另一边距离大：“宽路”。也形容范围广：“广泛”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "zh:en:000001144",
@@ -29877,7 +30115,9 @@
    "description": "对父亲的亲切称呼。如“爸爸，你好”。口语常说“爸”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000763"
+   ]
   },
   {
    "id": "zh:en:000001150",
@@ -29911,7 +30151,9 @@
    "description": "面对威胁或想到可能受到伤害时产生的不安和惧怕。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003418"
+   ]
   },
   {
    "id": "zh:en:000001151",
@@ -30024,7 +30266,9 @@
    "user_hint": "",
    "description": "整个世界的：“全球变暖”。也指整体的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000346"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003696"
   },
@@ -30094,7 +30338,9 @@
    "description": "想进一步了解某事：“对音乐感兴趣”。也指有意参与：“有兴趣吗？”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004615"
+   ]
   },
   {
    "id": "zh:en:000001159",
@@ -30313,7 +30559,9 @@
    "user_hint": "",
    "description": "一个好机会。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002467"
+   ]
   },
   {
    "id": "zh:en:000001168",
@@ -30411,7 +30659,9 @@
    "user_hint": "",
    "description": "普通的，按固定时间发生的：“常规检查”。也指常客。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005012"
+   ]
   },
   {
    "id": "zh:en:000001172",
@@ -30840,7 +31090,9 @@
    "user_hint": "",
    "description": "使人身体或心里受到伤害；身体某处疼痛时也用。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004642"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001828"
   },
@@ -30956,7 +31208,9 @@
    "user_hint": "",
    "description": "某事的开始。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002070"
+   ]
   },
   {
    "id": "zh:en:000001196",
@@ -31200,7 +31454,9 @@
    "study_priority": 3385,
    "user_hint": "",
    "description": "不聪明；愚蠢（粗鲁说法）。",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "zh:en:000001204",
@@ -31251,7 +31507,9 @@
    "user_hint": "",
    "description": "忙着做事，精力充沛：“活跃的孩子”。也指处于运行状态。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003906"
+   ]
   },
   {
    "id": "zh:en:000001206",
@@ -31573,7 +31831,9 @@
    "description": "一个也没有。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000030"
+   ]
   },
   {
    "id": "zh:en:000001220",
@@ -32054,7 +32314,9 @@
    "user_hint": "",
    "description": "某物不够。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001922"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004488"
   },
@@ -32141,7 +32403,9 @@
    "user_hint": "",
    "description": "很多个：“多个选择”。也指由几个部分组成的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000366"
+   ]
   },
   {
    "id": "zh:en:000001244",
@@ -32326,7 +32590,9 @@
    "description": "冬天之后的季节，天气变暖。如“春天来了”“春季”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003182"
+   ]
   },
   {
    "id": "zh:en:000001253",
@@ -32653,7 +32919,8 @@
    "description": "人们争取获胜的活动。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000003885"
+    "en:000003885",
+    "en:000003886"
    ]
   },
   {
@@ -32777,7 +33044,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000001484"
    ]
   },
   {
@@ -33134,7 +33402,9 @@
    "description": "有像糖或蜂蜜一样的味道。如“甜点”“很甜”。也可形容声音或笑容甜美。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004531"
+   ]
   },
   {
    "id": "zh:en:000001288",
@@ -33239,7 +33509,9 @@
    "description": "今天的前一天。如“昨天晚上”“昨天下雨了”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001000"
+   ]
   },
   {
    "id": "zh:en:000001292",
@@ -33264,7 +33536,9 @@
    "user_hint": "",
    "description": "不是开着的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004427"
+   ],
    "family_of": "en:000000416"
   },
   {
@@ -33383,7 +33657,9 @@
    "user_hint": "",
    "description": "身体或心理不健康的状态。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000333"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001375"
   },
@@ -33456,7 +33732,9 @@
    "user_hint": "",
    "description": "不确定的感觉。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004481"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004490"
   },
@@ -33928,7 +34206,9 @@
    "user_hint": "",
    "description": "简单的，最重要的起步部分：“基本规则”。也指最低水平：“基本需求”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001943"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000911"
   },
@@ -34175,7 +34455,9 @@
    "user_hint": "",
    "description": "属于产生精子的那一性别：“男性”。也指雄性动物。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001044"
+   ]
   },
   {
    "id": "zh:en:000001337",
@@ -34207,7 +34489,9 @@
    "user_hint": "",
    "description": "放在已婚女士姓后面的称呼：“王太太”。也指对别人妻子的称呼。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000184"
+   ],
    "core_status": null
   },
   {
@@ -34272,7 +34556,9 @@
    "user_hint": "",
    "description": "实际存在的事物；真实的生活。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002852"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000221"
   },
@@ -34429,7 +34715,9 @@
    "user_hint": "",
    "description": "意见一致；协议。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002246"
+   ]
   },
   {
    "id": "zh:en:000001350",
@@ -34460,7 +34748,9 @@
    "user_hint": "",
    "description": "一种奖励。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003506"
+   ]
   },
   {
    "id": "zh:en:000001351",
@@ -35989,7 +36279,9 @@
    "description": "把一个数按相等的份分开，求每份的大小或所能分成的份数的运算。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003570"
+   ]
   },
   {
    "id": "zh:en:000001417",
@@ -36352,7 +36644,9 @@
    "user_hint": "",
    "description": "同意收下某物：“接受礼物”。也指同意计划，或承认责任。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002765"
+   ]
   },
   {
    "id": "zh:en:000001439",
@@ -36409,7 +36703,9 @@
    "user_hint": "",
    "description": "变得可以被看见：“出现在屏幕上”。也指似乎：“看起来累”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005014"
+   ]
   },
   {
    "id": "zh:en:000001441",
@@ -36820,7 +37116,10 @@
    "description": "得到别人给的或寄来的东西：“收到信”。也指接待客人：“接待客人”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000790",
+    "en:000000177"
+   ]
   },
   {
    "id": "zh:en:000001462",
@@ -37007,7 +37306,8 @@
    "description": "速度不快，花的时间长。如“慢车”“走得慢”。也可形容反应迟缓。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000742"
+    "en:000000742",
+    "en:000001093"
    ]
   },
   {
@@ -37225,7 +37525,9 @@
    "user_hint": "",
    "description": "形容表演、内容等好看、有趣或令人赞赏。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001982"
+   ]
   },
   {
    "id": "zh:en:000001481",
@@ -37300,7 +37602,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000188"
+    "en:000000188",
+    "en:000001271"
    ]
   },
   {
@@ -37464,7 +37767,9 @@
    "user_hint": "",
    "description": "很多人都认识、知道。如“有名的歌手”“这个地方很有名”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002828"
+   ]
   },
   {
    "id": "zh:en:000001493",
@@ -37530,7 +37835,9 @@
    "description": "像在床上那样平躺着。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000731"
+   ]
   },
   {
    "id": "zh:en:000001497",
@@ -37736,7 +38043,9 @@
    "user_hint": "",
    "description": "遵循古老习俗的：“传统食物”。也指一贯的做法。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000879"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002989"
   },
@@ -38421,7 +38730,10 @@
    "user_hint": "",
    "description": "不在一起的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001965",
+    "en:000002066"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004495"
   },
@@ -38460,7 +38772,10 @@
    "description": "脑子灵活，有智慧，学东西快。如“聪明的孩子”“你真聪明”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001203",
+    "en:000002747"
+   ]
   },
   {
    "id": "zh:en:000001544",
@@ -38489,7 +38804,9 @@
    "user_hint": "",
    "description": "外面或最上面的一层。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001855"
+   ]
   },
   {
    "id": "zh:en:000001545",
@@ -39529,7 +39846,9 @@
    "description": "走进某个地方。如“进门”“进教室”。也指加入，如“进公司”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004628"
+   ]
   },
   {
    "id": "zh:en:000001597",
@@ -39775,7 +40094,8 @@
    "description": "向上移动。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000741"
+    "en:000000741",
+    "en:000004631"
    ]
   },
   {
@@ -39968,7 +40288,9 @@
    "description": "跟平常不一样，让人觉得不对劲。如“奇怪的声音”“他的行为很奇怪”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001022"
+   ]
   },
   {
    "id": "zh:en:000001618",
@@ -39996,7 +40318,10 @@
    "description": "已经长大、不再是孩子的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000481",
+    "en:000000211"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002120"
   },
@@ -40192,7 +40517,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000005003"
    ],
    "core_status": "search_only",
    "family_of": "en:000000333"
@@ -40720,7 +41046,9 @@
    "description": "没有错误。如“正确的答案”“正确地使用”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000394"
+   ]
   },
   {
    "id": "zh:en:000001654",
@@ -40791,7 +41119,9 @@
    "user_hint": "",
    "description": "程度非常非常高。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001803"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002444"
   },
@@ -41236,7 +41566,9 @@
    "user_hint": "",
    "description": "距离分开：“相距两米”。也指散开：“散架”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000319"
+   ]
   },
   {
    "id": "zh:en:000001676",
@@ -42045,7 +42377,9 @@
    "description": "在家中或活动中接待、招待来客的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002540"
+   ]
   },
   {
    "id": "zh:en:000001723",
@@ -42227,7 +42561,9 @@
    "user_hint": "",
    "description": "常碰到好事，运气好。如“幸运的人”“真幸运”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005009"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -42260,7 +42596,9 @@
    "description": "两者都不：“两个答案都不对”。常与“也不”连用：“他也不她也不”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000151"
+   ]
   },
   {
    "id": "zh:en:000001732",
@@ -42316,7 +42654,9 @@
    "description": "能冷静等待：“要有耐心”。也指接受治疗的人：“病人”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005005"
+   ]
   },
   {
    "id": "zh:en:000001734",
@@ -42406,7 +42746,9 @@
    "user_hint": "",
    "description": "不常见：“珍稀鸟类”。也指肉烤得很生：“三分熟”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000609"
+   ]
   },
   {
    "id": "zh:en:000001737",
@@ -43677,7 +44019,9 @@
    "description": "把坏了的东西弄好。如“修车”“修电脑”。也可说“修理”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000647"
+   ]
   },
   {
    "id": "zh:en:000001791",
@@ -43715,7 +44059,9 @@
    "description": "鸟、昆虫或飞行器等在空中移动。如“鸟在飞”“坐飞机飞”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004462"
+   ]
   },
   {
    "id": "zh:en:000001793",
@@ -43896,7 +44242,9 @@
    "user_hint": "",
    "description": "一点：“有点累”。也指程度很小。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001656"
+   ]
   },
   {
    "id": "zh:en:000001804",
@@ -44106,7 +44454,9 @@
    "study_priority": 3389,
    "user_hint": "",
    "description": "使用暴力伤害他人。",
-   "antonyms": []
+   "antonyms": [
+    "en:000000992"
+   ]
   },
   {
    "id": "zh:en:000001814",
@@ -44254,7 +44604,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002772"
+    "en:000002772",
+    "en:000003713"
    ]
   },
   {
@@ -44667,7 +45018,9 @@
    "description": "在不确定是哪里的一处。如“在某个地方见过”“去某个地方”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "zh:en:000001844",
@@ -44914,7 +45267,9 @@
    "user_hint": "",
    "description": "中心部分。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001544"
+   ]
   },
   {
    "id": "zh:en:000001856",
@@ -45110,7 +45465,9 @@
    "description": "说真话，不撒谎。如“诚实的人”“诚实地回答”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005006"
+   ]
   },
   {
    "id": "zh:en:000001871",
@@ -45214,7 +45571,9 @@
    "description": "地面上高起、通常比周围地势高得多的地形。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "zh:en:000001874",
@@ -45360,7 +45719,9 @@
    "user_hint": "",
    "description": "使变小：“减少开支”。也指把汤汁熬浓。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000848"
+   ]
   },
   {
    "id": "zh:en:000001880",
@@ -45999,7 +46360,9 @@
    "description": "见面时打招呼的话。如“你好”“大家好”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "zh:en:000001909",
@@ -46055,7 +46418,9 @@
    "user_hint": "",
    "description": "开始时的：“最初的步骤”。也指首字母：“首字母缩写”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000507"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001195"
   },
@@ -46171,7 +46536,9 @@
    "user_hint": "",
    "description": "非常大：“巨大的树”。也指数量或影响很大。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000165"
+   ]
   },
   {
    "id": "zh:en:000001918",
@@ -46255,7 +46622,9 @@
    "user_hint": "",
    "description": "很多，足够：“有足够的时间”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001240"
+   ]
   },
   {
    "id": "zh:en:000001923",
@@ -46284,7 +46653,9 @@
    "user_hint": "",
    "description": "国王或女王的儿子。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002808"
+   ]
   },
   {
    "id": "zh:en:000001924",
@@ -46539,7 +46910,9 @@
    "description": "有帮助，好用。如“有用的工具”“这个很有用”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005008"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000147"
   },
@@ -46576,7 +46949,10 @@
    "description": "山丘之间的低地。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002805",
+    "en:000001873"
+   ]
   },
   {
    "id": "zh:en:000001939",
@@ -46687,7 +47063,9 @@
    "user_hint": "",
    "description": "水平较高的：“高级课程”。也指先进：“先进技术”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001323"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002202"
   },
@@ -47106,7 +47484,9 @@
    "user_hint": "",
    "description": "由两人或多人共有的：“共同账户”。也指关节。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001541"
+   ]
   },
   {
    "id": "zh:en:000001966",
@@ -47140,7 +47520,9 @@
    "description": "把两个或更多事物放在一起，使它们相互结合或交杂。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004495"
+   ]
   },
   {
    "id": "zh:en:000001967",
@@ -47301,7 +47683,9 @@
    "user_hint": "",
    "description": "买，较正式：“购买车票”。也指买来的东西。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001094"
+   ]
   },
   {
    "id": "zh:en:000001975",
@@ -47421,7 +47805,10 @@
    "user_hint": "",
    "description": "非常坏，让人难受。如“糟糕的天气”“真糟糕”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001479",
+    "en:000000133"
+   ]
   },
   {
    "id": "zh:en:000001984",
@@ -47537,7 +47924,9 @@
    "description": "心里感到恐惧。如“我害怕黑暗”“别害怕”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003898"
+   ]
   },
   {
    "id": "zh:en:000001990",
@@ -48574,7 +48963,8 @@
    "description": "可能的最小量。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002452"
+    "en:000002452",
+    "en:000002184"
    ]
   },
   {
@@ -48959,7 +49349,9 @@
    "user_hint": "",
    "description": "很古老的：“古罗马”。也指很久以前的事物。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000879"
+   ]
   },
   {
    "id": "zh:en:000002064",
@@ -49041,7 +49433,9 @@
    "user_hint": "",
    "description": "相连的；也指已联网。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001541"
+   ],
    "family_of": "en:000004522"
   },
   {
@@ -49144,7 +49538,8 @@
    "description": "故事或电影的结尾。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001034"
+    "en:000001034",
+    "en:000001195"
    ]
   },
   {
@@ -49311,7 +49706,9 @@
    "user_hint": "",
    "description": "因壮举而受敬佩的勇敢者。如“英雄”“民族英雄”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003496"
+   ]
   },
   {
    "id": "zh:en:000002077",
@@ -49888,7 +50285,9 @@
    "user_hint": "",
    "description": "进入的通道；也指名单或比赛中的一项。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003123"
+   ]
   },
   {
    "id": "zh:en:000002115",
@@ -50181,7 +50580,9 @@
    "user_hint": "",
    "description": "放在女士的姓后面的称呼，不论是否已婚（如：王女士）。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000184"
+   ]
   },
   {
    "id": "zh:en:000002130",
@@ -50634,7 +51035,9 @@
    "description": "感到很不满，发火。如“生气的样子”“他生气了”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002736"
+   ]
   },
   {
    "id": "zh:en:000002155",
@@ -50832,7 +51235,9 @@
    "description": "在所有的地方。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "zh:en:000002166",
@@ -51155,7 +51560,9 @@
    "user_hint": "",
    "description": "最大值。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002043"
+   ],
    "core_status": "search_only"
   },
   {
@@ -51846,7 +52253,9 @@
    "user_hint": "",
    "description": "不是真的：“假证件”。也指假新闻或仿制品。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000221"
+   ]
   },
   {
    "id": "zh:en:000002213",
@@ -52184,7 +52593,9 @@
    "user_hint": "",
    "description": "让秘密的事被知道。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002753"
+   ],
    "forms": []
   },
   {
@@ -52426,7 +52837,9 @@
    "description": "大约，不是精确的数。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000709"
+   ]
   },
   {
    "id": "zh:en:000002243",
@@ -52488,7 +52901,9 @@
    "user_hint": "",
    "description": "严重的分歧或冲突。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001348"
+   ]
   },
   {
    "id": "zh:en:000002248",
@@ -52774,7 +53189,9 @@
    "description": "待人热情和气，让对方感到受欢迎。如“友好的人”“友好地打招呼”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000405"
   },
@@ -52970,7 +53387,10 @@
    "user_hint": "",
    "description": "住在某地的人。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005034",
+    "en:000005031"
+   ],
    "core_status": "search_only",
    "forms": [],
    "family_of": "en:000000253"
@@ -53103,7 +53523,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002403"
+    "en:000002403",
+    "en:000001022"
    ]
   },
   {
@@ -54435,7 +54856,9 @@
    "user_hint": "",
    "description": "非常大；也指故事中的巨人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "zh:en:000002353",
@@ -54877,7 +55300,10 @@
    "user_hint": "",
    "description": "非常小，小得几乎看不到。如“小小的手”“微小的变化”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000897",
+    "en:000002351"
+   ]
   },
   {
    "id": "zh:en:000002375",
@@ -54931,7 +55357,9 @@
    "user_hint": "",
    "description": "令人遗憾的是。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005010"
+   ]
   },
   {
    "id": "zh:en:000002378",
@@ -55109,7 +55537,9 @@
    "user_hint": "",
    "description": "光线充足，亮堂。如“明亮的房间”“明亮的眼睛”。也可形容聪明。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000935"
+   ]
   },
   {
    "id": "zh:en:000002390",
@@ -55133,7 +55563,9 @@
    "user_hint": "",
    "description": "有能力把事做好。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002430"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000037"
   },
@@ -55232,7 +55664,9 @@
    "description": "在商店购买东西或接受服务的人。如“顾客”“客户”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000005026"
+   ]
   },
   {
    "id": "zh:en:000002397",
@@ -55366,7 +55800,8 @@
    "description": "没成功：“考试不及格”。也指停止运转：“发动机坏了”。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000921"
+    "en:000000921",
+    "en:000003962"
    ]
   },
   {
@@ -55553,7 +55988,9 @@
    "user_hint": "",
    "description": "毫无差错地。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004639"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000617"
   },
@@ -55749,7 +56186,8 @@
    "description": "没有能力做到。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000340"
+    "en:000000340",
+    "en:000002390"
    ],
    "core_status": "search_only",
    "family_of": "en:000000340"
@@ -56263,7 +56701,9 @@
    "user_hint": "",
    "description": "由选举产生的领导人治理、没有国王的国家。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003662"
+   ]
   },
   {
    "id": "zh:en:000002457",
@@ -56517,7 +56957,9 @@
    "user_hint": "",
    "description": "危险；声称要伤害某人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001167"
+   ]
   },
   {
    "id": "zh:en:000002471",
@@ -56571,7 +57013,9 @@
    "user_hint": "",
    "description": "正式让某人担任职务。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004507"
+   ],
    "forms": []
   },
   {
@@ -56822,7 +57266,9 @@
    "description": "留心，避免危险或错误。如“小心点”“小心地板滑”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005007"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004303"
   },
@@ -57808,7 +58254,9 @@
    "description": "受邀到别人家、活动场所或节目中做客的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001722"
+   ]
   },
   {
    "id": "zh:en:000002541",
@@ -57866,7 +58314,9 @@
    "user_hint": "",
    "description": "据信神居住的地方。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000800"
+   ]
   },
   {
    "id": "zh:en:000002543",
@@ -58938,7 +59388,9 @@
    "user_hint": "",
    "description": "反对某事。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001981"
+   ]
   },
   {
    "id": "zh:en:000002597",
@@ -59056,7 +59508,10 @@
    "user_hint": "",
    "description": "快乐的感觉。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000965",
+    "en:000002823"
+   ]
   },
   {
    "id": "zh:en:000002601",
@@ -59402,7 +59857,9 @@
    "user_hint": "",
    "description": "与…不同：“和我不一样”。也指不像某人的作风。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004421"
+   ]
   },
   {
    "id": "zh:en:000002614",
@@ -60019,7 +60476,9 @@
    "description": "经常：“常来”。也指间隔短。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003098"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003597"
   },
@@ -60743,7 +61202,9 @@
    "user_hint": "",
    "description": "正式禁止：“禁烟”。也指禁令本身。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001007"
+   ]
   },
   {
    "id": "zh:en:000002675",
@@ -61082,7 +61543,9 @@
    "user_hint": "",
    "description": "工作得到钱。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001118"
+   ],
    "forms": []
   },
   {
@@ -61327,7 +61790,9 @@
    "user_hint": "",
    "description": "极大的快乐。如“快乐的时光”“欢乐”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003414"
+   ]
   },
   {
    "id": "zh:en:000002699",
@@ -61456,7 +61921,9 @@
    "description": "不远：“附近的商店”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000285"
+   ]
   },
   {
    "id": "zh:en:000002705",
@@ -61480,7 +61947,9 @@
    "user_hint": "",
    "description": "响亮或刺耳、让人不舒服的声音。如“噪音很大”“噪声”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004120"
+   ]
   },
   {
    "id": "zh:en:000002706",
@@ -61665,7 +62134,9 @@
    "user_hint": "",
    "description": "担忧消除后的轻松感。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003863"
+   ]
   },
   {
    "id": "zh:en:000002715",
@@ -61819,7 +62290,9 @@
    "user_hint": "",
    "description": "因做错事而感到的羞愧；也指惋惜，如“真可惜”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004094"
+   ]
   },
   {
    "id": "zh:en:000002722",
@@ -62170,7 +62643,10 @@
    "description": "安静，不担心，不慌张。如“平静的海面”“保持冷静”。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004617",
+    "en:000002153"
+   ]
   },
   {
    "id": "zh:en:000002737",
@@ -62286,7 +62762,9 @@
    "study_priority": 3404,
    "user_hint": "",
    "description": "愚蠢（口语，粗鲁）。",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "zh:en:000002748",
@@ -62340,7 +62818,9 @@
    "user_hint": "",
    "description": "令人兴奋的：“精彩的比赛”。也指新奇刺激的事物。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004616"
+   ]
   },
   {
    "id": "zh:en:000002750",
@@ -62432,7 +62912,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000191"
+    "en:000000191",
+    "en:000002229"
    ]
   },
   {
@@ -62611,7 +63092,9 @@
    "user_hint": "",
    "description": "停止做某事；辞去工作。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000837"
+   ]
   },
   {
    "id": "zh:en:000002765",
@@ -62633,7 +63116,9 @@
    "user_hint": "",
    "description": "不接受。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001438"
+   ],
    "forms": []
   },
   {
@@ -62892,7 +63377,9 @@
    "user_hint": "",
    "description": "好看；有吸引力。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002105"
   },
@@ -62962,7 +63449,9 @@
    "user_hint": "",
    "description": "宽阔的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "zh:en:000002780",
@@ -63459,7 +63948,9 @@
    "user_hint": "",
    "description": "山顶；最高点。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "zh:en:000002806",
@@ -63519,7 +64010,9 @@
    "user_hint": "",
    "description": "国王或女王的女儿。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001923"
+   ]
   },
   {
    "id": "zh:en:000002809",
@@ -63633,7 +64126,9 @@
    "user_hint": "",
    "description": "回答或做出反应：“回信”。也指对治疗有反应。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000436"
+   ]
   },
   {
    "id": "zh:en:000002816",
@@ -63803,7 +64298,9 @@
    "user_hint": "",
    "description": "身体或精神上受到的折磨。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002876"
   },
@@ -63855,7 +64352,8 @@
    "description": "不为人知的。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000384"
+    "en:000000384",
+    "en:000001491"
    ],
    "core_status": "search_only",
    "family_of": "en:000004422"
@@ -64042,7 +64540,9 @@
    "user_hint": "",
    "description": "时间短，或用很少的话说明内容。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002899"
+   ]
   },
   {
    "id": "zh:en:000002841",
@@ -64166,7 +64666,8 @@
    "description": "彻底破坏：“摧毁房屋”。也指毁灭：“毁掉希望”。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000932"
+    "en:000000932",
+    "en:000000982"
    ]
   },
   {
@@ -64215,7 +64716,8 @@
    "description": "位于外面的。",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002171"
+    "en:000002171",
+    "en:000002960"
    ]
   },
   {
@@ -64247,7 +64749,9 @@
    "user_hint": "",
    "description": "想象；含有魔法的故事。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001340"
+   ]
   },
   {
    "id": "zh:en:000002854",
@@ -64279,7 +64783,9 @@
    "user_hint": "",
    "description": "快速抓取：“抓起包”。也指匆忙获得：“随便吃点”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000828"
+   ]
   },
   {
    "id": "zh:en:000002856",
@@ -64728,7 +65234,9 @@
    "user_hint": "",
    "description": "保持活着：“在事故中幸存”。也指延续：“传统留存”。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000873"
+   ]
   },
   {
    "id": "zh:en:000002878",
@@ -65177,7 +65685,9 @@
    "user_hint": "",
    "description": "人民通过投票来治理的制度。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003661"
+   ]
   },
   {
    "id": "zh:en:000002899",
@@ -65200,7 +65710,9 @@
    "user_hint": "",
    "description": "细节很多的。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002839"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002582"
   },
@@ -66122,7 +66634,9 @@
    "description": "在公司工作的人。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000289"
+   ]
   },
   {
    "id": "zh:en:000002948",
@@ -66335,7 +66849,9 @@
    "user_hint": "",
    "description": "里面的。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002851"
+   ]
   },
   {
    "id": "zh:en:000002963",
@@ -66374,7 +66890,9 @@
    "description": "把某物抬起：“搬起箱子”。也指解除禁令或提振情绪。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004175"
+   ]
   },
   {
    "id": "zh:en:000002967",
@@ -66624,7 +67142,9 @@
    "user_hint": "",
    "description": "回答：“回复消息”。也指回答本身。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000436"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000969"
   },
@@ -66658,7 +67178,9 @@
    "user_hint": "",
    "description": "扔掉或去除：“处理旧衣服”。也指摆脱问题。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003924"
+   ]
   },
   {
    "id": "zh:en:000002980",
@@ -68189,7 +68711,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000365"
+    "en:000000365",
+    "en:000002639"
    ]
   },
   {
@@ -69052,7 +69575,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000004182"
+    "en:000004182",
+    "en:000002114"
    ]
   },
   {
@@ -69621,7 +70145,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002610"
+    "en:000002610",
+    "en:000004007"
    ]
   },
   {
@@ -70467,7 +70992,10 @@
    "description": "任何地方都没有。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002163",
+    "en:000001842"
+   ]
   },
   {
    "id": "zh:en:000003172",
@@ -70844,7 +71372,9 @@
    "description": "夏天之后的季节。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001252"
+   ]
   },
   {
    "id": "zh:en:000003183",
@@ -71778,7 +72308,9 @@
    "description": "买下的东西；购买的行为。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001076"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000458"
   },
@@ -71996,7 +72528,9 @@
    "description": "给予某人的帮助或鼓励。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002596"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000266"
   },
@@ -73157,7 +73691,9 @@
    "description": "不是新的，之前有人用过：“二手车”。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000063"
+   ]
   },
   {
    "id": "zh:en:000003207",
@@ -73496,7 +74032,10 @@
    "description": "分别时说的话，口语中很常用。如“拜拜”“再见”。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001907",
+    "en:000000206"
+   ]
   },
   {
    "id": "zh:en:000003222",
@@ -74934,7 +75473,9 @@
    "description": "雄性的鸡。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004546"
+   ]
   },
   {
    "id": "zh:en:000003291",
@@ -75291,7 +75832,9 @@
    "description": "物体挡住光线形成的暗影。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000449"
+   ]
   },
   {
    "id": "zh:en:000003308",
@@ -75404,7 +75947,9 @@
    "description": "味道好，让人想吃：“这个菜很好吃”。多用于食物，饮料常说“好喝”。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001887"
   },
@@ -75427,7 +75972,10 @@
    "description": "看起来、闻起来或尝起来非常令人不快。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004532",
+    "en:000003312"
+   ]
   },
   {
    "id": "zh:en:000003314",
@@ -77621,7 +78169,8 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [
-    "en:000003864"
+    "en:000003864",
+    "en:000002697"
    ],
    "core_status": "search_only",
    "family_of": "en:000001501"
@@ -77710,7 +78259,9 @@
    "description": "面对危险或恐惧的能力。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001150"
+   ]
   },
   {
    "id": "zh:en:000003419",
@@ -77927,7 +78478,9 @@
    "description": "年纪大的人。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000351"
+   ]
   },
   {
    "id": "zh:en:000003428",
@@ -79096,7 +79649,9 @@
    "description": "用针线把布缝在一起。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004062"
+   ]
   },
   {
    "id": "zh:en:000003481",
@@ -79454,7 +80009,9 @@
    "description": "故事里的坏人角色。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002076"
+   ]
   },
   {
    "id": "zh:en:000003497",
@@ -79542,7 +80099,9 @@
    "description": "故事里有魔法力量的男性。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003501"
+   ]
   },
   {
    "id": "zh:en:000003501",
@@ -79563,7 +80122,9 @@
    "description": "故事里有魔法力量的女性。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003500"
+   ]
   },
   {
    "id": "zh:en:000003502",
@@ -79670,7 +80231,9 @@
    "description": "因某人做错事而给他的处罚。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001350"
+   ]
   },
   {
    "id": "zh:en:000003507",
@@ -79819,7 +80382,9 @@
    "description": "大量的水淹没平时干燥的土地。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004113"
+   ]
   },
   {
    "id": "zh:en:000003514",
@@ -80304,7 +80869,9 @@
    "description": "动物身体末端的部分。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000278"
+   ]
   },
   {
    "id": "zh:en:000003537",
@@ -80516,7 +81083,9 @@
    "description": "响亮尖锐的喊叫。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003547"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004625"
   },
@@ -80539,7 +81108,9 @@
    "description": "非常轻声地说话。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003546"
+   ]
   },
   {
    "id": "zh:en:000003548",
@@ -81024,7 +81595,9 @@
    "description": "相乘的数学运算。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001416"
+   ]
   },
   {
    "id": "zh:en:000003571",
@@ -81809,7 +82382,9 @@
    "description": "液体变为气体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003608"
+   ]
   },
   {
    "id": "zh:en:000003608",
@@ -81830,7 +82405,9 @@
    "description": "气体变为液体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003607"
+   ]
   },
   {
    "id": "zh:en:000003609",
@@ -81851,7 +82428,9 @@
    "description": "液体遇冷变成固体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003610"
+   ]
   },
   {
    "id": "zh:en:000003610",
@@ -81872,7 +82451,9 @@
    "description": "固体受热变成液体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003609"
+   ]
   },
   {
    "id": "zh:en:000003611",
@@ -82961,7 +83542,9 @@
    "description": "由一位拥有全部权力的统治者执政。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002898"
+   ]
   },
   {
    "id": "zh:en:000003662",
@@ -82982,7 +83565,9 @@
    "description": "由国王或女王统治的政体。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002456"
+   ]
   },
   {
    "id": "zh:en:000003663",
@@ -83066,7 +83651,9 @@
    "description": "迁入新的国家居住。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003668"
+   ]
   },
   {
    "id": "zh:en:000003668",
@@ -83087,7 +83674,9 @@
    "description": "离开本国到另一国居住。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003667"
+   ]
   },
   {
    "id": "zh:en:000003669",
@@ -83868,7 +84457,9 @@
    "description": "北极周围的地区。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003706"
+   ]
   },
   {
    "id": "zh:en:000003706",
@@ -83889,7 +84480,9 @@
    "description": "南极周围的大陆。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003705"
+   ],
    "core_status": "search_only"
   },
   {
@@ -83913,7 +84506,9 @@
    "description": "赤道附近炎热地区的。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003709"
+   ]
   },
   {
    "id": "zh:en:000003708",
@@ -83961,7 +84556,9 @@
    "description": "两极附近地区的。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003707"
+   ]
   },
   {
    "id": "zh:en:000003710",
@@ -84033,7 +84630,9 @@
    "description": "雨水多的。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005040"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001975"
   },
@@ -84056,7 +84655,9 @@
    "description": "（指空气）温热而潮湿。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001820"
+   ]
   },
   {
    "id": "zh:en:000003714",
@@ -86413,7 +87014,9 @@
    "description": "只吃植物的动物。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003824"
+   ]
   },
   {
    "id": "zh:en:000003824",
@@ -86434,7 +87037,9 @@
    "description": "吃肉的动物。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003823"
+   ]
   },
   {
    "id": "zh:en:000003825",
@@ -86644,7 +87249,9 @@
    "description": "砍伐森林。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003835"
+   ]
   },
   {
    "id": "zh:en:000003835",
@@ -86665,7 +87272,9 @@
    "description": "在被砍伐的林地上重新植树。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003834"
+   ]
   },
   {
    "id": "zh:en:000003836",
@@ -86776,7 +87385,9 @@
    "description": "收割庄稼。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003841"
+   ]
   },
   {
    "id": "zh:en:000003841",
@@ -86797,7 +87408,9 @@
    "description": "把植物或种子种进土里。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003840"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003988"
   },
@@ -87278,7 +87891,9 @@
    "description": "担忧和紧张不安的感觉。",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002713"
+   ]
   },
   {
    "id": "zh:en:000003864",
@@ -87780,7 +88395,9 @@
    "description": "共同合作创造某物。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001266"
+   ]
   },
   {
    "id": "zh:en:000003887",
@@ -88058,7 +88675,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003899"
+    "en:000003899",
+    "en:000001989"
    ],
    "core_status": "search_only",
    "family_of": "en:000003418"
@@ -88155,7 +88773,9 @@
    "description": "相信理想的。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004159"
+   ]
   },
   {
    "id": "zh:en:000003903",
@@ -88251,7 +88871,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003905"
+    "en:000003905",
+    "en:000001205"
    ]
   },
   {
@@ -88319,7 +88940,9 @@
    "description": "准时到达的。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000439"
+   ]
   },
   {
    "id": "zh:en:000003910",
@@ -88363,7 +88986,9 @@
    "description": "在实际情况中有用的。",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004162"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000901"
   },
@@ -88624,7 +89249,9 @@
    "description": "把东西留下来，不丢掉也不送人。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002979"
+   ]
   },
   {
    "id": "zh:en:000003925",
@@ -88689,7 +89316,9 @@
    "description": "对别人友好体贴。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004442"
+   ]
   },
   {
    "id": "zh:en:000003929",
@@ -88775,7 +89404,9 @@
    "description": "友善且喜欢与人相处。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004073"
+   ]
   },
   {
    "id": "zh:en:000003934",
@@ -88817,7 +89448,9 @@
    "description": "未婚的。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000963"
+   ]
   },
   {
    "id": "zh:en:000003937",
@@ -89166,7 +89799,9 @@
    "description": "把钱存起来留待以后。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001118"
+   ]
   },
   {
    "id": "zh:en:000003954",
@@ -89332,7 +89967,9 @@
    "user_hint": "",
    "description": "通过考试。",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002402"
+   ],
    "part_of_speech": "v"
   },
   {
@@ -89416,7 +90053,9 @@
    "description": "对某物索取费用。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000376"
+   ]
   },
   {
    "id": "zh:en:000003967",
@@ -90184,7 +90823,9 @@
    "description": "结实而不易移动。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003140"
+   ]
   },
   {
    "id": "zh:en:000004008",
@@ -90608,7 +91249,9 @@
    "description": "离开工作或学校休息的一段时间。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000112"
+   ]
   },
   {
    "id": "zh:en:000004030",
@@ -91247,7 +91890,9 @@
    "description": "用力把东西撕开。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003480"
+   ]
   },
   {
    "id": "zh:en:000004063",
@@ -91472,7 +92117,9 @@
    "description": "在别人面前拘谨不自然：“害羞的孩子”。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003933"
+   ]
   },
   {
    "id": "zh:en:000004074",
@@ -91514,7 +92161,9 @@
    "description": "没有光亮。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000449"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000935"
   },
@@ -91943,7 +92592,9 @@
    "description": "对自己成就感到满足的心情。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002720"
+   ]
   },
   {
    "id": "zh:en:000004095",
@@ -92366,7 +93017,9 @@
    "description": "长时间不下雨。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003513"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004453"
   },
@@ -92519,7 +93172,9 @@
    "description": "没有声音。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002705"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002228"
   },
@@ -93338,7 +93993,9 @@
    "description": "按事物本来面目看待的。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003902"
+   ]
   },
   {
    "id": "zh:en:000004160",
@@ -93406,7 +94063,9 @@
    "description": "基于理论而非实践的。",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003911"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001377"
   },
@@ -93425,7 +94084,9 @@
    "english_id": "en:000004163",
    "english_sense_id": null,
    "description_en": "A brother who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004164"
+   ],
    "study_priority": 248,
    "novrev_status": "reviewed",
    "text": "哥哥",
@@ -93449,7 +94110,9 @@
    "english_id": "en:000004164",
    "english_sense_id": null,
    "description_en": "A brother who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004163"
+   ],
    "study_priority": 249,
    "novrev_status": "reviewed",
    "text": "弟弟",
@@ -93473,7 +94136,9 @@
    "english_id": "en:000004165",
    "english_sense_id": null,
    "description_en": "A sister who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004166"
+   ],
    "study_priority": 250,
    "novrev_status": "reviewed",
    "text": "姐姐",
@@ -93497,7 +94162,9 @@
    "english_id": "en:000004166",
    "english_sense_id": null,
    "description_en": "A sister who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004165"
+   ],
    "study_priority": 251,
    "novrev_status": "reviewed",
    "text": "妹妹",
@@ -93716,7 +94383,8 @@
    "part_of_speech": "v",
    "level": "A2",
    "antonyms": [
-    "en:000001800"
+    "en:000001800",
+    "en:000002963"
    ],
    "novrev_status": "reviewed",
    "t7_key": "lower-verb",
@@ -94120,7 +94788,9 @@
    "id": "zh:en:000004192",
    "english_id": "en:000004192",
    "english_sense_id": null,
-   "antonyms": [],
+   "antonyms": [
+    "en:000000709"
+   ],
    "novrev_status": "reviewed",
    "t7_key": "about-amount",
    "forms": [],
@@ -94228,7 +94898,9 @@
    "description": "以前知道或经历过的事重新出现在脑海里。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000895"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xiǎngqǐ",
@@ -94596,7 +95268,9 @@
    "description": "在比赛、竞争或选举中未能战胜对手。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000393"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "shū",
@@ -96192,7 +96866,9 @@
    "description": "人们想购买某物的数量。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004512"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xūqiú",
@@ -97058,7 +97734,9 @@
    "description": "编造出来、并非真实的故事。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004337"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xū gòu zuò pǐn",
@@ -97078,7 +97756,9 @@
    "description": "记述真实事实和真实事件的作品。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004336"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "fēi xū gòu zuò pǐn",
@@ -98626,7 +99306,10 @@
    "description": "从一边到另一边的宽度小。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001143",
+    "en:000002779"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "zhǎi",
@@ -98746,7 +99429,9 @@
    "description": "和别的事物相似。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002613"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xiàng",
@@ -98786,7 +99471,9 @@
    "description": "做自己的工作；从事一份职业。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004461"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "gōng zuò",
@@ -98846,7 +99533,9 @@
    "description": "对某人或某事怀有深厚的感情。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000780"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "ài",
@@ -98866,7 +99555,9 @@
    "description": "没有关上，可以进入或使用。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001292"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "kāi zhe",
@@ -99130,7 +99821,9 @@
    "description": "把数量或费用减少。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000848"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xuē jiǎn",
@@ -99170,7 +99863,9 @@
    "description": "对人苛刻、不友善。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003928"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "kè bó",
@@ -99512,7 +100207,9 @@
    "description": "上飞机、轮船或火车。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "dēng shàng",
@@ -99552,7 +100249,9 @@
    "description": "停下工作或活动，让身体放松。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004423"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xiū xī",
@@ -99572,7 +100271,9 @@
    "description": "飞机等从空中落到地面上。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001791"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "jiàng luò",
@@ -99952,7 +100653,9 @@
    "description": "相信某人诚实可靠。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001298"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "xìn rèn",
@@ -100096,7 +100799,9 @@
    "description": "没有足够的某种东西。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000018"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "quē fá",
@@ -100136,7 +100841,10 @@
    "description": "不确定某事是真的。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000754",
+    "en:000000276"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "huái yí",
@@ -100240,7 +100948,9 @@
    "description": "把东西分成几部分或使之分离。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001966"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "fēn kāi",
@@ -100480,7 +101190,9 @@
    "description": "让某人失去工作。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002472"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "jiě gù",
@@ -100580,7 +101292,9 @@
    "description": "准备好、可供使用的某物的量。",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004293"
+   ],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [],
    "reading": "gōng yìng",
@@ -100724,7 +101438,9 @@
    "user_hint": "",
    "description": "让电器、灯或机器开始工作，比如“打开电视”“开灯”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004519"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "dǎkāi",
@@ -100752,7 +101468,9 @@
    "user_hint": "",
    "description": "让电器、灯或机器停止工作，比如“关灯”“关电视”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004518"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "guān",
@@ -100992,7 +101710,9 @@
    "user_hint": "",
    "description": "对别人尊重、说话客气。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "yǒu lǐmào",
@@ -101020,7 +101740,10 @@
    "user_hint": "",
    "description": "对别人不尊重、说话不客气。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004528",
+    "en:000002261"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "méi lǐmào",
@@ -101072,7 +101795,9 @@
    "user_hint": "",
    "description": "像咖啡或药那样的味道。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001287"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "kǔ",
@@ -101100,7 +101825,9 @@
    "user_hint": "",
    "description": "食物味道很好。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "hǎochī",
@@ -101286,7 +102013,9 @@
    "user_hint": "",
    "description": "把写的字或画去掉。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000977"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "cādiào",
@@ -101470,7 +102199,9 @@
    "user_hint": "",
    "description": "会下蛋的鸡。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003290"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "mǔjī",
@@ -103296,7 +104027,9 @@
    "user_hint": "",
    "description": "没有事做，觉得没意思。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001158"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "wúliáo",
@@ -103324,7 +104057,10 @@
    "user_hint": "",
    "description": "不好玩，没趣，比如“没意思的电影”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001050",
+    "en:000002749"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "méi yìsi",
@@ -103350,7 +104086,9 @@
    "user_hint": "",
    "description": "在重要的事情之前担心、害怕。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002736"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "jǐnzhāng",
@@ -103488,7 +104226,10 @@
    "user_hint": "",
    "description": "样子不好看。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000583",
+    "en:000002777"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "chǒu",
@@ -103543,7 +104284,9 @@
    "user_hint": "",
    "description": "因为时间不够，很快地做。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000434"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "gǎnkuài",
@@ -103599,7 +104342,9 @@
    "user_hint": "",
    "description": "夜里十二点左右。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004627"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "bànyè",
@@ -103625,7 +104370,9 @@
    "user_hint": "",
    "description": "白天十二点左右。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004626"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "zhōngwǔ",
@@ -103654,7 +104401,10 @@
    "user_hint": "",
    "description": "离开家去外面。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001596",
+    "en:000004629"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "chūqù",
@@ -103680,7 +104430,9 @@
    "user_hint": "",
    "description": "回到原来的地方。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004628"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "huílái",
@@ -103708,7 +104460,10 @@
    "user_hint": "",
    "description": "从公交车、火车上下来。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004646",
+    "en:000004459"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "xiàchē",
@@ -103737,7 +104492,9 @@
    "user_hint": "",
    "description": "从高处往低处去。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001609"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "xiàqù",
@@ -103765,7 +104522,9 @@
    "user_hint": "",
    "description": "睡觉后醒过来。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000926"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "xǐnglái",
@@ -103793,7 +104552,9 @@
    "user_hint": "",
    "description": "结束打电话。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000277"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "guà diànhuà",
@@ -103847,7 +104608,9 @@
    "user_hint": "",
    "description": "来到世界上，开始生命。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000873"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "chūshēng",
@@ -103875,7 +104638,9 @@
    "user_hint": "",
    "description": "城市外面，有田地的地方。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000209"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "xiāngxia",
@@ -103955,7 +104720,10 @@
    "user_hint": "",
    "description": "做得不好，比如“睡得不好”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002419",
+    "en:000000097"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "bù hǎo",
@@ -104041,7 +104809,9 @@
    "user_hint": "",
    "description": "让病或伤好起来。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001190"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "zhìhǎo",
@@ -104151,7 +104921,9 @@
    "user_hint": "",
    "description": "上公交车、火车等。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "shàngchē",
@@ -104881,7 +105653,9 @@
    "user_hint": "",
    "description": "后面接否定，表示程度不高，如“不太喜欢”。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000102"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "bú tài",
@@ -104993,7 +105767,9 @@
    "user_hint": "",
    "description": "离说话人和听话人都远的地方。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000107"
+   ],
    "english_sense_id": null,
    "translation_confidence": "editorial-reviewed",
    "reading": "nàli",
@@ -105688,7 +106464,9 @@
    "user_hint": "",
    "description": "心情不好，不高兴，觉得难过或烦恼。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000427"
+   ]
   },
   {
    "id": "zh:en:000005002",
@@ -105712,7 +106490,9 @@
    "user_hint": "",
    "description": "带着高兴的心情，开心地做某事。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005016"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -105737,7 +106517,9 @@
    "user_hint": "",
    "description": "对身体不好，或者身体状况不好。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001626"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000333"
   },
@@ -105788,7 +106570,9 @@
    "user_hint": "",
    "description": "没有耐心，等不及，容易觉得烦。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001733"
+   ]
   },
   {
    "id": "zh:en:000005006",
@@ -105811,7 +106595,9 @@
    "user_hint": "",
    "description": "说谎或欺骗别人，不老实。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001864"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001864"
   },
@@ -105837,7 +106623,9 @@
    "user_hint": "",
    "description": "做事不仔细，不注意，容易出错。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002480"
+   ]
   },
   {
    "id": "zh:en:000005008",
@@ -105861,7 +106649,9 @@
    "user_hint": "",
    "description": "没有用处，不能帮上忙。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001936"
+   ]
   },
   {
    "id": "zh:en:000005009",
@@ -105885,7 +106675,9 @@
    "user_hint": "",
    "description": "运气不好，总是遇到坏事。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001730"
+   ]
   },
   {
    "id": "zh:en:000005010",
@@ -105909,7 +106701,9 @@
    "user_hint": "",
    "description": "碰巧有好运气，避免了坏结果。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002377"
+   ]
   },
   {
    "id": "zh:en:000005011",
@@ -105932,7 +106726,9 @@
    "user_hint": "",
    "description": "不齐全，缺少一些部分。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000797"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000797"
   },
@@ -105957,7 +106753,9 @@
    "user_hint": "",
    "description": "没有固定规律，时间或形状不整齐。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001171"
+   ]
   },
   {
    "id": "zh:en:000005013",
@@ -105981,7 +106779,9 @@
    "user_hint": "",
    "description": "没有预料到，让人感到意外。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001132"
+   ]
   },
   {
    "id": "zh:en:000005014",
@@ -106005,7 +106805,9 @@
    "user_hint": "",
    "description": "不再出现，看不见了。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001440"
+   ]
   },
   {
    "id": "zh:en:000005015",
@@ -106054,7 +106856,9 @@
    "user_hint": "",
    "description": "带着难过的心情，伤心地做某事。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005002"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001501"
   },
@@ -106294,7 +107098,9 @@
    "user_hint": "",
    "description": "出售东西的人。",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002395"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -106423,7 +107229,9 @@
    "user_hint": "",
    "description": "到某地方或某人家里来访问的人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "zh:en:000005032",
@@ -106495,7 +107303,9 @@
    "user_hint": "",
    "description": "为了游览观光而去旅行的人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "zh:en:000005035",
@@ -106613,7 +107423,9 @@
    "user_hint": "",
    "description": "天空云很多，太阳不太明显。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005040"
+   ]
   },
   {
    "id": "zh:en:000005040",
@@ -106637,7 +107449,10 @@
    "user_hint": "",
    "description": "天空明亮，阳光充足，没有什么云。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005039",
+    "en:000003712"
+   ]
   },
   {
    "id": "zh:en:000005041",

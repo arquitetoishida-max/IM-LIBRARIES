@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "English — core and expressions",
- "version": "2.9.0",
+ "version": "2.10.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -50,7 +50,8 @@
   "2.6.2 (28/11/2026): nova palavra 出身 / hometown / terra natal / 家乡 (en:000004702), A1, prioridade 60 nos blocos iniciais (as seguintes deslocadas +1); relatos #531–#535: から = desde (en:24), に = em/no/na (en:19), 地元の → 地元 e 本地的 → 本地 (en:346).",
   "2.6.3: 205 expression/composite entries retired and moved to en-expressions-v2 (ids kept, core_status=retired, moved_to pointer).",
   "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+40 membros, 26 famílias novas; 1 membros errados removidos). Nada apagado.",
-  "2.9.0: passada 4 das famílias — 41 palavras novas (30 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado."
+  "2.9.0: passada 4 das famílias — 41 palavras novas (30 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
+  "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado."
  ],
  "grammatical_keys_version": 1,
  "entries": [
@@ -75,7 +76,9 @@
    "description": "Marks the direction or destination of movement.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000024"
+   ]
   },
   {
    "id": "en:000000003",
@@ -193,7 +196,9 @@
    "description": "Points out a person or thing farther away, or one already identified in the conversation.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000013"
+   ]
   },
   {
    "id": "en:000000009",
@@ -297,7 +302,9 @@
    "description": "Together with someone: \"go with a friend\". Also shows a tool (\"cut with a knife\") or a feature: \"a house with a garden\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000185"
+   ],
    "alternatives": [
     "alongside",
     "using"
@@ -324,7 +331,9 @@
    "description": "Points out a nearby person, thing or situation.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000008"
+   ]
   },
   {
    "id": "en:000000015",
@@ -493,7 +502,9 @@
    "description": "To own or possess something: \"I have a car.\" Also used for family, time or a feature (\"she has two sisters\"), and to form perfect tenses (\"I have eaten\").",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004488"
+   ],
    "alternatives": [
     "own",
     "possess"
@@ -632,7 +643,9 @@
    "description": "Shows where something starts: \"from Rome\". Also shows a start time (\"from nine\"), a material or a reason.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000002"
+   ],
    "alternatives": [
     "out of",
     "starting at"
@@ -755,7 +768,9 @@
    "description": "Every one or the whole of something: \"all the students\". Also means completely: \"all alone\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001217"
+   ],
    "alternatives": [
     "every",
     "whole"
@@ -810,7 +825,9 @@
    "description": "Belonging to him.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000056"
+   ]
   },
   {
    "id": "en:000000033",
@@ -1113,7 +1130,9 @@
    "description": "Moving from inside to outside: \"go out\". Also means not at home (\"he is out\") or finished: \"time is out\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000081"
+   ],
    "alternatives": [
     "outside",
     "away"
@@ -1380,7 +1399,9 @@
    "description": "Belonging to her.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000032"
+   ]
   },
   {
    "id": "en:000000057",
@@ -1554,7 +1575,8 @@
    "description": "Recently made or bought: \"a new phone\". Also means different or unfamiliar: \"a new idea\".",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003206"
    ],
    "alternatives": [
     "recent",
@@ -2000,7 +2022,9 @@
    "description": "A man or boy, as the object (\"call him\").",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000124"
+   ]
   },
   {
    "id": "en:000000081",
@@ -2023,7 +2047,9 @@
    "description": "Moving to the inside of something: \"go into a room\". Also shows change (\"turn into\") or crashing: \"run into\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000043"
+   ],
    "alternatives": [
     "inside",
     "in"
@@ -2434,7 +2460,9 @@
    "description": "Points to several things or people near the speaker or already being discussed.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000128"
+   ]
   },
   {
    "id": "en:000000093",
@@ -2590,7 +2618,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000154"
+    "en:000000154",
+    "en:000000455"
    ],
    "alternatives": [
     "travel",
@@ -2620,7 +2649,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000004639"
    ],
    "alternatives": [
     "nicely",
@@ -2710,7 +2740,9 @@
    "description": "A large amount of something treated as uncountable, as in “much water”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000404"
+   ]
   },
   {
    "id": "en:000000102",
@@ -2732,7 +2764,9 @@
    "description": "To a great degree: \"very big\". Also strengthens an idea: \"the very best\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004673"
+   ],
    "alternatives": [
     "really",
     "extremely"
@@ -2863,7 +2897,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000055"
+    "en:000000055",
+    "en:000004677"
    ],
    "alternatives": [
     "in this place"
@@ -2973,7 +3008,9 @@
    "description": "Correct or true: \"the right answer\". Also means proper or fair: \"the right thing to do\", and the opposite of left.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000394"
+   ],
    "alternatives": [
     "correct",
     "proper"
@@ -3002,7 +3039,10 @@
    "description": "A job, or things you do to earn money: \"go to work\". Also means effort or a product: \"hard work\", \"a work of art\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004029",
+    "en:000000574"
+   ],
    "alternatives": [
     "job",
     "labor"
@@ -3241,7 +3281,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000177"
+    "en:000000177",
+    "en:000000080"
    ],
    "forms": [
     {
@@ -3361,7 +3402,9 @@
    "description": "Points to several people or things farther away or previously identified.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000092"
+   ]
   },
   {
    "id": "en:000000129",
@@ -3378,7 +3421,9 @@
    "user_hint": "",
    "description": "The time a person is alive; being alive.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000371"
+   ]
   },
   {
    "id": "en:000000130",
@@ -3502,7 +3547,9 @@
    "description": "Very good or wonderful: \"a great movie\". Also means big or important: \"a great day\", and shows approval: \"Great!\"",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001982"
+   ],
    "alternatives": [
     "wonderful",
     "excellent"
@@ -4015,7 +4062,9 @@
    "description": "The two together.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001731"
+   ]
   },
   {
    "id": "en:000000152",
@@ -4444,7 +4493,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000192"
+    "en:000000192",
+    "en:000001916"
    ]
   },
   {
@@ -4676,7 +4726,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000124"
+    "en:000000124",
+    "en:000001461"
    ],
    "forms": [
     {
@@ -4840,7 +4891,9 @@
    "description": "Coming right after this one: \"the next train\". Also means nearest: \"the next room\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001059"
+   ],
    "alternatives": [
     "following",
     "upcoming"
@@ -4890,7 +4943,10 @@
    "user_hint": "",
    "description": "Title before a man's name (Mr. Smith).",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001337",
+    "en:000002129"
+   ]
   },
   {
    "id": "en:000000185",
@@ -4913,7 +4969,9 @@
    "description": "Not having something: \"tea without sugar\". Also shows absence of help or condition.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000012"
+   ],
    "alternatives": [
     "lacking",
     "minus"
@@ -5489,7 +5547,9 @@
    "description": "To or at a distance; not here.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003221"
+   ]
   },
   {
    "id": "en:000000207",
@@ -5558,7 +5618,9 @@
    "description": "A large town.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004636"
+   ]
   },
   {
    "id": "en:000000211",
@@ -5575,7 +5637,10 @@
    "user_hint": "",
    "description": "\"A lot\" = a large amount.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001618",
+    "en:000000404"
+   ]
   },
   {
    "id": "en:000000212",
@@ -5799,7 +5864,9 @@
    "user_hint": "",
    "description": "Truly existing; not fake.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002212"
+   ]
   },
   {
    "id": "en:000000223",
@@ -6533,7 +6600,9 @@
    "description": "To look at words and understand them.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000977"
+   ],
    "forms": [
     {
      "form_id": "en:000000256:f:PRES.3SG",
@@ -6834,7 +6903,9 @@
    "user_hint": "",
    "description": "Having as part of a group.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000985"
+   ]
   },
   {
    "id": "en:000000269",
@@ -6903,7 +6974,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000000837"
    ],
    "forms": [
     {
@@ -6995,7 +7067,9 @@
    "description": "To think something is true.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004490"
+   ],
    "forms": [
     {
      "form_id": "en:000000276:f:PRES.3SG",
@@ -7049,7 +7123,9 @@
    "description": "To contact someone by phone. In other contexts it can mean calling out or naming someone.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004633"
+   ],
    "forms": [
     {
      "form_id": "en:000000277:f:PRES.3SG",
@@ -7101,7 +7177,9 @@
    "description": "The top part of the body, with the face and brain.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003536"
+   ]
   },
   {
    "id": "en:000000280",
@@ -7117,7 +7195,9 @@
    "user_hint": "",
    "description": "Of a whole country.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000420"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001365"
   },
@@ -7185,7 +7265,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000495"
+    "en:000000495",
+    "en:000002704"
    ]
   },
   {
@@ -7276,7 +7357,9 @@
    "description": "To make an attempt.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002946"
+   ],
    "forms": [
     {
      "form_id": "en:000000289:f:PRES.3SG",
@@ -7399,7 +7482,9 @@
    "description": "After some time.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000352"
+   ]
   },
   {
    "id": "en:000000295",
@@ -7791,7 +7876,10 @@
    "user_hint": "",
    "description": "About the whole, not details.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000974",
+    "en:000001058"
+   ]
   },
   {
    "id": "en:000000314",
@@ -7851,7 +7939,9 @@
    "user_hint": "",
    "description": "Coming next or coming after, as in the following day.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001059"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000722"
   },
@@ -7890,7 +7980,9 @@
    "user_hint": "",
    "description": "With each other: \"live together\". Also means at the same time or as one group: \"together we win\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001675"
+   ],
    "alternatives": [
     "jointly",
     "side by side"
@@ -8157,7 +8249,9 @@
    "user_hint": "",
    "description": "The condition of your body and mind: \"good health\". Also appears in toasts: \"to your health\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001296"
+   ],
    "alternatives": [
     "wellness",
     "fitness"
@@ -8412,7 +8506,9 @@
    "user_hint": "",
    "description": "Connected with the town, area or neighborhood in question.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001154"
+   ]
   },
   {
    "id": "en:000000347",
@@ -8558,7 +8654,8 @@
    "description": "Not old, in the early part of life: \"a young man\". Also means new or recent: \"a young company\".",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000166"
+    "en:000000166",
+    "en:000003427"
    ],
    "alternatives": [
     "youthful",
@@ -8580,7 +8677,9 @@
    "user_hint": "",
    "description": "Before now: \"two days ago\". Always follows the time expression.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000294"
+   ],
    "alternatives": [
     "before now",
     "earlier"
@@ -8647,7 +8746,9 @@
    "description": "To speak with someone: \"talk to a friend\". Also means to discuss a topic or give a speech: \"talk about work\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000899"
+   ],
    "forms": [
     {
      "form_id": "en:000000355:f:PRES.3SG",
@@ -8825,7 +8926,9 @@
    "description": "The part of a person that thinks, remembers or pays attention.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000368"
+   ]
   },
   {
    "id": "en:000000365",
@@ -8874,7 +8977,9 @@
    "description": "Only one person or thing, rather than two or more.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001243"
+   ]
   },
   {
    "id": "en:000000367",
@@ -8947,7 +9052,9 @@
    "description": "The whole physical form of a person: \"a healthy body\". Also means the main part of something or a dead person: \"the body of a text\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000364"
+   ],
    "alternatives": [
     "figure",
     "frame"
@@ -9016,7 +9123,8 @@
    "description": "The end of life.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001709"
+    "en:000001709",
+    "en:000000129"
    ]
   },
   {
@@ -9109,7 +9217,9 @@
    "description": "To give money to cover a price, bill, debt or service.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003966"
+   ],
    "forms": [
     {
      "form_id": "en:000000376:f:PRES.3SG",
@@ -9458,7 +9568,8 @@
    "description": "To be the best in a game or competition.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000850"
+    "en:000000850",
+    "en:000004215"
    ],
    "forms": [
     {
@@ -9514,7 +9625,10 @@
    "description": "Not correct: \"the wrong answer\". Also means not suitable (\"the wrong time\") or morally bad: \"it is wrong to lie\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000111",
+    "en:000001653"
+   ],
    "alternatives": [
     "incorrect",
     "mistaken"
@@ -9758,7 +9872,10 @@
    "user_hint": "",
    "description": "A small piece or amount (\"a bit\").",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000101",
+    "en:000000211"
+   ]
   },
   {
    "id": "en:000000405",
@@ -10100,7 +10217,9 @@
    "user_hint": "",
    "description": "Between several countries.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000280"
+   ]
   },
   {
    "id": "en:000000422",
@@ -10211,7 +10330,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001501"
+    "en:000001501",
+    "en:000005001"
    ]
   },
   {
@@ -10341,7 +10461,9 @@
    "description": "To stay until something happens: \"wait for the bus\". Also means to expect, or to serve at tables: \"wait tables\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004624"
+   ],
    "forms": [
     {
      "form_id": "en:000000434:f:PRES.3SG",
@@ -10435,7 +10557,10 @@
    "description": "To say or write a question because you want an answer.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002815",
+    "en:000002977"
+   ],
    "forms": [
     {
      "form_id": "en:000000436:f:PRES.3SG",
@@ -10524,7 +10649,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000342"
+    "en:000000342",
+    "en:000003909"
    ]
   },
   {
@@ -10765,7 +10891,10 @@
    "description": "What makes objects visible to the eye. It can also refer to brightness or its source.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004075",
+    "en:000003307"
+   ],
    "forms": [
     {
      "form_id": "en:000000449:f:PL:lights",
@@ -10910,7 +11039,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000431"
+    "en:000000431",
+    "en:000000096"
    ],
    "forms": [
     {
@@ -11563,7 +11693,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002597"
+    "en:000002597",
+    "en:000001618"
    ],
    "alternatives": [
     "kid",
@@ -11585,7 +11716,9 @@
    "user_hint": "",
    "description": "Flames and heat from burning.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001048"
+   ]
   },
   {
    "id": "en:000000483",
@@ -12031,7 +12164,9 @@
    "user_hint": "",
    "description": "Last; at the end.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001910"
+   ]
   },
   {
    "id": "en:000000508",
@@ -13398,7 +13533,9 @@
    "user_hint": "",
    "description": "A break to relax.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000112"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004461"
   },
@@ -13516,7 +13653,9 @@
    "user_hint": "",
    "description": "Very pretty or pleasant to see or hear: \"a beautiful view\". Also describes a kind act or a great result.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "alternatives": [
     "pretty",
     "lovely"
@@ -14045,7 +14184,9 @@
    "user_hint": "",
    "description": "Happening often; shared by many.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001736"
+   ]
   },
   {
    "id": "en:000000611",
@@ -14096,7 +14237,9 @@
    "description": "To be in charge of a group or activity and direct what it does.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000722"
+   ],
    "forms": [
     {
      "form_id": "en:000000614:f:PRES.3SG",
@@ -14493,7 +14636,9 @@
    "description": "To have in your hands: \"hold a rope\". Also means to keep (\"hold a seat\"), to contain, or to wait on the phone: \"hold on\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000828"
+   ],
    "forms": [
     {
      "form_id": "en:000000632:f:PRES.3SG",
@@ -14802,7 +14947,9 @@
    "description": "To make something separate into pieces: \"break a glass\". Also means to stop working, to end (\"break a habit\") or to rest: \"take a break\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001790"
+   ],
    "forms": [
     {
      "form_id": "en:000000647:f:PRES.3SG",
@@ -15992,7 +16139,10 @@
    "description": "With precision or in complete agreement with a measurement or description.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002242",
+    "en:000004192"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002901"
   },
@@ -16253,7 +16403,9 @@
    "description": "To go after someone or something: \"follow me\". Also means to obey, to understand, or to track a person online.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000614"
+   ],
    "forms": [
     {
      "form_id": "en:000000722:f:PRES.3SG",
@@ -16439,7 +16591,9 @@
    "description": "To rescue someone or something from harm or loss. In other contexts, it can mean keeping money or storing data.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000824"
+   ],
    "forms": [
     {
      "form_id": "en:000000730:f:PRES.3SG",
@@ -16493,7 +16647,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001320"
+    "en:000001320",
+    "en:000001495"
    ],
    "forms": [
     {
@@ -17060,7 +17215,9 @@
    "description": "To believe someone is honest or dependable. Also to rely on something to work or be accurate.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004490"
+   ],
    "forms": [
     {
      "form_id": "en:000000754:f:PRES.3SG",
@@ -17200,7 +17357,9 @@
    "description": "Mother, informal: \"Mom, come here!\". Used by children and adults.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001148"
+   ],
    "alternatives": [
     "mother",
     "mommy"
@@ -17575,7 +17734,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000141"
+    "en:000000141",
+    "en:000004426"
    ],
    "forms": [
     {
@@ -17735,7 +17895,9 @@
    "description": "To make something go to another place: \"send a letter\". Also means to message (\"send a text\") or to cause to move.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001461"
+   ],
    "forms": [
     {
      "form_id": "en:000000790:f:PRES.3SG",
@@ -17924,7 +18086,9 @@
    "user_hint": "",
    "description": "Finished; having all parts.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005011"
+   ],
    "forms": [
     {
      "form_id": "en:000000797:f:PAST:completed",
@@ -17995,7 +18159,9 @@
    "study_priority": 3226,
    "user_hint": "",
    "description": "A place of suffering after death.",
-   "antonyms": []
+   "antonyms": [
+    "en:000002542"
+   ]
   },
   {
    "id": "en:000000801",
@@ -18465,7 +18631,9 @@
    "user_hint": "",
    "description": "To make a person or animal die.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000730"
+   ],
    "forms": [
     {
      "form_id": "en:000000824:f:PRES.3SG",
@@ -18560,7 +18728,10 @@
    "user_hint": "",
    "description": "To set free.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002854",
+    "en:000000632"
+   ],
    "forms": [
     {
      "form_id": "en:000000828:f:PRES.3SG",
@@ -18705,7 +18876,10 @@
    "user_hint": "",
    "description": "To keep doing something: \"continue studying\". Also means to start again after a stop, or to go on further.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000273",
+    "en:000002764"
+   ],
    "forms": [
     {
      "form_id": "en:000000837:f:PRES.3SG",
@@ -18919,7 +19093,10 @@
    "user_hint": "",
    "description": "To make or become bigger.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001879",
+    "en:000004440"
+   ],
    "forms": [
     {
      "form_id": "en:000000848:f:PRES.3SG",
@@ -19505,7 +19682,10 @@
    "user_hint": "",
    "description": "To stop living: \"the fish died\". Also means to stop working (\"the engine died\") or to feel strongly: \"die of laughter\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004635",
+    "en:000002877"
+   ],
    "forms": [
     {
      "form_id": "en:000000873:f:PRES.3SG",
@@ -19631,7 +19811,10 @@
    "user_hint": "",
    "description": "New; of the present time.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002061",
+    "en:000001510"
+   ]
   },
   {
    "id": "en:000000880",
@@ -19928,7 +20111,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000402"
+    "en:000000402",
+    "en:000004197"
    ],
    "forms": [
     {
@@ -19998,7 +20182,9 @@
    "user_hint": "",
    "description": "Very big: \"a huge house\". Also means very large in amount or importance.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002374"
+   ],
    "alternatives": [
     "enormous",
     "giant"
@@ -20051,7 +20237,10 @@
    "description": "To pay attention to sounds: \"listen to music\". Also means to pay attention to advice: \"listen to me\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000973",
+    "en:000000355"
+   ],
    "forms": [
     {
      "form_id": "en:000000899:f:PRES.3SG",
@@ -20546,7 +20735,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001771"
+    "en:000001771",
+    "en:000004632"
    ],
    "forms": [
     {
@@ -20793,7 +20983,9 @@
    "user_hint": "",
    "description": "With little light: \"a dark room\". Also means deep in color (\"dark blue\") or sad and serious.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002388"
+   ],
    "alternatives": [
     "dim",
     "gloomy"
@@ -21173,7 +21365,9 @@
    "description": "Having a husband or wife: \"a married man\". Also describes a union of two people.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003936"
+   ],
    "alternatives": [
     "wed",
     "not single"
@@ -21224,7 +21418,9 @@
    "description": "An unpleasant physical sensation caused by an injury, illness, or other strain on the body.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002600"
+   ]
   },
   {
    "id": "en:000000968",
@@ -21355,7 +21551,9 @@
    "description": "To use your voice to say words. With the name of a language, it also means being able to communicate in it.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000899"
+   ],
    "forms": [
     {
      "form_id": "en:000000973:f:PRES.3SG",
@@ -21403,7 +21601,9 @@
    "user_hint": "",
    "description": "Particular or exact: \"a specific time\". Also describes details rather than general ideas.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000309"
+   ],
    "alternatives": [
     "particular",
     "precise"
@@ -21476,7 +21676,10 @@
    "description": "To put words on paper or a screen: \"write a letter\". Also means to create a book or song, or to send a message.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000256",
+    "en:000004539"
+   ],
    "forms": [
     {
      "form_id": "en:000000977:f:PRES.3SG",
@@ -21645,7 +21848,9 @@
    "user_hint": "",
    "description": "To make something new: \"create a song\". Also means to cause a feeling or to set up: \"create an account\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002845"
+   ],
    "forms": [
     {
      "form_id": "en:000000982:f:PRES.3SG",
@@ -21746,7 +21951,9 @@
    "description": "Not including: \"everyone except him\". Also used as a verb meaning to leave out.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000268"
+   ],
    "alternatives": [
     "but",
     "apart from"
@@ -21878,7 +22085,8 @@
    "description": "A time without war; calm.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000320"
+    "en:000000320",
+    "en:000001811"
    ]
   },
   {
@@ -22009,7 +22217,9 @@
    "description": "The day after today: \"see you tomorrow\". Also means the future in general.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001290"
+   ],
    "alternatives": [
     "next day",
     "the future"
@@ -22141,7 +22351,9 @@
    "user_hint": "",
    "description": "To let someone do something: \"allow entry\". Also means to make possible: \"allow time for\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002674"
+   ],
    "forms": [
     {
      "form_id": "en:000001007:f:PRES.3SG",
@@ -22490,7 +22702,10 @@
    "user_hint": "",
    "description": "Usual or ordinary: \"a normal day\". Also means healthy or standard: \"normal temperature\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001617",
+    "en:000002278"
+   ],
    "alternatives": [
     "usual",
     "ordinary"
@@ -22929,7 +23144,9 @@
    "user_hint": "",
    "description": "Of the sex that can have babies: \"a female animal\". Also means a woman or girl.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001336"
+   ],
    "alternatives": [
     "feminine",
     "woman"
@@ -23057,7 +23274,9 @@
    "description": "Frozen water: \"ice cubes\". Also means extreme cold, or an unfriendly manner.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000482"
+   ],
    "alternatives": [
     "frozen water"
    ]
@@ -23101,7 +23320,9 @@
    "description": "Holding your attention: \"an interesting book\". Also means curious, useful or worth noticing.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004616"
+   ],
    "alternatives": [
     "engaging",
     "fascinating"
@@ -23229,7 +23450,9 @@
    "user_hint": "",
    "description": "Specific; special.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000309"
+   ]
   },
   {
    "id": "en:000001059",
@@ -23251,7 +23474,10 @@
    "description": "Coming before: \"the previous page\". Also describes earlier experience.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000182",
+    "en:000000316"
+   ],
    "alternatives": [
     "earlier",
     "prior"
@@ -23669,7 +23895,9 @@
    "description": "The act of selling something, or a transaction in which it is sold.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001777"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -23973,7 +24201,9 @@
    "user_hint": "",
    "description": "Taking little time: \"a quick answer\". Also describes fast movement or a smart person.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001469"
+   ],
    "alternatives": [
     "fast",
     "rapid"
@@ -24000,7 +24230,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000458"
+    "en:000000458",
+    "en:000001974"
    ],
    "forms": [
     {
@@ -24425,7 +24656,10 @@
    "description": "To use money to buy or pay for something.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003953",
+    "en:000002688"
+   ],
    "forms": [
     {
      "form_id": "en:000001118:f:PRES.3SG",
@@ -24667,7 +24901,9 @@
    "user_hint": "",
    "description": "Thought likely to happen.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005013"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -24891,7 +25127,9 @@
    "user_hint": "",
    "description": "Large from side to side: \"a wide road\". Also means broad in range: \"a wide choice\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004414"
+   ],
    "alternatives": [
     "broad",
     "spacious"
@@ -25002,7 +25240,9 @@
    "description": "Father, informal: \"Dad, come here!\". Used by children and adults.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000763"
+   ],
    "alternatives": [
     "father",
     "daddy"
@@ -25028,7 +25268,9 @@
    "description": "The unpleasant feeling caused by a threat or the thought that something harmful may happen.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003418"
+   ]
   },
   {
    "id": "en:000001151",
@@ -25144,7 +25386,9 @@
    "user_hint": "",
    "description": "Of the whole world: \"global trade\". Also means covering everything: \"a global view\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000346"
+   ],
    "alternatives": [
     "worldwide",
     "universal"
@@ -25197,7 +25441,9 @@
    "description": "Wanting to know more: \"interested in music\". Also describes someone who has a stake: \"an interested party\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004615"
+   ],
    "alternatives": [
     "curious",
     "keen"
@@ -25351,7 +25597,9 @@
    "user_hint": "",
    "description": "A good chance.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002467"
+   ]
   },
   {
    "id": "en:000001168",
@@ -25418,7 +25666,9 @@
    "user_hint": "",
    "description": "Normal: \"a regular size\". Also means happening at fixed times (\"regular visits\") or ordinary: \"a regular customer\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005012"
+   ],
    "alternatives": [
     "usual",
     "routine"
@@ -25738,7 +25988,9 @@
    "user_hint": "",
    "description": "To cause pain: \"my back hurts\". Also means to harm feelings or to be injured: \"hurt your hand\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004642"
+   ],
    "forms": [
     {
      "form_id": "en:000001190:f:PRES.3SG",
@@ -25840,7 +26092,9 @@
    "user_hint": "",
    "description": "The start of something.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002070"
+   ]
   },
   {
    "id": "en:000001196",
@@ -26034,7 +26288,9 @@
    "study_priority": 3429,
    "user_hint": "",
    "description": "Not smart; silly (rude).",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "en:000001204",
@@ -26074,7 +26330,9 @@
    "user_hint": "",
    "description": "Busy and full of energy: \"an active child\". Also means working (\"an active account\") or taking part.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003906"
+   ],
    "alternatives": [
     "lively",
     "energetic"
@@ -26369,7 +26627,9 @@
    "description": "Not any: \"none of them\". Also means no amount.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000030"
+   ],
    "alternatives": [
     "not any",
     "no one"
@@ -26817,7 +27077,9 @@
    "user_hint": "",
    "description": "Not having enough of something.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001922"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004488"
   },
@@ -26886,7 +27148,9 @@
    "user_hint": "",
    "description": "Many: \"multiple choices\". Also describes several parts or kinds.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000366"
+   ],
    "alternatives": [
     "many",
     "several"
@@ -27057,7 +27321,9 @@
    "description": "The season after winter: \"spring flowers\". Also means a coil of metal, a jump, or a source of water.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003182"
+   ],
    "alternatives": [
     "springtime"
    ]
@@ -27346,7 +27612,8 @@
    "description": "An event where people try to win.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000003885"
+    "en:000003885",
+    "en:000003886"
    ]
   },
   {
@@ -27444,7 +27711,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000239"
+    "en:000000239",
+    "en:000001484"
    ],
    "forms": [
     {
@@ -27766,7 +28034,9 @@
    "description": "Having a taste like sugar or honey: \"sweet tea\". Also describes a kind person or a pleasant sound.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004531"
+   ],
    "alternatives": [
     "sugary",
     "kind"
@@ -27863,7 +28133,9 @@
    "description": "The day before today: \"it rained yesterday\". Also means the recent past.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001000"
+   ],
    "alternatives": [
     "the day before",
     "previously"
@@ -27885,7 +28157,8 @@
    "description": "Not open.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000303"
+    "en:000000303",
+    "en:000004427"
    ],
    "core_status": "search_only",
    "family_of": "en:000000416"
@@ -27962,7 +28235,9 @@
    "user_hint": "",
    "description": "An illness.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000333"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001375"
   },
@@ -28007,7 +28282,9 @@
    "user_hint": "",
    "description": "A feeling of not being sure.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004481"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004490"
   },
@@ -28475,7 +28752,9 @@
    "user_hint": "",
    "description": "Simple, the most important first steps: \"basic rules\". Also describes a minimal level: \"basic needs\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001943"
+   ],
    "alternatives": [
     "fundamental",
     "elementary"
@@ -28708,7 +28987,9 @@
    "user_hint": "",
    "description": "Belonging to the sex that produces sperm; also, a man or boy.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001044"
+   ]
   },
   {
    "id": "en:000001337",
@@ -28725,7 +29006,9 @@
    "user_hint": "",
    "description": "Title before a married woman's name (Mrs. Smith).",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000184"
+   ],
    "core_status": null
   },
   {
@@ -28766,7 +29049,9 @@
    "user_hint": "",
    "description": "What actually exists; real life.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002852"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000221"
   },
@@ -28875,7 +29160,9 @@
    "user_hint": "",
    "description": "Having the same opinion; a deal.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002246"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001099"
   },
@@ -28894,7 +29181,9 @@
    "user_hint": "",
    "description": "A prize.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003506"
+   ]
   },
   {
    "id": "en:000001351",
@@ -29986,7 +30275,9 @@
    "description": "The arithmetic operation used to find how many equal parts a quantity can be split into, or how large each part is.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003570"
+   ]
   },
   {
    "id": "en:000001417",
@@ -30293,7 +30584,9 @@
    "user_hint": "",
    "description": "To agree to take something: \"accept a gift\". Also means to approve (\"accept a plan\") or to admit: \"accept blame\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002765"
+   ],
    "forms": [
     {
      "form_id": "en:000001438:f:PRES.3SG",
@@ -30366,7 +30659,9 @@
    "user_hint": "",
    "description": "To come into view: \"appear on screen\". Also means to seem: \"appear tired\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005014"
+   ],
    "forms": [
     {
      "form_id": "en:000001440:f:PRES.3SG",
@@ -30682,7 +30977,10 @@
    "description": "To get something given or sent: \"receive a letter\". Also means to welcome a guest: \"receive visitors\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000790",
+    "en:000000177"
+   ],
    "forms": [
     {
      "form_id": "en:000001461:f:PRES.3SG",
@@ -30899,7 +31197,8 @@
    "description": "Not fast: \"a slow car\". Also describes a person who learns or acts with delay.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000742"
+    "en:000000742",
+    "en:000001093"
    ],
    "alternatives": [
     "unhurried",
@@ -31050,7 +31349,9 @@
    "user_hint": "",
    "description": "Extremely good, enjoyable or impressive.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001982"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001224"
   },
@@ -31103,7 +31404,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000188"
+    "en:000000188",
+    "en:000001271"
    ],
    "forms": [
     {
@@ -31246,7 +31548,9 @@
    "user_hint": "",
    "description": "Known by many people: \"a famous singer\". Also describes places, brands or events.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002828"
+   ],
    "alternatives": [
     "well-known",
     "renowned"
@@ -31290,7 +31594,9 @@
    "description": "To rest flat, as on a bed.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000731"
+   ],
    "forms": [
     {
      "form_id": "en:000001495:f:PRES.3SG",
@@ -31462,7 +31768,9 @@
    "user_hint": "",
    "description": "Following old customs.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000879"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002989"
   },
@@ -32065,7 +32373,10 @@
    "user_hint": "",
    "description": "Not together: \"separate rooms\". As a verb, to divide or to part: \"separate the eggs\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001965",
+    "en:000002066"
+   ],
    "alternatives": [
     "apart",
     "individual"
@@ -32093,7 +32404,10 @@
    "description": "Intelligent: \"a smart student\". Also means neat in clothes, or connected: \"a smart phone\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001203",
+    "en:000002747"
+   ],
    "alternatives": [
     "clever",
     "bright"
@@ -32114,7 +32428,9 @@
    "user_hint": "",
    "description": "The outside or top layer.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001855"
+   ]
   },
   {
    "id": "en:000001545",
@@ -32964,7 +33280,9 @@
    "description": "To go into a place: \"enter the room\". Also means to join a group or to type data: \"enter a code\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004628"
+   ],
    "forms": [
     {
      "form_id": "en:000001596:f:PRES.3SG",
@@ -33182,7 +33500,8 @@
    "description": "To go up: \"the sun rises\". Also means to increase (\"prices rise\") or to stand up.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000741"
+    "en:000000741",
+    "en:000004631"
    ],
    "forms": [
     {
@@ -33426,7 +33745,9 @@
    "description": "Strange: \"a weird sound\". Also describes an odd person or an unusual situation.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001022"
+   ],
    "alternatives": [
     "odd",
     "strange"
@@ -33452,7 +33773,10 @@
    "description": "A grown-up person.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000481",
+    "en:000000211"
+   ]
   },
   {
    "id": "en:000001619",
@@ -33573,7 +33897,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000001909"
+    "en:000001909",
+    "en:000005003"
    ],
    "alternatives": [
     "fit",
@@ -33995,7 +34320,9 @@
    "description": "Right and without mistakes: \"a correct answer\". Also means proper or polite: \"correct behavior\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000394"
+   ],
    "alternatives": [
     "right",
     "accurate"
@@ -34046,7 +34373,9 @@
    "user_hint": "",
    "description": "Very, very much: \"extremely hot\". Also strengthens a feeling.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001803"
+   ],
    "alternatives": [
     "very",
     "highly"
@@ -34419,7 +34748,9 @@
    "user_hint": "",
    "description": "Separated by distance: \"two miles apart\". Also means in pieces (\"fall apart\") or aside: \"joking apart\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000319"
+   ],
    "alternatives": [
     "separate",
     "in pieces"
@@ -35121,7 +35452,9 @@
    "description": "Someone who welcomes or entertains guests at home or at an event.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002540"
+   ]
   },
   {
    "id": "en:000001723",
@@ -35236,7 +35569,9 @@
    "user_hint": "",
    "description": "Having good luck: \"a lucky winner\". Also describes an object that brings luck or a lucky event.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005009"
+   ],
    "alternatives": [
     "fortunate",
     "blessed"
@@ -35266,7 +35601,9 @@
    "description": "Not one or the other of two: \"neither answer is right\". Also used with \"nor\": \"neither he nor she\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000151"
+   ],
    "alternatives": [
     "none of the two",
     "not either"
@@ -35315,7 +35652,9 @@
    "description": "Able to wait calmly: \"be patient\". Also means a person receiving medical care.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005005"
+   ],
    "alternatives": [
     "calm",
     "tolerant"
@@ -35411,7 +35750,9 @@
    "user_hint": "",
    "description": "Not common: \"a rare bird\". Also means lightly cooked meat: \"a rare steak\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000609"
+   ],
    "alternatives": [
     "uncommon",
     "scarce"
@@ -36360,7 +36701,9 @@
    "description": "To repair: \"fix a car\". Also means to arrange (\"fix a time\") or to prepare food: \"fix dinner\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000647"
+   ],
    "forms": [
     {
      "form_id": "en:000001790:f:PRES.3SG",
@@ -36418,7 +36761,9 @@
    "description": "To move through the air, as a bird, insect, or aircraft does.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004462"
+   ],
    "forms": [
     {
      "form_id": "en:000001791:f:PRES.3SG",
@@ -36627,7 +36972,9 @@
    "user_hint": "",
    "description": "A little: \"slightly tired\". Also means in a small degree.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001656"
+   ],
    "alternatives": [
     "a little",
     "somewhat"
@@ -36831,7 +37178,9 @@
    "study_priority": 3433,
    "user_hint": "",
    "description": "Using force to hurt people.",
-   "antonyms": []
+   "antonyms": [
+    "en:000000992"
+   ]
   },
   {
    "id": "en:000001814",
@@ -37009,7 +37358,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002772"
+    "en:000002772",
+    "en:000003713"
    ],
    "alternatives": [
     "arid",
@@ -37289,7 +37639,9 @@
    "description": "In a place you don't know exactly: \"somewhere in Asia\". Also means roughly: \"somewhere around ten\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003171"
+   ],
    "alternatives": [
     "someplace",
     "anywhere"
@@ -37461,7 +37813,9 @@
    "user_hint": "",
    "description": "The center part.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001544"
+   ]
   },
   {
    "id": "en:000001856",
@@ -37618,7 +37972,9 @@
    "description": "Telling the truth: \"an honest man\". Also means fair and not cheating: \"an honest price\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005006"
+   ],
    "alternatives": [
     "truthful",
     "sincere"
@@ -37722,7 +38078,9 @@
    "description": "A large natural elevation of land that rises well above its surroundings.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "en:000001874",
@@ -37808,7 +38166,9 @@
    "user_hint": "",
    "description": "To make smaller: \"reduce costs\". Also means to cook a liquid until it thickens, or to bring to a state.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000848"
+   ],
    "forms": [
     {
      "form_id": "en:000001879:f:PRES.3SG",
@@ -38301,7 +38661,9 @@
    "description": "A greeting: \"hello, how are you?\". Also used to answer the phone or call attention.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003221"
+   ],
    "alternatives": [
     "hi",
     "greetings"
@@ -38351,7 +38713,9 @@
    "user_hint": "",
    "description": "At the beginning: \"the initial step\". Also means first letter: \"initials\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000507"
+   ],
    "alternatives": [
     "first",
     "opening"
@@ -38505,7 +38869,9 @@
    "user_hint": "",
    "description": "Very big: \"a massive tree\". Also means very large in amount or effect.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000165"
+   ],
    "alternatives": [
     "huge",
     "enormous"
@@ -38570,7 +38936,9 @@
    "user_hint": "",
    "description": "A lot, more than enough: \"plenty of time\". Also used as an answer: \"plenty\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001240"
+   ],
    "alternatives": [
     "a lot",
     "enough"
@@ -38591,7 +38959,9 @@
    "user_hint": "",
    "description": "The son of a king or queen.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002808"
+   ]
   },
   {
    "id": "en:000001924",
@@ -38809,7 +39179,9 @@
    "description": "Helpful, good to use: \"a useful tool\". Also describes advice or knowledge that helps.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005008"
+   ],
    "alternatives": [
     "handy",
     "practical"
@@ -38838,7 +39210,10 @@
    "description": "Low land between hills or mountains.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002805",
+    "en:000001873"
+   ]
   },
   {
    "id": "en:000001939",
@@ -38910,7 +39285,9 @@
    "user_hint": "",
    "description": "At a high level: \"an advanced course\". Also means modern: \"advanced technology\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001323"
+   ],
    "alternatives": [
     "higher-level",
     "modern"
@@ -39213,7 +39590,9 @@
    "user_hint": "",
    "description": "Shared by two or more: \"a joint account\". Also means a place where bones meet: \"a joint\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001541"
+   ],
    "alternatives": [
     "shared",
     "common"
@@ -39239,7 +39618,9 @@
    "description": "To put two or more things together so they are combined or distributed among one another.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004495"
+   ],
    "forms": [
     {
      "form_id": "en:000001966:f:PRES.3SG",
@@ -39448,7 +39829,9 @@
    "user_hint": "",
    "description": "To buy, in formal use: \"purchase a ticket\". Also names the thing bought.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001094"
+   ],
    "forms": [
     {
      "form_id": "en:000001974:f:PRES.3SG",
@@ -39598,7 +39981,10 @@
    "user_hint": "",
    "description": "Very bad: \"terrible weather\". Also means very serious or causing fear: \"a terrible accident\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001479",
+    "en:000000133"
+   ],
    "alternatives": [
     "awful",
     "horrible"
@@ -39678,7 +40064,9 @@
    "description": "Feeling fear: \"afraid of dogs\". Also used to soften bad news politely: \"I'm afraid I can't\".",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003898"
+   ],
    "alternatives": [
     "scared",
     "frightened"
@@ -40522,7 +40910,8 @@
    "description": "The smallest amount possible.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002452"
+    "en:000002452",
+    "en:000002184"
    ]
   },
   {
@@ -40787,7 +41176,9 @@
    "user_hint": "",
    "description": "Very old: \"ancient Rome\". Also describes things from long ago.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000879"
+   ],
    "alternatives": [
     "old",
     "antique"
@@ -40844,7 +41235,9 @@
    "user_hint": "",
    "description": "Joined; online.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001541"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004522"
   },
@@ -40949,7 +41342,8 @@
    "description": "The end of a story or film.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000001034"
+    "en:000001034",
+    "en:000001195"
    ]
   },
   {
@@ -41086,7 +41480,9 @@
    "user_hint": "",
    "description": "A brave person admired for great acts: \"a national hero\". Also means the main character of a story.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003496"
+   ],
    "alternatives": [
     "champion",
     "protagonist"
@@ -41575,7 +41971,9 @@
    "user_hint": "",
    "description": "A way in; something written in a list or contest.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003123"
+   ]
   },
   {
    "id": "en:000002115",
@@ -41835,7 +42233,9 @@
    "user_hint": "",
    "description": "Title before a woman's name, married or not (Ms. Smith).",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000184"
+   ]
   },
   {
    "id": "en:000002130",
@@ -42199,7 +42599,9 @@
    "description": "Feeling strong displeasure: \"angry at someone\". Also describes a sore wound or a stormy sea.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002736"
+   ],
    "alternatives": [
     "mad",
     "furious"
@@ -42366,7 +42768,9 @@
    "description": "In all places.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003171"
+   ]
   },
   {
    "id": "en:000002166",
@@ -42643,7 +43047,9 @@
    "user_hint": "",
    "description": "Maximum.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002043"
+   ],
    "core_status": "search_only"
   },
   {
@@ -43233,7 +43639,9 @@
    "user_hint": "",
    "description": "Not real: \"a fake ID\". Also means false news or an imitation.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000221"
+   ],
    "alternatives": [
     "false",
     "counterfeit"
@@ -43530,7 +43938,9 @@
    "user_hint": "",
    "description": "To make something secret known.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002753"
+   ],
    "core_status": null,
    "forms": [
     {
@@ -43800,7 +44210,9 @@
    "description": "About; not exactly.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000709"
+   ]
   },
   {
    "id": "en:000002243",
@@ -43836,7 +44248,9 @@
    "user_hint": "",
    "description": "A serious disagreement or fight.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001348"
+   ]
   },
   {
    "id": "en:000002248",
@@ -44098,7 +44512,9 @@
    "description": "Warm and pleasant toward other people, making them feel welcome.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000405"
   },
@@ -44286,7 +44702,10 @@
    "user_hint": "",
    "description": "A person who lives in a place.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005034",
+    "en:000005031"
+   ],
    "core_status": "search_only",
    "forms": [
     {
@@ -44415,7 +44834,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002403"
+    "en:000002403",
+    "en:000001022"
    ],
    "alternatives": [
     "odd",
@@ -45488,7 +45908,9 @@
    "user_hint": "",
    "description": "Very big. Also a huge person in stories.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002374"
+   ]
   },
   {
    "id": "en:000002353",
@@ -45826,7 +46248,10 @@
    "user_hint": "",
    "description": "Very small: \"a tiny ant\". Also means very little in amount: \"a tiny difference\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000897",
+    "en:000002351"
+   ],
    "alternatives": [
     "minute",
     "little"
@@ -45866,7 +46291,9 @@
    "user_hint": "",
    "description": "Sadly.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005010"
+   ]
   },
   {
    "id": "en:000002378",
@@ -46010,7 +46437,9 @@
    "user_hint": "",
    "description": "Full of light: \"a bright room\". Also means intense in color or clever: \"a bright idea\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000935"
+   ],
    "alternatives": [
     "shining",
     "vivid"
@@ -46031,7 +46460,9 @@
    "user_hint": "",
    "description": "Able to do something well.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002430"
+   ]
   },
   {
    "id": "en:000002393",
@@ -46094,7 +46525,9 @@
    "description": "A person who buys in a shop: \"a regular customer\". Also means anyone who pays for a service.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005026"
+   ],
    "alternatives": [
     "client",
     "buyer"
@@ -46187,7 +46620,8 @@
    "description": "Not to succeed: \"fail an exam\". Also means to stop working: \"the engine failed\".",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000921"
+    "en:000000921",
+    "en:000003962"
    ],
    "forms": [
     {
@@ -46362,7 +46796,9 @@
    "user_hint": "",
    "description": "Without mistakes.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004639"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000617"
   },
@@ -46596,7 +47032,8 @@
    "description": "Not able.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000340"
+    "en:000000340",
+    "en:000002390"
    ],
    "core_status": "search_only",
    "family_of": "en:000000340"
@@ -46956,7 +47393,9 @@
    "user_hint": "",
    "description": "A country with an elected leader, not a king.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003662"
+   ]
   },
   {
    "id": "en:000002457",
@@ -47143,7 +47582,9 @@
    "user_hint": "",
    "description": "A danger; saying you will hurt someone.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001167"
+   ]
   },
   {
    "id": "en:000002471",
@@ -47220,7 +47661,9 @@
    "user_hint": "",
    "description": "To choose someone officially for a job.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004507"
+   ],
    "core_status": null,
    "forms": [
     {
@@ -47447,7 +47890,9 @@
    "description": "Paying attention to avoid danger or mistakes.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005007"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004303"
   },
@@ -48255,7 +48700,9 @@
    "description": "A person invited to someone's home, event, or program.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001722"
+   ]
   },
   {
    "id": "en:000002541",
@@ -48289,7 +48736,9 @@
    "user_hint": "",
    "description": "The place where God is believed to live.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000800"
+   ]
   },
   {
    "id": "en:000002543",
@@ -49248,7 +49697,9 @@
    "user_hint": "",
    "description": "Being against something.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001981"
+   ]
   },
   {
    "id": "en:000002597",
@@ -49337,7 +49788,10 @@
    "user_hint": "",
    "description": "A feeling of happiness.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000965",
+    "en:000002823"
+   ]
   },
   {
    "id": "en:000002601",
@@ -49626,7 +50080,9 @@
    "user_hint": "",
    "description": "Different from: \"unlike me\". Also means not typical of: \"unlike him\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004421"
+   ],
    "alternatives": [
     "different from",
     "not like"
@@ -50114,7 +50570,9 @@
    "description": "Often: \"visit frequently\". Also means at short intervals.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003098"
+   ],
    "alternatives": [
     "often",
     "regularly"
@@ -50745,7 +51203,9 @@
    "user_hint": "",
    "description": "To forbid officially: \"ban smoking\". Also names the rule itself.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001007"
+   ],
    "forms": [
     {
      "form_id": "en:000002674:f:PRES.3SG",
@@ -51102,7 +51562,9 @@
    "user_hint": "",
    "description": "To get money for work.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001118"
+   ],
    "core_status": null,
    "forms": [
     {
@@ -51297,7 +51759,9 @@
    "user_hint": "",
    "description": "Great happiness: \"cry with joy\". Also means something that brings delight.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003414"
+   ],
    "alternatives": [
     "delight",
     "happiness"
@@ -51374,7 +51838,9 @@
    "description": "Not far away: \"a shop nearby\". Also describes places close to you.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000285"
+   ],
    "alternatives": [
     "close",
     "close by"
@@ -51395,7 +51861,9 @@
    "user_hint": "",
    "description": "A loud or unpleasant sound: \"too much noise\". Also means unwanted signals or confusion.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004120"
+   ],
    "alternatives": [
     "racket",
     "din"
@@ -51547,7 +52015,9 @@
    "user_hint": "",
    "description": "A good feeling when worry ends.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003863"
+   ]
   },
   {
    "id": "en:000002715",
@@ -51651,7 +52121,9 @@
    "user_hint": "",
    "description": "A bad feeling about something wrong you did; \"what a shame\" = a pity.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004094"
+   ]
   },
   {
    "id": "en:000002722",
@@ -51912,7 +52384,10 @@
    "description": "Quiet and not worried: \"a calm sea\". Also describes a person who stays peaceful.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004617",
+    "en:000002153"
+   ],
    "alternatives": [
     "peaceful",
     "serene"
@@ -51997,7 +52472,9 @@
    "study_priority": 3448,
    "user_hint": "",
    "description": "Stupid (informal, rude).",
-   "antonyms": []
+   "antonyms": [
+    "en:000001542"
+   ]
   },
   {
    "id": "en:000002748",
@@ -52031,7 +52508,9 @@
    "user_hint": "",
    "description": "Making you feel excited: \"an exciting game\". Also describes new and thrilling things.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004616"
+   ],
    "alternatives": [
     "thrilling",
     "lively"
@@ -52094,7 +52573,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000191"
+    "en:000000191",
+    "en:000002229"
    ],
    "forms": [
     {
@@ -52324,7 +52804,9 @@
    "user_hint": "",
    "description": "To stop doing something; to leave a job.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000837"
+   ],
    "forms": [
     {
      "form_id": "en:000002764:f:PRES.3SG",
@@ -52379,7 +52861,9 @@
    "user_hint": "",
    "description": "To say no to something.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001438"
+   ],
    "core_status": null,
    "forms": [
     {
@@ -52624,7 +53108,9 @@
    "user_hint": "",
    "description": "Pretty or handsome; interesting.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004622"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002105"
   },
@@ -52670,7 +53156,9 @@
    "user_hint": "",
    "description": "Wide.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000004414"
+   ]
   },
   {
    "id": "en:000002780",
@@ -53089,7 +53577,9 @@
    "user_hint": "",
    "description": "The top of a mountain; the highest point.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001937"
+   ]
   },
   {
    "id": "en:000002806",
@@ -53123,7 +53613,9 @@
    "user_hint": "",
    "description": "The daughter of a king or queen.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001923"
+   ]
   },
   {
    "id": "en:000002809",
@@ -53195,7 +53687,9 @@
    "user_hint": "",
    "description": "To answer or react: \"respond to a letter\". Also means to react to treatment.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000436"
+   ],
    "forms": [
     {
      "form_id": "en:000002815:f:PRES.3SG",
@@ -53348,7 +53842,9 @@
    "user_hint": "",
    "description": "Pain.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002600"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002876"
   },
@@ -53389,7 +53885,8 @@
    "description": "Not known.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000384"
+    "en:000000384",
+    "en:000001491"
    ],
    "core_status": "search_only",
    "family_of": "en:000004422"
@@ -53517,7 +54014,9 @@
    "user_hint": "",
    "description": "Lasting only a short time or expressed in few words.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002899"
+   ],
    "alternatives": [
     "short"
    ]
@@ -53595,7 +54094,8 @@
    "description": "To damage completely: \"destroy a house\". Also means to end: \"destroy hope\".",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000000932"
+    "en:000000932",
+    "en:000000982"
    ],
    "forms": [
     {
@@ -53670,7 +54170,8 @@
    "description": "Outside.",
    "novrev_status": "reviewed",
    "antonyms": [
-    "en:000002171"
+    "en:000002171",
+    "en:000002960"
    ]
   },
   {
@@ -53688,7 +54189,9 @@
    "user_hint": "",
    "description": "Imagination; stories with magic.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000001340"
+   ]
   },
   {
    "id": "en:000002854",
@@ -53705,7 +54208,9 @@
    "user_hint": "",
    "description": "To take quickly: \"grab a bag\". Also means to get something fast: \"grab lunch\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000828"
+   ],
    "forms": [
     {
      "form_id": "en:000002854:f:PRES.3SG",
@@ -54123,7 +54628,9 @@
    "user_hint": "",
    "description": "To stay alive: \"survive a crash\". Also means to last: \"the tradition survives\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000873"
+   ],
    "forms": [
     {
      "form_id": "en:000002877:f:PRES.3SG",
@@ -54474,7 +54981,9 @@
    "user_hint": "",
    "description": "Government by the people through voting.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000003661"
+   ]
   },
   {
    "id": "en:000002899",
@@ -54491,7 +55000,9 @@
    "user_hint": "",
    "description": "With many details.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002839"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002582"
   },
@@ -55215,7 +55726,9 @@
    "description": "A person who works for a company.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000289"
+   ]
   },
   {
    "id": "en:000002948",
@@ -55395,7 +55908,9 @@
    "user_hint": "",
    "description": "Inside.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002851"
+   ]
   },
   {
    "id": "en:000002963",
@@ -55420,7 +55935,9 @@
    "description": "To raise something up: \"lift a box\". Also means to remove a ban or to improve a mood.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004175"
+   ],
    "forms": [
     {
      "form_id": "en:000002963:f:PRES.3SG",
@@ -55659,7 +56176,9 @@
    "user_hint": "",
    "description": "To answer: \"reply to a message\". Also names the answer itself.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000436"
+   ],
    "forms": [
     {
      "form_id": "en:000002977:f:PRES.3SG",
@@ -55713,7 +56232,9 @@
    "user_hint": "",
    "description": "To throw away or remove: \"get rid of old clothes\". Also means to end a problem or an annoying person.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003924"
+   ],
    "alternatives": [
     "throw away",
     "dump"
@@ -56940,7 +57461,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000000365"
+    "en:000000365",
+    "en:000002639"
    ],
    "core_status": "search_only",
    "family_of": "en:000001736"
@@ -57604,7 +58126,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000004182"
+    "en:000004182",
+    "en:000002114"
    ],
    "alternatives": [
     "way out",
@@ -58040,7 +58563,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
-    "en:000002610"
+    "en:000002610",
+    "en:000004007"
    ],
    "alternatives": [
     "slack",
@@ -58774,7 +59298,10 @@
    "description": "In no place.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002163",
+    "en:000001842"
+   ]
   },
   {
    "id": "en:000003172",
@@ -59064,7 +59591,9 @@
    "description": "The season after summer (also called fall).",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001252"
+   ],
    "alternatives": [
     "fall"
    ]
@@ -59585,7 +60114,9 @@
    "user_hint": "",
    "description": "Not new; owned by someone before: \"a used car\".",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000000063"
+   ]
   },
   {
    "id": "en:000000311",
@@ -60254,7 +60785,9 @@
    "description": "Something bought; the act of buying.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001076"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000458"
   },
@@ -60450,7 +60983,9 @@
    "description": "Help or encouragement given to someone.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002596"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000266"
   },
@@ -61734,7 +62269,10 @@
    "description": "Goodbye, informal: \"bye, see you!\". Used among friends and family.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001907",
+    "en:000000206"
+   ]
   },
   {
    "id": "en:000003222",
@@ -63288,7 +63826,9 @@
    "description": "A male chicken.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004546"
+   ]
   },
   {
    "id": "en:000003291",
@@ -63611,7 +64151,9 @@
    "description": "A dark shape made when something blocks light.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000449"
+   ]
   },
   {
    "id": "en:000003308",
@@ -63711,7 +64253,9 @@
    "description": "Having a good flavor.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001887"
   },
@@ -63732,7 +64276,10 @@
    "description": "Very unpleasant to see, smell or taste.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000004532",
+    "en:000003312"
+   ]
   },
   {
    "id": "en:000003314",
@@ -66413,7 +66960,8 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [
-    "en:000003864"
+    "en:000003864",
+    "en:000002697"
    ],
    "core_status": "search_only",
    "family_of": "en:000001501"
@@ -66494,7 +67042,9 @@
    "description": "The ability to face danger or fear.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001150"
+   ]
   },
   {
    "id": "en:000003419",
@@ -66683,7 +67233,9 @@
    "description": "Old; older people.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [
+    "en:000000351"
+   ]
   },
   {
    "id": "en:000003428",
@@ -68243,7 +68795,9 @@
    "description": "To join cloth with a needle and thread.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004062"
+   ],
    "forms": [
     {
      "form_id": "en:000003480:f:PRES.3SG",
@@ -68715,7 +69269,9 @@
    "description": "The bad character in a story.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002076"
+   ]
   },
   {
    "id": "en:000003497",
@@ -68793,7 +69349,9 @@
    "description": "A man in stories who has magic powers.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003501"
+   ]
   },
   {
    "id": "en:000003501",
@@ -68812,7 +69370,9 @@
    "description": "A woman in stories who has magic powers.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003500"
+   ]
   },
   {
    "id": "en:000003502",
@@ -68909,7 +69469,9 @@
    "description": "Something done to someone because they did wrong.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001350"
+   ]
   },
   {
    "id": "en:000003507",
@@ -69042,7 +69604,9 @@
    "description": "A large amount of water covering land that is usually dry.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004113"
+   ]
   },
   {
    "id": "en:000003514",
@@ -69481,7 +70045,9 @@
    "description": "The part at the end of an animal's body.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000278"
+   ]
   },
   {
    "id": "en:000003537",
@@ -69671,7 +70237,9 @@
    "description": "A loud high cry.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003547"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004625"
   },
@@ -69692,7 +70260,9 @@
    "description": "Speaking very softly.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003546"
+   ]
   },
   {
    "id": "en:000003548",
@@ -70129,7 +70699,9 @@
    "description": "The mathematical operation of multiplying.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001416"
+   ]
   },
   {
    "id": "en:000003571",
@@ -70834,7 +71406,9 @@
    "description": "The change of a liquid into a gas.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003608"
+   ]
   },
   {
    "id": "en:000003608",
@@ -70853,7 +71427,9 @@
    "description": "The change of a gas into a liquid.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003607"
+   ]
   },
   {
    "id": "en:000003609",
@@ -70872,7 +71448,9 @@
    "description": "The change of a liquid into a solid by cold.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003610"
+   ]
   },
   {
    "id": "en:000003610",
@@ -70891,7 +71469,9 @@
    "description": "The change of a solid into a liquid by heat.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003609"
+   ]
   },
   {
    "id": "en:000003611",
@@ -71870,7 +72450,9 @@
    "description": "Government by one ruler with total power.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002898"
+   ]
   },
   {
    "id": "en:000003662",
@@ -71889,7 +72471,9 @@
    "description": "A system of government ruled by a king or queen.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002456"
+   ]
   },
   {
    "id": "en:000003663",
@@ -71965,7 +72549,9 @@
    "description": "Coming to live in a new country.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003668"
+   ]
   },
   {
    "id": "en:000003668",
@@ -71984,7 +72570,9 @@
    "description": "Leaving your country to live in another.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003667"
+   ]
   },
   {
    "id": "en:000003669",
@@ -72691,7 +73279,9 @@
    "description": "The region around the North Pole.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003706"
+   ]
   },
   {
    "id": "en:000003706",
@@ -72710,7 +73300,9 @@
    "description": "The continent around the South Pole.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003705"
+   ],
    "core_status": "search_only"
   },
   {
@@ -72730,7 +73322,9 @@
    "description": "Of the hot regions near the equator.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003709"
+   ],
    "core_status": "search_only",
    "family_of": "en:000003703"
   },
@@ -72772,7 +73366,9 @@
    "description": "Of the regions near the poles.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003707"
+   ]
   },
   {
    "id": "en:000003710",
@@ -72831,7 +73427,9 @@
    "description": "Having a lot of rain.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005040"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001975"
   },
@@ -72852,7 +73450,9 @@
    "description": "Warm and wet (of air).",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000001820"
+   ]
   },
   {
    "id": "en:000003714",
@@ -74967,7 +75567,9 @@
    "description": "An animal that eats only plants.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003824"
+   ]
   },
   {
    "id": "en:000003824",
@@ -74986,7 +75588,9 @@
    "description": "An animal that eats meat.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003823"
+   ]
   },
   {
    "id": "en:000003825",
@@ -75176,7 +75780,9 @@
    "description": "Cutting down forests.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003835"
+   ]
   },
   {
    "id": "en:000003835",
@@ -75195,7 +75801,9 @@
    "description": "Planting trees where forests were cut.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003834"
+   ]
   },
   {
    "id": "en:000003836",
@@ -75292,7 +75900,9 @@
    "description": "Gathering crops.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003841"
+   ]
   },
   {
    "id": "en:000003841",
@@ -75311,7 +75921,9 @@
    "description": "Putting plants or seeds in the ground.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000003840"
+   ]
   },
   {
    "id": "en:000003842",
@@ -75742,7 +76354,9 @@
    "description": "A feeling of worry and nervousness.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [
+    "en:000002713"
+   ]
   },
   {
    "id": "en:000003864",
@@ -76256,7 +76870,9 @@
    "description": "Working together to create something.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000001266"
+   ]
   },
   {
    "id": "en:000003887",
@@ -76499,7 +77115,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003899"
+    "en:000003899",
+    "en:000001989"
    ],
    "core_status": "search_only",
    "family_of": "en:000003418"
@@ -76584,7 +77201,9 @@
    "description": "Believing in ideals.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004159"
+   ]
   },
   {
    "id": "en:000003903",
@@ -76667,7 +77286,8 @@
    "novrev_status": "reviewed",
    "level": "C1",
    "antonyms": [
-    "en:000003905"
+    "en:000003905",
+    "en:000001205"
    ]
   },
   {
@@ -76729,7 +77349,9 @@
    "description": "Arriving on time.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000439"
+   ]
   },
   {
    "id": "en:000003910",
@@ -76771,7 +77393,9 @@
    "description": "Useful in real situations.",
    "novrev_status": "reviewed",
    "level": "C1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004162"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000901"
   },
@@ -77001,7 +77625,9 @@
    "description": "To hold on to something and not give it away or throw it out.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002979"
+   ],
    "forms": [
     {
      "form_id": "en:000003924:f:PRES.3SG",
@@ -77120,7 +77746,9 @@
    "description": "Friendly and caring toward others.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004442"
+   ]
   },
   {
    "id": "en:000003929",
@@ -77226,7 +77854,9 @@
    "description": "Friendly and liking to be with others.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000004073"
+   ]
   },
   {
    "id": "en:000003934",
@@ -77264,7 +77894,9 @@
    "description": "Not married.",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000963"
+   ]
   },
   {
    "id": "en:000003937",
@@ -77665,7 +78297,9 @@
    "description": "To keep money for later.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001118"
+   ],
    "forms": [
     {
      "form_id": "en:000003953:f:PRES.3SG",
@@ -77845,7 +78479,9 @@
    "user_hint": "",
    "description": "To succeed in an exam.",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002402"
+   ],
    "part_of_speech": "v"
   },
   {
@@ -77921,7 +78557,9 @@
    "description": "To ask a price for something.",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000376"
+   ],
    "forms": [
     {
      "form_id": "en:000003966:f:PRES.3SG",
@@ -78729,7 +79367,9 @@
    "description": "Solid and not easily moved.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003140"
+   ]
   },
   {
    "id": "en:000004008",
@@ -79259,7 +79899,9 @@
    "description": "A period of rest away from work or school.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000000112"
+   ]
   },
   {
    "id": "en:000004030",
@@ -79952,7 +80594,9 @@
    "description": "To pull something apart.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003480"
+   ],
    "forms": [
     {
      "form_id": "en:000004062:f:PRES.3SG",
@@ -80262,7 +80906,9 @@
    "description": "Nervous with other people.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003933"
+   ]
   },
   {
    "id": "en:000004074",
@@ -80300,7 +80946,9 @@
    "description": "The absence of light.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000449"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000935"
   },
@@ -80825,7 +81473,9 @@
    "description": "A feeling of satisfaction about achievements.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000002720"
+   ]
   },
   {
    "id": "en:000004095",
@@ -81415,7 +82065,9 @@
    "description": "A long period without rain.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003513"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004453"
   },
@@ -81550,7 +82202,9 @@
    "description": "The absence of sound.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002705"
+   ],
    "core_status": "search_only",
    "family_of": "en:000002228"
   },
@@ -82289,7 +82943,9 @@
    "description": "Seeing things as they really are.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": []
+   "antonyms": [
+    "en:000003902"
+   ]
   },
   {
    "id": "en:000004160",
@@ -82348,7 +83004,9 @@
    "description": "Based on theory, not practice.",
    "novrev_status": "reviewed",
    "level": "B1",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003911"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001377"
   },
@@ -82366,7 +83024,9 @@
    "english_id": "en:000004163",
    "english_sense_id": null,
    "description_en": "A brother who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004164"
+   ],
    "study_priority": 3172,
    "novrev_status": "reviewed",
    "text": "older brother",
@@ -82388,7 +83048,9 @@
    "english_id": "en:000004164",
    "english_sense_id": null,
    "description_en": "A brother who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004163"
+   ],
    "study_priority": 3173,
    "novrev_status": "reviewed",
    "text": "younger brother",
@@ -82410,7 +83072,9 @@
    "english_id": "en:000004165",
    "english_sense_id": null,
    "description_en": "A sister who is older than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004166"
+   ],
    "study_priority": 3174,
    "novrev_status": "reviewed",
    "text": "older sister",
@@ -82432,7 +83096,9 @@
    "english_id": "en:000004166",
    "english_sense_id": null,
    "description_en": "A sister who is younger than the person whose family is being described.",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004165"
+   ],
    "study_priority": 3175,
    "novrev_status": "reviewed",
    "text": "younger sister",
@@ -82619,7 +83285,8 @@
    "part_of_speech": "v",
    "level": "A2",
    "antonyms": [
-    "en:000001800"
+    "en:000001800",
+    "en:000002963"
    ],
    "novrev_status": "reviewed",
    "t7_key": "lower-verb",
@@ -83026,7 +83693,9 @@
    "id": "en:en:000004192",
    "english_id": "en:000004192",
    "english_sense_id": null,
-   "antonyms": [],
+   "antonyms": [
+    "en:000000709"
+   ],
    "novrev_status": "reviewed",
    "t7_key": "about-amount",
    "forms": [],
@@ -83115,7 +83784,9 @@
    "description": "To bring something back to mind, such as a name or something that happened.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000895"
+   ]
   },
   {
    "id": "en:000004198",
@@ -83407,7 +84078,9 @@
    "description": "To be beaten in a game, contest, or election.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000393"
+   ]
   },
   {
    "id": "en:000004216",
@@ -84665,7 +85338,9 @@
    "description": "How much people want to buy something.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004512"
+   ]
   },
   {
    "id": "en:000004294",
@@ -85353,7 +86028,9 @@
    "description": "Stories that are invented, not true.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004337"
+   ]
   },
   {
    "id": "en:000004337",
@@ -85369,7 +86046,9 @@
    "description": "Writing about real facts and true events.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004336"
+   ]
   },
   {
    "id": "en:000004338",
@@ -86609,7 +87288,10 @@
    "description": "Small in width from one side to the other.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001143",
+    "en:000002779"
+   ]
   },
   {
    "id": "en:000004415",
@@ -86705,7 +87387,9 @@
    "description": "Similar to something else.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002613"
+   ]
   },
   {
    "id": "en:000004422",
@@ -86737,7 +87421,9 @@
    "description": "To do a job; to have a job.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004461"
+   ]
   },
   {
    "id": "en:000004424",
@@ -86785,7 +87471,9 @@
    "description": "To feel strong affection for someone or something.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000780"
+   ]
   },
   {
    "id": "en:000004427",
@@ -86801,7 +87489,9 @@
    "description": "Not closed; ready to be entered or used.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001292"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000303"
   },
@@ -87013,7 +87703,9 @@
    "description": "To make an amount smaller.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000848"
+   ]
   },
   {
    "id": "en:000004441",
@@ -87045,7 +87737,9 @@
    "description": "Unkind; cruel to others.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000003928"
+   ]
   },
   {
    "id": "en:000004443",
@@ -87319,7 +88013,9 @@
    "description": "To get on a plane, ship or train.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004630"
+   ]
   },
   {
    "id": "en:000004460",
@@ -87351,7 +88047,9 @@
    "description": "To stop working or moving in order to relax.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004423"
+   ]
   },
   {
    "id": "en:000004462",
@@ -87367,7 +88065,9 @@
    "description": "To come down onto the ground, as a plane does.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001791"
+   ]
   },
   {
    "id": "en:000004463",
@@ -87671,7 +88371,9 @@
    "description": "The belief that someone is honest and reliable.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001298"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000754"
   },
@@ -87787,7 +88489,9 @@
    "description": "To not have enough of something.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000018"
+   ]
   },
   {
    "id": "en:000004489",
@@ -87819,7 +88523,10 @@
    "description": "To not be sure that something is true.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000000754",
+    "en:000000276"
+   ]
   },
   {
    "id": "en:000004491",
@@ -87903,7 +88610,9 @@
    "description": "To divide or move things apart.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000001966"
+   ]
   },
   {
    "id": "en:000004496",
@@ -88095,7 +88804,9 @@
    "description": "To make someone leave their job.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000002472"
+   ]
   },
   {
    "id": "en:000004508",
@@ -88175,7 +88886,9 @@
    "description": "An amount of something kept ready for use.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [
+    "en:000004293"
+   ]
   },
   {
    "id": "en:000004513",
@@ -88290,7 +89003,9 @@
    "user_hint": "",
    "description": "To make a machine, light or device start working: \"turn on the TV\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004519"
+   ],
    "vcu14_rank": 1070,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88314,7 +89029,9 @@
    "user_hint": "",
    "description": "To make a machine, light or device stop working: \"turn off the light\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004518"
+   ],
    "vcu14_rank": 1071,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88509,7 +89226,9 @@
    "user_hint": "",
    "description": "Speaking and acting with respect and good manners.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004529"
+   ],
    "vcu14_rank": 1080,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88530,7 +89249,10 @@
    "user_hint": "",
    "description": "Not polite; speaking or acting without respect.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004528",
+    "en:000002261"
+   ],
    "vcu14_rank": 1081,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88572,7 +89294,9 @@
    "user_hint": "",
    "description": "Having a strong, sharp taste, like coffee without sugar.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001287"
+   ],
    "vcu14_rank": 1083,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88593,7 +89317,9 @@
    "user_hint": "",
    "description": "Very good to eat or drink.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003313"
+   ],
    "vcu14_rank": 1084,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88740,7 +89466,9 @@
    "user_hint": "",
    "description": "To remove writing or a drawing.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000977"
+   ],
    "vcu14_rank": 1091,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -88887,7 +89615,9 @@
    "user_hint": "",
    "description": "A female chicken that lays eggs.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000003290"
+   ],
    "vcu14_rank": 1098,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90336,7 +91066,9 @@
    "user_hint": "",
    "description": "Tired and unhappy because nothing is interesting.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001158"
+   ],
    "vcu14_rank": 1167,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90357,7 +91089,10 @@
    "user_hint": "",
    "description": "Not interesting: \"a boring movie\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001050",
+    "en:000002749"
+   ],
    "vcu14_rank": 1168,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90378,7 +91113,9 @@
    "user_hint": "",
    "description": "Worried or a little afraid before something important.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002736"
+   ],
    "vcu14_rank": 1169,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90485,7 +91222,10 @@
    "user_hint": "",
    "description": "Not nice to look at.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000583",
+    "en:000002777"
+   ],
    "vcu14_rank": 1174,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90527,7 +91267,9 @@
    "user_hint": "",
    "description": "To go or do something quickly because there is little time.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000434"
+   ],
    "vcu14_rank": 1176,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90569,7 +91311,9 @@
    "user_hint": "",
    "description": "Twelve o'clock at night.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004627"
+   ],
    "vcu14_rank": 1178,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90590,7 +91334,9 @@
    "user_hint": "",
    "description": "Twelve o'clock in the day.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004626"
+   ],
    "vcu14_rank": 1179,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90611,7 +91357,10 @@
    "user_hint": "",
    "description": "To leave your home to go somewhere or have fun.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001596",
+    "en:000004629"
+   ],
    "vcu14_rank": 1180,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90632,7 +91381,9 @@
    "user_hint": "",
    "description": "To return to the place you left.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004628"
+   ],
    "vcu14_rank": 1181,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90653,7 +91404,10 @@
    "user_hint": "",
    "description": "To leave a bus, train or car.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004646",
+    "en:000004459"
+   ],
    "vcu14_rank": 1182,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90674,7 +91428,9 @@
    "user_hint": "",
    "description": "To move to a lower place, or to become lower.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001609"
+   ],
    "vcu14_rank": 1183,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90695,7 +91451,9 @@
    "user_hint": "",
    "description": "To stop sleeping.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000926"
+   ],
    "vcu14_rank": 1184,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90716,7 +91474,9 @@
    "user_hint": "",
    "description": "To end a phone call.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000277"
+   ],
    "vcu14_rank": 1185,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90760,7 +91520,9 @@
    "user_hint": "",
    "description": "To come out of your mother's body and start life.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000873"
+   ],
    "vcu14_rank": 1187,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90781,7 +91543,9 @@
    "user_hint": "",
    "description": "Land outside towns and cities, with farms and fields.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000209"
+   ],
    "vcu14_rank": 1188,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90847,7 +91611,10 @@
    "user_hint": "",
    "description": "In a bad way: \"I slept badly\".",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002419",
+    "en:000000097"
+   ],
    "vcu14_rank": 1191,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90912,7 +91679,9 @@
    "user_hint": "",
    "description": "To make an illness or injury go away.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001190"
+   ],
    "vcu14_rank": 1194,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -90996,7 +91765,9 @@
    "user_hint": "",
    "description": "To go onto a bus, train or plane.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000004630"
+   ],
    "vcu14_rank": 1198,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -91569,7 +92340,9 @@
    "user_hint": "",
    "description": "Used with a negative: not much, not very.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000102"
+   ],
    "vcu14_rank": 1225,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -91655,7 +92428,9 @@
    "user_hint": "",
    "description": "A place far from both the speaker and the listener.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000107"
+   ],
    "vcu14_rank": 1229,
    "vcu14_status": "provisional-editorial",
    "environments": [
@@ -92213,7 +92988,9 @@
    "user_hint": "",
    "description": "Not happy; feeling sad or bothered by something.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000427"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -92237,7 +93014,9 @@
    "user_hint": "",
    "description": "In a happy way, with joy and pleasure.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005016"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000427"
   },
@@ -92260,7 +93039,9 @@
    "user_hint": "",
    "description": "Not good for the body or health, such as food or habits that harm you.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001626"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000333"
   },
@@ -92306,7 +93087,9 @@
    "user_hint": "",
    "description": "Not able to wait calmly; wanting things to happen right away.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001733"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001733"
   },
@@ -92329,7 +93112,9 @@
    "user_hint": "",
    "description": "Not honest; telling lies or cheating other people.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001864"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001864"
   },
@@ -92352,7 +93137,9 @@
    "user_hint": "",
    "description": "Not careful; making mistakes because you do not pay attention.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002480"
+   ],
    "core_status": "search_only",
    "family_of": "en:000004303"
   },
@@ -92375,7 +93162,9 @@
    "user_hint": "",
    "description": "Not useful; of no use for anything.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001936"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000147"
   },
@@ -92398,7 +93187,9 @@
    "user_hint": "",
    "description": "Having bad luck; often meeting bad things by chance.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001730"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -92421,7 +93212,9 @@
    "user_hint": "",
    "description": "By good luck; something good happened by chance.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002377"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001277"
   },
@@ -92444,7 +93237,9 @@
    "user_hint": "",
    "description": "Not complete; missing some parts.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000000797"
+   ],
    "core_status": "search_only",
    "family_of": "en:000000797"
   },
@@ -92467,7 +93262,9 @@
    "user_hint": "",
    "description": "Not regular; not happening at the same times or in the same way.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001171"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001171"
   },
@@ -92490,7 +93287,9 @@
    "user_hint": "",
    "description": "Not expected; coming as a surprise.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001132"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001018"
   },
@@ -92513,7 +93312,9 @@
    "user_hint": "",
    "description": "To stop being seen; to go away so nobody can find it.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000001440"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001440"
   },
@@ -92559,7 +93360,9 @@
    "user_hint": "",
    "description": "In a sad way, with sadness.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000005002"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001501"
   },
@@ -92789,7 +93592,9 @@
    "user_hint": "",
    "description": "A person who sells things, in a shop or on the street.",
    "novrev_status": "reviewed",
-   "antonyms": [],
+   "antonyms": [
+    "en:000002395"
+   ],
    "core_status": "search_only",
    "family_of": "en:000001094"
   },
@@ -92904,7 +93709,9 @@
    "user_hint": "",
    "description": "A person who visits a place or another person.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "en:en:000005032",
@@ -92967,7 +93774,9 @@
    "user_hint": "",
    "description": "A person who travels to visit places for fun.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000002272"
+   ]
   },
   {
    "id": "en:en:000005035",
@@ -93072,7 +93881,9 @@
    "user_hint": "",
    "description": "With many clouds in the sky and little sun.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005040"
+   ]
   },
   {
    "id": "en:en:000005040",
@@ -93093,7 +93904,10 @@
    "user_hint": "",
    "description": "With a lot of sun and a clear sky.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [
+    "en:000005039",
+    "en:000003712"
+   ]
   },
   {
    "id": "en:en:000005041",

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "9ba7573f350ee5b949b7a7e0f30865e48cb093ca6caf3d8f5ebee9bd842d8573",
-      "version": "2.9.0",
-      "size_bytes": 2561956
+      "sha256": "21d434850ab4bd2b88e4a713429f438d8647ce49d276cef67e8b0b6e9d59d5ea",
+      "version": "2.10.0",
+      "size_bytes": 2572162
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "a97a812ae9df5a54f941e2499e6f9ea416e9c183b71b5b903d5b06f386bcfd3c",
-      "version": "2.9.0",
-      "size_bytes": 2557014
+      "sha256": "d857a6b6935fce306bd4abb91ec00c4b9eafb99fe02c0dc4e248a10d644a37a8",
+      "version": "2.10.0",
+      "size_bytes": 2567220
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "857e1e2c94889a52d863274c5efcc2d3940ce5342ab2dc034cf0910e372f2e09",
-      "version": "2.9.0",
-      "size_bytes": 4658397
+      "sha256": "9c9d6c4d0d6eb917a9ed06c007efcef3c52f7c9677e0c0985b7eb3449b9bc00b",
+      "version": "2.10.0",
+      "size_bytes": 4668603
     },
     {
       "id": "es-core-v2",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "6800f25cf8dc65d1ff9cc899453e90afdbba03a4a12fed264079db3b98e70c96",
-      "version": "2.9.0",
-      "size_bytes": 2934603
+      "sha256": "bac1337663d967e52f9064b38c332539f39620ac1b02367a0e2fe514c42462cc",
+      "version": "2.10.0",
+      "size_bytes": 2944812
     },
     {
       "id": "ko-core-v2",
@@ -946,6 +946,7 @@
     "1.6.3: core 2.7.3 — english_explanations=false nos 4 núcleos (description já é do próprio idioma); description_en completada pelo núcleo inglês.",
     "1.6.4: core 2.7.4, expressões 1.1.0 — relatos 29–30/11: sem の/な/だ (ja) e 的 (zh) no verbete (forma antiga como alternativa); 93 palavras das expressões voltam ao núcleo, 64 frases livres saem; descrições 岩/なぜ/なぜなら/旅行する; konban wa.",
     "1.7.0: core 2.8.0 — terceira passada de famílias, estrutura independente por idioma; anteriores em v2/previous/.",
-    "1.8.0: core 2.9.0 — 41 palavras novas para completar famílias e substituições por uso real marcadas (`marks`); anteriores em v2/previous/."
+    "1.8.0: core 2.9.0 — 41 palavras novas para completar famílias e substituições por uso real marcadas (`marks`); anteriores em v2/previous/.",
+    "1.9.0: core 2.10.0 — antônimos novos por conceito (simétricos); anteriores em v2/previous/."
   ]
 }
