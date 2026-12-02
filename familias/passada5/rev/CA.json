@@ -1,0 +1,595 @@
+{
+ "entries": [
+  {
+   "id": "en:000003004",
+   "text": "hella",
+   "verdict": "keep",
+   "src": [
+    "https://www.merriam-webster.com/dictionary/hella",
+    "https://kqed.org/news/10649552/the-origins-of-hella"
+   ],
+   "note": "In MW; Bay Area origin (Nunberg). Still current."
+  },
+  {
+   "id": "en:000003086",
+   "text": "hella good",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/dictionary/hella"
+   ],
+   "note": "Redundant: just hella + good; covered by hella."
+  },
+  {
+   "id": "en:000003088",
+   "text": "the 101",
+   "verdict": "fix",
+   "fix": {
+    "text": "the 101",
+    "description_en": "US Route 101, the Hollywood/Ventura Freeway through Los Angeles and a main coastal route. \"Take the 101 to Santa Barbara.\" In SoCal people say 'the 101'; in the Bay Area just '101'.",
+    "usage": "freeway naming; SoCal",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers",
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang"
+   ],
+   "note": "Description was vague; 'the' is a SoCal habit, Bay Area drops it."
+  },
+  {
+   "id": "en:000003087",
+   "text": "the 405",
+   "verdict": "fix",
+   "fix": {
+    "text": "the 405",
+    "description_en": "Interstate 405 (San Diego Freeway), the busy freeway on the west side of Los Angeles, famous for traffic. \"Avoid the 405 at rush hour.\"",
+    "usage": "freeway naming; SoCal",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers",
+    "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/place-names/web-2021-named-freeways-final-a11y.pdf"
+   ],
+   "note": "Official name San Diego Freeway; add example."
+  },
+  {
+   "id": "en:x:300001",
+   "text": "the 5",
+   "verdict": "fix",
+   "fix": {
+    "text": "the 5",
+    "description_en": "Interstate 5, the main north-south freeway of California, from San Diego to Oregon. In SoCal it is 'the 5'; in NorCal usually just '5'. \"Take the 5 to LA.\"",
+    "usage": "freeway naming",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers",
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang"
+   ],
+   "note": "Clarify regional use of 'the'."
+  },
+  {
+   "id": "en:x:300002",
+   "text": "the 10",
+   "verdict": "keep",
+   "src": [
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers",
+    "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/place-names/web-2021-named-freeways-final-a11y.pdf"
+   ],
+   "note": "Santa Monica/San Bernardino Freeway; real usage."
+  },
+  {
+   "id": "en:x:300003",
+   "text": "the 110",
+   "verdict": "fix",
+   "fix": {
+    "text": "the 110",
+    "description_en": "State/Interstate 110: the Harbor Freeway in Los Angeles (downtown to San Pedro) and, to the north, the Arroyo Seco Parkway toward Pasadena. Locals say 'the 110'.",
+    "usage": "freeway naming; SoCal",
+    "level": "B1"
+   },
+   "src": [
+    "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/place-names/web-2021-named-freeways-final-a11y.pdf",
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers"
+   ],
+   "note": "Description wrong: 'Harbor/Pasadena Freeway'; Caltrans lists Harbor Freeway and Arroyo Seco Parkway."
+  },
+  {
+   "id": "en:x:300004",
+   "text": "the 91",
+   "verdict": "keep",
+   "src": [
+    "https://www.pbssocal.org/socal-focus/the-5-the-101-the-405-why-southern-californians-love-saying-the-before-freeway-numbers",
+    "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/place-names/web-2021-named-freeways-final-a11y.pdf"
+   ],
+   "note": "SR-91 Riverside/Artesia/Gardena Freeway; real usage; description ok."
+  },
+  {
+   "id": "en:x:300005",
+   "text": "the 818",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Area code, not slang; no source confirming 'the 818' as common usage."
+  },
+  {
+   "id": "en:x:300006",
+   "text": "the Valley",
+   "verdict": "fix",
+   "fix": {
+    "text": "the Valley",
+    "description_en": "The San Fernando Valley, the large suburban area north of central Los Angeles. \"She lives in the Valley.\"",
+    "usage": "place nickname; SoCal",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Remove 'Valley girl' reference (dated)."
+  },
+  {
+   "id": "en:x:300007",
+   "text": "NorCal",
+   "verdict": "fix",
+   "fix": {
+    "text": "NorCal",
+    "description_en": "Northern California, the Bay Area and north. Mostly used by Northern Californians; Southern Californians rarely say it about themselves. \"I'm from NorCal.\"",
+    "usage": "place nickname; informal",
+    "level": "A2"
+   },
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Matador: regional label used mostly by northerners."
+  },
+  {
+   "id": "en:x:300008",
+   "text": "SoCal",
+   "verdict": "keep",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Widely used; fine."
+  },
+  {
+   "id": "en:x:300009",
+   "text": "the OC",
+   "verdict": "keep",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Orange County; current."
+  },
+  {
+   "id": "en:x:300010",
+   "text": "the Bay",
+   "verdict": "keep",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words",
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang"
+   ],
+   "note": "Current, Bay Area."
+  },
+  {
+   "id": "en:x:300011",
+   "text": "the IE",
+   "verdict": "keep",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Inland Empire; used by locals; low-level cross-source, kept B2."
+  },
+  {
+   "id": "en:x:300012",
+   "text": "NorCal vs SoCal",
+   "verdict": "remove",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang"
+   ],
+   "note": "Not a lexical item; just a topic."
+  },
+  {
+   "id": "en:x:300013",
+   "text": "gnarly",
+   "verdict": "fix",
+   "fix": {
+    "text": "gnarly",
+    "description_en": "Surfer slang: intense, extreme or impressive (good or bad). \"That wave was gnarly.\"",
+    "usage": "surfer slang; SoCal",
+    "level": "B1"
+   },
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Meaning can be good or bad; keep with SoCal surf label."
+  },
+  {
+   "id": "en:x:300014",
+   "text": "dude",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "National slang; already in general package."
+  },
+  {
+   "id": "en:x:300015",
+   "text": "stoked",
+   "verdict": "keep",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Excited; surf origin in LA; still common."
+  },
+  {
+   "id": "en:x:300016",
+   "text": "bomb",
+   "verdict": "remove",
+   "src": [
+    "https://www.dictionary.com/browse/the-bomb"
+   ],
+   "note": "'The bomb' is 1990s national slang, dated; not CA-specific."
+  },
+  {
+   "id": "en:x:300017",
+   "text": "mellow",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Standard English/national; not CA slang."
+  },
+  {
+   "id": "en:x:300018",
+   "text": "grinding",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "No source for CA use of 'grinding' = eating; not confirmed."
+  },
+  {
+   "id": "en:x:300019",
+   "text": "hyphy",
+   "verdict": "fix",
+   "fix": {
+    "text": "hyphy",
+    "description_en": "Bay Area (Oakland/Vallejo) word for hyper, wild and energetic; also a mid-2000s Bay Area hip-hop movement. \"The party got hyphy.\"",
+    "usage": "Bay Area slang; hip-hop",
+    "level": "B2"
+   },
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.npr.org/2006/04/04/5323593/hip-hop-to-the-nth-degree-hyphy"
+   ],
+   "note": "Confirmed Bay Area; add movement era."
+  },
+  {
+   "id": "en:x:300020",
+   "text": "go dumb",
+   "verdict": "remove",
+   "src": [
+    "https://folklore.usc.edu/going-dumb-hyphy-dancing/"
+   ],
+   "note": "Tied to 2006 hyphy dance era; dated and now widely national."
+  },
+  {
+   "id": "en:x:300021",
+   "text": "going off",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "National phrase."
+  },
+  {
+   "id": "en:x:300022",
+   "text": "slap",
+   "verdict": "remove",
+   "src": [
+    "https://kqed.org/arts/13908052/food-doesnt-slap"
+   ],
+   "note": "Bay Area origin, but now national Gen Z slang."
+  },
+  {
+   "id": "en:x:300023",
+   "text": "June gloom",
+   "verdict": "keep",
+   "src": [
+    "https://waywordradio.org/june-gloom-weather-nicknames/",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Coastal SoCal marine layer, well sourced."
+  },
+  {
+   "id": "en:x:300024",
+   "text": "snowbird",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/dictionary/snowbird"
+   ],
+   "note": "National term (MW), not CA-specific."
+  },
+  {
+   "id": "en:x:300025",
+   "text": "locals only",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Not verified by retrieved source; niche."
+  },
+  {
+   "id": "en:x:300026",
+   "text": "kook",
+   "verdict": "fix",
+   "fix": {
+    "text": "kook",
+    "description_en": "A beginner or someone who pretends to surf or skate without skill or etiquette. \"Don't be a kook out there.\"",
+    "usage": "surfer slang; San Diego/SoCal",
+    "level": "B2"
+   },
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words",
+    "https://waywordradio.org/surf/"
+   ],
+   "note": "Berlitz lists under San Diego."
+  },
+  {
+   "id": "en:x:300027",
+   "text": "shred",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "National board-sport slang."
+  },
+  {
+   "id": "en:x:300028",
+   "text": "rad",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "1980s surf/skate slang, dated; also national."
+  },
+  {
+   "id": "en:x:300029",
+   "text": "totally",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Valley speak, dated and national."
+  },
+  {
+   "id": "en:x:300030",
+   "text": "like (Valley speak)",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Filler 'like' is national; Valley-girl label dated."
+  },
+  {
+   "id": "en:x:300031",
+   "text": "hecka",
+   "verdict": "keep",
+   "src": [
+    "https://waywordradio.org/hecka/",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "NorCal milder variant of hella."
+  },
+  {
+   "id": "en:x:300032",
+   "text": "burrito run",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Invented compound; no source."
+  },
+  {
+   "id": "en:x:300033",
+   "text": "boba",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/dictionary/boba"
+   ],
+   "note": "Now national food term, not slang."
+  },
+  {
+   "id": "en:x:300034",
+   "text": "In-N-Out run",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Invented compound; no source."
+  },
+  {
+   "id": "en:x:300035",
+   "text": "Cali",
+   "verdict": "fix",
+   "fix": {
+    "text": "Cali",
+    "description_en": "Informal short name for California, used mostly by outsiders and in songs. Many Californians dislike it; locals say 'California' or 'CA'. \"I'm moving to Cali.\"",
+    "usage": "informal; often disliked by locals",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.pressreader.com/usa/los-angeles-times/20180417/281702615304997",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Add warning: locals often dislike it."
+  },
+  {
+   "id": "en:x:300036",
+   "text": "the Left Coast",
+   "verdict": "remove",
+   "src": [
+    "https://www.dictionary.com/browse/California"
+   ],
+   "note": "National humorous nickname, rarely heard; not verified."
+  },
+  {
+   "id": "en:x:300037",
+   "text": "the Golden State",
+   "verdict": "keep",
+   "src": [
+    "https://capitolmuseum.ca.gov/state-symbols/nickname-golden-state"
+   ],
+   "note": "Official nickname; useful, not slang."
+  },
+  {
+   "id": "en:x:300038",
+   "text": "Hollywood",
+   "verdict": "remove",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "Not CA slang; general word."
+  },
+  {
+   "id": "en:x:300039",
+   "text": "the City",
+   "verdict": "keep",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ],
+   "note": "San Francisco; Bay Area usage confirmed."
+  }
+ ],
+ "add": [
+  {
+   "text": "SigAlert",
+   "description_en": "An official traffic alert for a major, long-lasting freeway blockage in California. \"There's a SigAlert on the 405.\"",
+   "usage": "traffic term; SoCal",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://cad.chp.ca.gov/HTM.Net/sigexp.htm",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "grom",
+   "description_en": "A young or beginner surfer or skater. \"The grom caught a big wave.\"",
+   "usage": "surfer slang",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.dictionary.com/e/slang/grom",
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "hodad",
+   "description_en": "A person who hangs around the beach but does not surf (San Diego surf slang).",
+   "usage": "surfer slang; San Diego",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "C1",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "the Town",
+   "description_en": "Oakland, as locals call it. \"Born and raised in the Town.\"",
+   "usage": "Bay Area slang",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "janky",
+   "description_en": "Low quality, broken or sketchy. \"This car is janky.\"",
+   "usage": "Bay Area slang",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://matadornetwork.com/life/mini-guide-socal-vs-norcal-slang"
+   ]
+  },
+  {
+   "text": "yeah no / no yeah",
+   "description_en": "Southern California habit: 'yeah no' means no, 'no yeah' means yes. \"Yeah no, I can't come.\"",
+   "usage": "SoCal slang",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "May gray",
+   "description_en": "Cool, cloudy coastal weather in Southern California in May, before June gloom.",
+   "usage": "weather expression",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words",
+    "https://waywordradio.org/june-gloom-weather-nicknames/"
+   ]
+  },
+  {
+   "text": "the industry",
+   "description_en": "In Los Angeles, the film and TV business. \"He works in the industry.\"",
+   "usage": "LA expression",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "NoHo",
+   "description_en": "North Hollywood, an LA neighborhood. \"Let's meet in NoHo.\"",
+   "usage": "place nickname; LA",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  },
+  {
+   "text": "WeHo",
+   "description_en": "West Hollywood, an LA city known for nightlife. \"We went out in WeHo.\"",
+   "usage": "place nickname; LA",
+   "region_tags": [
+    "US-CA"
+   ],
+   "level": "B2",
+   "src": [
+    "https://www.berlitz.com/blog/california-slang-words"
+   ]
+  }
+ ]
+}

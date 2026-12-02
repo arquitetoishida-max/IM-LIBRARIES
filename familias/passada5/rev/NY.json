@@ -1,0 +1,683 @@
+{
+ "entries": [
+  {
+   "id": "en:000001831:regional:0",
+   "text": "mad",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/slang/brick"
+   ],
+   "note": "gíria americana/Nordeste ampla, não exclusiva de NY; já no pacote geral"
+  },
+  {
+   "id": "en:000003021",
+   "text": "bodega",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual"
+  },
+  {
+   "id": "en:000003082",
+   "text": "brick",
+   "verdict": "fix",
+   "fix": {
+    "description_en": "Slang for freezing cold weather. Example: \"It's brick out today.\"",
+    "usage": "slang; originated in African American English in NYC, spreading",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.merriam-webster.com/slang/brick",
+    "https://www.timeout.com/newyork/news/these-12-words-originated-right-here-in-nyc-according-to-reddit-073024"
+   ],
+   "note": "Merriam-Webster confirma origem NYC; descrição e rótulo corrigidos"
+  },
+  {
+   "id": "en:000003081",
+   "text": "deadass",
+   "verdict": "keep",
+   "src": [
+    "https://www.timeout.com/newyork/news/these-12-words-originated-right-here-in-nyc-according-to-reddit-073024",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual; origem NYC, hoje espalhado por jovens"
+  },
+  {
+   "id": "en:x:200001",
+   "text": "on line",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; marcador clássico de NY"
+  },
+  {
+   "id": "en:x:200002",
+   "text": "stoop",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.timeout.com/newyork/news/these-12-words-originated-right-here-in-nyc-according-to-reddit-073024"
+   ],
+   "note": "atual; origem holandesa, uso cotidiano em NY"
+  },
+  {
+   "id": "en:x:200003",
+   "text": "the city",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; 'Depends' no glossário oficial (Manhattan para muitos locais)"
+  },
+  {
+   "id": "en:x:200004",
+   "text": "a slice",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; 'plain slice' e 'pie' no glossário oficial"
+  },
+  {
+   "id": "en:x:200005",
+   "text": "bodega cat",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; cultura de bodega; fonte indireta"
+  },
+  {
+   "id": "en:x:200006",
+   "text": "bacon, egg and cheese",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; glossário oficial NYC Tourism"
+  },
+  {
+   "id": "en:x:200007",
+   "text": "egg and cheese",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200008",
+   "text": "on a roll",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta; cuidado: 'on a roll' também é idiom de sucesso"
+  },
+  {
+   "id": "en:x:200009",
+   "text": "hero",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual"
+  },
+  {
+   "id": "en:x:200010",
+   "text": "regular coffee",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual; confirmado: café com leite e açúcar"
+  },
+  {
+   "id": "en:x:200011",
+   "text": "light and sweet",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "sem fonte própria; coberto por 'regular coffee'"
+  },
+  {
+   "id": "en:x:200012",
+   "text": "bagel with a schmear",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual"
+  },
+  {
+   "id": "en:x:200013",
+   "text": "schmear",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual; origem iídiche, uso NY forte"
+  },
+  {
+   "id": "en:x:200014",
+   "text": "everything bagel",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "nome de produto nacional, não gíria de NY"
+  },
+  {
+   "id": "en:x:200015",
+   "text": "lox",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "palavra padrão nacional"
+  },
+  {
+   "id": "en:x:200016",
+   "text": "schlep",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "iídiche já padrão no inglês americano geral"
+  },
+  {
+   "id": "en:x:200017",
+   "text": "fuhgeddaboudit",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary",
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "caricatura; guia oficial recomenda NÃO dizer"
+  },
+  {
+   "id": "en:x:200018",
+   "text": "yo",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "saudação nacional"
+  },
+  {
+   "id": "en:x:200019",
+   "text": "the train",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; 'Train' no glossário oficial"
+  },
+  {
+   "id": "en:x:200020",
+   "text": "swipe in",
+   "verdict": "fix",
+   "fix": {
+    "text": "tap in",
+    "description_en": "To pay and enter the subway by tapping a card or phone on the OMNY reader. Example: \"Can you tap me in?\"",
+    "usage": "everyday NY term",
+    "level": "B1"
+   },
+   "src": [
+    "https://www.mta.info/press-release/mta-sunset-metrocard-sales-end-of-year"
+   ],
+   "note": "MetroCard acabou; swipe virou tap (OMNY)"
+  },
+  {
+   "id": "en:x:200021",
+   "text": "MetroCard",
+   "verdict": "remove",
+   "src": [
+    "https://www.mta.info/press-release/mta-sunset-metrocard-sales-end-of-year"
+   ],
+   "note": "vendas encerradas em 31/12/2025; sendo aposentado"
+  },
+  {
+   "id": "en:x:200022",
+   "text": "OMNY",
+   "verdict": "keep",
+   "src": [
+    "https://www.mta.info/press-release/mta-sunset-metrocard-sales-end-of-year"
+   ],
+   "note": "atual; sistema único de pagamento desde 2026"
+  },
+  {
+   "id": "en:x:200023",
+   "text": "the L",
+   "verdict": "remove",
+   "src": [
+    "https://www.mta.info/press-release/mta-sunset-metrocard-sales-end-of-year"
+   ],
+   "note": "nome de linha, não gíria; sem fonte"
+  },
+  {
+   "id": "en:x:200024",
+   "text": "uptown",
+   "verdict": "fix",
+   "fix": {
+    "description_en": "On the subway, the direction toward the Bronx/north end of Manhattan; also northern Manhattan. Example: \"Take the 6 uptown.\"",
+    "usage": "everyday NY term",
+    "level": "A2"
+   },
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "glossário oficial: termo de direção do metrô"
+  },
+  {
+   "id": "en:x:200025",
+   "text": "downtown",
+   "verdict": "fix",
+   "fix": {
+    "description_en": "On the subway, the direction toward lower Manhattan (and Brooklyn); also the southern part of Manhattan. Example: \"Take the A downtown.\"",
+    "usage": "everyday NY term",
+    "level": "A2"
+   },
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "glossário oficial: termo de direção do metrô"
+  },
+  {
+   "id": "en:x:200026",
+   "text": "the outer boroughs",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; termo ubíquo; fonte indireta"
+  },
+  {
+   "id": "en:x:200027",
+   "text": "bridge and tunnel",
+   "verdict": "keep",
+   "src": [
+    "https://www.mentalfloss.com/posts/new-york-city-slang-terms"
+   ],
+   "note": "atual; pejorativo"
+  },
+  {
+   "id": "en:x:200028",
+   "text": "upstate",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200029",
+   "text": "the Island",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200030",
+   "text": "dollar slice",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200031",
+   "text": "chopped cheese",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200032",
+   "text": "black and white cookie",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200033",
+   "text": "egg cream",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200034",
+   "text": "seltzer",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200035",
+   "text": "knish",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; comida NY; fonte indireta"
+  },
+  {
+   "id": "en:x:200036",
+   "text": "dirty water dog",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual, humorístico; fonte indireta"
+  },
+  {
+   "id": "en:x:200037",
+   "text": "halal cart",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200038",
+   "text": "white sauce",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; fonte indireta"
+  },
+  {
+   "id": "en:x:200039",
+   "text": "alternate side parking",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; regra municipal real; fonte indireta"
+  },
+  {
+   "id": "en:x:200040",
+   "text": "double-parked",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "termo geral dos EUA"
+  },
+  {
+   "id": "en:x:200041",
+   "text": "brownstone",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; termo de moradia NY"
+  },
+  {
+   "id": "en:x:200042",
+   "text": "walk-up",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; também usado fora de NY mas muito típico"
+  },
+  {
+   "id": "en:x:200043",
+   "text": "kvetch",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche já padrão nacional"
+  },
+  {
+   "id": "en:x:200044",
+   "text": "chutzpah",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche já padrão nacional"
+  },
+  {
+   "id": "en:x:200045",
+   "text": "schmuck",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche nacional, vulgar"
+  },
+  {
+   "id": "en:x:200046",
+   "text": "mensch",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche nacional"
+  },
+  {
+   "id": "en:x:200047",
+   "text": "oy vey",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish",
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "iídiche nacional"
+  },
+  {
+   "id": "en:x:200048",
+   "text": "nosh",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche nacional"
+  },
+  {
+   "id": "en:x:200049",
+   "text": "yenta",
+   "verdict": "remove",
+   "src": [
+    "https://www.merriam-webster.com/wordplay/english-words-from-yiddish"
+   ],
+   "note": "iídiche nacional, datado"
+  },
+  {
+   "id": "en:x:200050",
+   "text": "how you doin'",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "bordão de TV, não uso real de NY"
+  },
+  {
+   "id": "en:x:200051",
+   "text": "I'm walkin' here!",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "citação de filme de 1969, datada"
+  },
+  {
+   "id": "en:x:200052",
+   "text": "youse",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "dialeto não padrão; sem fonte; desaconselhável a aprendizes"
+  },
+  {
+   "id": "en:x:200053",
+   "text": "bodega run",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "não verificado como expressão fixa"
+  },
+  {
+   "id": "en:x:200054",
+   "text": "the Village",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual; confirmado"
+  },
+  {
+   "id": "en:x:200055",
+   "text": "the Big Apple",
+   "verdict": "keep",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "atual como apelido; mais turístico que falado"
+  },
+  {
+   "id": "en:x:200056",
+   "text": "the city that never sleeps",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "clichê turístico, sem valor de gíria"
+  },
+  {
+   "id": "en:x:200057",
+   "text": "Joisey",
+   "verdict": "remove",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ],
+   "note": "caricatura de pronúncia"
+  }
+ ],
+ "add": [
+  {
+   "text": "pie",
+   "description_en": "In NYC, a whole pizza, not a dessert. Example: \"We ordered a pie.\"",
+   "usage": "food term",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "plain slice",
+   "description_en": "A slice with only sauce and cheese; called a cheese slice outside the city.",
+   "usage": "food term",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "BK",
+   "description_en": "Short for Brooklyn.",
+   "usage": "slang abbreviation",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "A2",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "BX",
+   "description_en": "Short for the Bronx.",
+   "usage": "slang abbreviation",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "A2",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "the BQE",
+   "description_en": "The Brooklyn-Queens Expressway, used when going between boroughs or to the airport.",
+   "usage": "everyday NY term",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "the FDR",
+   "description_en": "The highway on Manhattan's east side (Franklin D. Roosevelt East River Drive).",
+   "usage": "everyday NY term",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "Houston Street",
+   "description_en": "Pronounced HOUSE-tun, not like the city in Texas; SoHo means South of Houston.",
+   "usage": "pronunciation tip",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  },
+  {
+   "text": "SoHo",
+   "description_en": "Short for South of Houston Street, a Manhattan neighborhood; similar names: Tribeca, NoHo, Nolita.",
+   "usage": "everyday NY term",
+   "region_tags": [
+    "US-NY"
+   ],
+   "level": "B1",
+   "src": [
+    "https://nyctourism.com/articles/nyc-glossary"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "entries": [
+  {
+   "id": "en:000000493:regional:0",
+   "text": "gonna",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000000951:regional:1",
+   "text": "wanna",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000001227:regional:2",
+   "text": "awesome",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000001349:regional:3",
+   "text": "ain't",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000001594:regional:4",
+   "text": "dude",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000001924:regional:5",
+   "text": "proper",
+   "verdict": "fix",
+   "fix": {
+    "text": "proper",
+    "description_en": "Informal British intensifier meaning very or really, as in 'proper good' or 'a proper mess'.",
+    "usage": "informal",
+    "level": "B1"
+   },
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.dictionary.com/e/british-slang-words/"
+   ],
+   "note": "Uso adverbial 'proper' = very é britânico/dialetal; rótulo ajustado de slang para informal."
+  },
+  {
+   "id": "en:000002702:regional:6",
+   "text": "mate",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Forma de tratamento amigável, típica do Reino Unido (também AU); mantém tags GB, AU."
+  },
+  {
+   "id": "en:000003068",
+   "text": "banger",
+   "verdict": "fix",
+   "fix": {
+    "text": "banger",
+    "description_en": "British informal: a sausage ('bangers and mash'), or an old noisy car; also a great song (this last sense is now international).",
+    "usage": "informal",
+    "level": "B1"
+   },
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Sentidos britânicos distintivos são salsicha e carro velho; só 'música ótima' é geral. Fonte parcial: confirmar no Oxford Learner's."
+  },
+  {
+   "id": "en:000003066",
+   "text": "bare",
+   "verdict": "fix",
+   "fix": {
+    "text": "bare",
+    "description_en": "Slang from Multicultural London English meaning very or a lot of, as in 'bare good' or 'bare people'. Used mainly by younger speakers.",
+    "usage": "slang",
+    "level": "B2"
+   },
+   "src": [
+    "https://www.oxfordlearnersdictionaries.com/us/definition/english/bare_3",
+    "https://greensdictofslang.com/entry/534nesi"
+   ],
+   "note": "Oxford Learner's rotula 'bare' adv como British English slang ('very'); MLE, jovens; não usar em contexto formal."
+  },
+  {
+   "id": "en:000003059",
+   "text": "bloke",
+   "verdict": "keep",
+   "src": [
+    "https://www.dictionary.com/e/british-slang-words/",
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "Palavra comum e cotidiana para 'homem' no Reino Unido; amplamente atestada."
+  },
+  {
+   "id": "en:000003041",
+   "text": "bro",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "Geral/EUA, internacional; já no pacote americano."
+  },
+  {
+   "id": "en:000003047",
+   "text": "break a leg",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003062",
+   "text": "cheeky",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Britânico muito usado, em uso corrente; fonte listada em artigos de gírias britânicas (verificação parcial)."
+  },
+  {
+   "id": "en:000003008",
+   "text": "cheers",
+   "verdict": "fix",
+   "fix": {
+    "text": "cheers",
+    "description_en": "In Britain: informal thanks, a goodbye ('cheers, see you later'), and a toast when drinking.",
+    "usage": "informal",
+    "level": "A2"
+   },
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "No UK tem três usos (obrigado, tchau, brinde); descrição original só cobria 'thanks'. Fonte parcial."
+  },
+  {
+   "id": "en:000003020",
+   "text": "chuffed",
+   "verdict": "keep",
+   "src": [
+    "https://www.dictionary.com/e/british-slang-words/"
+   ],
+   "note": "Confirmado: 'delighted, pleased'; palavra do séc. XIX que ainda se usa (dictionary.com)."
+  },
+  {
+   "id": "en:000003044",
+   "text": "crash at",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003055",
+   "text": "cuppa",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Termo britânico cotidiano para xícara de chá (cup of tea); amplamente atestado."
+  },
+  {
+   "id": "en:000003018",
+   "text": "dodgy",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Britânico corrente: duvidoso, suspeito, pouco confiável."
+  },
+  {
+   "id": "en:000003058",
+   "text": "faff",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Britânico corrente ('faff about/around'). Fonte parcial: Wiktionary não pôde ser aberto."
+  },
+  {
+   "id": "en:000003040",
+   "text": "fam",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "Sem fonte confirmando como típico do Reino Unido; uso hoje é internacional/geral."
+  },
+  {
+   "id": "en:000003030",
+   "text": "ghost someone",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003049",
+   "text": "give me a sec",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003014",
+   "text": "grab a bite",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003052",
+   "text": "grab a coffee",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003019",
+   "text": "gutted",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Britânico informal corrente: muito decepcionado/arrasado."
+  },
+  {
+   "id": "en:000003013",
+   "text": "hang out",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003043",
+   "text": "hangry",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003045",
+   "text": "hit the road",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003064",
+   "text": "innit",
+   "verdict": "fix",
+   "fix": {
+    "text": "innit",
+    "description_en": "Non-standard British question tag, from 'isn't it'; can stand for any tag ('He's late, innit?'). Typical of casual speech, especially among Londoners and young people.",
+    "usage": "informal",
+    "level": "B2"
+   },
+   "src": [
+    "https://www.oxfordlearnersdictionaries.com/definition/english/innit",
+    "https://www.dictionary.com/e/british-slang-words/"
+   ],
+   "note": "Oxford Learner's: British English, non-standard (não 'slang'); dictionary.com cita origem em comunidades asiáticas/jamaicanas de Londres. Nível/rótulo ajustados."
+  },
+  {
+   "id": "en:000003056",
+   "text": "knackered",
+   "verdict": "keep",
+   "src": [
+    "https://www.dictionary.com/e/british-slang-words/"
+   ],
+   "note": "Confirmado: 'very tired'; palavra antiga mas ainda de uso frequente (dictionary.com)."
+  },
+  {
+   "id": "en:000003033",
+   "text": "legit",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003007",
+   "text": "loo",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Termo britânico cotidiano para banheiro/toalete; muito usado."
+  },
+  {
+   "id": "en:000003067",
+   "text": "mandem",
+   "verdict": "fix",
+   "fix": {
+    "text": "mandem",
+    "description_en": "UK slang from Multicultural London English for a group of male friends or associates ('me and the mandem'); originally Black British youth slang, now widely understood.",
+    "usage": "slang",
+    "level": "B2"
+   },
+   "src": [
+    "https://greensdictofslang.com/entry/6t6upfi",
+    "https://www.dictionary.com/e/slang/mandem/"
+   ],
+   "note": "Green's: gíria UK negra/MLE, 1ª citação 2007 (Skins), em grime/drill; dictionary.com: do inglês caribenho 'man them'. Descrição afinada."
+  },
+  {
+   "id": "en:000003080",
+   "text": "metro",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "Palavra geral, sem uso específico britânico (no UK usa-se mais Tube/Underground)."
+  },
+  {
+   "id": "en:000003016",
+   "text": "my bad",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003050",
+   "text": "my treat",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003089",
+   "text": "no biggie",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003011",
+   "text": "no worries",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "Geral/de origem australiana; sem diferença britânica comprovada. geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003051",
+   "text": "on the house",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003065",
+   "text": "peng",
+   "verdict": "fix",
+   "fix": {
+    "text": "peng",
+    "description_en": "UK slang (from Multicultural London English) meaning attractive, or excellent when said of food, clothes or things.",
+    "usage": "slang",
+    "level": "B2"
+   },
+   "src": [
+    "https://www.dictionary.com/e/british-slang-words/",
+    "https://greensdictofslang.com/entry/s7inn2i"
+   ],
+   "note": "dictionary.com: gíria moderna britânica 'attractive/appealing'; uso concentrado entre jovens, risco de soar datado para alguns. Descrição afinada."
+  },
+  {
+   "id": "en:000003046",
+   "text": "piece of cake",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003002",
+   "text": "quid",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Termo britânico informal para libra esterlina (plural também 'quid'); amplamente atestado."
+  },
+  {
+   "id": "en:000003090",
+   "text": "rain check",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003061",
+   "text": "rubbish",
+   "verdict": "fix",
+   "fix": {
+    "text": "rubbish",
+    "description_en": "British word for garbage or waste; also informal for nonsense ('that's rubbish') or poor quality.",
+    "usage": "neutral",
+    "level": "A2"
+   },
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "É inglês britânico padrão (EUA: trash/garbage), não gíria; descrição original confusa."
+  },
+  {
+   "id": "en:000003057",
+   "text": "skint",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Britânico informal corrente: sem dinheiro."
+  },
+  {
+   "id": "en:000003026",
+   "text": "take a rain check",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003053",
+   "text": "takeaway",
+   "verdict": "fix",
+   "fix": {
+    "text": "takeaway",
+    "description_en": "British word for hot food bought to eat elsewhere (US: takeout), and for the shop that sells it.",
+    "usage": "neutral",
+    "level": "A2"
+   },
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Padrão britânico, não gíria; contraste com US 'takeout'."
+  },
+  {
+   "id": "en:000003048",
+   "text": "under the weather",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  },
+  {
+   "id": "en:000003060",
+   "text": "uni",
+   "verdict": "keep",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "note": "Abreviação britânica corrente de university ('at uni')."
+  },
+  {
+   "id": "en:000003012",
+   "text": "what's up?",
+   "verdict": "remove",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang"
+   ],
+   "note": "geral, já está no pacote de inglês americano"
+  }
+ ],
+ "add": [
+  {
+   "text": "gobsmacked",
+   "description_en": "Completely amazed or astonished.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "naff",
+   "description_en": "Unfashionable, tacky or of poor quality.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "sorted",
+   "description_en": "Fixed, arranged or organised; also 'sorted?' as 'all good?'.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "brew",
+   "description_en": "A cup of tea, or to make tea ('put the kettle on for a brew').",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "ta",
+   "description_en": "Informal 'thank you'.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "A2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "take the mickey",
+   "description_en": "To tease or make fun of someone.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "fit",
+   "description_en": "British slang: physically attractive.",
+   "usage": "slang",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "gaff",
+   "description_en": "Someone's home or house ('come round to my gaff').",
+   "usage": "slang",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "pants",
+   "description_en": "British informal: rubbish or of poor quality ('that film was pants').",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "lush",
+   "description_en": "British informal: lovely or very enjoyable.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "kip",
+   "description_en": "A short sleep or nap; to sleep.",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "nicked",
+   "description_en": "Stolen, or arrested ('my bike got nicked').",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "wind up",
+   "description_en": "To tease or annoy someone on purpose ('you're winding me up').",
+   "usage": "informal",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "car boot sale",
+   "description_en": "Outdoor sale where people sell items from their cars.",
+   "usage": "neutral",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  },
+  {
+   "text": "mint",
+   "description_en": "British informal: excellent or in perfect condition.",
+   "usage": "slang",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "src": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
+  }
+ ]
+}

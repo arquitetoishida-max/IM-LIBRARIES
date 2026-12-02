@@ -5,9 +5,9 @@
  "language": "en",
  "region": "en-US-TX",
  "name": "Texas — slang and expressions",
- "version": "1.3.0",
+ "version": "1.4.0",
  "english_explanations": true,
- "status": "draft-editorial",
+ "status": "verified-web",
  "language_info": {
   "code": "en",
   "flag": "🇺🇸",
@@ -29,7 +29,8 @@
   "Approximate learning levels. Word pairs are matched by english_id and may be approximate.",
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
   "1.2.0: standalone downloadable regional pack; not merged into the general English expressions package. Descriptions in English, translated online at runtime.",
-  "1.3.0: +37 entradas pesquisadas (rascunho editorial, sem verificação em fonte primária; revisar). Ids próprios en:x:400001+."
+  "1.3.0: +37 entradas pesquisadas (rascunho editorial, sem verificação em fonte primária; revisar). Ids próprios en:x:400001+.",
+  "1.4.0: verificação por fonte na web (dicionários, guias e imprensa): {'keep': 12, 'remove': 26, 'fix': 3}, +10 entradas novas. Só uso atual; datado, caricatura e gíria nacional saíram. Entradas 'verified-web-partial' têm fonte parcial; revisar."
  ],
  "entries": [
   {
@@ -43,14 +44,18 @@
     "US-TX"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 5.0,
     "source": "wordfreq"
    },
    "study_priority": 1,
    "description": "Emphatic plural address to a group.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan",
+    "https://news.yahoo.com/news/jeetyet-fixin-guide-texas-slang-131001699.html"
+   ]
   },
   {
    "id": "en:000003071",
@@ -63,14 +68,18 @@
     "US-TX"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.19,
     "source": "wordfreq"
    },
    "study_priority": 2,
    "description": "Regional expression meaning about to do something.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan",
+    "https://texasstandard.org/stories/put-on-your-britches-and-mosey-yonder-to-the-ice-house-a-celebration-of-endangered-texas-words/"
+   ]
   },
   {
    "id": "en:000003072",
@@ -83,34 +92,18 @@
     "US-TX"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.08,
     "source": "wordfreq"
    },
    "study_priority": 3,
    "description": "Friendly informal greeting.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003003",
-   "english_id": "en:000003003",
-   "text": "y'all",
-   "kind": "expression",
-   "description_en": "Informal plural form of you.",
-   "level": null,
-   "region_tags": [
-    "US-TX"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 5.02,
-    "source": "wordfreq"
-   },
-   "study_priority": 4,
-   "description": "Informal plural form of you.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://wheninyourstate.com/texas/18-texas-slang-terms-only-locals-will-get/",
+    "https://blog.txfb-ins.com/a-newcomers-texas-slang-dictionary/"
+   ]
   },
   {
    "id": "en:x:400001",
@@ -122,10 +115,13 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 5,
+   "source_status": "verified-web",
+   "study_priority": 4,
    "description": "Double modal meaning 'might be able to'. \"I might could help you move Saturday.\"",
-   "usage": "Southern grammar; informal"
+   "usage": "Southern grammar; informal",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ]
   },
   {
    "id": "en:x:400002",
@@ -137,40 +133,14 @@
    ],
    "level": "B1",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 6,
+   "source_status": "verified-web",
+   "study_priority": 5,
    "description": "Southern phrase that can be sincere sympathy or a polite, mildly condescending put-down. \"He tried to fix it himself, bless his heart.\"",
-   "usage": "folksy; Southern"
-  },
-  {
-   "id": "en:x:400003",
-   "text": "over yonder",
-   "kind": "expression",
-   "description_en": "Over there, at a distance you can point to. \"The keys are over yonder on the counter.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 7,
-   "description": "Over there, at a distance you can point to. \"The keys are over yonder on the counter.\"",
-   "usage": "folksy; Southern"
-  },
-  {
-   "id": "en:x:400004",
-   "text": "ain't my first rodeo",
-   "kind": "expression",
-   "description_en": "I have plenty of experience and am not easily fooled. \"Don't worry about the deal; this ain't my first rodeo.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 8,
-   "description": "I have plenty of experience and am not easily fooled. \"Don't worry about the deal; this ain't my first rodeo.\"",
-   "usage": "idiom; folksy"
+   "usage": "folksy; Southern",
+   "sources": [
+    "https://news.yahoo.com/news/jeetyet-fixin-guide-texas-slang-131001699.html",
+    "https://wheninyourstate.com/texas/18-texas-slang-terms-only-locals-will-get/"
+   ]
   },
   {
    "id": "en:x:400005",
@@ -182,70 +152,33 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 9,
+   "source_status": "verified-web",
+   "study_priority": 6,
    "description": "Someone who talks big or looks the part but has nothing to back it up. \"That contractor is all hat and no cattle.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400006",
-   "text": "big as Texas",
-   "kind": "expression",
-   "description_en": "Very big or boastful, playing on the state's size. \"He's got a personality as big as Texas.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 10,
-   "description": "Very big or boastful, playing on the state's size. \"He's got a personality as big as Texas.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400007",
-   "text": "reckon",
-   "kind": "expression",
-   "description_en": "To think, suppose or guess. \"I reckon it'll rain by supper.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 11,
-   "description": "To think, suppose or guess. \"I reckon it'll rain by supper.\"",
-   "usage": "folksy; Southern"
-  },
-  {
-   "id": "en:x:400008",
-   "text": "dang",
-   "kind": "expression",
-   "description_en": "Mild substitute for 'damn', used to show surprise or annoyance. \"Dang, that's hot out here!\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "A2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 12,
-   "description": "Mild substitute for 'damn', used to show surprise or annoyance. \"Dang, that's hot out here!\"",
-   "usage": "mild exclamation; informal"
+   "usage": "idiom; folksy",
+   "sources": [
+    "https://news.yahoo.com/news/jeetyet-fixin-guide-texas-slang-131001699.html",
+    "https://blog.txfb-ins.com/a-newcomers-texas-slang-dictionary/"
+   ]
   },
   {
    "id": "en:x:400009",
    "text": "tump over",
    "kind": "expression",
-   "description_en": "To tip over or knock something over. \"Careful, you'll tump over that bucket.\"",
+   "description_en": "To tip over or spill, from 'tip' + 'dump'. \"Careful, you'll tump over that bucket.\" Often 'tumped over'.",
    "region_tags": [
     "US-TX"
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 13,
-   "description": "To tip over or knock something over. \"Careful, you'll tump over that bucket.\"",
-   "usage": "dialect; Southern"
+   "source_status": "verified-web",
+   "study_priority": 7,
+   "description": "To tip over or spill, from 'tip' + 'dump'. \"Careful, you'll tump over that bucket.\" Often 'tumped over'.",
+   "usage": "informal; Southern, heard in Texas",
+   "sources": [
+    "https://texasstandard.org/stories/on-yalldve-tumped-and-other-texan-language-staples/",
+    "https://www.merriam-webster.com/dictionary/tumped"
+   ]
   },
   {
    "id": "en:x:400010",
@@ -257,325 +190,50 @@
    ],
    "level": "B1",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 14,
+   "source_status": "verified-web",
+   "study_priority": 8,
    "description": "Cuisine and culture blending Texan and Mexican traditions, such as nachos, fajitas and chili con queso. \"Let's get Tex-Mex for dinner.\"",
-   "usage": "regional term"
-  },
-  {
-   "id": "en:x:400011",
-   "text": "icehouse",
-   "kind": "expression",
-   "description_en": "In Texas, an open-air neighborhood bar, often with picnic tables and cold beer. \"We're meeting at the icehouse after work.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 15,
-   "description": "In Texas, an open-air neighborhood bar, often with picnic tables and cold beer. \"We're meeting at the icehouse after work.\"",
-   "usage": "regional term; Texan"
-  },
-  {
-   "id": "en:x:400012",
-   "text": "cattywampus",
-   "kind": "expression",
-   "description_en": "Crooked, askew or out of alignment. \"That picture frame is hanging all cattywampus.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 16,
-   "description": "Crooked, askew or out of alignment. \"That picture frame is hanging all cattywampus.\"",
-   "usage": "folksy; Southern"
-  },
-  {
-   "id": "en:x:400013",
-   "text": "Texas-sized",
-   "kind": "expression",
-   "description_en": "Unusually large. \"We ordered a Texas-sized steak.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 17,
-   "description": "Unusually large. \"We ordered a Texas-sized steak.\"",
-   "usage": "informal; humorous"
-  },
-  {
-   "id": "en:x:400014",
-   "text": "tuckered out",
-   "kind": "expression",
-   "description_en": "Very tired. \"The kids were tuckered out after the rodeo.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 18,
-   "description": "Very tired. \"The kids were tuckered out after the rodeo.\"",
-   "usage": "folksy; informal"
-  },
-  {
-   "id": "en:x:400015",
-   "text": "a heap",
-   "kind": "expression",
-   "description_en": "A large amount or number of something. \"Thanks a heap for the ride.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 19,
-   "description": "A large amount or number of something. \"Thanks a heap for the ride.\"",
-   "usage": "folksy; dated"
-  },
-  {
-   "id": "en:x:400016",
-   "text": "pardner",
-   "kind": "expression",
-   "description_en": "Friendly word for a friend or partner, from 'partner'. \"Howdy, pardner.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 20,
-   "description": "Friendly word for a friend or partner, from 'partner'. \"Howdy, pardner.\"",
-   "usage": "folksy; Western"
-  },
-  {
-   "id": "en:x:400017",
-   "text": "buckaroo",
-   "kind": "expression",
-   "description_en": "A cowboy or, playfully, any guy. \"Hold your horses, little buckaroo.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 21,
-   "description": "A cowboy or, playfully, any guy. \"Hold your horses, little buckaroo.\"",
-   "usage": "folksy; Western"
-  },
-  {
-   "id": "en:x:400018",
-   "text": "carry (someone somewhere)",
-   "kind": "expression",
-   "description_en": "To drive or take someone somewhere. \"I'll carry you to the airport.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 22,
-   "description": "To drive or take someone somewhere. \"I'll carry you to the airport.\"",
-   "usage": "Southern usage"
-  },
-  {
-   "id": "en:x:400019",
-   "text": "cut a rug",
-   "kind": "expression",
-   "description_en": "To dance energetically. \"They were cutting a rug at the honky-tonk.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 23,
-   "description": "To dance energetically. \"They were cutting a rug at the honky-tonk.\"",
-   "usage": "informal; dated"
-  },
-  {
-   "id": "en:x:400020",
-   "text": "hold your horses",
-   "kind": "expression",
-   "description_en": "Wait; slow down. \"Hold your horses, I'm not ready yet.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 24,
-   "description": "Wait; slow down. \"Hold your horses, I'm not ready yet.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400021",
-   "text": "honky-tonk",
-   "kind": "expression",
-   "description_en": "A rowdy bar with country music and dancing. \"We spent Saturday night at a honky-tonk.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 25,
-   "description": "A rowdy bar with country music and dancing. \"We spent Saturday night at a honky-tonk.\"",
-   "usage": "regional term"
+   "usage": "regional term",
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/tex-mex-foods",
+    "https://www.merriam-webster.com/dictionary/Tex-Mex"
+   ]
   },
   {
    "id": "en:x:400022",
    "text": "Texas two-step",
    "kind": "expression",
-   "description_en": "A country dance in a steady quick-quick-slow-slow rhythm. \"He taught me the Texas two-step.\"",
+   "description_en": "A country-western partner dance, also called two-steppin', with a quick-quick-slow-slow rhythm. \"He taught me the Texas two-step.\"",
    "region_tags": [
     "US-TX"
    ],
    "level": "B1",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 26,
-   "description": "A country dance in a steady quick-quick-slow-slow rhythm. \"He taught me the Texas two-step.\"",
-   "usage": "cultural term"
+   "source_status": "verified-web",
+   "study_priority": 9,
+   "description": "A country-western partner dance, also called two-steppin', with a quick-quick-slow-slow rhythm. \"He taught me the Texas two-step.\"",
+   "usage": "cultural term",
+   "sources": [
+    "https://wheninyourstate.com/texas/18-texas-slang-terms-only-locals-will-get/"
+   ]
   },
   {
    "id": "en:x:400023",
-   "text": "barbecue (BBQ) brisket",
+   "text": "brisket",
    "kind": "expression",
-   "description_en": "Slow-smoked beef brisket, a Texas barbecue staple. \"Central Texas is famous for brisket.\"",
+   "description_en": "Slow-smoked beef cut, the star of Texas barbecue. \"We got a pound of brisket.\"",
    "region_tags": [
     "US-TX"
    ],
    "level": "B1",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 27,
-   "description": "Slow-smoked beef brisket, a Texas barbecue staple. \"Central Texas is famous for brisket.\"",
-   "usage": "cultural term"
-  },
-  {
-   "id": "en:x:400024",
-   "text": "dadgum",
-   "kind": "expression",
-   "description_en": "Mild, folksy intensifier like 'darn'. \"That's a dadgum good biscuit.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 28,
-   "description": "Mild, folksy intensifier like 'darn'. \"That's a dadgum good biscuit.\"",
-   "usage": "folksy; mild"
-  },
-  {
-   "id": "en:x:400025",
-   "text": "plumb",
-   "kind": "expression",
-   "description_en": "Completely; totally. \"I plumb forgot to call.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 29,
-   "description": "Completely; totally. \"I plumb forgot to call.\"",
-   "usage": "folksy; Southern"
-  },
-  {
-   "id": "en:x:400026",
-   "text": "Lord willing and the creek don't rise",
-   "kind": "expression",
-   "description_en": "If all goes well and nothing interferes. \"I'll see you Sunday, Lord willing and the creek don't rise.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 30,
-   "description": "If all goes well and nothing interferes. \"I'll see you Sunday, Lord willing and the creek don't rise.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400027",
-   "text": "fine as frog hair",
-   "kind": "expression",
-   "description_en": "Excellent; in good shape. \"How are you?\" \"Fine as frog hair.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 31,
-   "description": "Excellent; in good shape. \"How are you?\" \"Fine as frog hair.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400028",
-   "text": "hotter than blue blazes",
-   "kind": "expression",
-   "description_en": "Extremely hot. \"It's hotter than blue blazes in Houston.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 32,
-   "description": "Extremely hot. \"It's hotter than blue blazes in Houston.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400029",
-   "text": "that dog won't hunt",
-   "kind": "expression",
-   "description_en": "That idea or argument won't work or be convincing. \"Your excuse is a dog that won't hunt.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 33,
-   "description": "That idea or argument won't work or be convincing. \"Your excuse is a dog that won't hunt.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400030",
-   "text": "rode hard and put away wet",
-   "kind": "expression",
-   "description_en": "Looking worn out or in bad shape from heavy use or a rough life. \"She looked rode hard and put away wet.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "C1",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 34,
-   "description": "Looking worn out or in bad shape from heavy use or a rough life. \"She looked rode hard and put away wet.\"",
-   "usage": "idiom; folksy"
-  },
-  {
-   "id": "en:x:400031",
-   "text": "fixin's",
-   "kind": "expression",
-   "description_en": "Side dishes or trimmings served with a main dish. \"Brisket with all the fixin's.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 35,
-   "description": "Side dishes or trimmings served with a main dish. \"Brisket with all the fixin's.\"",
-   "usage": "folksy; food"
+   "source_status": "verified-web",
+   "study_priority": 10,
+   "description": "Slow-smoked beef cut, the star of Texas barbecue. \"We got a pound of brisket.\"",
+   "usage": "food term (not slang)",
+   "sources": [
+    "https://www.movoto.com/guide/tx/texas-words/"
+   ]
   },
   {
    "id": "en:x:400032",
@@ -587,10 +245,14 @@
    ],
    "level": "B1",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 36,
+   "source_status": "verified-web",
+   "study_priority": 11,
    "description": "In Texas, 'coke' often means any soda: \"What kind of coke do you want?\" \"Dr Pepper.\"",
-   "usage": "regional usage"
+   "usage": "regional usage",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan",
+    "https://www.hppr.org/hppr-arts-culture-history/2013-10-23/where-we-dont-speak-the-same-language-across-the-high-plains"
+   ]
   },
   {
    "id": "en:x:400033",
@@ -602,25 +264,14 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 37,
+   "source_status": "verified-web",
+   "study_priority": 12,
    "description": "Informal: a trip to the Texas fast-food chain Whataburger, often late at night.",
-   "usage": "cultural term; informal"
-  },
-  {
-   "id": "en:x:400034",
-   "text": "cowboy up",
-   "kind": "expression",
-   "description_en": "Toughen up and face a difficult task. \"It's hard, but cowboy up.\"",
-   "region_tags": [
-    "US-TX"
-   ],
-   "level": "B2",
-   "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 38,
-   "description": "Toughen up and face a difficult task. \"It's hard, but cowboy up.\"",
-   "usage": "slang; folksy"
+   "usage": "cultural term; informal",
+   "sources": [
+    "https://wheninyourstate.com/texas/18-texas-slang-terms-only-locals-will-get/",
+    "https://texashighways.com/culture/whataburger-is-more-than-comfort-food/"
+   ]
   },
   {
    "id": "en:x:400035",
@@ -632,10 +283,13 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 39,
+   "source_status": "verified-web",
+   "study_priority": 13,
    "description": "High school football games, a big Texas tradition. \"The whole town goes to Friday night lights.\"",
-   "usage": "cultural term"
+   "usage": "cultural term",
+   "sources": [
+    "https://www.movoto.com/guide/tx/texas-words/"
+   ]
   },
   {
    "id": "en:x:400036",
@@ -647,10 +301,13 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 40,
+   "source_status": "verified-web",
+   "study_priority": 14,
    "description": "South Texas' Rio Grande Valley region. \"My cousins live down in the Valley.\"",
-   "usage": "regional term"
+   "usage": "regional term",
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/rio-grande-valley"
+   ]
   },
   {
    "id": "en:x:400037",
@@ -662,10 +319,196 @@
    ],
    "level": "B2",
    "part_of_speech": "exp",
-   "source_status": "editorial-draft",
-   "study_priority": 41,
+   "source_status": "verified-web",
+   "study_priority": 15,
    "description": "A student or graduate of Texas A&M University. \"My dad is an Aggie.\"",
-   "usage": "regional term"
+   "usage": "regional term",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ]
+  },
+  {
+   "id": "en:x:400038",
+   "text": "queso",
+   "kind": "expression",
+   "description_en": "Melted cheese dip served at Tex-Mex restaurants. \"Chips and queso, please.\"",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "A2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/queso",
+    "https://www.movoto.com/guide/tx/texas-words/"
+   ],
+   "description": "Melted cheese dip served at Tex-Mex restaurants. \"Chips and queso, please.\"",
+   "usage": "food term; current",
+   "study_priority": 16
+  },
+  {
+   "id": "en:x:400039",
+   "text": "kolache",
+   "kind": "expression",
+   "description_en": "A Czech-origin pastry; in much of Texas a sausage roll, elsewhere fruit-filled. \"Let's grab kolaches.\"",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/kolaches",
+    "https://news.yahoo.com/news/jeetyet-fixin-guide-texas-slang-131001699.html"
+   ],
+   "description": "A Czech-origin pastry; in much of Texas a sausage roll, elsewhere fruit-filled. \"Let's grab kolaches.\"",
+   "usage": "food term; current",
+   "study_priority": 17
+  },
+  {
+   "id": "en:x:400040",
+   "text": "H-E-B",
+   "kind": "expression",
+   "description_en": "The Texas grocery chain, so common that 'the store' often means H-E-B.",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "A2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://wheninyourstate.com/texas/18-texas-slang-terms-only-locals-will-get/",
+    "https://www.movoto.com/guide/tx/texas-words/"
+   ],
+   "description": "The Texas grocery chain, so common that 'the store' often means H-E-B.",
+   "usage": "brand; everyday",
+   "study_priority": 18
+  },
+  {
+   "id": "en:x:400041",
+   "text": "visit with",
+   "kind": "expression",
+   "description_en": "To chat with someone. \"I'll visit with you after the meeting.\"",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ],
+   "description": "To chat with someone. \"I'll visit with you after the meeting.\"",
+   "usage": "informal; Texas",
+   "study_priority": 19
+  },
+  {
+   "id": "en:x:400042",
+   "text": "feeder road",
+   "kind": "expression",
+   "description_en": "A frontage road running beside a highway (Houston/Texas term). \"Take the feeder road.\"",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ],
+   "description": "A frontage road running beside a highway (Houston/Texas term). \"Take the feeder road.\"",
+   "usage": "everyday road term",
+   "study_priority": 20
+  },
+  {
+   "id": "en:x:400043",
+   "text": "Gig 'em",
+   "kind": "expression",
+   "description_en": "Texas A&M cheer and hand sign. \"Gig 'em, Aggies!\"",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ],
+   "description": "Texas A&M cheer and hand sign. \"Gig 'em, Aggies!\"",
+   "usage": "cultural; school spirit",
+   "study_priority": 21
+  },
+  {
+   "id": "en:x:400044",
+   "text": "Winter Texan",
+   "kind": "expression",
+   "description_en": "A retiree from the north who spends winters in South Texas.",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ],
+   "description": "A retiree from the north who spends winters in South Texas.",
+   "usage": "regional term",
+   "study_priority": 22
+  },
+  {
+   "id": "en:x:400045",
+   "text": "y'all'd've",
+   "kind": "expression",
+   "description_en": "'You all would have', the famous Texan triple contraction.",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://texasstandard.org/stories/on-yalldve-tumped-and-other-texan-language-staples/"
+   ],
+   "description": "'You all would have', the famous Texan triple contraction.",
+   "usage": "informal; playful",
+   "study_priority": 23
+  },
+  {
+   "id": "en:x:400046",
+   "text": "Jeetyet?",
+   "kind": "expression",
+   "description_en": "Quick spoken 'Did you eat yet?'",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://news.yahoo.com/news/jeetyet-fixin-guide-texas-slang-131001699.html"
+   ],
+   "description": "Quick spoken 'Did you eat yet?'",
+   "usage": "informal; spoken",
+   "study_priority": 24
+  },
+  {
+   "id": "en:x:400047",
+   "text": "blue norther",
+   "kind": "expression",
+   "description_en": "A sudden cold front with a sharp wind drop in temperature.",
+   "region_tags": [
+    "US-TX"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://www.texasmonthly.com/story/how-to-talk-like-a-texan"
+   ],
+   "description": "A sudden cold front with a sharp wind drop in temperature.",
+   "usage": "regional weather term",
+   "study_priority": 25
   }
  ]
 }
