@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -308,7 +308,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 4,
+      "entry_count": 61,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -317,9 +317,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-US-NY-slang-v2.json",
-      "sha256": "b400dc94e3d93740c571149ff885d711bb42cf78c077f1861d3072859dfc7a4a",
-      "version": "1.2.0",
-      "size_bytes": 2886,
+      "sha256": "a56e324ea0cd65204d693c0f673d23e802816b39e884330bdda27f95f8275fb0",
+      "version": "1.3.0",
+      "size_bytes": 28989,
       "name_i18n": {
         "en": "Slang and expressions: New York",
         "pt": "Gírias e expressões: Nova York",
@@ -336,7 +336,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 4,
+      "entry_count": 43,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -345,9 +345,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-US-CA-slang-v2.json",
-      "sha256": "2dc30dee616937fd2dc34ef38e0593279ccf419faccf65ddf546a7d02e4cb6a1",
-      "version": "1.2.0",
-      "size_bytes": 2969,
+      "sha256": "b556df08237f8a2f2dd1e89f49e4e630a6218cc298cad245060caf6926d3f7c3",
+      "version": "1.3.0",
+      "size_bytes": 21990,
       "name_i18n": {
         "en": "Slang and expressions: California",
         "pt": "Gírias e expressões: Califórnia",
@@ -364,7 +364,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 4,
+      "entry_count": 41,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -373,9 +373,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-US-TX-slang-v2.json",
-      "sha256": "e44476287ec5e2566118b0914d8b71bbc8ee692a54a0705957456ce2147fb196",
-      "version": "1.2.0",
-      "size_bytes": 2946,
+      "sha256": "a54cdd3619960d05c6572ca82c1247ce2c097bcaa1451d9c7517e2a2f483f205",
+      "version": "1.3.0",
+      "size_bytes": 20832,
       "name_i18n": {
         "en": "Slang and expressions: Texas",
         "pt": "Gírias e expressões: Texas",
@@ -947,6 +947,7 @@
     "1.6.4: core 2.7.4, expressões 1.1.0 — relatos 29–30/11: sem の/な/だ (ja) e 的 (zh) no verbete (forma antiga como alternativa); 93 palavras das expressões voltam ao núcleo, 64 frases livres saem; descrições 岩/なぜ/なぜなら/旅行する; konban wa.",
     "1.7.0: core 2.8.0 — terceira passada de famílias, estrutura independente por idioma; anteriores em v2/previous/.",
     "1.8.0: core 2.9.0 — 41 palavras novas para completar famílias e substituições por uso real marcadas (`marks`); anteriores em v2/previous/.",
-    "1.9.0: core 2.10.0 — antônimos novos por conceito (simétricos); anteriores em v2/previous/."
+    "1.9.0: core 2.10.0 — antônimos novos por conceito (simétricos); anteriores em v2/previous/.",
+    "1.10.0: gírias de Nova York, Califórnia e Texas 1.3.0 (+~140 entradas)."
   ]
 }
