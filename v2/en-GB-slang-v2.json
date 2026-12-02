@@ -5,9 +5,9 @@
  "language": "en",
  "region": "en-GB",
  "name": "United Kingdom — slang and expressions",
- "version": "1.2.0",
+ "version": "1.4.0",
  "english_explanations": true,
- "status": "draft-editorial",
+ "status": "verified-web",
  "language_info": {
   "code": "en",
   "flag": "🇺🇸",
@@ -28,100 +28,28 @@
  "notes": [
   "Approximate learning levels. Word pairs are matched by english_id and may be approximate.",
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
-  "1.2.0: standalone downloadable regional pack; not merged into the general English expressions package. Descriptions in English, translated online at runtime."
+  "1.2.0: standalone downloadable regional pack; not merged into the general English expressions package. Descriptions in English, translated online at runtime.",
+  "1.4.0: verificação por fonte na web (dicionários, guias e imprensa): {'remove': 28, 'fix': 9, 'keep': 13}, +15 entradas novas. Só uso atual; datado, caricatura e gíria nacional saíram. Entradas 'verified-web-partial' têm fonte parcial; revisar."
  ],
  "entries": [
-  {
-   "id": "en:000000493:regional:0",
-   "english_id": "en:000000493",
-   "text": "gonna",
-   "kind": "expression",
-   "description_en": "Informal spoken form of going to.",
-   "region_tags": [
-    "US",
-    "GB",
-    "AU"
-   ],
-   "source_status": "regional-provisional",
-   "study_priority": 1,
-   "description": "Informal spoken form of going to.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000000951:regional:1",
-   "english_id": "en:000000951",
-   "text": "wanna",
-   "kind": "expression",
-   "description_en": "Informal spoken form of want to.",
-   "region_tags": [
-    "US",
-    "GB",
-    "AU"
-   ],
-   "source_status": "regional-provisional",
-   "study_priority": 2,
-   "description": "Informal spoken form of want to.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000001227:regional:2",
-   "english_id": "en:000001227",
-   "text": "awesome",
-   "kind": "expression",
-   "description_en": "Enthusiastic positive evaluation.",
-   "region_tags": [
-    "US",
-    "GB",
-    "AU"
-   ],
-   "source_status": "regional-provisional",
-   "study_priority": 3,
-   "description": "Enthusiastic positive evaluation.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000001349:regional:3",
-   "english_id": "en:000001349",
-   "text": "ain't",
-   "kind": "expression",
-   "description_en": "Nonstandard contraction with several meanings.",
-   "region_tags": [
-    "US",
-    "GB"
-   ],
-   "source_status": "regional-provisional",
-   "study_priority": 4,
-   "description": "Nonstandard contraction with several meanings.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000001594:regional:4",
-   "english_id": "en:000001594",
-   "text": "dude",
-   "kind": "expression",
-   "description_en": "Very informal address to someone.",
-   "region_tags": [
-    "US",
-    "GB"
-   ],
-   "source_status": "regional-provisional",
-   "study_priority": 5,
-   "description": "Very informal address to someone.",
-   "usage": "slang"
-  },
   {
    "id": "en:000001924:regional:5",
    "english_id": "en:000001924",
    "text": "proper",
    "kind": "expression",
-   "description_en": "Informal intensifier meaning very or genuinely.",
+   "description_en": "Informal British intensifier meaning very or really, as in 'proper good' or 'a proper mess'.",
    "region_tags": [
     "GB"
    ],
-   "source_status": "regional-provisional",
-   "study_priority": 6,
-   "description": "Informal intensifier meaning very or genuinely.",
-   "usage": "slang"
+   "source_status": "verified-web",
+   "study_priority": 1,
+   "description": "Informal British intensifier meaning very or really, as in 'proper good' or 'a proper mess'.",
+   "usage": "informal",
+   "level": "B1",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.dictionary.com/e/british-slang-words/"
+   ]
   },
   {
    "id": "en:000002702:regional:6",
@@ -133,50 +61,62 @@
     "GB",
     "AU"
    ],
-   "source_status": "regional-provisional",
-   "study_priority": 7,
+   "source_status": "verified-web",
+   "study_priority": 2,
    "description": "Friendly informal form of address.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003068",
    "english_id": "en:000003068",
    "text": "banger",
    "kind": "expression",
-   "description_en": "A particularly popular or enjoyable song.",
-   "level": null,
+   "description_en": "British informal: a sausage ('bangers and mash'), or an old noisy car; also a great song (this last sense is now international).",
+   "level": "B1",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.02,
     "source": "wordfreq"
    },
-   "study_priority": 8,
-   "description": "A particularly popular or enjoyable song.",
-   "usage": "slang"
+   "study_priority": 3,
+   "description": "British informal: a sausage ('bangers and mash'), or an old noisy car; also a great song (this last sense is now international).",
+   "usage": "informal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003066",
    "english_id": "en:000003066",
    "text": "bare",
    "kind": "expression",
-   "description_en": "Informal intensifier meaning many or very.",
-   "level": null,
+   "description_en": "Slang from Multicultural London English meaning very or a lot of, as in 'bare good' or 'bare people'. Used mainly by younger speakers.",
+   "level": "B2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 4.18,
     "source": "wordfreq"
    },
-   "study_priority": 9,
-   "description": "Informal intensifier meaning many or very.",
-   "usage": "slang"
+   "study_priority": 4,
+   "description": "Slang from Multicultural London English meaning very or a lot of, as in 'bare good' or 'bare people'. Used mainly by younger speakers.",
+   "usage": "slang",
+   "sources": [
+    "https://www.oxfordlearnersdictionaries.com/us/definition/english/bare_3",
+    "https://greensdictofslang.com/entry/534nesi"
+   ]
   },
   {
    "id": "en:000003059",
@@ -189,54 +129,18 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.55,
     "source": "wordfreq"
    },
-   "study_priority": 10,
+   "study_priority": 5,
    "description": "Casual word for a man.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003047",
-   "english_id": "en:000003047",
-   "text": "break a leg",
-   "kind": "expression",
-   "description_en": "Wish someone success before a performance.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.55,
-    "source": "wordfreq"
-   },
-   "study_priority": 11,
-   "description": "Wish someone success before a performance.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003041",
-   "english_id": "en:000003041",
-   "text": "bro",
-   "kind": "expression",
-   "description_en": "Casual address to a friend.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.4,
-    "source": "wordfreq"
-   },
-   "study_priority": 12,
-   "description": "Casual address to a friend.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://www.dictionary.com/e/british-slang-words/",
+    "https://en.wikipedia.org/wiki/British_slang"
+   ]
   },
   {
    "id": "en:000003062",
@@ -249,34 +153,42 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.51,
     "source": "wordfreq"
    },
-   "study_priority": 13,
+   "study_priority": 6,
    "description": "Playfully impudent or slightly bold.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003008",
    "english_id": "en:000003008",
    "text": "cheers",
    "kind": "expression",
-   "description_en": "Casual expression of thanks.",
-   "level": null,
+   "description_en": "In Britain: informal thanks, a goodbye ('cheers, see you later'), and a toast when drinking.",
+   "level": "A2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 4.13,
     "source": "wordfreq"
    },
-   "study_priority": 14,
-   "description": "Casual expression of thanks.",
-   "usage": "slang"
+   "study_priority": 7,
+   "description": "In Britain: informal thanks, a goodbye ('cheers, see you later'), and a toast when drinking.",
+   "usage": "informal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003020",
@@ -289,34 +201,17 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.7,
     "source": "wordfreq"
    },
-   "study_priority": 15,
+   "study_priority": 8,
    "description": "Very pleased or proud.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003044",
-   "english_id": "en:000003044",
-   "text": "crash at",
-   "kind": "expression",
-   "description_en": "Stay overnight somewhere informally.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.55,
-    "source": "wordfreq"
-   },
-   "study_priority": 16,
-   "description": "Stay overnight somewhere informally.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://www.dictionary.com/e/british-slang-words/"
+   ]
   },
   {
    "id": "en:000003055",
@@ -329,14 +224,18 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.7,
     "source": "wordfreq"
    },
-   "study_priority": 17,
+   "study_priority": 9,
    "description": "Informal term for a cup of tea.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003018",
@@ -349,14 +248,18 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.32,
     "source": "wordfreq"
    },
-   "study_priority": 18,
+   "study_priority": 10,
    "description": "Suspicious or not very reliable.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003058",
@@ -369,114 +272,18 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 1.98,
     "source": "wordfreq"
    },
-   "study_priority": 19,
+   "study_priority": 11,
    "description": "Spend time on unnecessary fussing.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003040",
-   "english_id": "en:000003040",
-   "text": "fam",
-   "kind": "expression",
-   "description_en": "Informal address for close associates.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 3.52,
-    "source": "wordfreq"
-   },
-   "study_priority": 20,
-   "description": "Informal address for close associates.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003030",
-   "english_id": "en:000003030",
-   "text": "ghost someone",
-   "kind": "expression",
-   "description_en": "Suddenly stop communicating without explanation.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.39,
-    "source": "wordfreq"
-   },
-   "study_priority": 21,
-   "description": "Suddenly stop communicating without explanation.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003049",
-   "english_id": "en:000003049",
-   "text": "give me a sec",
-   "kind": "expression",
-   "description_en": "Ask someone to wait briefly.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.29,
-    "source": "wordfreq"
-   },
-   "study_priority": 22,
-   "description": "Ask someone to wait briefly.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003014",
-   "english_id": "en:000003014",
-   "text": "grab a bite",
-   "kind": "expression",
-   "description_en": "Have something quick to eat.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.1,
-    "source": "wordfreq"
-   },
-   "study_priority": 23,
-   "description": "Have something quick to eat.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003052",
-   "english_id": "en:000003052",
-   "text": "grab a coffee",
-   "kind": "expression",
-   "description_en": "Meet or stop for coffee.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.36,
-    "source": "wordfreq"
-   },
-   "study_priority": 24,
-   "description": "Meet or stop for coffee.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003019",
@@ -489,94 +296,42 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.4,
     "source": "wordfreq"
    },
-   "study_priority": 25,
+   "study_priority": 12,
    "description": "Very disappointed about a setback.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003013",
-   "english_id": "en:000003013",
-   "text": "hang out",
-   "kind": "expression",
-   "description_en": "Spend relaxed time with other people.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.59,
-    "source": "wordfreq"
-   },
-   "study_priority": 26,
-   "description": "Spend relaxed time with other people.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003043",
-   "english_id": "en:000003043",
-   "text": "hangry",
-   "kind": "expression",
-   "description_en": "Irritable because of being hungry.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 2.09,
-    "source": "wordfreq"
-   },
-   "study_priority": 27,
-   "description": "Irritable because of being hungry.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003045",
-   "english_id": "en:000003045",
-   "text": "hit the road",
-   "kind": "expression",
-   "description_en": "Set off or begin a journey.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 5.0,
-    "source": "wordfreq"
-   },
-   "study_priority": 28,
-   "description": "Set off or begin a journey.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003064",
    "english_id": "en:000003064",
    "text": "innit",
    "kind": "expression",
-   "description_en": "Informal question tag seeking agreement.",
-   "level": null,
+   "description_en": "Non-standard British question tag, from 'isn't it'; can stand for any tag ('He's late, innit?'). Typical of casual speech, especially among Londoners and young people.",
+   "level": "B2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.74,
     "source": "wordfreq"
    },
-   "study_priority": 29,
-   "description": "Informal question tag seeking agreement.",
-   "usage": "slang"
+   "study_priority": 13,
+   "description": "Non-standard British question tag, from 'isn't it'; can stand for any tag ('He's late, innit?'). Typical of casual speech, especially among Londoners and young people.",
+   "usage": "informal",
+   "sources": [
+    "https://www.oxfordlearnersdictionaries.com/definition/english/innit",
+    "https://www.dictionary.com/e/british-slang-words/"
+   ]
   },
   {
    "id": "en:000003056",
@@ -589,34 +344,17 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.64,
     "source": "wordfreq"
    },
-   "study_priority": 30,
+   "study_priority": 14,
    "description": "Extremely tired or worn out.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003033",
-   "english_id": "en:000003033",
-   "text": "legit",
-   "kind": "expression",
-   "description_en": "Genuine, credible or impressively good.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.01,
-    "source": "wordfreq"
-   },
-   "study_priority": 31,
-   "description": "Genuine, credible or impressively good.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://www.dictionary.com/e/british-slang-words/"
+   ]
   },
   {
    "id": "en:000003007",
@@ -629,194 +367,66 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.3,
     "source": "wordfreq"
    },
-   "study_priority": 32,
+   "study_priority": 15,
    "description": "Informal word for toilet.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003067",
    "english_id": "en:000003067",
    "text": "mandem",
    "kind": "expression",
-   "description_en": "Informal term for a male friend group.",
-   "level": null,
+   "description_en": "UK slang from Multicultural London English for a group of male friends or associates ('me and the mandem'); originally Black British youth slang, now widely understood.",
+   "level": "B2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 1.47,
     "source": "wordfreq"
    },
-   "study_priority": 33,
-   "description": "Informal term for a male friend group.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003080",
-   "english_id": "en:000003080",
-   "text": "metro",
-   "kind": "expression",
-   "description_en": "Term for an urban rail network.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.18,
-    "source": "wordfreq"
-   },
-   "study_priority": 34,
-   "description": "Term for an urban rail network.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003016",
-   "english_id": "en:000003016",
-   "text": "my bad",
-   "kind": "expression",
-   "description_en": "Casual admission of a mistake.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 5.49,
-    "source": "wordfreq"
-   },
-   "study_priority": 35,
-   "description": "Casual admission of a mistake.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003050",
-   "english_id": "en:000003050",
-   "text": "my treat",
-   "kind": "expression",
-   "description_en": "Offer to pay for another person.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.74,
-    "source": "wordfreq"
-   },
-   "study_priority": 36,
-   "description": "Offer to pay for another person.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003089",
-   "english_id": "en:000003089",
-   "text": "no biggie",
-   "kind": "expression",
-   "description_en": "Means something is not a problem.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 3.18,
-    "source": "wordfreq"
-   },
-   "study_priority": 37,
-   "description": "Means something is not a problem.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003011",
-   "english_id": "en:000003011",
-   "text": "no worries",
-   "kind": "expression",
-   "description_en": "Reassures someone that everything is fine.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.16,
-    "source": "wordfreq"
-   },
-   "study_priority": 38,
-   "description": "Reassures someone that everything is fine.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003051",
-   "english_id": "en:000003051",
-   "text": "on the house",
-   "kind": "expression",
-   "description_en": "Provided free by a business.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 5.68,
-    "source": "wordfreq"
-   },
-   "study_priority": 39,
-   "description": "Provided free by a business.",
-   "usage": "slang"
+   "study_priority": 16,
+   "description": "UK slang from Multicultural London English for a group of male friends or associates ('me and the mandem'); originally Black British youth slang, now widely understood.",
+   "usage": "slang",
+   "sources": [
+    "https://greensdictofslang.com/entry/6t6upfi",
+    "https://www.dictionary.com/e/slang/mandem/"
+   ]
   },
   {
    "id": "en:000003065",
    "english_id": "en:000003065",
    "text": "peng",
    "kind": "expression",
-   "description_en": "Describes someone attractive or something excellent.",
-   "level": null,
+   "description_en": "UK slang (from Multicultural London English) meaning attractive, or excellent when said of food, clothes or things.",
+   "level": "B2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.21,
     "source": "wordfreq"
    },
-   "study_priority": 40,
-   "description": "Describes someone attractive or something excellent.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003046",
-   "english_id": "en:000003046",
-   "text": "piece of cake",
-   "kind": "expression",
-   "description_en": "Something that is very easy.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.41,
-    "source": "wordfreq"
-   },
-   "study_priority": 41,
-   "description": "Something that is very easy.",
-   "usage": "slang"
+   "study_priority": 17,
+   "description": "UK slang (from Multicultural London English) meaning attractive, or excellent when said of food, clothes or things.",
+   "usage": "slang",
+   "sources": [
+    "https://www.dictionary.com/e/british-slang-words/",
+    "https://greensdictofslang.com/entry/s7inn2i"
+   ]
   },
   {
    "id": "en:000003002",
@@ -829,54 +439,42 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.32,
     "source": "wordfreq"
    },
-   "study_priority": 42,
+   "study_priority": 18,
    "description": "Informal term for a pound.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003090",
-   "english_id": "en:000003090",
-   "text": "rain check",
-   "kind": "expression",
-   "description_en": "Promise to accept an offer later.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.61,
-    "source": "wordfreq"
-   },
-   "study_priority": 43,
-   "description": "Promise to accept an offer later.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003061",
    "english_id": "en:000003061",
    "text": "rubbish",
    "kind": "expression",
-   "description_en": "Rubbish can mean nonsense or garbage.",
-   "level": null,
+   "description_en": "British word for garbage or waste; also informal for nonsense ('that's rubbish') or poor quality.",
+   "level": "A2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.87,
     "source": "wordfreq"
    },
-   "study_priority": 44,
-   "description": "Rubbish can mean nonsense or garbage.",
-   "usage": "slang"
+   "study_priority": 19,
+   "description": "British word for garbage or waste; also informal for nonsense ('that's rubbish') or poor quality.",
+   "usage": "neutral",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003057",
@@ -889,74 +487,42 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 2.42,
     "source": "wordfreq"
    },
-   "study_priority": 45,
+   "study_priority": 20,
    "description": "Having very little or no money.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003026",
-   "english_id": "en:000003026",
-   "text": "take a rain check",
-   "kind": "expression",
-   "description_en": "Politely postpone an invitation or plan.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.59,
-    "source": "wordfreq"
-   },
-   "study_priority": 46,
-   "description": "Politely postpone an invitation or plan.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003053",
    "english_id": "en:000003053",
    "text": "takeaway",
    "kind": "expression",
-   "description_en": "Prepared food eaten away from its shop.",
-   "level": null,
+   "description_en": "British word for hot food bought to eat elsewhere (US: takeout), and for the shop that sells it.",
+   "level": "A2",
    "region_tags": [
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.32,
     "source": "wordfreq"
    },
-   "study_priority": 47,
-   "description": "Prepared food eaten away from its shop.",
-   "usage": "slang"
-  },
-  {
-   "id": "en:000003048",
-   "english_id": "en:000003048",
-   "text": "under the weather",
-   "kind": "expression",
-   "description_en": "Feeling mildly ill or unwell.",
-   "level": null,
-   "region_tags": [
-    "GB"
-   ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 4.81,
-    "source": "wordfreq"
-   },
-   "study_priority": 48,
-   "description": "Feeling mildly ill or unwell.",
-   "usage": "slang"
+   "study_priority": 21,
+   "description": "British word for hot food bought to eat elsewhere (US: takeout), and for the shop that sells it.",
+   "usage": "neutral",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
    "id": "en:000003060",
@@ -969,34 +535,303 @@
     "GB"
    ],
    "regional_senses": [],
-   "source_status": "editorial",
+   "source_status": "verified-web",
    "frequency": {
     "zipf": 3.69,
     "source": "wordfreq"
    },
-   "study_priority": 49,
+   "study_priority": 22,
    "description": "Informal abbreviation of university.",
-   "usage": "slang"
+   "usage": "slang",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ]
   },
   {
-   "id": "en:000003012",
-   "english_id": "en:000003012",
-   "text": "what's up?",
+   "id": "en:x:500001",
+   "text": "gobsmacked",
    "kind": "expression",
-   "description_en": "Very informal way to greet someone.",
-   "level": null,
+   "description_en": "Completely amazed or astonished.",
    "region_tags": [
     "GB"
    ],
-   "regional_senses": [],
-   "source_status": "editorial",
-   "frequency": {
-    "zipf": 5.17,
-    "source": "wordfreq"
-   },
-   "study_priority": 50,
-   "description": "Very informal way to greet someone.",
-   "usage": "slang"
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Completely amazed or astonished.",
+   "usage": "informal",
+   "study_priority": 23
+  },
+  {
+   "id": "en:x:500002",
+   "text": "naff",
+   "kind": "expression",
+   "description_en": "Unfashionable, tacky or of poor quality.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Unfashionable, tacky or of poor quality.",
+   "usage": "informal",
+   "study_priority": 24
+  },
+  {
+   "id": "en:x:500003",
+   "text": "sorted",
+   "kind": "expression",
+   "description_en": "Fixed, arranged or organised; also 'sorted?' as 'all good?'.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Fixed, arranged or organised; also 'sorted?' as 'all good?'.",
+   "usage": "informal",
+   "study_priority": 25
+  },
+  {
+   "id": "en:x:500004",
+   "text": "brew",
+   "kind": "expression",
+   "description_en": "A cup of tea, or to make tea ('put the kettle on for a brew').",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "A cup of tea, or to make tea ('put the kettle on for a brew').",
+   "usage": "informal",
+   "study_priority": 26
+  },
+  {
+   "id": "en:x:500005",
+   "text": "ta",
+   "kind": "expression",
+   "description_en": "Informal 'thank you'.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "A2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Informal 'thank you'.",
+   "usage": "informal",
+   "study_priority": 27
+  },
+  {
+   "id": "en:x:500006",
+   "text": "take the mickey",
+   "kind": "expression",
+   "description_en": "To tease or make fun of someone.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "To tease or make fun of someone.",
+   "usage": "informal",
+   "study_priority": 28
+  },
+  {
+   "id": "en:x:500007",
+   "text": "fit",
+   "kind": "expression",
+   "description_en": "British slang: physically attractive.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "British slang: physically attractive.",
+   "usage": "slang",
+   "study_priority": 29
+  },
+  {
+   "id": "en:x:500008",
+   "text": "gaff",
+   "kind": "expression",
+   "description_en": "Someone's home or house ('come round to my gaff').",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Someone's home or house ('come round to my gaff').",
+   "usage": "slang",
+   "study_priority": 30
+  },
+  {
+   "id": "en:x:500009",
+   "text": "pants",
+   "kind": "expression",
+   "description_en": "British informal: rubbish or of poor quality ('that film was pants').",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "British informal: rubbish or of poor quality ('that film was pants').",
+   "usage": "informal",
+   "study_priority": 31
+  },
+  {
+   "id": "en:x:500010",
+   "text": "lush",
+   "kind": "expression",
+   "description_en": "British informal: lovely or very enjoyable.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "British informal: lovely or very enjoyable.",
+   "usage": "informal",
+   "study_priority": 32
+  },
+  {
+   "id": "en:x:500011",
+   "text": "kip",
+   "kind": "expression",
+   "description_en": "A short sleep or nap; to sleep.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "A short sleep or nap; to sleep.",
+   "usage": "informal",
+   "study_priority": 33
+  },
+  {
+   "id": "en:x:500012",
+   "text": "nicked",
+   "kind": "expression",
+   "description_en": "Stolen, or arrested ('my bike got nicked').",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Stolen, or arrested ('my bike got nicked').",
+   "usage": "informal",
+   "study_priority": 34
+  },
+  {
+   "id": "en:x:500013",
+   "text": "wind up",
+   "kind": "expression",
+   "description_en": "To tease or annoy someone on purpose ('you're winding me up').",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "To tease or annoy someone on purpose ('you're winding me up').",
+   "usage": "informal",
+   "study_priority": 35
+  },
+  {
+   "id": "en:x:500014",
+   "text": "car boot sale",
+   "kind": "expression",
+   "description_en": "Outdoor sale where people sell items from their cars.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B1",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "Outdoor sale where people sell items from their cars.",
+   "usage": "neutral",
+   "study_priority": 36
+  },
+  {
+   "id": "en:x:500015",
+   "text": "mint",
+   "kind": "expression",
+   "description_en": "British informal: excellent or in perfect condition.",
+   "region_tags": [
+    "GB"
+   ],
+   "level": "B2",
+   "part_of_speech": "exp",
+   "source_status": "verified-web-partial",
+   "sources": [
+    "https://en.wikipedia.org/wiki/British_slang",
+    "https://www.mentalfloss.com/language/slang/british-slang-words-you-should-know"
+   ],
+   "description": "British informal: excellent or in perfect condition.",
+   "usage": "slang",
+   "study_priority": 37
   }
  ]
 }
