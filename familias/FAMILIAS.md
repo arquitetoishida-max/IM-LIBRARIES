@@ -44,3 +44,9 @@ Os pacotes de famílias ainda não estão no `v2/catalog.json`; entram junto com
 
 ## Estado (30/11/2026)
 1ª passada (451 grupos) e 2ª passada concluídas: pt-BR 289 famílias, en 276, ja 162, zh 77.
+
+## Posição opcional `paciente` (02/12/2026)
+Pessoa que sofre a ação do verbo (liderado/team member, aluno, entrevistado, treinando, paciente de tratar). Posição 9, depois de "pode"; vazia é o normal.
+
+## Método por dados (familias/pipeline/)
+`gen.py` gera candidatos (afixos + CC-CEDICT, JMdict e wordfreq), a revisão filtra o ruído e `apply.py` cria os conceitos novos (id numérico + `concept_key` legível) e os vínculos. Plano: issue #574.

@@ -1,0 +1,2291 @@
+{
+ "lang": "zh",
+ "links": [
+  {
+   "base": "en:000000018",
+   "slot": "contrario",
+   "id": "en:000000185",
+   "ev": [
+    "rule:zh-neg-没",
+    "cedict"
+   ]
+  },
+  {
+   "base": "en:000000147",
+   "slot": "contrario",
+   "id": "en:000005008",
+   "ev": [
+    "rule:zh-neg-没",
+    "cedict"
+   ]
+  },
+  {
+   "base": "en:000001200",
+   "slot": "contrario",
+   "id": "en:000005012",
+   "ev": [
+    "rule:zh-neg-不",
+    "cedict"
+   ]
+  }
+ ],
+ "new": [
+  {
+   "key": "gamer.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000214",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "玩家",
+     "alternatives": [],
+     "reading": "wánjiā",
+     "romanization": "wánjiā",
+     "description": "玩游戏的人，特别是常玩电子游戏的人。",
+     "description_en": "A person who plays games, especially video games."
+    },
+    "pt-BR": {
+     "text": "gamer",
+     "alternatives": [],
+     "description": "Pessoa que joga, sobretudo videogames.",
+     "description_en": "A person who plays games, especially video games."
+    },
+    "en": {
+     "text": "gamer",
+     "alternatives": [],
+     "description": "A person who plays games, especially video games.",
+     "description_en": "A person who plays games, especially video games."
+    },
+    "ja": {
+     "text": "ゲーマー",
+     "alternatives": [],
+     "reading": "ゲーマー",
+     "romanization": "gēmā",
+     "description": "ゲーム、特にビデオゲームを遊ぶ人。",
+     "description_en": "A person who plays games, especially video games."
+    }
+   }
+  },
+  {
+   "key": "buyer.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000458",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "买家",
+     "alternatives": [],
+     "reading": "mǎijiā",
+     "romanization": "mǎijiā",
+     "description": "买东西的一方，和卖家相对。",
+     "description_en": "The person who buys something, as opposed to the seller."
+    },
+    "pt-BR": {
+     "text": "comprador",
+     "alternatives": [],
+     "description": "Quem compra algo, em oposição ao vendedor.",
+     "description_en": "The person who buys something, as opposed to the seller."
+    },
+    "en": {
+     "text": "buyer",
+     "alternatives": [],
+     "description": "The person who buys something, as opposed to the seller.",
+     "description_en": "The person who buys something, as opposed to the seller."
+    },
+    "ja": {
+     "text": "買い手",
+     "alternatives": [],
+     "reading": "かいて",
+     "romanization": "kaite",
+     "description": "物を買う側の人。売り手の反対。",
+     "description_en": "The person who buys something, as opposed to the seller."
+    }
+   }
+  },
+  {
+   "key": "scholar.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000674",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "学者",
+     "alternatives": [],
+     "reading": "xuézhě",
+     "romanization": "xuézhě",
+     "description": "专门做学问、有学识的人。",
+     "description_en": "A person devoted to study and learning."
+    },
+    "pt-BR": {
+     "text": "estudioso",
+     "alternatives": [],
+     "description": "Pessoa dedicada ao estudo e ao saber.",
+     "description_en": "A person devoted to study and learning."
+    },
+    "en": {
+     "text": "scholar",
+     "alternatives": [],
+     "description": "A person devoted to study and learning.",
+     "description_en": "A person devoted to study and learning."
+    },
+    "ja": {
+     "text": "学者",
+     "alternatives": [],
+     "reading": "がくしゃ",
+     "romanization": "gakusha",
+     "description": "学問を専門にして知識が豊富な人。",
+     "description_en": "A person devoted to study and learning."
+    }
+   }
+  },
+  {
+   "key": "researcher.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000387",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "研究员",
+     "alternatives": [],
+     "reading": "yánjiūyuán",
+     "romanization": "yánjiūyuán",
+     "description": "在研究机构从事研究工作的人。",
+     "description_en": "A professional who does research at an institution."
+    },
+    "pt-BR": {
+     "text": "pesquisador",
+     "alternatives": [],
+     "description": "Profissional que faz pesquisa em uma instituição.",
+     "description_en": "A professional who does research at an institution."
+    },
+    "en": {
+     "text": "researcher",
+     "alternatives": [],
+     "description": "A professional who does research at an institution.",
+     "description_en": "A professional who does research at an institution."
+    },
+    "ja": {
+     "text": "研究員",
+     "alternatives": [],
+     "reading": "けんきゅういん",
+     "romanization": "kenkyūin",
+     "description": "研究機関で研究の仕事をする人。",
+     "description_en": "A professional who does research at an institution."
+    }
+   }
+  },
+  {
+   "key": "designer.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000665",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "设计师",
+     "alternatives": [],
+     "reading": "shèjìshī",
+     "romanization": "shèjìshī",
+     "description": "做设计工作的人，如服装设计师。",
+     "description_en": "A professional who creates designs, such as a fashion designer."
+    },
+    "pt-BR": {
+     "text": "designer",
+     "alternatives": [],
+     "description": "Profissional que cria projetos e designs, como o de moda.",
+     "description_en": "A professional who creates designs, such as a fashion designer."
+    },
+    "en": {
+     "text": "designer",
+     "alternatives": [],
+     "description": "A professional who creates designs, such as a fashion designer.",
+     "description_en": "A professional who creates designs, such as a fashion designer."
+    },
+    "ja": {
+     "text": "デザイナー",
+     "alternatives": [],
+     "reading": "でざいなー",
+     "romanization": "dezainā",
+     "description": "服や製品などのデザインを仕事にする人。",
+     "description_en": "A professional who creates designs, such as a fashion designer."
+    }
+   }
+  },
+  {
+   "key": "administrator.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000748",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "管理员",
+     "alternatives": [],
+     "reading": "guǎnlǐyuán",
+     "romanization": "guǎnlǐyuán",
+     "description": "负责管理某个地方或系统的人。",
+     "description_en": "A person in charge of managing a place or system."
+    },
+    "pt-BR": {
+     "text": "administrador",
+     "alternatives": [],
+     "description": "Pessoa responsável por administrar um lugar ou sistema.",
+     "description_en": "A person in charge of managing a place or system."
+    },
+    "en": {
+     "text": "administrator",
+     "alternatives": [],
+     "description": "A person in charge of managing a place or system.",
+     "description_en": "A person in charge of managing a place or system."
+    },
+    "ja": {
+     "text": "管理人",
+     "alternatives": [],
+     "reading": "かんりにん",
+     "romanization": "kanrinin",
+     "description": "ある場所やシステムの管理を担当する人。",
+     "description_en": "A person in charge of managing a place or system."
+    }
+   }
+  },
+  {
+   "key": "sailor.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001220",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "船员",
+     "alternatives": [],
+     "reading": "chuányuán",
+     "romanization": "chuányuán",
+     "description": "在船上工作的人。",
+     "description_en": "A person who works aboard a ship."
+    },
+    "pt-BR": {
+     "text": "tripulante",
+     "alternatives": [],
+     "description": "Pessoa que trabalha a bordo de um navio.",
+     "description_en": "A person who works aboard a ship."
+    },
+    "en": {
+     "text": "sailor",
+     "alternatives": [],
+     "description": "A person who works aboard a ship.",
+     "description_en": "A person who works aboard a ship."
+    },
+    "ja": {
+     "text": "船員",
+     "alternatives": [],
+     "reading": "せんいん",
+     "romanization": "sen-in",
+     "description": "船の上で働く人。",
+     "description_en": "A person who works aboard a ship."
+    }
+   }
+  },
+  {
+   "key": "producer.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001697",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "生产者",
+     "alternatives": [],
+     "reading": "shēngchǎnzhě",
+     "romanization": "shēngchǎnzhě",
+     "description": "制造或生产产品的人。",
+     "description_en": "A person who makes or grows products, such as food."
+    },
+    "pt-BR": {
+     "text": "produtor",
+     "alternatives": [],
+     "description": "Quem fabrica ou produz bens, como alimentos.",
+     "description_en": "A person who makes or grows products, such as food."
+    },
+    "en": {
+     "text": "producer",
+     "alternatives": [],
+     "description": "A person who makes or grows products, such as food.",
+     "description_en": "A person who makes or grows products, such as food."
+    },
+    "ja": {
+     "text": "生産者",
+     "alternatives": [],
+     "reading": "せいさんしゃ",
+     "romanization": "seisansha",
+     "description": "物や食べ物などを作り出す人。",
+     "description_en": "A person who makes or grows products, such as food."
+    }
+   }
+  },
+  {
+   "key": "participant.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000801",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "参与者",
+     "alternatives": [],
+     "reading": "cānyùzhě",
+     "romanization": "cānyùzhě",
+     "description": "参与某件事或活动的人。",
+     "description_en": "A person who takes part in an activity."
+    },
+    "pt-BR": {
+     "text": "participante",
+     "alternatives": [],
+     "description": "Pessoa que toma parte em uma atividade.",
+     "description_en": "A person who takes part in an activity."
+    },
+    "en": {
+     "text": "participant",
+     "alternatives": [],
+     "description": "A person who takes part in an activity.",
+     "description_en": "A person who takes part in an activity."
+    },
+    "ja": {
+     "text": "参加者",
+     "alternatives": [],
+     "reading": "さんかしゃ",
+     "romanization": "sankasha",
+     "description": "ある活動や出来事に加わる人。",
+     "description_en": "A person who takes part in an activity."
+    }
+   }
+  },
+  {
+   "key": "supporter.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000266",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "支持者",
+     "alternatives": [],
+     "reading": "zhīchízhě",
+     "romanization": "zhīchízhě",
+     "description": "支持某人、某队或某种主张的人。",
+     "description_en": "A person who backs a person, team or cause."
+    },
+    "pt-BR": {
+     "text": "apoiador",
+     "alternatives": [],
+     "description": "Quem apoia uma pessoa, um time ou uma causa.",
+     "description_en": "A person who backs a person, team or cause."
+    },
+    "en": {
+     "text": "supporter",
+     "alternatives": [],
+     "description": "A person who backs a person, team or cause.",
+     "description_en": "A person who backs a person, team or cause."
+    },
+    "ja": {
+     "text": "サポーター",
+     "alternatives": [],
+     "reading": "さぽーたー",
+     "romanization": "sapōtā",
+     "description": "人やチーム、考えを応援する人。",
+     "description_en": "A person who backs a person, team or cause."
+    }
+   }
+  },
+  {
+   "key": "novelist.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000002321",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "小说家",
+     "alternatives": [],
+     "reading": "xiǎoshuōjiā",
+     "romanization": "xiǎoshuōjiā",
+     "description": "写小说的人。",
+     "description_en": "A person who writes novels."
+    },
+    "pt-BR": {
+     "text": "romancista",
+     "alternatives": [],
+     "description": "Pessoa que escreve romances.",
+     "description_en": "A person who writes novels."
+    },
+    "en": {
+     "text": "novelist",
+     "alternatives": [],
+     "description": "A person who writes novels.",
+     "description_en": "A person who writes novels."
+    },
+    "ja": {
+     "text": "小説家",
+     "alternatives": [],
+     "reading": "しょうせつか",
+     "romanization": "shōsetsuka",
+     "description": "小説を書く人。",
+     "description_en": "A person who writes novels."
+    }
+   }
+  },
+  {
+   "key": "mathematician.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000004375",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "数学家",
+     "alternatives": [],
+     "reading": "shùxuéjiā",
+     "romanization": "shùxuéjiā",
+     "description": "研究数学的专家。",
+     "description_en": "An expert who studies mathematics."
+    },
+    "pt-BR": {
+     "text": "matemático",
+     "alternatives": [],
+     "description": "Especialista que estuda matemática.",
+     "description_en": "An expert who studies mathematics."
+    },
+    "en": {
+     "text": "mathematician",
+     "alternatives": [],
+     "description": "An expert who studies mathematics.",
+     "description_en": "An expert who studies mathematics."
+    },
+    "ja": {
+     "text": "数学者",
+     "alternatives": [],
+     "reading": "すうがくしゃ",
+     "romanization": "sūgakusha",
+     "description": "数学を研究する専門家。",
+     "description_en": "An expert who studies mathematics."
+    }
+   }
+  },
+  {
+   "key": "cartoonist.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000004321",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "漫画家",
+     "alternatives": [],
+     "reading": "mànhuàjiā",
+     "romanization": "mànhuàjiā",
+     "description": "画漫画的人。",
+     "description_en": "A person who draws comics."
+    },
+    "pt-BR": {
+     "text": "quadrinista",
+     "alternatives": [],
+     "description": "Pessoa que desenha histórias em quadrinhos.",
+     "description_en": "A person who draws comics."
+    },
+    "en": {
+     "text": "cartoonist",
+     "alternatives": [],
+     "description": "A person who draws comics.",
+     "description_en": "A person who draws comics."
+    },
+    "ja": {
+     "text": "漫画家",
+     "alternatives": [],
+     "reading": "まんがか",
+     "romanization": "mangaka",
+     "description": "漫画を描く人。",
+     "description_en": "A person who draws comics."
+    }
+   }
+  },
+  {
+   "key": "photographer.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004144",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "摄影师",
+     "alternatives": [],
+     "reading": "shèyǐngshī",
+     "romanization": "shèyǐngshī",
+     "description": "以拍照或拍摄为职业的人。",
+     "description_en": "A person who takes photographs professionally."
+    },
+    "pt-BR": {
+     "text": "fotógrafo",
+     "alternatives": [],
+     "description": "Pessoa que tira fotos como profissão.",
+     "description_en": "A person who takes photographs professionally."
+    },
+    "en": {
+     "text": "photographer",
+     "alternatives": [],
+     "description": "A person who takes photographs professionally.",
+     "description_en": "A person who takes photographs professionally."
+    },
+    "ja": {
+     "text": "カメラマン",
+     "alternatives": [],
+     "reading": "かめらまん",
+     "romanization": "kameraman",
+     "description": "写真や映像を撮る仕事の人。",
+     "description_en": "A person who takes photographs professionally."
+    }
+   }
+  },
+  {
+   "key": "architect.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004145",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "建筑师",
+     "alternatives": [],
+     "reading": "jiànzhùshī",
+     "romanization": "jiànzhùshī",
+     "description": "设计房屋和建筑物的人。",
+     "description_en": "A professional who designs houses and buildings."
+    },
+    "pt-BR": {
+     "text": "arquiteto",
+     "alternatives": [],
+     "description": "Profissional que projeta casas e edifícios.",
+     "description_en": "A professional who designs houses and buildings."
+    },
+    "en": {
+     "text": "architect",
+     "alternatives": [],
+     "description": "A professional who designs houses and buildings.",
+     "description_en": "A professional who designs houses and buildings."
+    },
+    "ja": {
+     "text": "建築家",
+     "alternatives": [],
+     "reading": "けんちくか",
+     "romanization": "kenchikuka",
+     "description": "家やビルを設計する人。",
+     "description_en": "A professional who designs houses and buildings."
+    }
+   }
+  },
+  {
+   "key": "dietitian.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000003855",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "营养师",
+     "alternatives": [],
+     "reading": "yíngyǎngshī",
+     "romanization": "yíngyǎngshī",
+     "description": "指导人们怎样合理饮食的专业人员。",
+     "description_en": "A professional who advises people on healthy eating."
+    },
+    "pt-BR": {
+     "text": "nutricionista",
+     "alternatives": [],
+     "description": "Profissional que orienta a alimentação saudável.",
+     "description_en": "A professional who advises people on healthy eating."
+    },
+    "en": {
+     "text": "dietitian",
+     "alternatives": [],
+     "description": "A professional who advises people on healthy eating.",
+     "description_en": "A professional who advises people on healthy eating."
+    },
+    "ja": {
+     "text": "栄養士",
+     "alternatives": [],
+     "reading": "えいようし",
+     "romanization": "eiyōshi",
+     "description": "食事や栄養の指導をする専門の人。",
+     "description_en": "A professional who advises people on healthy eating."
+    }
+   }
+  },
+  {
+   "key": "observer.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000003639",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "观察员",
+     "alternatives": [],
+     "reading": "guāncháyuán",
+     "romanization": "guāncháyuán",
+     "description": "受派去观看并了解情况的人。",
+     "description_en": "A person sent to watch and report on a situation."
+    },
+    "pt-BR": {
+     "text": "observador",
+     "alternatives": [],
+     "description": "Pessoa enviada para acompanhar e observar uma situação.",
+     "description_en": "A person sent to watch and report on a situation."
+    },
+    "en": {
+     "text": "observer",
+     "alternatives": [],
+     "description": "A person sent to watch and report on a situation.",
+     "description_en": "A person sent to watch and report on a situation."
+    },
+    "ja": {
+     "text": "オブザーバー",
+     "alternatives": [],
+     "reading": "おぶざーばー",
+     "romanization": "obuzābā",
+     "description": "状況を見守るために派遣される人。",
+     "description_en": "A person sent to watch and report on a situation."
+    }
+   }
+  },
+  {
+   "key": "assassin.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000824",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "杀手",
+     "alternatives": [],
+     "reading": "shāshǒu",
+     "romanization": "shāshǒu",
+     "description": "受雇去杀人的人。",
+     "description_en": "A person hired to kill someone."
+    },
+    "pt-BR": {
+     "text": "assassino",
+     "alternatives": [],
+     "description": "Pessoa contratada para matar alguém.",
+     "description_en": "A person hired to kill someone."
+    },
+    "en": {
+     "text": "assassin",
+     "alternatives": [],
+     "description": "A person hired to kill someone.",
+     "description_en": "A person hired to kill someone."
+    },
+    "ja": {
+     "text": "殺し屋",
+     "alternatives": [],
+     "reading": "ころしや",
+     "romanization": "koroshiya",
+     "description": "お金で雇われて人を殺す人。",
+     "description_en": "A person hired to kill someone."
+    }
+   }
+  },
+  {
+   "key": "loser.n.1",
+   "pos": "n",
+   "level": "C1",
+   "base": "en:000002402",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "失败者",
+     "alternatives": [],
+     "reading": "shībàizhě",
+     "romanization": "shībàizhě",
+     "description": "在比赛或事情中失败的人。",
+     "description_en": "A person who loses a contest or fails."
+    },
+    "pt-BR": {
+     "text": "perdedor",
+     "alternatives": [],
+     "description": "Quem perde uma disputa ou fracassa.",
+     "description_en": "A person who loses a contest or fails."
+    },
+    "en": {
+     "text": "loser",
+     "alternatives": [],
+     "description": "A person who loses a contest or fails.",
+     "description_en": "A person who loses a contest or fails."
+    },
+    "ja": {
+     "text": "敗者",
+     "alternatives": [],
+     "reading": "はいしゃ",
+     "romanization": "haisha",
+     "description": "勝負や物事に負けた人。",
+     "description_en": "A person who loses a contest or fails."
+    }
+   }
+  },
+  {
+   "key": "complexity.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001414",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "复杂性",
+     "alternatives": [],
+     "reading": "fùzáxìng",
+     "romanization": "fùzáxìng",
+     "description": "事物复杂的程度或特点。",
+     "description_en": "The quality of being complicated."
+    },
+    "pt-BR": {
+     "text": "complexidade",
+     "alternatives": [],
+     "description": "Característica do que é complexo.",
+     "description_en": "The quality of being complicated."
+    },
+    "en": {
+     "text": "complexity",
+     "alternatives": [],
+     "description": "The quality of being complicated.",
+     "description_en": "The quality of being complicated."
+    },
+    "ja": {
+     "text": "複雑さ",
+     "alternatives": [],
+     "reading": "ふくざつさ",
+     "romanization": "fukuzatsusa",
+     "description": "物事が入り組んでいる性質。",
+     "description_en": "The quality of being complicated."
+    }
+   }
+  },
+  {
+   "key": "creativity.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000000982",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "创造性",
+     "alternatives": [],
+     "reading": "chuàngzàoxìng",
+     "romanization": "chuàngzàoxìng",
+     "description": "想出新东西、新办法的能力。",
+     "description_en": "The ability to come up with new things and ideas."
+    },
+    "pt-BR": {
+     "text": "criatividade",
+     "alternatives": [],
+     "description": "Capacidade de criar ideias e coisas novas.",
+     "description_en": "The ability to come up with new things and ideas."
+    },
+    "en": {
+     "text": "creativity",
+     "alternatives": [],
+     "description": "The ability to come up with new things and ideas.",
+     "description_en": "The ability to come up with new things and ideas."
+    },
+    "ja": {
+     "text": "創造性",
+     "alternatives": [],
+     "reading": "そうぞうせい",
+     "romanization": "sōzōsei",
+     "description": "新しいものや考えを生み出す力。",
+     "description_en": "The ability to come up with new things and ideas."
+    }
+   }
+  },
+  {
+   "key": "accuracy.n.1",
+   "pos": "n",
+   "level": "C1",
+   "base": "en:000002567",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "准确性",
+     "alternatives": [],
+     "reading": "zhǔnquèxìng",
+     "romanization": "zhǔnquèxìng",
+     "description": "和事实或标准相符的程度。",
+     "description_en": "How closely something matches the facts."
+    },
+    "pt-BR": {
+     "text": "precisão",
+     "alternatives": [],
+     "description": "Grau em que algo corresponde aos fatos.",
+     "description_en": "How closely something matches the facts."
+    },
+    "en": {
+     "text": "accuracy",
+     "alternatives": [],
+     "description": "How closely something matches the facts.",
+     "description_en": "How closely something matches the facts."
+    },
+    "ja": {
+     "text": "正確さ",
+     "alternatives": [],
+     "reading": "せいかくさ",
+     "romanization": "seikakusa",
+     "description": "事実や基準にどれだけ合っているか。",
+     "description_en": "How closely something matches the facts."
+    }
+   }
+  },
+  {
+   "key": "difficulty.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000000263",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "难度",
+     "alternatives": [],
+     "reading": "nándù",
+     "romanization": "nándù",
+     "description": "事情或题目有多难。",
+     "description_en": "How hard a task or question is."
+    },
+    "pt-BR": {
+     "text": "dificuldade",
+     "alternatives": [],
+     "description": "Quão difícil é uma tarefa ou questão.",
+     "description_en": "How hard a task or question is."
+    },
+    "en": {
+     "text": "difficulty",
+     "alternatives": [],
+     "description": "How hard a task or question is.",
+     "description_en": "How hard a task or question is."
+    },
+    "ja": {
+     "text": "難易度",
+     "alternatives": [],
+     "reading": "なんいど",
+     "romanization": "nan-ido",
+     "description": "物事や問題がどれほど難しいか。",
+     "description_en": "How hard a task or question is."
+    }
+   }
+  },
+  {
+   "key": "humidity.n.1",
+   "pos": "n",
+   "level": "C1",
+   "base": "en:000002772",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "湿度",
+     "alternatives": [],
+     "reading": "shīdù",
+     "romanization": "shīdù",
+     "description": "空气中水分的多少。",
+     "description_en": "The amount of moisture in the air."
+    },
+    "pt-BR": {
+     "text": "umidade",
+     "alternatives": [],
+     "description": "Quantidade de água presente no ar.",
+     "description_en": "The amount of moisture in the air."
+    },
+    "en": {
+     "text": "humidity",
+     "alternatives": [],
+     "description": "The amount of moisture in the air.",
+     "description_en": "The amount of moisture in the air."
+    },
+    "ja": {
+     "text": "湿度",
+     "alternatives": [],
+     "reading": "しつど",
+     "romanization": "shitsudo",
+     "description": "空気中にどれだけ水分があるか。",
+     "description_en": "The amount of moisture in the air."
+    }
+   }
+  },
+  {
+   "key": "transparency.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004203",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "透明度",
+     "alternatives": [],
+     "reading": "tòumíngdù",
+     "romanization": "tòumíngdù",
+     "description": "物体让光线通过的程度。",
+     "description_en": "How much light passes through something."
+    },
+    "pt-BR": {
+     "text": "transparência",
+     "alternatives": [],
+     "description": "Grau em que a luz atravessa algo.",
+     "description_en": "How much light passes through something."
+    },
+    "en": {
+     "text": "transparency",
+     "alternatives": [],
+     "description": "How much light passes through something.",
+     "description_en": "How much light passes through something."
+    },
+    "ja": {
+     "text": "透明度",
+     "alternatives": [],
+     "reading": "とうめいど",
+     "romanization": "tōmeido",
+     "description": "物がどれだけ光を通すか。",
+     "description_en": "How much light passes through something."
+    }
+   }
+  },
+  {
+   "key": "thickness.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004530",
+   "slot": "qualidade",
+   "entries": {
+    "zh": {
+     "text": "厚度",
+     "alternatives": [],
+     "reading": "hòudù",
+     "romanization": "hòudù",
+     "description": "物体上下两面之间的距离。",
+     "description_en": "The distance between the two sides of an object."
+    },
+    "pt-BR": {
+     "text": "espessura",
+     "alternatives": [],
+     "description": "Distância entre as duas faces de um objeto.",
+     "description_en": "The distance between the two sides of an object."
+    },
+    "en": {
+     "text": "thickness",
+     "alternatives": [],
+     "description": "The distance between the two sides of an object.",
+     "description_en": "The distance between the two sides of an object."
+    },
+    "ja": {
+     "text": "厚さ",
+     "alternatives": [],
+     "reading": "あつさ",
+     "romanization": "atsusa",
+     "description": "物の表と裏の間の距離。",
+     "description_en": "The distance between the two sides of an object."
+    }
+   }
+  },
+  {
+   "key": "modernize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000879",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "现代化",
+     "alternatives": [],
+     "reading": "xiàndàihuà",
+     "romanization": "xiàndàihuà",
+     "description": "使变得现代，符合现在的水平。",
+     "description_en": "To make something modern and up to date."
+    },
+    "pt-BR": {
+     "text": "modernizar",
+     "alternatives": [],
+     "description": "Tornar algo moderno, atual.",
+     "description_en": "To make something modern and up to date."
+    },
+    "en": {
+     "text": "modernize",
+     "alternatives": [],
+     "description": "To make something modern and up to date.",
+     "description_en": "To make something modern and up to date."
+    },
+    "ja": {
+     "text": "近代化",
+     "alternatives": [],
+     "reading": "きんだいか",
+     "romanization": "kindaika",
+     "description": "現代的な水準に引き上げること。",
+     "description_en": "To make something modern and up to date."
+    }
+   }
+  },
+  {
+   "key": "internationalize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000420",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "国际化",
+     "alternatives": [],
+     "reading": "guójìhuà",
+     "romanization": "guójìhuà",
+     "description": "变得面向多国，走向国际。",
+     "description_en": "To make something international in scope."
+    },
+    "pt-BR": {
+     "text": "internacionalizar",
+     "alternatives": [],
+     "description": "Tornar algo internacional.",
+     "description_en": "To make something international in scope."
+    },
+    "en": {
+     "text": "internationalize",
+     "alternatives": [],
+     "description": "To make something international in scope.",
+     "description_en": "To make something international in scope."
+    },
+    "ja": {
+     "text": "国際化",
+     "alternatives": [],
+     "reading": "こくさいか",
+     "romanization": "kokusaika",
+     "description": "国際的な広がりを持つようになること。",
+     "description_en": "To make something international in scope."
+    }
+   }
+  },
+  {
+   "key": "standardize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000975",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "标准化",
+     "alternatives": [],
+     "reading": "biāozhǔnhuà",
+     "romanization": "biāozhǔnhuà",
+     "description": "使符合统一的标准。",
+     "description_en": "To make things follow one common standard."
+    },
+    "pt-BR": {
+     "text": "padronizar",
+     "alternatives": [],
+     "description": "Fazer algo seguir um padrão único.",
+     "description_en": "To make things follow one common standard."
+    },
+    "en": {
+     "text": "standardize",
+     "alternatives": [],
+     "description": "To make things follow one common standard.",
+     "description_en": "To make things follow one common standard."
+    },
+    "ja": {
+     "text": "標準化",
+     "alternatives": [],
+     "reading": "ひょうじゅんか",
+     "romanization": "hyōjunka",
+     "description": "統一された基準に合わせること。",
+     "description_en": "To make things follow one common standard."
+    }
+   }
+  },
+  {
+   "key": "digitize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000208",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "数字化",
+     "alternatives": [],
+     "reading": "shùzìhuà",
+     "romanization": "shùzìhuà",
+     "description": "把信息变成数字形式。",
+     "description_en": "To convert information into digital form."
+    },
+    "pt-BR": {
+     "text": "digitalizar",
+     "alternatives": [],
+     "description": "Converter informações para o formato digital.",
+     "description_en": "To convert information into digital form."
+    },
+    "en": {
+     "text": "digitize",
+     "alternatives": [],
+     "description": "To convert information into digital form.",
+     "description_en": "To convert information into digital form."
+    },
+    "ja": {
+     "text": "デジタル化",
+     "alternatives": [],
+     "reading": "でじたるか",
+     "romanization": "dejitaruka",
+     "description": "情報をデジタルの形に変えること。",
+     "description_en": "To convert information into digital form."
+    }
+   }
+  },
+  {
+   "key": "urbanize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000209",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "城市化",
+     "alternatives": [],
+     "reading": "chéngshìhuà",
+     "romanization": "chéngshìhuà",
+     "description": "农村变成城市，人口向城市集中。",
+     "description_en": "To turn rural areas into cities."
+    },
+    "pt-BR": {
+     "text": "urbanizar",
+     "alternatives": [],
+     "description": "Transformar áreas rurais em cidades.",
+     "description_en": "To turn rural areas into cities."
+    },
+    "en": {
+     "text": "urbanize",
+     "alternatives": [],
+     "description": "To turn rural areas into cities.",
+     "description_en": "To turn rural areas into cities."
+    },
+    "ja": {
+     "text": "都市化",
+     "alternatives": [],
+     "reading": "としか",
+     "romanization": "toshika",
+     "description": "農村が都市になり、人が都市に集まること。",
+     "description_en": "To turn rural areas into cities."
+    }
+   }
+  },
+  {
+   "key": "legalize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000849",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "合法化",
+     "alternatives": [],
+     "reading": "héfǎhuà",
+     "romanization": "héfǎhuà",
+     "description": "使变得合乎法律。",
+     "description_en": "To make something legal."
+    },
+    "pt-BR": {
+     "text": "legalizar",
+     "alternatives": [],
+     "description": "Tornar algo permitido por lei.",
+     "description_en": "To make something legal."
+    },
+    "en": {
+     "text": "legalize",
+     "alternatives": [],
+     "description": "To make something legal.",
+     "description_en": "To make something legal."
+    },
+    "ja": {
+     "text": "合法化",
+     "alternatives": [],
+     "reading": "ごうほうか",
+     "romanization": "gōhōka",
+     "description": "法律で認められるようにすること。",
+     "description_en": "To make something legal."
+    }
+   }
+  },
+  {
+   "key": "computerize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000345",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "信息化",
+     "alternatives": [],
+     "reading": "xìnxīhuà",
+     "romanization": "xìnxīhuà",
+     "description": "用计算机和网络来处理信息。",
+     "description_en": "To bring in computers and networks to handle information."
+    },
+    "pt-BR": {
+     "text": "informatizar",
+     "alternatives": [],
+     "description": "Passar a usar computadores e redes.",
+     "description_en": "To bring in computers and networks to handle information."
+    },
+    "en": {
+     "text": "computerize",
+     "alternatives": [],
+     "description": "To bring in computers and networks to handle information.",
+     "description_en": "To bring in computers and networks to handle information."
+    },
+    "ja": {
+     "text": "情報化",
+     "alternatives": [],
+     "reading": "じょうほうか",
+     "romanization": "jōhōka",
+     "description": "コンピューターやネットで情報を扱うようにすること。",
+     "description_en": "To bring in computers and networks to handle information."
+    }
+   }
+  },
+  {
+   "key": "industrialize.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000633",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "工业化",
+     "alternatives": [],
+     "reading": "gōngyèhuà",
+     "romanization": "gōngyèhuà",
+     "description": "发展工业，以工业生产为主。",
+     "description_en": "To develop industry in a place."
+    },
+    "pt-BR": {
+     "text": "industrializar",
+     "alternatives": [],
+     "description": "Desenvolver a indústria em um lugar.",
+     "description_en": "To develop industry in a place."
+    },
+    "en": {
+     "text": "industrialize",
+     "alternatives": [],
+     "description": "To develop industry in a place.",
+     "description_en": "To develop industry in a place."
+    },
+    "ja": {
+     "text": "工業化",
+     "alternatives": [],
+     "reading": "こうぎょうか",
+     "romanization": "kōgyōka",
+     "description": "工業を発展させ、工場生産が中心になること。",
+     "description_en": "To develop industry in a place."
+    }
+   }
+  },
+  {
+   "key": "democratize.v.1",
+   "pos": "v",
+   "level": "C2",
+   "base": "en:000002898",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "民主化",
+     "alternatives": [],
+     "reading": "mínzhǔhuà",
+     "romanization": "mínzhǔhuà",
+     "description": "变得更民主。",
+     "description_en": "To make a system more democratic."
+    },
+    "pt-BR": {
+     "text": "democratizar",
+     "alternatives": [],
+     "description": "Tornar um sistema mais democrático.",
+     "description_en": "To make a system more democratic."
+    },
+    "en": {
+     "text": "democratize",
+     "alternatives": [],
+     "description": "To make a system more democratic.",
+     "description_en": "To make a system more democratic."
+    },
+    "ja": {
+     "text": "民主化",
+     "alternatives": [],
+     "reading": "みんしゅか",
+     "romanization": "minshuka",
+     "description": "政治などをより民主的にすること。",
+     "description_en": "To make a system more democratic."
+    }
+   }
+  },
+  {
+   "key": "strengthen.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000000593",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "强化",
+     "alternatives": [],
+     "reading": "qiánghuà",
+     "romanization": "qiánghuà",
+     "description": "使变得更强。",
+     "description_en": "To make something stronger."
+    },
+    "pt-BR": {
+     "text": "fortalecer",
+     "alternatives": [],
+     "description": "Tornar algo mais forte.",
+     "description_en": "To make something stronger."
+    },
+    "en": {
+     "text": "strengthen",
+     "alternatives": [],
+     "description": "To make something stronger.",
+     "description_en": "To make something stronger."
+    },
+    "ja": {
+     "text": "強化",
+     "alternatives": [],
+     "reading": "きょうか",
+     "romanization": "kyōka",
+     "description": "より強くすること。",
+     "description_en": "To make something stronger."
+    }
+   }
+  },
+  {
+   "key": "beautify.v.1",
+   "pos": "v",
+   "level": "B1",
+   "base": "en:000001773",
+   "slot": "verbo",
+   "entries": {
+    "zh": {
+     "text": "美化",
+     "alternatives": [],
+     "reading": "měihuà",
+     "romanization": "měihuà",
+     "description": "使变得更美。",
+     "description_en": "To make something more beautiful."
+    },
+    "pt-BR": {
+     "text": "embelezar",
+     "alternatives": [],
+     "description": "Tornar algo mais bonito.",
+     "description_en": "To make something more beautiful."
+    },
+    "en": {
+     "text": "beautify",
+     "alternatives": [],
+     "description": "To make something more beautiful.",
+     "description_en": "To make something more beautiful."
+    },
+    "ja": {
+     "text": "美化",
+     "alternatives": [],
+     "reading": "びか",
+     "romanization": "bika",
+     "description": "より美しくすること。",
+     "description_en": "To make something more beautiful."
+    }
+   }
+  },
+  {
+   "key": "abnormal.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000001022",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不正常",
+     "alternatives": [],
+     "reading": "bù zhèngcháng",
+     "romanization": "bù zhèngcháng",
+     "description": "和平常不一样，不正常的。",
+     "description_en": "Not normal; unusual."
+    },
+    "pt-BR": {
+     "text": "anormal",
+     "alternatives": [],
+     "description": "Diferente do normal.",
+     "description_en": "Not normal; unusual."
+    },
+    "en": {
+     "text": "abnormal",
+     "alternatives": [],
+     "description": "Not normal; unusual.",
+     "description_en": "Not normal; unusual."
+    },
+    "ja": {
+     "text": "異常な",
+     "alternatives": [],
+     "reading": "いじょうな",
+     "romanization": "ijō na",
+     "description": "普通と違っている様子。",
+     "description_en": "Not normal; unusual."
+    }
+   }
+  },
+  {
+   "key": "unreasonable.adj.1",
+   "pos": "adj",
+   "level": "C1",
+   "base": "en:000002512",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不合理",
+     "alternatives": [],
+     "reading": "bù hélǐ",
+     "romanization": "bù hélǐ",
+     "description": "没有道理，不合乎情理的。",
+     "description_en": "Not making sense or not fair."
+    },
+    "pt-BR": {
+     "text": "irracional",
+     "alternatives": [],
+     "description": "Que não faz sentido lógico.",
+     "description_en": "Not making sense or not fair."
+    },
+    "en": {
+     "text": "unreasonable",
+     "alternatives": [],
+     "description": "Not making sense or not fair.",
+     "description_en": "Not making sense or not fair."
+    },
+    "ja": {
+     "text": "不合理な",
+     "alternatives": [],
+     "reading": "ふごうりな",
+     "romanization": "fugōri na",
+     "description": "筋が通っていない様子。",
+     "description_en": "Not making sense or not fair."
+    }
+   }
+  },
+  {
+   "key": "inaccurate.adj.1",
+   "pos": "adj",
+   "level": "C1",
+   "base": "en:000002567",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不准确",
+     "alternatives": [],
+     "reading": "bù zhǔnquè",
+     "romanization": "bù zhǔnquè",
+     "description": "不够准确，有出入的。",
+     "description_en": "Not exact; containing errors."
+    },
+    "pt-BR": {
+     "text": "impreciso",
+     "alternatives": [],
+     "description": "Que tem erros ou desvios.",
+     "description_en": "Not exact; containing errors."
+    },
+    "en": {
+     "text": "inaccurate",
+     "alternatives": [],
+     "description": "Not exact; containing errors.",
+     "description_en": "Not exact; containing errors."
+    },
+    "ja": {
+     "text": "不正確",
+     "alternatives": [],
+     "reading": "ふせいかく",
+     "romanization": "fuseikaku",
+     "description": "正確ではなく、ずれがあること。",
+     "description_en": "Not exact; containing errors."
+    }
+   }
+  },
+  {
+   "key": "unclear.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000538",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不清楚",
+     "alternatives": [],
+     "reading": "bù qīngchu",
+     "romanization": "bù qīngchu",
+     "description": "不明白、不清晰的。",
+     "description_en": "Not clear or not well understood."
+    },
+    "pt-BR": {
+     "text": "pouco claro",
+     "alternatives": [],
+     "description": "Que não está claro ou não se entende.",
+     "description_en": "Not clear or not well understood."
+    },
+    "en": {
+     "text": "unclear",
+     "alternatives": [],
+     "description": "Not clear or not well understood.",
+     "description_en": "Not clear or not well understood."
+    },
+    "ja": {
+     "text": "不明確な",
+     "alternatives": [],
+     "reading": "ふめいかくな",
+     "romanization": "fumeikaku na",
+     "description": "はっきりしない、よく分からない様子。",
+     "description_en": "Not clear or not well understood."
+    }
+   }
+  },
+  {
+   "key": "unnecessary.adj.1",
+   "pos": "adj",
+   "level": "B1",
+   "base": "en:000001280",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不必要",
+     "alternatives": [],
+     "reading": "bù bìyào",
+     "romanization": "bù bìyào",
+     "description": "没有必要的。",
+     "description_en": "Not needed."
+    },
+    "pt-BR": {
+     "text": "desnecessário",
+     "alternatives": [],
+     "description": "Que não é preciso.",
+     "description_en": "Not needed."
+    },
+    "en": {
+     "text": "unnecessary",
+     "alternatives": [],
+     "description": "Not needed.",
+     "description_en": "Not needed."
+    },
+    "ja": {
+     "text": "不必要な",
+     "alternatives": [],
+     "reading": "ふひつような",
+     "romanization": "fuhitsuyō na",
+     "description": "必要のない様子。",
+     "description_en": "Not needed."
+    }
+   }
+  },
+  {
+   "key": "immoral.adj.1",
+   "pos": "adj",
+   "level": "C1",
+   "base": "en:000003872",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不道德",
+     "alternatives": [],
+     "reading": "bù dàodé",
+     "romanization": "bù dàodé",
+     "description": "违背道德的。",
+     "description_en": "Going against moral standards."
+    },
+    "pt-BR": {
+     "text": "imoral",
+     "alternatives": [],
+     "description": "Contrário à moral.",
+     "description_en": "Going against moral standards."
+    },
+    "en": {
+     "text": "immoral",
+     "alternatives": [],
+     "description": "Going against moral standards.",
+     "description_en": "Going against moral standards."
+    },
+    "ja": {
+     "text": "不道徳な",
+     "alternatives": [],
+     "reading": "ふどうとくな",
+     "romanization": "fudōtoku na",
+     "description": "道徳に反している様子。",
+     "description_en": "Going against moral standards."
+    }
+   }
+  },
+  {
+   "key": "underage.adj.1",
+   "pos": "adj",
+   "level": "B2",
+   "base": "en:000002120",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "未成年",
+     "alternatives": [],
+     "reading": "wèichéngnián",
+     "romanization": "wèichéngnián",
+     "description": "还没到法定成年年龄的。",
+     "description_en": "Not yet of legal adult age."
+    },
+    "pt-BR": {
+     "text": "menor de idade",
+     "alternatives": [],
+     "description": "Que ainda não atingiu a maioridade.",
+     "description_en": "Not yet of legal adult age."
+    },
+    "en": {
+     "text": "underage",
+     "alternatives": [],
+     "description": "Not yet of legal adult age.",
+     "description_en": "Not yet of legal adult age."
+    },
+    "ja": {
+     "text": "未成年",
+     "alternatives": [],
+     "reading": "みせいねん",
+     "romanization": "miseinen",
+     "description": "まだ成人の年齢に達していないこと。",
+     "description_en": "Not yet of legal adult age."
+    }
+   }
+  },
+  {
+   "key": "unfinished.adj.1",
+   "pos": "adj",
+   "level": "B1",
+   "base": "en:000001271",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "未完成",
+     "alternatives": [],
+     "reading": "wèi wánchéng",
+     "romanization": "wèi wánchéng",
+     "description": "还没有完成的。",
+     "description_en": "Not yet completed."
+    },
+    "pt-BR": {
+     "text": "inacabado",
+     "alternatives": [],
+     "description": "Que ainda não foi concluído.",
+     "description_en": "Not yet completed."
+    },
+    "en": {
+     "text": "unfinished",
+     "alternatives": [],
+     "description": "Not yet completed.",
+     "description_en": "Not yet completed."
+    },
+    "ja": {
+     "text": "未完成",
+     "alternatives": [],
+     "reading": "みかんせい",
+     "romanization": "mikansei",
+     "description": "まだ完成していないこと。",
+     "description_en": "Not yet completed."
+    }
+   }
+  },
+  {
+   "key": "sugar_free.adj.1",
+   "pos": "adj",
+   "level": "B2",
+   "base": "en:000002094",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "无糖",
+     "alternatives": [],
+     "reading": "wútáng",
+     "romanization": "wútáng",
+     "description": "不含糖的，如无糖饮料。",
+     "description_en": "Containing no sugar."
+    },
+    "pt-BR": {
+     "text": "sem açúcar",
+     "alternatives": [],
+     "description": "Que não contém açúcar.",
+     "description_en": "Containing no sugar."
+    },
+    "en": {
+     "text": "sugar-free",
+     "alternatives": [],
+     "description": "Containing no sugar.",
+     "description_en": "Containing no sugar."
+    },
+    "ja": {
+     "text": "無糖",
+     "alternatives": [],
+     "reading": "むとう",
+     "romanization": "mutō",
+     "description": "砂糖が入っていないこと。",
+     "description_en": "Containing no sugar."
+    }
+   }
+  },
+  {
+   "key": "unofficial.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000724",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "非官方",
+     "alternatives": [],
+     "reading": "fēi guānfāng",
+     "romanization": "fēi guānfāng",
+     "description": "不是官方的，没有正式认可的。",
+     "description_en": "Not official or formally approved."
+    },
+    "pt-BR": {
+     "text": "extraoficial",
+     "alternatives": [],
+     "description": "Que não é oficial.",
+     "description_en": "Not official or formally approved."
+    },
+    "en": {
+     "text": "unofficial",
+     "alternatives": [],
+     "description": "Not official or formally approved.",
+     "description_en": "Not official or formally approved."
+    },
+    "ja": {
+     "text": "非公式",
+     "alternatives": [],
+     "reading": "ひこうしき",
+     "romanization": "hikōshiki",
+     "description": "公式ではなく、正式に認められていないこと。",
+     "description_en": "Not official or formally approved."
+    }
+   }
+  },
+  {
+   "key": "unpopular.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000883",
+   "slot": "contrario",
+   "entries": {
+    "zh": {
+     "text": "不受欢迎",
+     "alternatives": [],
+     "reading": "bù shòu huānyíng",
+     "romanization": "bù shòu huānyíng",
+     "description": "不被大家喜欢的。",
+     "description_en": "Not liked by most people."
+    },
+    "pt-BR": {
+     "text": "impopular",
+     "alternatives": [],
+     "description": "Que não agrada ao público.",
+     "description_en": "Not liked by most people."
+    },
+    "en": {
+     "text": "unpopular",
+     "alternatives": [],
+     "description": "Not liked by most people.",
+     "description_en": "Not liked by most people."
+    },
+    "ja": {
+     "text": "不人気",
+     "alternatives": [],
+     "reading": "ふにんき",
+     "romanization": "funinki",
+     "description": "多くの人に好かれていないこと。",
+     "description_en": "Not liked by most people."
+    }
+   }
+  },
+  {
+   "key": "ridiculous.adj.1",
+   "pos": "adj",
+   "level": "B2",
+   "base": "en:000002176",
+   "slot": "pode",
+   "entries": {
+    "zh": {
+     "text": "可笑",
+     "alternatives": [],
+     "reading": "kěxiào",
+     "romanization": "kěxiào",
+     "description": "让人觉得好笑，或荒唐的。",
+     "description_en": "Funny or absurd enough to make people laugh."
+    },
+    "pt-BR": {
+     "text": "ridículo",
+     "alternatives": [],
+     "description": "Que provoca riso ou parece absurdo.",
+     "description_en": "Funny or absurd enough to make people laugh."
+    },
+    "en": {
+     "text": "ridiculous",
+     "alternatives": [],
+     "description": "Funny or absurd enough to make people laugh.",
+     "description_en": "Funny or absurd enough to make people laugh."
+    },
+    "ja": {
+     "text": "笑える",
+     "alternatives": [],
+     "reading": "わらえる",
+     "romanization": "waraeru",
+     "description": "笑ってしまうような、おかしい様子。",
+     "description_en": "Funny or absurd enough to make people laugh."
+    }
+   }
+  },
+  {
+   "key": "subordinate.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000614",
+   "slot": "paciente",
+   "entries": {
+    "zh": {
+     "text": "下属",
+     "alternatives": [],
+     "reading": "xiàshǔ",
+     "romanization": "xiàshǔ",
+     "description": "在领导手下做事的人。",
+     "description_en": "A person who works under a leader or boss."
+    },
+    "pt-BR": {
+     "text": "subordinado",
+     "alternatives": [],
+     "description": "Pessoa que trabalha sob a chefia de outra.",
+     "description_en": "A person who works under a leader or boss."
+    },
+    "en": {
+     "text": "subordinate",
+     "alternatives": [],
+     "description": "A person who works under a leader or boss.",
+     "description_en": "A person who works under a leader or boss."
+    },
+    "ja": {
+     "text": "部下",
+     "alternatives": [],
+     "reading": "ぶか",
+     "romanization": "buka",
+     "description": "上司の下で働く人。",
+     "description_en": "A person who works under a leader or boss."
+    }
+   }
+  },
+  {
+   "key": "rider.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001463",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "骑手",
+     "alternatives": [],
+     "reading": "qíshǒu",
+     "romanization": "qíshǒu",
+     "description": "骑马、骑车的人，如外卖骑手。",
+     "description_en": "A person who rides a horse or bike, such as a delivery rider."
+    },
+    "pt-BR": {
+     "text": "cavaleiro",
+     "alternatives": [],
+     "description": "Pessoa que anda a cavalo ou de moto/bicicleta.",
+     "description_en": "A person who rides a horse or bike, such as a delivery rider."
+    },
+    "en": {
+     "text": "rider",
+     "alternatives": [],
+     "description": "A person who rides a horse or bike, such as a delivery rider.",
+     "description_en": "A person who rides a horse or bike, such as a delivery rider."
+    },
+    "ja": {
+     "text": "ライダー",
+     "alternatives": [],
+     "reading": "らいだー",
+     "romanization": "raidā",
+     "description": "馬やバイク、自転車に乗る人。",
+     "description_en": "A person who rides a horse or bike, such as a delivery rider."
+    }
+   }
+  },
+  {
+   "key": "tenant.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004499",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "租客",
+     "alternatives": [],
+     "reading": "zūkè",
+     "romanization": "zūkè",
+     "description": "租房子来住的人。",
+     "description_en": "A person who rents a home to live in."
+    },
+    "pt-BR": {
+     "text": "inquilino",
+     "alternatives": [],
+     "description": "Quem aluga um imóvel para morar.",
+     "description_en": "A person who rents a home to live in."
+    },
+    "en": {
+     "text": "tenant",
+     "alternatives": [],
+     "description": "A person who rents a home to live in.",
+     "description_en": "A person who rents a home to live in."
+    },
+    "ja": {
+     "text": "借家人",
+     "alternatives": [],
+     "reading": "しゃくやにん",
+     "romanization": "shakuyanin",
+     "description": "家を借りて住む人。",
+     "description_en": "A person who rents a home to live in."
+    }
+   }
+  },
+  {
+   "key": "applicant.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001588",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "申请人",
+     "alternatives": [],
+     "reading": "shēnqǐngrén",
+     "romanization": "shēnqǐngrén",
+     "description": "提出申请的人。",
+     "description_en": "A person who submits an application."
+    },
+    "pt-BR": {
+     "text": "requerente",
+     "alternatives": [],
+     "description": "Pessoa que faz um pedido formal.",
+     "description_en": "A person who submits an application."
+    },
+    "en": {
+     "text": "applicant",
+     "alternatives": [],
+     "description": "A person who submits an application.",
+     "description_en": "A person who submits an application."
+    },
+    "ja": {
+     "text": "申請者",
+     "alternatives": [],
+     "reading": "しんせいしゃ",
+     "romanization": "shinseisha",
+     "description": "申請を出す人。",
+     "description_en": "A person who submits an application."
+    }
+   }
+  },
+  {
+   "key": "interviewer.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004493",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "面试官",
+     "alternatives": [],
+     "reading": "miànshìguān",
+     "romanization": "miànshìguān",
+     "description": "在面试中提问并评价应聘者的人。",
+     "description_en": "The person who conducts a job interview."
+    },
+    "pt-BR": {
+     "text": "entrevistador",
+     "alternatives": [],
+     "description": "Pessoa que conduz a entrevista de emprego.",
+     "description_en": "The person who conducts a job interview."
+    },
+    "en": {
+     "text": "interviewer",
+     "alternatives": [],
+     "description": "The person who conducts a job interview.",
+     "description_en": "The person who conducts a job interview."
+    },
+    "ja": {
+     "text": "面接官",
+     "alternatives": [],
+     "reading": "めんせつかん",
+     "romanization": "mensetsukan",
+     "description": "面接で応募者に質問して評価する人。",
+     "description_en": "The person who conducts a job interview."
+    }
+   }
+  },
+  {
+   "key": "mentor.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000004486",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "导师",
+     "alternatives": [],
+     "reading": "dǎoshī",
+     "romanization": "dǎoshī",
+     "description": "指导学习或工作的老师。",
+     "description_en": "An experienced person who guides someone in study or work."
+    },
+    "pt-BR": {
+     "text": "mentor",
+     "alternatives": [],
+     "description": "Pessoa experiente que orienta os estudos ou o trabalho.",
+     "description_en": "An experienced person who guides someone in study or work."
+    },
+    "en": {
+     "text": "mentor",
+     "alternatives": [],
+     "description": "An experienced person who guides someone in study or work.",
+     "description_en": "An experienced person who guides someone in study or work."
+    },
+    "ja": {
+     "text": "メンター",
+     "alternatives": [],
+     "reading": "めんたー",
+     "romanization": "mentā",
+     "description": "勉強や仕事を指導してくれる人。",
+     "description_en": "An experienced person who guides someone in study or work."
+    }
+   }
+  },
+  {
+   "key": "examinee.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000644",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "考生",
+     "alternatives": [],
+     "reading": "kǎoshēng",
+     "romanization": "kǎoshēng",
+     "description": "参加考试的学生。",
+     "description_en": "A student who takes an exam."
+    },
+    "pt-BR": {
+     "text": "examinando",
+     "alternatives": [],
+     "description": "Estudante que presta um exame.",
+     "description_en": "A student who takes an exam."
+    },
+    "en": {
+     "text": "examinee",
+     "alternatives": [],
+     "description": "A student who takes an exam.",
+     "description_en": "A student who takes an exam."
+    },
+    "ja": {
+     "text": "受験生",
+     "alternatives": [],
+     "reading": "じゅけんせい",
+     "romanization": "jukensei",
+     "description": "試験を受ける学生。",
+     "description_en": "A student who takes an exam."
+    }
+   }
+  },
+  {
+   "key": "performer.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001552",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "表演者",
+     "alternatives": [],
+     "reading": "biǎoyǎnzhě",
+     "romanization": "biǎoyǎnzhě",
+     "description": "在台上表演节目的人。",
+     "description_en": "A person who performs in front of an audience."
+    },
+    "pt-BR": {
+     "text": "intérprete",
+     "alternatives": [],
+     "description": "Quem se apresenta diante do público.",
+     "description_en": "A person who performs in front of an audience."
+    },
+    "en": {
+     "text": "performer",
+     "alternatives": [],
+     "description": "A person who performs in front of an audience.",
+     "description_en": "A person who performs in front of an audience."
+    },
+    "ja": {
+     "text": "パフォーマー",
+     "alternatives": [],
+     "reading": "ぱふぉーまー",
+     "romanization": "pafōmā",
+     "description": "人前で芸や演奏を披露する人。",
+     "description_en": "A person who performs in front of an audience."
+    }
+   }
+  },
+  {
+   "key": "trainee.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004091",
+   "slot": "paciente",
+   "entries": {
+    "zh": {
+     "text": "受训者",
+     "alternatives": [],
+     "reading": "shòuxùnzhě",
+     "romanization": "shòuxùnzhě",
+     "description": "接受训练的人。",
+     "description_en": "A person who receives training."
+    },
+    "pt-BR": {
+     "text": "treinando",
+     "alternatives": [],
+     "description": "Pessoa que recebe treinamento.",
+     "description_en": "A person who receives training."
+    },
+    "en": {
+     "text": "trainee",
+     "alternatives": [],
+     "description": "A person who receives training.",
+     "description_en": "A person who receives training."
+    },
+    "ja": {
+     "text": "訓練生",
+     "alternatives": [],
+     "reading": "くんれんせい",
+     "romanization": "kunrensei",
+     "description": "訓練を受ける人。",
+     "description_en": "A person who receives training."
+    }
+   }
+  },
+  {
+   "key": "creator.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000982",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "创造者",
+     "alternatives": [],
+     "reading": "chuàngzàozhě",
+     "romanization": "chuàngzàozhě",
+     "description": "创造新事物的人。",
+     "description_en": "A person who creates something new."
+    },
+    "pt-BR": {
+     "text": "criador",
+     "alternatives": [],
+     "description": "Quem cria algo novo.",
+     "description_en": "A person who creates something new."
+    },
+    "en": {
+     "text": "creator",
+     "alternatives": [],
+     "description": "A person who creates something new.",
+     "description_en": "A person who creates something new."
+    },
+    "ja": {
+     "text": "クリエイター",
+     "alternatives": [],
+     "reading": "くりえいたー",
+     "romanization": "kurieitā",
+     "description": "新しいものを生み出す人。",
+     "description_en": "A person who creates something new."
+    }
+   }
+  },
+  {
+   "key": "protector.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001249",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "保护者",
+     "alternatives": [],
+     "reading": "bǎohùzhě",
+     "romanization": "bǎohùzhě",
+     "description": "保护别人或某物的人。",
+     "description_en": "A person who protects someone or something."
+    },
+    "pt-BR": {
+     "text": "protetor",
+     "alternatives": [],
+     "description": "Quem protege outra pessoa ou algo.",
+     "description_en": "A person who protects someone or something."
+    },
+    "en": {
+     "text": "protector",
+     "alternatives": [],
+     "description": "A person who protects someone or something.",
+     "description_en": "A person who protects someone or something."
+    },
+    "ja": {
+     "text": "保護者",
+     "alternatives": [],
+     "reading": "ほごしゃ",
+     "romanization": "hogosha",
+     "description": "人や物を守る人。",
+     "description_en": "A person who protects someone or something."
+    }
+   }
+  },
+  {
+   "key": "skeptic.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004490",
+   "slot": "agente",
+   "entries": {
+    "zh": {
+     "text": "怀疑者",
+     "alternatives": [],
+     "reading": "huáiyízhě",
+     "romanization": "huáiyízhě",
+     "description": "对某事抱有怀疑的人。",
+     "description_en": "A person who doubts a claim."
+    },
+    "pt-BR": {
+     "text": "cético",
+     "alternatives": [],
+     "description": "Pessoa que duvida de algo.",
+     "description_en": "A person who doubts a claim."
+    },
+    "en": {
+     "text": "skeptic",
+     "alternatives": [],
+     "description": "A person who doubts a claim.",
+     "description_en": "A person who doubts a claim."
+    },
+    "ja": {
+     "text": "懐疑論者",
+     "alternatives": [],
+     "reading": "かいぎろんしゃ",
+     "romanization": "kaigironsha",
+     "description": "物事を疑ってかかる人。",
+     "description_en": "A person who doubts a claim."
+    }
+   }
+  }
+ ]
+}

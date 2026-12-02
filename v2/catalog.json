@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -13,7 +13,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3869,
+      "entry_count": 4031,
       "has_ui": false,
       "flag": "🇺🇸",
       "locale": "en-US",
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "21d434850ab4bd2b88e4a713429f438d8647ce49d276cef67e8b0b6e9d59d5ea",
-      "version": "2.10.0",
-      "size_bytes": 2572162
+      "sha256": "033d5207f591e9e6ed723d4802f50ddc40c4b0c0bf54f1e77ec59e9e23545b84",
+      "version": "2.11.0",
+      "size_bytes": 2671935
     },
     {
       "id": "pt-BR-core-v2",
@@ -35,7 +35,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3869,
+      "entry_count": 4031,
       "has_ui": false,
       "flag": "🇧🇷",
       "locale": "pt-BR",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "a4ca3e028ae065e009e12d7544a5429693dfe0d6773f28a856f6a780d601d302",
-      "version": "2.10.1",
-      "size_bytes": 2567203
+      "sha256": "5eb00d1b8bac384884e1a29ab47d87d956dcd1b1247a221c3d30b4ee65bc18b9",
+      "version": "2.11.0",
+      "size_bytes": 2667607
     },
     {
       "id": "pt-PT-core-v2",
@@ -80,7 +80,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3869,
+      "entry_count": 4031,
       "has_ui": false,
       "flag": "🇯🇵",
       "locale": "ja-JP",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "4d7efc65e9d35293df32ee0a5cea5b671a73000dee53daf9681db567e5c58042",
-      "version": "2.10.1",
-      "size_bytes": 4668569
+      "sha256": "62e27631b52032715e9500c222fae138a9a2eecf3473a2b47561b1323f7fc901",
+      "version": "2.11.0",
+      "size_bytes": 4778674
     },
     {
       "id": "es-core-v2",
@@ -194,7 +194,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3869,
+      "entry_count": 4031,
       "has_ui": false,
       "flag": "🇨🇳",
       "locale": "zh-CN",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "9f1eb5b3824b568fc8fd094e7641362282ef3c2b5739cd7faa60937bc9c0b927",
-      "version": "2.10.1",
-      "size_bytes": 2944787
+      "sha256": "0bc4cc0d2e366cd8eaaa72f721a3590e628705103efe7da5733ad41b54fcdaab",
+      "version": "2.11.0",
+      "size_bytes": 3054383
     },
     {
       "id": "ko-core-v2",
@@ -949,6 +949,7 @@
     "1.8.0: core 2.9.0 — 41 palavras novas para completar famílias e substituições por uso real marcadas (`marks`); anteriores em v2/previous/.",
     "1.9.0: core 2.10.0 — antônimos novos por conceito (simétricos); anteriores em v2/previous/.",
     "1.10.0: gírias de Nova York, Califórnia e Texas 1.3.0 (+~140 entradas).",
-    "1.11.0: pacotes de gírias NY/CA/TX/GB 1.4.0 verificados por fonte (só uso atual)."
+    "1.11.0: pacotes de gírias NY/CA/TX/GB 1.4.0 verificados por fonte (só uso atual).",
+    "1.12.0: core 2.11.0 — enriquecimento de famílias por dados e evidência; slot paciente; anteriores em v2/previous/."
   ]
 }

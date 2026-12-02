@@ -1,0 +1,1860 @@
+{
+ "lang": "en",
+ "links": [
+  {
+   "base": "en:000003119",
+   "slot": "adjetivo",
+   "id": "en:000005039",
+   "ev": [
+    "rule:en-y",
+    "wordfreq"
+   ],
+   "text": "cloudy",
+   "zipf": 3.55
+  },
+  {
+   "base": "en:000001512",
+   "slot": "adjetivo",
+   "id": "en:000005041",
+   "ev": [
+    "rule:en-y",
+    "wordfreq"
+   ],
+   "text": "windy",
+   "zipf": 3.57
+  },
+  {
+   "base": "en:000000949",
+   "slot": "agente",
+   "id": "en:000005031",
+   "ev": [
+    "rule:en-or",
+    "wordfreq"
+   ],
+   "text": "visitor",
+   "zipf": 4.01
+  },
+  {
+   "base": "en:000004431",
+   "slot": "adverbio",
+   "id": "en:000002783",
+   "ev": [
+    "rule:en-ly",
+    "wordfreq"
+   ],
+   "text": "closely",
+   "zipf": 4.53
+  },
+  {
+   "base": "en:000002145",
+   "slot": "paciente",
+   "id": "en:000000999",
+   "ev": [
+    "manual:paciente",
+    "wordfreq"
+   ],
+   "text": "student",
+   "zipf": 5.02
+  },
+  {
+   "base": "en:000001808",
+   "slot": "paciente",
+   "id": "en:000004010",
+   "ev": [
+    "manual:paciente",
+    "wordfreq"
+   ],
+   "text": "patient",
+   "zipf": 4.77
+  },
+  {
+   "base": "en:000004177",
+   "slot": "paciente",
+   "id": "en:000002668",
+   "ev": [
+    "manual:paciente",
+    "wordfreq"
+   ],
+   "text": "victim",
+   "zipf": 4.56
+  }
+ ],
+ "new": [
+  {
+   "key": "unnecessary.adj.1",
+   "pos": "adj",
+   "level": "B1",
+   "base": "en:000001280",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "unnecessary",
+     "alternatives": [],
+     "description": "Not needed; you can do without it.",
+     "description_en": "Not needed; you can do without it."
+    },
+    "pt-BR": {
+     "text": "desnecessário",
+     "alternatives": [],
+     "description": "Que não é preciso; que se pode dispensar.",
+     "description_en": "Not needed; you can do without it."
+    },
+    "ja": {
+     "text": "不必要な",
+     "alternatives": [],
+     "reading": "ふひつような",
+     "romanization": "fuhitsuyou na",
+     "description": "必要ない。なくてもよい。",
+     "description_en": "Not needed; you can do without it."
+    },
+    "zh": {
+     "text": "不必要",
+     "alternatives": [],
+     "reading": "bù bìyào",
+     "romanization": "bù bìyào",
+     "description": "不需要；没有也可以。",
+     "description_en": "Not needed; you can do without it."
+    }
+   }
+  },
+  {
+   "key": "necessarily.adv.1",
+   "pos": "adv",
+   "level": "B1",
+   "base": "en:000001280",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "necessarily",
+     "alternatives": [],
+     "description": "As a necessary result; always or in every case.",
+     "description_en": "As a necessary result; always or in every case."
+    },
+    "pt-BR": {
+     "text": "necessariamente",
+     "alternatives": [],
+     "description": "Como consequência necessária; sempre.",
+     "description_en": "As a necessary result; always or in every case."
+    },
+    "ja": {
+     "text": "必ずしも",
+     "alternatives": [],
+     "reading": "かならずしも",
+     "romanization": "kanarazushimo",
+     "description": "必ずそうなるという意味で。",
+     "description_en": "As a necessary result; always or in every case."
+    },
+    "zh": {
+     "text": "必然地",
+     "alternatives": [],
+     "reading": "bìrán de",
+     "romanization": "bìrán de",
+     "description": "必然地；一定会这样。",
+     "description_en": "As a necessary result; always or in every case."
+    }
+   }
+  },
+  {
+   "key": "unlikely.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000615",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "unlikely",
+     "alternatives": [],
+     "description": "Not likely to happen or to be true.",
+     "description_en": "Not likely to happen or to be true."
+    },
+    "pt-BR": {
+     "text": "improvável",
+     "alternatives": [],
+     "description": "Que provavelmente não vai acontecer.",
+     "description_en": "Not likely to happen or to be true."
+    },
+    "ja": {
+     "text": "ありそうにない",
+     "alternatives": [],
+     "reading": "ありそうにない",
+     "romanization": "arisou ni nai",
+     "description": "起こる見込みが低い。",
+     "description_en": "Not likely to happen or to be true."
+    },
+    "zh": {
+     "text": "不太可能",
+     "alternatives": [],
+     "reading": "bú tài kěnéng",
+     "romanization": "bú tài kěnéng",
+     "description": "不大可能发生或成立。",
+     "description_en": "Not likely to happen or to be true."
+    }
+   }
+  },
+  {
+   "key": "deeply.adv.1",
+   "pos": "adv",
+   "level": "A2",
+   "base": "en:000000914",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "deeply",
+     "alternatives": [],
+     "description": "To a great depth or degree.",
+     "description_en": "To a great depth or degree."
+    },
+    "pt-BR": {
+     "text": "profundamente",
+     "alternatives": [],
+     "description": "Em grande profundidade ou intensidade.",
+     "description_en": "To a great depth or degree."
+    },
+    "ja": {
+     "text": "深く",
+     "alternatives": [],
+     "reading": "ふかく",
+     "romanization": "fukaku",
+     "description": "深いところまで、強く。",
+     "description_en": "To a great depth or degree."
+    },
+    "zh": {
+     "text": "深深地",
+     "alternatives": [],
+     "reading": "shēnshēn de",
+     "romanization": "shēnshēn de",
+     "description": "程度很深地。",
+     "description_en": "To a great depth or degree."
+    }
+   }
+  },
+  {
+   "key": "briefly.adv.1",
+   "pos": "adv",
+   "level": "C1",
+   "base": "en:000002839",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "briefly",
+     "alternatives": [],
+     "description": "In a short way, using few words or little time.",
+     "description_en": "In a short way, using few words or little time."
+    },
+    "pt-BR": {
+     "text": "brevemente",
+     "alternatives": [],
+     "description": "De modo curto, com poucas palavras.",
+     "description_en": "In a short way, using few words or little time."
+    },
+    "ja": {
+     "text": "手短に",
+     "alternatives": [],
+     "reading": "てみじかに",
+     "romanization": "temijika ni",
+     "description": "短く、簡単に。",
+     "description_en": "In a short way, using few words or little time."
+    },
+    "zh": {
+     "text": "简短地",
+     "alternatives": [],
+     "reading": "jiǎnduǎn de",
+     "romanization": "jiǎnduǎn de",
+     "description": "简短地，用很少的话或时间。",
+     "description_en": "In a short way, using few words or little time."
+    }
+   }
+  },
+  {
+   "key": "freely.adv.1",
+   "pos": "adv",
+   "level": "B1",
+   "base": "en:000004302",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "freely",
+     "alternatives": [],
+     "description": "Without limits or control.",
+     "description_en": "Without limits or control."
+    },
+    "pt-BR": {
+     "text": "livremente",
+     "alternatives": [],
+     "description": "Sem limites nem controle.",
+     "description_en": "Without limits or control."
+    },
+    "ja": {
+     "text": "自由に",
+     "alternatives": [],
+     "reading": "じゆうに",
+     "romanization": "jiyuu ni",
+     "description": "制限なく、思いのままに。",
+     "description_en": "Without limits or control."
+    },
+    "zh": {
+     "text": "自由地",
+     "alternatives": [],
+     "reading": "zìyóu de",
+     "romanization": "zìyóu de",
+     "description": "没有限制地。",
+     "description_en": "Without limits or control."
+    }
+   }
+  },
+  {
+   "key": "warmly.adv.1",
+   "pos": "adv",
+   "level": "B2",
+   "base": "en:000001988",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "warmly",
+     "alternatives": [],
+     "description": "In a warm, friendly way.",
+     "description_en": "In a warm, friendly way."
+    },
+    "pt-BR": {
+     "text": "calorosamente",
+     "alternatives": [],
+     "description": "De modo caloroso e amigável.",
+     "description_en": "In a warm, friendly way."
+    },
+    "ja": {
+     "text": "温かく",
+     "alternatives": [],
+     "reading": "あたたかく",
+     "romanization": "atatakaku",
+     "description": "親しみを込めて、やさしく。",
+     "description_en": "In a warm, friendly way."
+    },
+    "zh": {
+     "text": "热情地",
+     "alternatives": [],
+     "reading": "rèqíng de",
+     "romanization": "rèqíng de",
+     "description": "友好而热情地。",
+     "description_en": "In a warm, friendly way."
+    }
+   }
+  },
+  {
+   "key": "politely.adv.1",
+   "pos": "adv",
+   "level": "A2",
+   "base": "en:000004528",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "politely",
+     "alternatives": [],
+     "description": "In a polite way, with good manners.",
+     "description_en": "In a polite way, with good manners."
+    },
+    "pt-BR": {
+     "text": "educadamente",
+     "alternatives": [],
+     "description": "De modo educado, com boas maneiras.",
+     "description_en": "In a polite way, with good manners."
+    },
+    "ja": {
+     "text": "丁寧に",
+     "alternatives": [],
+     "reading": "ていねいに",
+     "romanization": "teinei ni",
+     "description": "礼儀正しく。",
+     "description_en": "In a polite way, with good manners."
+    },
+    "zh": {
+     "text": "礼貌地",
+     "alternatives": [],
+     "reading": "lǐmào de",
+     "romanization": "lǐmào de",
+     "description": "有礼貌地。",
+     "description_en": "In a polite way, with good manners."
+    }
+   }
+  },
+  {
+   "key": "calmly.adv.1",
+   "pos": "adv",
+   "level": "C1",
+   "base": "en:000002736",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "calmly",
+     "alternatives": [],
+     "description": "In a calm way, without getting upset.",
+     "description_en": "In a calm way, without getting upset."
+    },
+    "pt-BR": {
+     "text": "calmamente",
+     "alternatives": [],
+     "description": "De modo calmo, sem se alterar.",
+     "description_en": "In a calm way, without getting upset."
+    },
+    "ja": {
+     "text": "穏やかに",
+     "alternatives": [],
+     "reading": "おだやかに",
+     "romanization": "odayaka ni",
+     "description": "落ち着いて、あわてずに。",
+     "description_en": "In a calm way, without getting upset."
+    },
+    "zh": {
+     "text": "平静地",
+     "alternatives": [],
+     "reading": "píngjìng de",
+     "romanization": "píngjìng de",
+     "description": "平静地，不慌张。",
+     "description_en": "In a calm way, without getting upset."
+    }
+   }
+  },
+  {
+   "key": "strangely.adv.1",
+   "pos": "adv",
+   "level": "B2",
+   "base": "en:000002278",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "strangely",
+     "alternatives": [],
+     "description": "In a strange or unexpected way.",
+     "description_en": "In a strange or unexpected way."
+    },
+    "pt-BR": {
+     "text": "estranhamente",
+     "alternatives": [],
+     "description": "De modo estranho e inesperado.",
+     "description_en": "In a strange or unexpected way."
+    },
+    "ja": {
+     "text": "奇妙に",
+     "alternatives": [],
+     "reading": "きみょうに",
+     "romanization": "kimyou ni",
+     "description": "変なふうに、不思議に。",
+     "description_en": "In a strange or unexpected way."
+    },
+    "zh": {
+     "text": "奇怪地",
+     "alternatives": [],
+     "reading": "qíguài de",
+     "romanization": "qíguài de",
+     "description": "以奇怪、出人意料的方式。",
+     "description_en": "In a strange or unexpected way."
+    }
+   }
+  },
+  {
+   "key": "wisely.adv.1",
+   "pos": "adv",
+   "level": "C2",
+   "base": "en:000002932",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "wisely",
+     "alternatives": [],
+     "description": "In a wise way, with good judgment.",
+     "description_en": "In a wise way, with good judgment."
+    },
+    "pt-BR": {
+     "text": "sabiamente",
+     "alternatives": [],
+     "description": "De modo sábio, com bom senso.",
+     "description_en": "In a wise way, with good judgment."
+    },
+    "ja": {
+     "text": "賢く",
+     "alternatives": [],
+     "reading": "かしこく",
+     "romanization": "kashikoku",
+     "description": "よく考えて、賢い方法で。",
+     "description_en": "In a wise way, with good judgment."
+    },
+    "zh": {
+     "text": "明智地",
+     "alternatives": [],
+     "reading": "míngzhì de",
+     "romanization": "míngzhì de",
+     "description": "明智地，判断得当。",
+     "description_en": "In a wise way, with good judgment."
+    }
+   }
+  },
+  {
+   "key": "accurately.adv.1",
+   "pos": "adv",
+   "level": "C1",
+   "base": "en:000002567",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "accurately",
+     "alternatives": [],
+     "description": "In an accurate way, without errors.",
+     "description_en": "In an accurate way, without errors."
+    },
+    "pt-BR": {
+     "text": "com precisão",
+     "alternatives": [],
+     "description": "De modo preciso, sem erros.",
+     "description_en": "In an accurate way, without errors."
+    },
+    "ja": {
+     "text": "正確に",
+     "alternatives": [],
+     "reading": "せいかくに",
+     "romanization": "seikaku ni",
+     "description": "間違いなく、正確に。",
+     "description_en": "In an accurate way, without errors."
+    },
+    "zh": {
+     "text": "准确地",
+     "alternatives": [],
+     "reading": "zhǔnquè de",
+     "romanization": "zhǔnquè de",
+     "description": "准确地，没有误差。",
+     "description_en": "In an accurate way, without errors."
+    }
+   }
+  },
+  {
+   "key": "inaccurate.adj.1",
+   "pos": "adj",
+   "level": "C1",
+   "base": "en:000002567",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "inaccurate",
+     "alternatives": [],
+     "description": "Not accurate; not exactly right.",
+     "description_en": "Not accurate; not exactly right."
+    },
+    "pt-BR": {
+     "text": "impreciso",
+     "alternatives": [],
+     "description": "Que não é exato.",
+     "description_en": "Not accurate; not exactly right."
+    },
+    "ja": {
+     "text": "不正確な",
+     "alternatives": [],
+     "reading": "ふせいかくな",
+     "romanization": "fuseikaku na",
+     "description": "正確でない。",
+     "description_en": "Not accurate; not exactly right."
+    },
+    "zh": {
+     "text": "不准确",
+     "alternatives": [],
+     "reading": "bù zhǔnquè",
+     "romanization": "bù zhǔnquè",
+     "description": "不准确；不完全对。",
+     "description_en": "Not accurate; not exactly right."
+    }
+   }
+  },
+  {
+   "key": "inappropriate.adj.1",
+   "pos": "adj",
+   "level": "B2",
+   "base": "en:000002107",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "inappropriate",
+     "alternatives": [],
+     "description": "Not appropriate for the situation.",
+     "description_en": "Not appropriate for the situation."
+    },
+    "pt-BR": {
+     "text": "inadequado",
+     "alternatives": [],
+     "description": "Que não é adequado à situação.",
+     "description_en": "Not appropriate for the situation."
+    },
+    "ja": {
+     "text": "不適切な",
+     "alternatives": [],
+     "reading": "ふてきせつな",
+     "romanization": "futekisetsu na",
+     "description": "その場にふさわしくない。",
+     "description_en": "Not appropriate for the situation."
+    },
+    "zh": {
+     "text": "不合适",
+     "alternatives": [],
+     "reading": "bù héshì",
+     "romanization": "bù héshì",
+     "description": "不适合当时的情况。",
+     "description_en": "Not appropriate for the situation."
+    }
+   }
+  },
+  {
+   "key": "indirect.adj.1",
+   "pos": "adj",
+   "level": "B1",
+   "base": "en:000001268",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "indirect",
+     "alternatives": [],
+     "description": "Not direct; going through something else.",
+     "description_en": "Not direct; going through something else."
+    },
+    "pt-BR": {
+     "text": "indireto",
+     "alternatives": [],
+     "description": "Que não é direto; passa por outra coisa.",
+     "description_en": "Not direct; going through something else."
+    },
+    "ja": {
+     "text": "間接的な",
+     "alternatives": [],
+     "reading": "かんせつてきな",
+     "romanization": "kansetsuteki na",
+     "description": "直接ではない。ほかを通して行う。",
+     "description_en": "Not direct; going through something else."
+    },
+    "zh": {
+     "text": "间接",
+     "alternatives": [],
+     "reading": "jiànjiē",
+     "romanization": "jiànjiē",
+     "description": "不直接；经过别的途径。",
+     "description_en": "Not direct; going through something else."
+    }
+   }
+  },
+  {
+   "key": "imperfect.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000617",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "imperfect",
+     "alternatives": [],
+     "description": "Not perfect; having small faults.",
+     "description_en": "Not perfect; having small faults."
+    },
+    "pt-BR": {
+     "text": "imperfeito",
+     "alternatives": [],
+     "description": "Que não é perfeito; com pequenas falhas.",
+     "description_en": "Not perfect; having small faults."
+    },
+    "ja": {
+     "text": "不完全な",
+     "alternatives": [],
+     "reading": "ふかんぜんな",
+     "romanization": "fukanzen na",
+     "description": "完全ではない。小さな欠点がある。",
+     "description_en": "Not perfect; having small faults."
+    },
+    "zh": {
+     "text": "不完美",
+     "alternatives": [],
+     "reading": "bù wánměi",
+     "romanization": "bù wánměi",
+     "description": "不完美；有小缺点。",
+     "description_en": "Not perfect; having small faults."
+    }
+   }
+  },
+  {
+   "key": "uncertain.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000683",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "uncertain",
+     "alternatives": [],
+     "description": "Not certain; not sure or not decided.",
+     "description_en": "Not certain; not sure or not decided."
+    },
+    "pt-BR": {
+     "text": "incerto",
+     "alternatives": [],
+     "description": "Que não é certo; sem certeza.",
+     "description_en": "Not certain; not sure or not decided."
+    },
+    "ja": {
+     "text": "不確かな",
+     "alternatives": [],
+     "reading": "ふたしかな",
+     "romanization": "futashika na",
+     "description": "はっきりしない。確かではない。",
+     "description_en": "Not certain; not sure or not decided."
+    },
+    "zh": {
+     "text": "不确定",
+     "alternatives": [],
+     "reading": "bù quèdìng",
+     "romanization": "bù quèdìng",
+     "description": "不确定；没有把握。",
+     "description_en": "Not certain; not sure or not decided."
+    }
+   }
+  },
+  {
+   "key": "unlock.v.1",
+   "pos": "v",
+   "level": "C2",
+   "base": "en:000004054",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "unlock",
+     "alternatives": [],
+     "description": "To open something that was locked.",
+     "description_en": "To open something that was locked."
+    },
+    "pt-BR": {
+     "text": "destrancar",
+     "alternatives": [],
+     "description": "Abrir o que estava trancado.",
+     "description_en": "To open something that was locked."
+    },
+    "ja": {
+     "text": "解錠する",
+     "alternatives": [],
+     "reading": "かいじょうする",
+     "romanization": "kaijou suru",
+     "description": "鍵を開ける。",
+     "description_en": "To open something that was locked."
+    },
+    "zh": {
+     "text": "开锁",
+     "alternatives": [],
+     "reading": "kāi suǒ",
+     "romanization": "kāi suǒ",
+     "description": "打开上了锁的东西。",
+     "description_en": "To open something that was locked."
+    }
+   }
+  },
+  {
+   "key": "disconnect.v.1",
+   "pos": "v",
+   "level": "A2",
+   "base": "en:000004522",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "disconnect",
+     "alternatives": [],
+     "description": "To break a connection between two things.",
+     "description_en": "To break a connection between two things."
+    },
+    "pt-BR": {
+     "text": "desconectar",
+     "alternatives": [],
+     "description": "Desfazer a ligação entre duas coisas.",
+     "description_en": "To break a connection between two things."
+    },
+    "ja": {
+     "text": "切断する",
+     "alternatives": [],
+     "reading": "せつだんする",
+     "romanization": "setsudan suru",
+     "description": "つながりを切る。",
+     "description_en": "To break a connection between two things."
+    },
+    "zh": {
+     "text": "断开",
+     "alternatives": [],
+     "reading": "duànkāi",
+     "romanization": "duànkāi",
+     "description": "切断两者之间的连接。",
+     "description_en": "To break a connection between two things."
+    }
+   }
+  },
+  {
+   "key": "improvement.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001660",
+   "slot": "substantivo",
+   "entries": {
+    "en": {
+     "text": "improvement",
+     "alternatives": [],
+     "description": "A change that makes something better.",
+     "description_en": "A change that makes something better."
+    },
+    "pt-BR": {
+     "text": "melhoria",
+     "alternatives": [],
+     "description": "Mudança que deixa algo melhor.",
+     "description_en": "A change that makes something better."
+    },
+    "ja": {
+     "text": "改善",
+     "alternatives": [],
+     "reading": "かいぜん",
+     "romanization": "kaizen",
+     "description": "前よりよくなること。",
+     "description_en": "A change that makes something better."
+    },
+    "zh": {
+     "text": "改进",
+     "alternatives": [],
+     "reading": "gǎijìn",
+     "romanization": "gǎijìn",
+     "description": "使事物变得更好的变化。",
+     "description_en": "A change that makes something better."
+    }
+   }
+  },
+  {
+   "key": "enjoyable.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000820",
+   "slot": "pode",
+   "entries": {
+    "en": {
+     "text": "enjoyable",
+     "alternatives": [],
+     "description": "Giving pleasure; fun to do or experience.",
+     "description_en": "Giving pleasure; fun to do or experience."
+    },
+    "pt-BR": {
+     "text": "agradável",
+     "alternatives": [],
+     "description": "Que dá prazer; bom de fazer ou viver.",
+     "description_en": "Giving pleasure; fun to do or experience."
+    },
+    "ja": {
+     "text": "楽しめる",
+     "alternatives": [],
+     "reading": "たのしめる",
+     "romanization": "tanoshimeru",
+     "description": "楽しくて気持ちがよい。",
+     "description_en": "Giving pleasure; fun to do or experience."
+    },
+    "zh": {
+     "text": "愉快",
+     "alternatives": [],
+     "reading": "yúkuài",
+     "romanization": "yúkuài",
+     "description": "让人快乐；做起来或经历起来有趣。",
+     "description_en": "Giving pleasure; fun to do or experience."
+    }
+   }
+  },
+  {
+   "key": "announcement.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001123",
+   "slot": "substantivo",
+   "entries": {
+    "en": {
+     "text": "announcement",
+     "alternatives": [],
+     "description": "A public statement giving news or information.",
+     "description_en": "A public statement giving news or information."
+    },
+    "pt-BR": {
+     "text": "comunicado",
+     "alternatives": [],
+     "description": "Declaração pública com uma notícia.",
+     "description_en": "A public statement giving news or information."
+    },
+    "ja": {
+     "text": "発表",
+     "alternatives": [],
+     "reading": "はっぴょう",
+     "romanization": "happyou",
+     "description": "ニュースや情報を知らせること。",
+     "description_en": "A public statement giving news or information."
+    },
+    "zh": {
+     "text": "公告",
+     "alternatives": [],
+     "reading": "gōnggào",
+     "romanization": "gōnggào",
+     "description": "公开宣布的消息或信息。",
+     "description_en": "A public statement giving news or information."
+    }
+   }
+  },
+  {
+   "key": "killer.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000824",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "killer",
+     "alternatives": [],
+     "description": "A person who kills someone.",
+     "description_en": "A person who kills someone."
+    },
+    "pt-BR": {
+     "text": "assassino",
+     "alternatives": [],
+     "description": "Pessoa que mata alguém.",
+     "description_en": "A person who kills someone."
+    },
+    "ja": {
+     "text": "殺し屋",
+     "alternatives": [],
+     "reading": "ころしや",
+     "romanization": "koroshiya",
+     "description": "人を殺す人。",
+     "description_en": "A person who kills someone."
+    },
+    "zh": {
+     "text": "杀手",
+     "alternatives": [],
+     "reading": "shāshǒu",
+     "romanization": "shāshǒu",
+     "description": "杀人的人。",
+     "description_en": "A person who kills someone."
+    }
+   }
+  },
+  {
+   "key": "buyer.n.1",
+   "pos": "n",
+   "level": "A1",
+   "base": "en:000000458",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "buyer",
+     "alternatives": [],
+     "description": "A person who buys something.",
+     "description_en": "A person who buys something."
+    },
+    "pt-BR": {
+     "text": "comprador",
+     "alternatives": [],
+     "description": "Pessoa que compra algo.",
+     "description_en": "A person who buys something."
+    },
+    "ja": {
+     "text": "買い手",
+     "alternatives": [],
+     "reading": "かいて",
+     "romanization": "kaite",
+     "description": "ものを買う人。",
+     "description_en": "A person who buys something."
+    },
+    "zh": {
+     "text": "买家",
+     "alternatives": [],
+     "reading": "mǎijiā",
+     "romanization": "mǎijiā",
+     "description": "买东西的人。",
+     "description_en": "A person who buys something."
+    }
+   }
+  },
+  {
+   "key": "speaker.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000973",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "speaker",
+     "alternatives": [],
+     "description": "A person who speaks, especially to a group.",
+     "description_en": "A person who speaks, especially to a group."
+    },
+    "pt-BR": {
+     "text": "falante",
+     "alternatives": [],
+     "description": "Pessoa que fala, sobretudo para um grupo.",
+     "description_en": "A person who speaks, especially to a group."
+    },
+    "ja": {
+     "text": "話し手",
+     "alternatives": [],
+     "reading": "はなして",
+     "romanization": "hanashite",
+     "description": "話をする人。",
+     "description_en": "A person who speaks, especially to a group."
+    },
+    "zh": {
+     "text": "说话者",
+     "alternatives": [],
+     "reading": "shuōhuàzhě",
+     "romanization": "shuōhuàzhě",
+     "description": "说话的人，尤其是对着一群人说。",
+     "description_en": "A person who speaks, especially to a group."
+    }
+   }
+  },
+  {
+   "key": "supporter.n.1",
+   "pos": "n",
+   "level": "A1",
+   "base": "en:000000266",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "supporter",
+     "alternatives": [],
+     "description": "A person who supports a person, team or idea.",
+     "description_en": "A person who supports a person, team or idea."
+    },
+    "pt-BR": {
+     "text": "apoiador",
+     "alternatives": [],
+     "description": "Pessoa que apoia alguém, um time ou uma ideia.",
+     "description_en": "A person who supports a person, team or idea."
+    },
+    "ja": {
+     "text": "支持者",
+     "alternatives": [],
+     "reading": "しじしゃ",
+     "romanization": "shijisha",
+     "description": "人やチーム、考えを応援する人。",
+     "description_en": "A person who supports a person, team or idea."
+    },
+    "zh": {
+     "text": "支持者",
+     "alternatives": [],
+     "reading": "zhīchízhě",
+     "romanization": "zhīchízhě",
+     "description": "支持某人、某队或某种想法的人。",
+     "description_en": "A person who supports a person, team or idea."
+    }
+   }
+  },
+  {
+   "key": "producer.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001697",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "producer",
+     "alternatives": [],
+     "description": "A person or company that makes goods or a show.",
+     "description_en": "A person or company that makes goods or a show."
+    },
+    "pt-BR": {
+     "text": "produtor",
+     "alternatives": [],
+     "description": "Pessoa ou empresa que produz bens ou um programa.",
+     "description_en": "A person or company that makes goods or a show."
+    },
+    "ja": {
+     "text": "生産者",
+     "alternatives": [],
+     "reading": "せいさんしゃ",
+     "romanization": "seisansha",
+     "description": "物や番組を作る人や会社。",
+     "description_en": "A person or company that makes goods or a show."
+    },
+    "zh": {
+     "text": "生产者",
+     "alternatives": [],
+     "reading": "shēngchǎnzhě",
+     "romanization": "shēngchǎnzhě",
+     "description": "生产商品或节目的人或公司。",
+     "description_en": "A person or company that makes goods or a show."
+    }
+   }
+  },
+  {
+   "key": "voter.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000792",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "voter",
+     "alternatives": [],
+     "description": "A person who votes or has the right to vote.",
+     "description_en": "A person who votes or has the right to vote."
+    },
+    "pt-BR": {
+     "text": "eleitor",
+     "alternatives": [],
+     "description": "Pessoa que vota ou tem direito de votar.",
+     "description_en": "A person who votes or has the right to vote."
+    },
+    "ja": {
+     "text": "有権者",
+     "alternatives": [],
+     "reading": "ゆうけんしゃ",
+     "romanization": "yuukensha",
+     "description": "投票する人、投票できる人。",
+     "description_en": "A person who votes or has the right to vote."
+    },
+    "zh": {
+     "text": "选民",
+     "alternatives": [],
+     "reading": "xuǎnmín",
+     "romanization": "xuǎnmín",
+     "description": "投票或有权投票的人。",
+     "description_en": "A person who votes or has the right to vote."
+    }
+   }
+  },
+  {
+   "key": "cleaner.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000004447",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "cleaner",
+     "alternatives": [],
+     "description": "A person whose job is to clean places.",
+     "description_en": "A person whose job is to clean places."
+    },
+    "pt-BR": {
+     "text": "faxineiro",
+     "alternatives": [],
+     "description": "Pessoa cujo trabalho é limpar lugares.",
+     "description_en": "A person whose job is to clean places."
+    },
+    "ja": {
+     "text": "清掃員",
+     "alternatives": [],
+     "reading": "せいそういん",
+     "romanization": "seisouin",
+     "description": "場所を掃除する仕事の人。",
+     "description_en": "A person whose job is to clean places."
+    },
+    "zh": {
+     "text": "清洁工",
+     "alternatives": [],
+     "reading": "qīngjiégōng",
+     "romanization": "qīngjiégōng",
+     "description": "以打扫场所为工作的人。",
+     "description_en": "A person whose job is to clean places."
+    }
+   }
+  },
+  {
+   "key": "builder.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000932",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "builder",
+     "alternatives": [],
+     "description": "A person who builds houses or other buildings.",
+     "description_en": "A person who builds houses or other buildings."
+    },
+    "pt-BR": {
+     "text": "construtor",
+     "alternatives": [],
+     "description": "Pessoa que constrói casas ou outros prédios.",
+     "description_en": "A person who builds houses or other buildings."
+    },
+    "ja": {
+     "text": "建設業者",
+     "alternatives": [],
+     "reading": "けんせつぎょうしゃ",
+     "romanization": "kensetsu gyousha",
+     "description": "家や建物を建てる人。",
+     "description_en": "A person who builds houses or other buildings."
+    },
+    "zh": {
+     "text": "建筑工",
+     "alternatives": [],
+     "reading": "jiànzhùgōng",
+     "romanization": "jiànzhùgōng",
+     "description": "盖房子或其他建筑的人。",
+     "description_en": "A person who builds houses or other buildings."
+    }
+   }
+  },
+  {
+   "key": "believer.n.1",
+   "pos": "n",
+   "level": "A1",
+   "base": "en:000000276",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "believer",
+     "alternatives": [],
+     "description": "A person who believes in a religion or an idea.",
+     "description_en": "A person who believes in a religion or an idea."
+    },
+    "pt-BR": {
+     "text": "crente",
+     "alternatives": [],
+     "description": "Pessoa que acredita em uma religião ou ideia.",
+     "description_en": "A person who believes in a religion or an idea."
+    },
+    "ja": {
+     "text": "信者",
+     "alternatives": [],
+     "reading": "しんじゃ",
+     "romanization": "shinja",
+     "description": "宗教や考えを信じる人。",
+     "description_en": "A person who believes in a religion or an idea."
+    },
+    "zh": {
+     "text": "信徒",
+     "alternatives": [],
+     "reading": "xìntú",
+     "romanization": "xìntú",
+     "description": "相信某种宗教或想法的人。",
+     "description_en": "A person who believes in a religion or an idea."
+    }
+   }
+  },
+  {
+   "key": "fighter.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000565",
+   "slot": "agente",
+   "entries": {
+    "en": {
+     "text": "fighter",
+     "alternatives": [],
+     "description": "A person who fights, especially as a sport.",
+     "description_en": "A person who fights, especially as a sport."
+    },
+    "pt-BR": {
+     "text": "lutador",
+     "alternatives": [],
+     "description": "Pessoa que luta, sobretudo como esporte.",
+     "description_en": "A person who fights, especially as a sport."
+    },
+    "ja": {
+     "text": "格闘家",
+     "alternatives": [],
+     "reading": "かくとうか",
+     "romanization": "kakutouka",
+     "description": "戦う人、特に競技として戦う人。",
+     "description_en": "A person who fights, especially as a sport."
+    },
+    "zh": {
+     "text": "格斗家",
+     "alternatives": [],
+     "reading": "gédòujiā",
+     "romanization": "gédòujiā",
+     "description": "打斗的人，尤其指以此为运动的人。",
+     "description_en": "A person who fights, especially as a sport."
+    }
+   }
+  },
+  {
+   "key": "painful.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000965",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "painful",
+     "alternatives": [],
+     "description": "Causing physical or emotional pain.",
+     "description_en": "Causing physical or emotional pain."
+    },
+    "pt-BR": {
+     "text": "doloroso",
+     "alternatives": [],
+     "description": "Que causa dor física ou emocional.",
+     "description_en": "Causing physical or emotional pain."
+    },
+    "ja": {
+     "text": "苦痛な",
+     "alternatives": [],
+     "reading": "くつうな",
+     "romanization": "kutsuu na",
+     "description": "体や心に痛みを与える。",
+     "description_en": "Causing physical or emotional pain."
+    },
+    "zh": {
+     "text": "痛苦的",
+     "alternatives": [],
+     "reading": "tòngkǔ de",
+     "romanization": "tòngkǔ de",
+     "description": "造成身体或心理上的痛。",
+     "description_en": "Causing physical or emotional pain."
+    }
+   }
+  },
+  {
+   "key": "endless.adj.1",
+   "pos": "adj",
+   "level": "A1",
+   "base": "en:000000188",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "endless",
+     "alternatives": [],
+     "description": "Having no end; seeming never to stop.",
+     "description_en": "Having no end; seeming never to stop."
+    },
+    "pt-BR": {
+     "text": "interminável",
+     "alternatives": [],
+     "description": "Que não tem fim; parece nunca acabar.",
+     "description_en": "Having no end; seeming never to stop."
+    },
+    "ja": {
+     "text": "果てしない",
+     "alternatives": [],
+     "reading": "はてしない",
+     "romanization": "hateshinai",
+     "description": "終わりがない。いつまでも続く。",
+     "description_en": "Having no end; seeming never to stop."
+    },
+    "zh": {
+     "text": "无尽的",
+     "alternatives": [],
+     "reading": "wújìn de",
+     "romanization": "wújìn de",
+     "description": "没有尽头；好像永远不会停。",
+     "description_en": "Having no end; seeming never to stop."
+    }
+   }
+  },
+  {
+   "key": "colorful.adj.1",
+   "pos": "adj",
+   "level": "B1",
+   "base": "en:000001264",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "colorful",
+     "alternatives": [],
+     "description": "Having many bright colors.",
+     "description_en": "Having many bright colors."
+    },
+    "pt-BR": {
+     "text": "colorido",
+     "alternatives": [],
+     "description": "Que tem muitas cores vivas.",
+     "description_en": "Having many bright colors."
+    },
+    "ja": {
+     "text": "カラフルな",
+     "alternatives": [],
+     "reading": "からふるな",
+     "romanization": "karafuru na",
+     "description": "明るい色がたくさんある。",
+     "description_en": "Having many bright colors."
+    },
+    "zh": {
+     "text": "色彩丰富的",
+     "alternatives": [],
+     "reading": "sècǎi fēngfù de",
+     "romanization": "sècǎi fēngfù de",
+     "description": "有很多鲜艳的颜色。",
+     "description_en": "Having many bright colors."
+    }
+   }
+  },
+  {
+   "key": "hairy.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000847",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "hairy",
+     "alternatives": [],
+     "description": "Covered with a lot of hair.",
+     "description_en": "Covered with a lot of hair."
+    },
+    "pt-BR": {
+     "text": "peludo",
+     "alternatives": [],
+     "description": "Coberto de muito pelo.",
+     "description_en": "Covered with a lot of hair."
+    },
+    "ja": {
+     "text": "毛深い",
+     "alternatives": [],
+     "reading": "けぶかい",
+     "romanization": "kebukai",
+     "description": "毛がたくさん生えている。",
+     "description_en": "Covered with a lot of hair."
+    },
+    "zh": {
+     "text": "多毛的",
+     "alternatives": [],
+     "reading": "duōmáo de",
+     "romanization": "duōmáo de",
+     "description": "长满很多毛。",
+     "description_en": "Covered with a lot of hair."
+    }
+   }
+  },
+  {
+   "key": "messy.adj.1",
+   "pos": "adj",
+   "level": "C1",
+   "base": "en:000002592",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "messy",
+     "alternatives": [],
+     "description": "Not tidy; in a state of mess.",
+     "description_en": "Not tidy; in a state of mess."
+    },
+    "pt-BR": {
+     "text": "bagunçado",
+     "alternatives": [],
+     "description": "Que não está arrumado; em desordem.",
+     "description_en": "Not tidy; in a state of mess."
+    },
+    "ja": {
+     "text": "散らかった",
+     "alternatives": [],
+     "reading": "ちらかった",
+     "romanization": "chirakatta",
+     "description": "片づいていない。散らかっている。",
+     "description_en": "Not tidy; in a state of mess."
+    },
+    "zh": {
+     "text": "乱糟糟的",
+     "alternatives": [],
+     "reading": "luànzāozāo de",
+     "romanization": "luànzāozāo de",
+     "description": "不整齐；乱七八糟。",
+     "description_en": "Not tidy; in a state of mess."
+    }
+   }
+  },
+  {
+   "key": "homeless.adj.1",
+   "pos": "adj",
+   "level": "A1",
+   "base": "en:000000143",
+   "slot": "adjetivo",
+   "entries": {
+    "en": {
+     "text": "homeless",
+     "alternatives": [],
+     "description": "Having no place to live.",
+     "description_en": "Having no place to live."
+    },
+    "pt-BR": {
+     "text": "desabrigado",
+     "alternatives": [],
+     "description": "Que não tem onde morar.",
+     "description_en": "Having no place to live."
+    },
+    "ja": {
+     "text": "ホームレスの",
+     "alternatives": [],
+     "reading": "ほーむれすの",
+     "romanization": "ho-muresu no",
+     "description": "住む家がない。",
+     "description_en": "Having no place to live."
+    },
+    "zh": {
+     "text": "无家可归的",
+     "alternatives": [],
+     "reading": "wújiā kěguī de",
+     "romanization": "wújiā kěguī de",
+     "description": "没有地方住。",
+     "description_en": "Having no place to live."
+    }
+   }
+  },
+  {
+   "key": "weakness.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000002199",
+   "slot": "qualidade",
+   "entries": {
+    "en": {
+     "text": "weakness",
+     "alternatives": [],
+     "description": "The state of being weak.",
+     "description_en": "The state of being weak."
+    },
+    "pt-BR": {
+     "text": "fraqueza",
+     "alternatives": [],
+     "description": "O estado de ser fraco.",
+     "description_en": "The state of being weak."
+    },
+    "ja": {
+     "text": "弱さ",
+     "alternatives": [],
+     "reading": "よわさ",
+     "romanization": "yowasa",
+     "description": "弱いこと。",
+     "description_en": "The state of being weak."
+    },
+    "zh": {
+     "text": "软弱",
+     "alternatives": [],
+     "reading": "ruǎnruò",
+     "romanization": "ruǎnruò",
+     "description": "虚弱、不强的状态。",
+     "description_en": "The state of being weak."
+    }
+   }
+  },
+  {
+   "key": "sweetness.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000001287",
+   "slot": "qualidade",
+   "entries": {
+    "en": {
+     "text": "sweetness",
+     "alternatives": [],
+     "description": "The quality of being sweet.",
+     "description_en": "The quality of being sweet."
+    },
+    "pt-BR": {
+     "text": "doçura",
+     "alternatives": [],
+     "description": "A qualidade do que é doce.",
+     "description_en": "The quality of being sweet."
+    },
+    "ja": {
+     "text": "甘さ",
+     "alternatives": [],
+     "reading": "あまさ",
+     "romanization": "amasa",
+     "description": "甘いこと。",
+     "description_en": "The quality of being sweet."
+    },
+    "zh": {
+     "text": "甜味",
+     "alternatives": [],
+     "reading": "tiánwèi",
+     "romanization": "tiánwèi",
+     "description": "甜的特点。",
+     "description_en": "The quality of being sweet."
+    }
+   }
+  },
+  {
+   "key": "brightness.n.1",
+   "pos": "n",
+   "level": "B2",
+   "base": "en:000002388",
+   "slot": "qualidade",
+   "entries": {
+    "en": {
+     "text": "brightness",
+     "alternatives": [],
+     "description": "The quality of being bright, how much light there is.",
+     "description_en": "The quality of being bright, how much light there is."
+    },
+    "pt-BR": {
+     "text": "brilho",
+     "alternatives": [],
+     "description": "A qualidade do que é brilhante; quanta luz há.",
+     "description_en": "The quality of being bright, how much light there is."
+    },
+    "ja": {
+     "text": "明るさ",
+     "alternatives": [],
+     "reading": "あかるさ",
+     "romanization": "akarusa",
+     "description": "明るいこと。光の強さ。",
+     "description_en": "The quality of being bright, how much light there is."
+    },
+    "zh": {
+     "text": "亮度",
+     "alternatives": [],
+     "reading": "liàngdù",
+     "romanization": "liàngdù",
+     "description": "明亮的程度，光的强弱。",
+     "description_en": "The quality of being bright, how much light there is."
+    }
+   }
+  },
+  {
+   "key": "thickness.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000004530",
+   "slot": "qualidade",
+   "entries": {
+    "en": {
+     "text": "thickness",
+     "alternatives": [],
+     "description": "How thick something is.",
+     "description_en": "How thick something is."
+    },
+    "pt-BR": {
+     "text": "espessura",
+     "alternatives": [],
+     "description": "Quanto algo é grosso.",
+     "description_en": "How thick something is."
+    },
+    "ja": {
+     "text": "厚さ",
+     "alternatives": [],
+     "reading": "あつさ",
+     "romanization": "atsusa",
+     "description": "ものの厚みの程度。",
+     "description_en": "How thick something is."
+    },
+    "zh": {
+     "text": "厚度",
+     "alternatives": [],
+     "reading": "hòudù",
+     "romanization": "hòudù",
+     "description": "东西有多厚。",
+     "description_en": "How thick something is."
+    }
+   }
+  },
+  {
+   "key": "loneliness.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000004618",
+   "slot": "qualidade",
+   "entries": {
+    "en": {
+     "text": "loneliness",
+     "alternatives": [],
+     "description": "The sad feeling of being alone.",
+     "description_en": "The sad feeling of being alone."
+    },
+    "pt-BR": {
+     "text": "solidão",
+     "alternatives": [],
+     "description": "A sensação triste de estar sozinho.",
+     "description_en": "The sad feeling of being alone."
+    },
+    "ja": {
+     "text": "孤独",
+     "alternatives": [],
+     "reading": "こどく",
+     "romanization": "kodoku",
+     "description": "ひとりで寂しい気持ち。",
+     "description_en": "The sad feeling of being alone."
+    },
+    "zh": {
+     "text": "孤独",
+     "alternatives": [],
+     "reading": "gūdú",
+     "romanization": "gūdú",
+     "description": "独自一人时难过的感觉。",
+     "description_en": "The sad feeling of being alone."
+    }
+   }
+  },
+  {
+   "key": "unpopular.adj.1",
+   "pos": "adj",
+   "level": "A2",
+   "base": "en:000000883",
+   "slot": "contrario",
+   "entries": {
+    "en": {
+     "text": "unpopular",
+     "alternatives": [],
+     "description": "Not liked by many people.",
+     "description_en": "Not liked by many people."
+    },
+    "pt-BR": {
+     "text": "impopular",
+     "alternatives": [],
+     "description": "Que muitas pessoas não apreciam.",
+     "description_en": "Not liked by many people."
+    },
+    "ja": {
+     "text": "不人気な",
+     "alternatives": [],
+     "reading": "ふにんきな",
+     "romanization": "funinki na",
+     "description": "多くの人に好かれていない。",
+     "description_en": "Not liked by many people."
+    },
+    "zh": {
+     "text": "不受欢迎",
+     "alternatives": [],
+     "reading": "bú shòu huānyíng",
+     "romanization": "bú shòu huānyíng",
+     "description": "不被很多人喜欢。",
+     "description_en": "Not liked by many people."
+    }
+   }
+  },
+  {
+   "key": "safely.adv.1",
+   "pos": "adv",
+   "level": "A2",
+   "base": "en:000000885",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "safely",
+     "alternatives": [],
+     "description": "Without harm or danger.",
+     "description_en": "Without harm or danger."
+    },
+    "pt-BR": {
+     "text": "em segurança",
+     "alternatives": [],
+     "description": "Sem dano nem perigo.",
+     "description_en": "Without harm or danger."
+    },
+    "ja": {
+     "text": "無事に",
+     "alternatives": [],
+     "reading": "ぶじに",
+     "romanization": "buji ni",
+     "description": "危険なく、無事に。",
+     "description_en": "Without harm or danger."
+    },
+    "zh": {
+     "text": "安全地",
+     "alternatives": [],
+     "reading": "ānquán de",
+     "romanization": "ānquán de",
+     "description": "没有危险或伤害地。",
+     "description_en": "Without harm or danger."
+    }
+   }
+  },
+  {
+   "key": "loudly.adv.1",
+   "pos": "adv",
+   "level": "C1",
+   "base": "en:000002799",
+   "slot": "adverbio",
+   "entries": {
+    "en": {
+     "text": "loudly",
+     "alternatives": [],
+     "description": "With a loud sound or voice.",
+     "description_en": "With a loud sound or voice."
+    },
+    "pt-BR": {
+     "text": "em voz alta",
+     "alternatives": [],
+     "description": "Com som ou voz alta.",
+     "description_en": "With a loud sound or voice."
+    },
+    "ja": {
+     "text": "大声で",
+     "alternatives": [],
+     "reading": "おおごえで",
+     "romanization": "oogoe de",
+     "description": "大きな声や音で。",
+     "description_en": "With a loud sound or voice."
+    },
+    "zh": {
+     "text": "大声地",
+     "alternatives": [],
+     "reading": "dàshēng de",
+     "romanization": "dàshēng de",
+     "description": "用很大的声音。",
+     "description_en": "With a loud sound or voice."
+    }
+   }
+  },
+  {
+   "key": "team-member.n.1",
+   "pos": "n",
+   "level": "A2",
+   "base": "en:000000614",
+   "slot": "paciente",
+   "entries": {
+    "en": {
+     "text": "team member",
+     "alternatives": [],
+     "description": "A person who belongs to a team that someone leads.",
+     "description_en": "A person who belongs to a team that someone leads."
+    },
+    "pt-BR": {
+     "text": "membro da equipe",
+     "alternatives": [],
+     "description": "Pessoa que faz parte de uma equipe liderada por alguém.",
+     "description_en": "A person who belongs to a team that someone leads."
+    },
+    "ja": {
+     "text": "チームメンバー",
+     "alternatives": [],
+     "reading": "ちーむめんばー",
+     "romanization": "chi-mu menba-",
+     "description": "だれかが率いるチームに入っている人。",
+     "description_en": "A person who belongs to a team that someone leads."
+    },
+    "zh": {
+     "text": "团队成员",
+     "alternatives": [],
+     "reading": "tuánduì chéngyuán",
+     "romanization": "tuánduì chéngyuán",
+     "description": "属于由某人带领的团队的人。",
+     "description_en": "A person who belongs to a team that someone leads."
+    }
+   }
+  },
+  {
+   "key": "trainee.n.1",
+   "pos": "n",
+   "level": "B1",
+   "base": "en:000004091",
+   "slot": "paciente",
+   "entries": {
+    "en": {
+     "text": "trainee",
+     "alternatives": [],
+     "description": "A person who is being trained for a job.",
+     "description_en": "A person who is being trained for a job."
+    },
+    "pt-BR": {
+     "text": "estagiário",
+     "alternatives": [],
+     "description": "Pessoa que está sendo treinada para um trabalho.",
+     "description_en": "A person who is being trained for a job."
+    },
+    "ja": {
+     "text": "研修生",
+     "alternatives": [],
+     "reading": "けんしゅうせい",
+     "romanization": "kenshuusei",
+     "description": "仕事のために訓練を受けている人。",
+     "description_en": "A person who is being trained for a job."
+    },
+    "zh": {
+     "text": "学员",
+     "alternatives": [],
+     "reading": "xuéyuán",
+     "romanization": "xuéyuán",
+     "description": "正在接受工作培训的人。",
+     "description_en": "A person who is being trained for a job."
+    }
+   }
+  }
+ ]
+}
