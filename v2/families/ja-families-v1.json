@@ -10,7 +10,8 @@
   "agente",
   "qualidade",
   "adverbio",
-  "pode"
+  "pode",
+  "paciente"
  ],
  "families": [
   {
@@ -167,6 +168,7 @@
    "slots": {
     "adjetivo": "en:000000492",
     "contrario": "en:000000263",
+    "qualidade": "en:000005189",
     "adverbio": "en:000001270"
    },
    "marks": {
@@ -271,6 +273,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000002901",
+    "contrario": "en:000005153",
     "adverbio": "en:000000709"
    }
   },
@@ -445,7 +448,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000914",
-    "qualidade": "en:000002684"
+    "qualidade": "en:000002684",
+    "adverbio": "en:000005122"
    }
   },
   {
@@ -651,6 +655,7 @@
    "slots": {
     "verbo": "en:000004450",
     "adjetivo": "en:000001653",
+    "qualidade": "en:000005188",
     "adverbio": "en:000002268"
    }
   },
@@ -718,7 +723,8 @@
    "base_slot": "verbo",
    "slots": {
     "verbo": "en:000002145",
-    "substantivo": "en:000001932"
+    "substantivo": "en:000001932",
+    "paciente": "en:000005218"
    }
   },
   {
@@ -956,7 +962,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000002442",
-    "substantivo": "en:000000506"
+    "substantivo": "en:000000506",
+    "agente": "en:000005207"
    }
   },
   {
@@ -980,7 +987,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000002304",
-    "substantivo": "en:000000521"
+    "substantivo": "en:000000521",
+    "contrario": "en:000005195"
    }
   },
   {
@@ -1069,6 +1077,7 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000000724",
+    "contrario": "en:000005194",
     "adverbio": "en:000002803"
    }
   },
@@ -1145,7 +1154,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000000786",
-    "substantivo": "en:000001091"
+    "substantivo": "en:000001091",
+    "contrario": "en:000005190"
    }
   },
   {
@@ -1254,7 +1264,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000000989",
-    "substantivo": "en:000002009"
+    "substantivo": "en:000002009",
+    "contrario": "en:000005192"
    }
   },
   {
@@ -1379,7 +1390,8 @@
    "slots": {
     "verbo": "en:000000614",
     "substantivo": "en:000001728",
-    "agente": "en:000001161"
+    "agente": "en:000001161",
+    "paciente": "en:000005136"
    }
   },
   {
@@ -1476,7 +1488,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000000311",
-    "substantivo": "en:000001354"
+    "substantivo": "en:000001354",
+    "agente": "en:000005201"
    }
   },
   {
@@ -1508,7 +1521,8 @@
    "base_slot": "adjetivo",
    "slots": {
     "adjetivo": "en:000004302",
-    "qualidade": "en:000001419"
+    "qualidade": "en:000001419",
+    "adverbio": "en:000005125"
    }
   },
   {
@@ -1548,7 +1562,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000001457",
-    "substantivo": "en:000002012"
+    "substantivo": "en:000002012",
+    "contrario": "en:000005199"
    }
   },
   {
@@ -1556,7 +1571,8 @@
    "base_slot": "substantivo",
    "slots": {
     "adjetivo": "en:000001462",
-    "substantivo": "en:000001840"
+    "substantivo": "en:000001840",
+    "contrario": "en:000005193"
    }
   },
   {
@@ -1924,6 +1940,7 @@
    "slots": {
     "adjetivo": "en:000000618",
     "substantivo": "en:000000247",
+    "contrario": "en:000005198",
     "adverbio": "en:000002599"
    }
   },
@@ -2046,7 +2063,8 @@
    "base_slot": "substantivo",
    "slots": {
     "substantivo": "en:000002635",
-    "contrario": "en:000003785"
+    "contrario": "en:000003785",
+    "agente": "en:000005202"
    }
   },
   {
@@ -2070,7 +2088,8 @@
    "base_slot": "substantivo",
    "slots": {
     "substantivo": "en:000003855",
-    "contrario": "en:000003861"
+    "contrario": "en:000003861",
+    "agente": "en:000005217"
    }
   },
   {
@@ -3005,6 +3024,30 @@
    "slots": {
     "substantivo": "en:000001406",
     "agente": "en:000001159"
+   }
+  },
+  {
+   "base": "en:000000164",
+   "base_slot": "adjetivo",
+   "slots": {
+    "adjetivo": "en:000000164",
+    "qualidade": "en:000002794"
+   }
+  },
+  {
+   "base": "en:000001340",
+   "base_slot": "substantivo",
+   "slots": {
+    "adjetivo": "en:000004159",
+    "substantivo": "en:000001340"
+   }
+  },
+  {
+   "base": "en:000001200",
+   "base_slot": "substantivo",
+   "slots": {
+    "substantivo": "en:000001200",
+    "contrario": "en:000005012"
    }
   }
  ]
