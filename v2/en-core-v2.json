@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "English — core and expressions",
- "version": "2.11.0",
+ "version": "2.11.1",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -52,7 +52,8 @@
   "2.8.0: terceira passada de famílias, por idioma e independente dos outros (+40 membros, 26 famílias novas; 1 membros errados removidos). Nada apagado.",
   "2.9.0: passada 4 das famílias — 41 palavras novas (30 entram direto em famílias), 4 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
   "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado.",
-  "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (17 direto em famílias), 7 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado."
+  "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (17 direto em famílias), 7 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado.",
+  "2.11.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos."
  ],
  "grammatical_keys_version": 1,
  "entries": [
@@ -87067,7 +87068,9 @@
    "description": "The capital city of Japan.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004401",
@@ -87083,7 +87086,9 @@
    "description": "A city in Japan known for old temples and traditions.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004402",
@@ -87099,7 +87104,9 @@
    "description": "A large city in western Japan.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004403",
@@ -87115,7 +87122,9 @@
    "description": "The largest city in the United States.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004404",
@@ -92805,7 +92814,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004695",
@@ -92826,7 +92837,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004696",
@@ -92847,7 +92860,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004697",
@@ -92868,7 +92883,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004698",
@@ -92910,7 +92927,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004700",
@@ -92931,7 +92950,9 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "travel"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de cidade/bairro fora do dicionário (decisão do dono, 06/12/2026)"
   },
   {
    "id": "en:000004701",

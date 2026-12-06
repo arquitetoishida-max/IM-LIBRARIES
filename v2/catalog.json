@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "033d5207f591e9e6ed723d4802f50ddc40c4b0c0bf54f1e77ec59e9e23545b84",
-      "version": "2.11.0",
-      "size_bytes": 2671935
+      "sha256": "47d42f270d47ebc971a23777bdc280e4d9d9a2e19d88909090d2214edbbeb149",
+      "version": "2.11.1",
+      "size_bytes": 2673348
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Port. (Brasileiro)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "5eb00d1b8bac384884e1a29ab47d87d956dcd1b1247a221c3d30b4ee65bc18b9",
-      "version": "2.11.0",
-      "size_bytes": 2667607
+      "sha256": "6906415339cbe9a5caaeff8a88d1b7eaf61dda137c5f532f5603d87dafcc6538",
+      "version": "2.11.1",
+      "size_bytes": 2669020
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "62e27631b52032715e9500c222fae138a9a2eecf3473a2b47561b1323f7fc901",
-      "version": "2.11.0",
-      "size_bytes": 4778674
+      "sha256": "3637bb2a2690619403f5032a2d581b5bc6f593190c8c1bb19aa68802b14fe01f",
+      "version": "2.11.1",
+      "size_bytes": 4780087
     },
     {
       "id": "es-core-v2",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "0bc4cc0d2e366cd8eaaa72f721a3590e628705103efe7da5733ad41b54fcdaab",
-      "version": "2.11.0",
-      "size_bytes": 3054383
+      "sha256": "48c47d5059a70bb1ccb9df0baab8460b0083a435ccfa1a2cb189743bed3cbc9c",
+      "version": "2.11.1",
+      "size_bytes": 3055796
     },
     {
       "id": "ko-core-v2",
@@ -950,6 +950,7 @@
     "1.9.0: core 2.10.0 — antônimos novos por conceito (simétricos); anteriores em v2/previous/.",
     "1.10.0: gírias de Nova York, Califórnia e Texas 1.3.0 (+~140 entradas).",
     "1.11.0: pacotes de gírias NY/CA/TX/GB 1.4.0 verificados por fonte (só uso atual).",
-    "1.12.0: core 2.11.0 — enriquecimento de famílias por dados e evidência; slot paciente; anteriores em v2/previous/."
+    "1.12.0: core 2.11.0 — enriquecimento de famílias por dados e evidência; slot paciente; anteriores em v2/previous/.",
+    "Núcleos: 10 nomes de cidade/bairro aposentados (06/12/2026)."
   ]
 }
