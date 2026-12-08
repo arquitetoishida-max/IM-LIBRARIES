@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "033d5207f591e9e6ed723d4802f50ddc40c4b0c0bf54f1e77ec59e9e23545b84",
-      "version": "2.11.0",
-      "size_bytes": 2671935
+      "sha256": "1d96698ae374ca0a2a2e40b1fec4dc164262e84121b38fc90c55d373e47c43d0",
+      "version": "2.12.0",
+      "size_bytes": 3075831
     },
     {
       "id": "pt-BR-core-v2",
@@ -39,14 +39,14 @@
       "has_ui": false,
       "flag": "🇧🇷",
       "locale": "pt-BR",
-      "name_native": "Português (Brasil)",
-      "name_en": "Portuguese (Brazil)",
-      "name_pt": "Port. (Brasileiro)",
+      "name_native": "Português (BR)",
+      "name_en": "Portuguese (BR)",
+      "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "5eb00d1b8bac384884e1a29ab47d87d956dcd1b1247a221c3d30b4ee65bc18b9",
-      "version": "2.11.0",
-      "size_bytes": 2667607
+      "sha256": "e18d2c0976558facc48102682c4c5b6a41061555fc41a86a29e72f3437d7951d",
+      "version": "2.12.0",
+      "size_bytes": 3071553
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "62e27631b52032715e9500c222fae138a9a2eecf3473a2b47561b1323f7fc901",
-      "version": "2.11.0",
-      "size_bytes": 4778674
+      "sha256": "f8fec18d1d2a5df4ac835f6387762386fb2cdbb613b9ddb7195ec5328420a265",
+      "version": "2.12.0",
+      "size_bytes": 5182631
     },
     {
       "id": "es-core-v2",
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "0bc4cc0d2e366cd8eaaa72f721a3590e628705103efe7da5733ad41b54fcdaab",
-      "version": "2.11.0",
-      "size_bytes": 3054383
+      "sha256": "9dafa2cfeb4a3ccbdc927e4c29509aab2d2bc216679ab489735415dee7598656",
+      "version": "2.12.0",
+      "size_bytes": 3458340
     },
     {
       "id": "ko-core-v2",
