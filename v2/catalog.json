@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.12.0",
+  "version": "1.14.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "47d42f270d47ebc971a23777bdc280e4d9d9a2e19d88909090d2214edbbeb149",
-      "version": "2.11.1",
-      "size_bytes": 2673348
+      "sha256": "cb6f43e63de6caab0720e057c3369dfcc4538889e5e12e8d25cf09e95c5fc90f",
+      "version": "2.12.1",
+      "size_bytes": 3077244
     },
     {
       "id": "pt-BR-core-v2",
@@ -39,14 +39,14 @@
       "has_ui": false,
       "flag": "🇧🇷",
       "locale": "pt-BR",
-      "name_native": "Português (Brasil)",
-      "name_en": "Portuguese (Brazil)",
-      "name_pt": "Port. (Brasileiro)",
+      "name_native": "Português (BR)",
+      "name_en": "Portuguese (BR)",
+      "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "6906415339cbe9a5caaeff8a88d1b7eaf61dda137c5f532f5603d87dafcc6538",
-      "version": "2.11.1",
-      "size_bytes": 2669020
+      "sha256": "4be78d1e20e986378d8574f417ee7a8dc89588ee8eca8858d1377aa65525a24e",
+      "version": "2.12.1",
+      "size_bytes": 3072966
     },
     {
       "id": "pt-PT-core-v2",
@@ -89,9 +89,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "3637bb2a2690619403f5032a2d581b5bc6f593190c8c1bb19aa68802b14fe01f",
-      "version": "2.11.1",
-      "size_bytes": 4780087
+      "sha256": "93c73963c5fc77e9a0439384fc6f7e90f94e1c4ad747b2993b5e1a1db92926fb",
+      "version": "2.12.1",
+      "size_bytes": 5184044
     },
     {
       "id": "es-core-v2",
@@ -111,9 +111,9 @@
       "name_pt": "Espanhol",
       "name_ja": "スペイン語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/es-core-v2.json",
-      "sha256": "3b95768e4f5d013f1a3ac53814942a2b8b06d4192c3ed8cef7c03c176fe21bf7",
-      "version": "1.1.1",
-      "size_bytes": 1210768,
+      "sha256": "b61998ee3eba53c2c80f657d44dbdab733f23fdd76bae490c7038cd85d74e4ee",
+      "version": "1.2.0",
+      "size_bytes": 1741818,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -134,9 +134,9 @@
       "name_pt": "Francês",
       "name_ja": "フランス語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/fr-core-v2.json",
-      "sha256": "c5aef5f112b295940d68679a26a994f758b4c0b5fdd834c00b272b0712c97b3f",
-      "version": "1.1.1",
-      "size_bytes": 1199372,
+      "sha256": "4f2937a06e5d1ce959728a73186e3e75bb14d64784ea1b1ac226ec061cb06151",
+      "version": "1.2.0",
+      "size_bytes": 1722990,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -157,9 +157,9 @@
       "name_pt": "Italiano",
       "name_ja": "イタリア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/it-core-v2.json",
-      "sha256": "ab1cdb1d8b577b9490893276ccf10f9e113eb90bde60928bbe33b69de31bc957",
-      "version": "1.1.1",
-      "size_bytes": 1193232,
+      "sha256": "dbc6ccdc773ce0a680836f44dd4f87b2044c035ed02bac8155a40de7b9246e31",
+      "version": "1.2.0",
+      "size_bytes": 1716496,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -180,9 +180,9 @@
       "name_pt": "Alemão",
       "name_ja": "ドイツ語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/de-core-v2.json",
-      "sha256": "500566a998d3b2c43dcfc6858ce939ad0c7b01f555488f73030f54d5188af94e",
-      "version": "1.1.1",
-      "size_bytes": 1211110,
+      "sha256": "6c9493c2555684ff1caf069a7a3804e6cad0e2653eec7a39c024343d2003cad4",
+      "version": "1.2.0",
+      "size_bytes": 1741587,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -203,9 +203,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "48c47d5059a70bb1ccb9df0baab8460b0083a435ccfa1a2cb189743bed3cbc9c",
-      "version": "2.11.1",
-      "size_bytes": 3055796
+      "sha256": "44d36c6b29ee864b807950fac62d3ef43e1318aa76db2bbd1da39a4e052581eb",
+      "version": "2.12.1",
+      "size_bytes": 3459753
     },
     {
       "id": "ko-core-v2",
@@ -225,9 +225,9 @@
       "name_pt": "Coreano",
       "name_ja": "韓国語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ko-core-v2.json",
-      "sha256": "d2e17975eaaab5e530a7e1507a5b7fbe026b13bf76cb6a52d0a6bdde7475c3b8",
-      "version": "1.1.1",
-      "size_bytes": 1212800,
+      "sha256": "d16f2aa33cdf2ea80fea430b6f920e7c40b088db44a02fc4a8a8111d36f228ea",
+      "version": "1.2.0",
+      "size_bytes": 1741106,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -248,9 +248,9 @@
       "name_pt": "Russo",
       "name_ja": "ロシア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ru-core-v2.json",
-      "sha256": "98277df3278cec4f8e212e4666db9b4c8fab381974bdb878c429afb9fc01f614",
-      "version": "1.1.1",
-      "size_bytes": 1336317,
+      "sha256": "0e3b8273c4c8406d3db72a385d9238b17e6adf58a37e6bffc32f4a73bb961ff6",
+      "version": "1.2.0",
+      "size_bytes": 1886337,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -271,9 +271,9 @@
       "name_pt": "Árabe",
       "name_ja": "アラビア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ar-core-v2.json",
-      "sha256": "ca0744809dd007f878f2a8dbc412cab5158b581752a91256ef33edc7464605c1",
-      "version": "1.1.1",
-      "size_bytes": 1245322,
+      "sha256": "6d82fe0ab8b3b78e3b72ce4a9558f73c673cdd8bef40ce370b5061749bd5ceee",
+      "version": "1.2.0",
+      "size_bytes": 1776454,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -294,9 +294,9 @@
       "name_pt": "Hindi",
       "name_ja": "ヒンディー語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/hi-core-v2.json",
-      "sha256": "badf13b5f078c65167db03e5f937022f2d4f6ff4aa691d6f185381846a715c61",
-      "version": "1.1.1",
-      "size_bytes": 1271220,
+      "sha256": "7f918234ea649eee0073cc015a555388be70dd2c079080f95d2b4114a89d7dda",
+      "version": "1.2.0",
+      "size_bytes": 1802096,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
