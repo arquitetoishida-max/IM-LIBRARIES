@@ -12,3 +12,9 @@ Lista mantida pelo Claude. Ligada às listas do ML, SkeL e LEXICON.
 - [ ] Versões antigas guardadas (v2/previous) antes de cada publicação.
 - [ ] Pacotes de interface (ui) e textos para novos idiomas: só antes de publicar (issue do ML #170).
 - [ ] Licenças e atribuições (OpenJLPT CC BY-SA 4.0, JMdict, Tatoeba CC BY) no catálogo.
+
+## Pendências de desenvolvimento (antes da revisão final)
+- [ ] Português só brasileiro: nome "Brasileiro (Português)" em todas as telas, dicionários e lojas; pt-PT descartado.
+- [ ] Abordagem para as românicas (es, fr, it) ainda a definir e incluir.
+- [ ] Inglês: revisão pelo usuário (frases, formas, rosetas, dicionário).
+- [ ] Árabe como idioma de estudo: reservado (ver issue), não executar ainda.

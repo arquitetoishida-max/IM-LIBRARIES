@@ -1,7 +1,7 @@
 # Checkup funcional pré-publicação (estilo checklist de avião)
 
 ML (ISHIDA MULTILANG) + SkeL + dicionários (IM-LIBRARIES / LEXICON). Mesma lista nos quatro repositórios.
-Escopo: os **4 grandes** (pt-BR, en, ja, zh) e as **românicas** (es, fr, it, pt-PT) como idiomas nativos/interface e,
+Escopo: os **4 grandes** (brasileiro pt-BR, en, ja, zh) e as **românicas** (es, fr, it) como idiomas nativos/interface e,
 quando houver dicionário, como alvo. Fora do escopo como alvo por ora: alemão, holandês, norueguês, sueco, tagalo/filipino, hindi.
 
 Como usar: cada linha é um cenário. Marcar ✔ só depois de ver acontecer no aparelho (ou no simulador, indicando qual).
@@ -9,7 +9,7 @@ Falhou → abrir issue e anotar o número na linha. Melhoria encontrada (não é
 Rodar com redundância: a mesma função é conferida por mais de um caminho (tela, troca de idioma, backup, reabrir o app).
 
 Legenda das matrizes:
-- **NAT** = idioma nativo/interface: pt, en, ja, zh (+ es, fr, it, pt-PT quando existirem).
+- **NAT** = idioma nativo/interface: pt, en, ja, zh (+ es, fr, it quando existirem).
 - **ALVO** = idioma estudado: en, ja, zh, pt (+ es, fr, it quando existirem).
 - **ESC** = escrita: romaji / kana / kana+kanji (ja); pinyin / hanzi / ambos (zh); latina (en, pt, românicas).
 - **REG** = registro: simples / polido (ja); inteiro / contraído (en).
@@ -39,7 +39,7 @@ Legenda das matrizes:
 - [ ] Textos longos em ja/zh não estouram botões, chips, abas da barra de baixo (6 abas no SkeL), títulos e diálogos.
 - [ ] Românicas (quando existirem): acentos, ç, ñ, ¿¡, aspas « » no fr, plural e gênero corretos nos textos com número ("1 card" / "2 cards").
 - [ ] Números, datas e horas no formato do NAT (perfil, backups, estatísticas).
-- [ ] Nomes dos idiomas na lista mostrados no próprio idioma (Português, English, 日本語, 中文) e no NAT nas outras telas.
+- [ ] Nomes dos idiomas na lista mostrados no próprio idioma (Brasileiro (Português), English, 日本語, 中文); sem pt-PT e no NAT nas outras telas.
 - [ ] Teste de dicionário de interface: todo literal passado a tr() tem en/ja/zh (teste automático passa) e o texto faz sentido na tela (revisão humana).
 - [ ] Futuro RTL (árabe/hebraico): registrar telas com posição fixa que precisarão de revisão (painel do polegar, rosetas, diagramas).
 
@@ -152,7 +152,7 @@ Para cada id × (en, pt-BR, ja, zh):
 - [ ] Antônimos só mesma classe e sentido; famílias completas nos 4 quando existem em pt.
 - [ ] Ordem VCU14, frequência, níveis (JLPT/HSK/CEFR) como referência, não certificação.
 - [ ] Atualização do dicionário no app: automática, sem perder notas, grupos, dicas; versões antigas guardadas.
-- [ ] Românicas (es, fr, it, pt-PT) quando entrarem: masculino como padrão, feminino como forma; seguem o esqueleto do pt.
+- [ ] Românicas (es, fr, it) quando entrarem: masculino como padrão, feminino como forma; seguem o esqueleto do pt.
 
 ## 12. Vínculo ML ↔ SkeL
 - [ ] ML instalado/não instalado; pasta compartilhada (SAF) concedida/negada; popup explicando.
