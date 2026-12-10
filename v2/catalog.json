@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "cb6f43e63de6caab0720e057c3369dfcc4538889e5e12e8d25cf09e95c5fc90f",
-      "version": "2.12.1",
-      "size_bytes": 3077244
+      "sha256": "404de4e4aa778e1b05968897e8b8adab68b4a8199f74ca822339f1d0ece0b213",
+      "version": "2.13.0",
+      "size_bytes": 3127496
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "4be78d1e20e986378d8574f417ee7a8dc89588ee8eca8858d1377aa65525a24e",
-      "version": "2.12.1",
-      "size_bytes": 3072966
+      "sha256": "fcadced494f1644205d06d18e7d5592aed55ea4b8a98148831f88a1df0a35072",
+      "version": "2.13.0",
+      "size_bytes": 3123218
     },
     {
       "id": "ja-core-v2",
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "93c73963c5fc77e9a0439384fc6f7e90f94e1c4ad747b2993b5e1a1db92926fb",
-      "version": "2.12.1",
-      "size_bytes": 5184044
+      "sha256": "16f74c9d79d9dc02c35ff37de9e0c592a5aa23a0e338a5d10d7abed2df2ec0b3",
+      "version": "2.13.0",
+      "size_bytes": 5234296
     },
     {
       "id": "es-core-v2",
@@ -180,9 +180,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "5199fac8af918e1a167987310565c950d28d224b2b0e271584f99f1f35b26953",
-      "version": "2.12.2",
-      "size_bytes": 3459753
+      "sha256": "ba6a093d68efd7354af4bea9408ee3eae5fdd1f4174eccb7d322540d6bcce28c",
+      "version": "2.13.0",
+      "size_bytes": 3510005
     },
     {
       "id": "ko-core-v2",
