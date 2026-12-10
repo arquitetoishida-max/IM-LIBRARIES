@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.12.1",
+ "version": "2.13.0",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -54,7 +54,8 @@
   "2.9.0: passada 4 das famílias — 41 palavras novas (19 entram direto em famílias), 7 substituições por uso real (campo marks por posição, com nota). Nada apagado.",
   "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado.",
   "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (18 direto em famílias), 3 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado.",
-  "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos."
+  "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
+  "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -31688,7 +31689,10 @@
     "en:000000351|1|pt-BR",
     "en:000000519|1|",
     "en:000001241|1|ja"
-   ]
+   ],
+   "vcu14_rank": 1523,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000064",
@@ -34830,7 +34834,10 @@
     "en:000003508|3|",
     "en:000000302|3|",
     "en:000003696|3|"
-   ]
+   ],
+   "vcu14_rank": 1266,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000132",
@@ -35117,7 +35124,10 @@
    "user_hint": "",
    "description": "そのような。「こんなにいい日」のように程度を強める。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1524,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000141",
@@ -36500,7 +36510,10 @@
     "en:000001935|1|pt-BR",
     "en:000000385|1|pt-BR",
     "en:000000363|3|"
-   ]
+   ],
+   "vcu14_rank": 1267,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000165",
@@ -36662,7 +36675,10 @@
     "en:000004681|3|",
     "en:000004163|3|",
     "en:000004165|3|"
-   ]
+   ],
+   "vcu14_rank": 1268,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000167",
@@ -36754,7 +36770,10 @@
     "en:000000618|1|en",
     "en:000001049|1|en",
     "en:000001541|1|en"
-   ]
+   ],
+   "vcu14_rank": 1525,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000172",
@@ -36897,7 +36916,10 @@
     "en:000000400|1|zh",
     "en:000004470|2|",
     "en:000000099|2|"
-   ]
+   ],
+   "vcu14_rank": 1254,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000177",
@@ -37111,7 +37133,10 @@
     "en:000000201|3|",
     "en:000004631|3|",
     "en:000000015|3|"
-   ]
+   ],
+   "vcu14_rank": 1363,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000180",
@@ -37304,7 +37329,10 @@
    "antonyms": [
     "en:000001337",
     "en:000002129"
-   ]
+   ],
+   "vcu14_rank": 1526,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000185",
@@ -37634,7 +37662,10 @@
     "en:000001916|1|pt-BR,zh",
     "en:000002351|1|zh",
     "en:000003920|3|"
-   ]
+   ],
+   "vcu14_rank": 1255,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000193",
@@ -37854,7 +37885,10 @@
     "en:000000747|3|",
     "en:000004486|3|",
     "en:000001126|3|"
-   ]
+   ],
+   "vcu14_rank": 1287,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000196",
@@ -38609,7 +38643,10 @@
    "antonyms": [],
    "related": [
     "en:000000535|2|"
-   ]
+   ],
+   "vcu14_rank": 1736,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000213",
@@ -39222,7 +39259,10 @@
     "en:000001790|1|pt-BR",
     "en:000003219|1|pt-BR",
     "en:000001737|3|"
-   ]
+   ],
+   "vcu14_rank": 1737,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000226",
@@ -40395,7 +40435,10 @@
    "antonyms": [],
    "related": [
     "en:000001860|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1738,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000255",
@@ -40428,7 +40471,10 @@
    "related": [
     "en:000000603|2|",
     "en:000004032|3|"
-   ]
+   ],
+   "vcu14_rank": 1739,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000256",
@@ -40677,7 +40723,10 @@
     "en:000000161|3|",
     "en:000000827|3|",
     "en:000000325|3|"
-   ]
+   ],
+   "vcu14_rank": 1740,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000262",
@@ -42005,7 +42054,10 @@
     "en:000004036|3|",
     "en:000001264|3|",
     "en:000000935|3|"
-   ]
+   ],
+   "vcu14_rank": 1741,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000285",
@@ -43165,7 +43217,10 @@
     "en:000001425|3|",
     "en:000001426|3|",
     "en:000004418|3|"
-   ]
+   ],
+   "vcu14_rank": 1527,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000315",
@@ -43242,7 +43297,10 @@
     "en:000003309|3|",
     "en:000003308|3|",
     "en:000002059|3|"
-   ]
+   ],
+   "vcu14_rank": 1256,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000316",
@@ -43314,7 +43372,10 @@
     "en:000001107|3|",
     "en:000000356|3|",
     "en:000001211|3|"
-   ]
+   ],
+   "vcu14_rank": 1359,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000000319",
@@ -43382,7 +43443,10 @@
     "en:000002246|2|hi",
     "en:000004482|2|",
     "en:000002016|3|"
-   ]
+   ],
+   "vcu14_rank": 1269,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000321",
@@ -43700,7 +43764,10 @@
     "en:000001621|1|es,fr,hi,it,pt-BR,zh",
     "en:000000777|3|",
     "en:000001390|3|"
-   ]
+   ],
+   "vcu14_rank": 1694,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000329",
@@ -43823,7 +43890,10 @@
     "en:000001529|3|",
     "en:000003855|3|",
     "en:000001871|3|"
-   ]
+   ],
+   "vcu14_rank": 1283,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000334",
@@ -44137,7 +44207,10 @@
     "en:000000850|3|",
     "en:000004051|3|",
     "en:000000431|3|"
-   ]
+   ],
+   "vcu14_rank": 1528,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000341",
@@ -44255,7 +44328,10 @@
    "related": [
     "en:000002450|1|hi,ja,pt-BR,ru,zh",
     "en:000000438|2|ar,ko,ru"
-   ]
+   ],
+   "vcu14_rank": 1288,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000346",
@@ -44284,7 +44360,10 @@
    ],
    "related": [
     "en:000002044|1|en,ja,pt-BR,zh"
-   ]
+   ],
+   "vcu14_rank": 1529,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000347",
@@ -44308,7 +44387,10 @@
    "user_hint": "",
    "description": "おどろきや、なるほどと理解した気持ちなどを、思わず出す言葉。「ああ、そうか」のように使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1364,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000348",
@@ -44583,7 +44665,10 @@
     "en:000004164|3|",
     "en:000004166|3|",
     "en:000001244|3|"
-   ]
+   ],
+   "vcu14_rank": 1257,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000352",
@@ -44612,7 +44697,10 @@
    ],
    "related": [
     "en:000001084|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1365,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000353",
@@ -44873,7 +44961,10 @@
     "en:000002663|3|",
     "en:000002528|3|",
     "en:000000379|3|"
-   ]
+   ],
+   "vcu14_rank": 1289,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000359",
@@ -45183,7 +45274,10 @@
     "en:000000466|1|pt-BR",
     "en:000001538|1|pt-BR",
     "en:000000455|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1530,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000368",
@@ -45343,7 +45437,10 @@
    "user_hint": "",
    "description": "物事を思いどおりに動かす。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1531,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000371",
@@ -45379,7 +45476,10 @@
    "related": [
     "en:000001744|3|",
     "en:000002668|3|"
-   ]
+   ],
+   "vcu14_rank": 1532,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000372",
@@ -45774,7 +45874,10 @@
     "en:000001864|1|ar,ru",
     "en:000000357|3|",
     "en:000001561|3|"
-   ]
+   ],
+   "vcu14_rank": 1533,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000381",
@@ -46180,7 +46283,10 @@
     "en:000000506|3|",
     "en:000001315|3|",
     "en:000003385|3|"
-   ]
+   ],
+   "vcu14_rank": 1270,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000393",
@@ -46303,7 +46409,10 @@
     "en:000000059|1|pt-BR",
     "en:000002737|3|",
     "en:000002665|3|"
-   ]
+   ],
+   "vcu14_rank": 1258,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000394",
@@ -46538,7 +46647,10 @@
     "en:000001688|3|",
     "en:000000683|3|",
     "en:000004471|3|"
-   ]
+   ],
+   "vcu14_rank": 1534,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000401",
@@ -46566,7 +46678,10 @@
     "en:000000499|1|ja,zh",
     "en:000002722|1|",
     "en:000000460|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1695,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000402",
@@ -46767,7 +46882,10 @@
     "en:000000165|3|de,zh",
     "en:000001064|3|",
     "en:000002488|3|"
-   ]
+   ],
+   "vcu14_rank": 1696,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000405",
@@ -46939,7 +47057,10 @@
    "related": [
     "en:000002196|1|ar,en,ja,pt-BR,zh",
     "en:000001010|1|hi,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1277,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000408",
@@ -47487,7 +47608,10 @@
     "en:000000846|1|",
     "en:000001154|1|",
     "en:000002774|1|"
-   ]
+   ],
+   "vcu14_rank": 1697,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000422",
@@ -47628,7 +47752,10 @@
     "en:000004212|3|",
     "en:000000426|3|",
     "en:000002876|3|"
-   ]
+   ],
+   "vcu14_rank": 1278,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000426",
@@ -47659,7 +47786,10 @@
     "en:000000425|3|",
     "en:000001095|3|",
     "en:000000657|3|"
-   ]
+   ],
+   "vcu14_rank": 1698,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000427",
@@ -48277,7 +48407,10 @@
     "en:000004418|2|",
     "en:000000232|2|ar,ko",
     "en:000000354|3|"
-   ]
+   ],
+   "vcu14_rank": 1699,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000438",
@@ -48301,7 +48434,10 @@
    "antonyms": [],
    "related": [
     "en:000000345|2|ar,ko,ru"
-   ]
+   ],
+   "vcu14_rank": 1700,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000439",
@@ -48592,7 +48728,10 @@
     "en:000001058|1|de,hi,it,zh",
     "en:000001809|1|en,it",
     "en:000000974|2|hi,it"
-   ]
+   ],
+   "vcu14_rank": 1701,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000444",
@@ -48816,7 +48955,10 @@
     "en:000000129|3|",
     "en:000001698|3|",
     "en:000003229|3|"
-   ]
+   ],
+   "vcu14_rank": 1313,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000449",
@@ -48930,7 +49072,10 @@
    ],
    "related": [
     "en:000000454|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1279,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000451",
@@ -49455,7 +49600,10 @@
     "en:000000237|1|pt-BR",
     "en:000000769|1|zh",
     "en:000001182|3|"
-   ]
+   ],
+   "vcu14_rank": 1702,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000460",
@@ -49483,7 +49631,10 @@
     "en:000000401|1|ja,zh",
     "en:000002722|1|en,it",
     "en:000002951|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1703,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000461",
@@ -50426,7 +50577,10 @@
    "related": [
     "en:000002939|3|",
     "en:000002143|3|"
-   ]
+   ],
+   "vcu14_rank": 1280,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000483",
@@ -50534,7 +50688,10 @@
     "en:000000554|1|zh",
     "en:000001369|1|ja,zh",
     "en:000001209|3|"
-   ]
+   ],
+   "vcu14_rank": 1704,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000486",
@@ -50563,7 +50720,10 @@
    "user_hint": "",
    "description": "テレビや新聞、インターネットなどの情報の伝え手。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1705,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000487",
@@ -51124,7 +51284,10 @@
     "en:000000518|3|",
     "en:000002957|3|",
     "en:000004683|3|"
-   ]
+   ],
+   "vcu14_rank": 1271,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000507",
@@ -51156,7 +51319,10 @@
     "en:000002827|1|en,hi,pt-BR,zh",
     "en:000003917|1|",
     "en:000000204|3|"
-   ]
+   ],
+   "vcu14_rank": 1535,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000508",
@@ -51183,7 +51349,10 @@
    ],
    "related": [
     "en:000001059|1|ar,fr,hi,ja,ru,zh"
-   ]
+   ],
+   "vcu14_rank": 1536,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000509",
@@ -51252,7 +51421,10 @@
    "user_hint": "",
    "description": "項目をひとつずつ順に書き並べたもの。「買い物リスト」のように使い、「一覧」はデータの表示にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1366,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000512",
@@ -51282,7 +51454,10 @@
     "en:000001838|1|de,en,it,ja,pt-BR,ru",
     "en:000001939|1|de,en,fr,pt-BR,ru",
     "en:000000227|1|de,pt-BR,ru"
-   ]
+   ],
+   "vcu14_rank": 1367,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000513",
@@ -51565,7 +51740,10 @@
     "en:000003385|3|",
     "en:000000506|3|",
     "en:000002885|3|"
-   ]
+   ],
+   "vcu14_rank": 1537,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000519",
@@ -51595,7 +51773,10 @@
     "en:000001787|1|en,ja,pt-BR,zh",
     "en:000000063|1|",
     "en:000001059|3|"
-   ]
+   ],
+   "vcu14_rank": 1538,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000520",
@@ -51680,7 +51861,10 @@
     "en:000001167|3|",
     "en:000003866|3|",
     "en:000002749|3|"
-   ]
+   ],
+   "vcu14_rank": 1272,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000524",
@@ -51827,7 +52011,10 @@
    "related": [
     "en:000001739|1|es,pt-BR",
     "en:000002140|1|de,en,ru"
-   ]
+   ],
+   "vcu14_rank": 1539,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000526",
@@ -52055,7 +52242,10 @@
    "antonyms": [],
    "related": [
     "en:000001628|1|en"
-   ]
+   ],
+   "vcu14_rank": 1326,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000000533",
@@ -52499,7 +52689,10 @@
    "user_hint": "",
    "description": "その人自身。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1540,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000547",
@@ -52724,7 +52917,10 @@
    "user_hint": "",
    "description": "医者などの名前の後につける敬称。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1541,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000551",
@@ -53068,7 +53264,10 @@
     "en:000002012|2|hi",
     "en:000003810|3|",
     "en:000003805|3|"
-   ]
+   ],
+   "vcu14_rank": 1542,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000565",
@@ -53189,7 +53388,10 @@
     "en:000004177|2|",
     "en:000001010|2|",
     "en:000002845|2|"
-   ]
+   ],
+   "vcu14_rank": 1543,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000566",
@@ -53265,7 +53467,10 @@
     "en:000001641|1|de,es,fr,hi,it,ko,pt-BR,ru,zh",
     "en:000000270|1|ja,ko,pt-BR,zh",
     "en:000002012|1|ja,ko"
-   ]
+   ],
+   "vcu14_rank": 1273,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000568",
@@ -53432,7 +53637,10 @@
     "en:000000400|1|pt-BR",
     "en:000000377|1|de,ja,pt-BR",
     "en:000000432|3|"
-   ]
+   ],
+   "vcu14_rank": 1544,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000572",
@@ -53537,7 +53745,10 @@
    "antonyms": [],
    "related": [
     "en:000000388|1|en,es,fr,it"
-   ]
+   ],
+   "vcu14_rank": 1545,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000579",
@@ -53611,7 +53822,10 @@
    "related": [
     "en:000000535|1|en",
     "en:000000602|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1546,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000581",
@@ -53808,7 +54022,10 @@
     "en:000000894|1|ar,de,es,fr,hi,it,pt-BR,ru",
     "en:000004273|1|pt-BR",
     "en:000000711|2|ar,de,fr,hi,ko,ru"
-   ]
+   ],
+   "vcu14_rank": 1547,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000588",
@@ -53932,7 +54149,10 @@
     "en:000004426|3|",
     "en:000000141|3|",
     "en:000001730|3|"
-   ]
+   ],
+   "vcu14_rank": 1548,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000589",
@@ -53995,7 +54215,10 @@
    "related": [
     "en:000001880|3|zh",
     "en:000004301|3|"
-   ]
+   ],
+   "vcu14_rank": 1549,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000592",
@@ -54106,7 +54329,10 @@
     "en:000002724|2|ar,de,es,fr,hi,it,ko,ru",
     "en:000001882|3|",
     "en:000004454|3|"
-   ]
+   ],
+   "vcu14_rank": 1259,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000595",
@@ -54306,7 +54532,10 @@
    "antonyms": [],
    "related": [
     "en:000002941|1|en,ja,pt-BR,zh"
-   ]
+   ],
+   "vcu14_rank": 1290,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000600",
@@ -54416,7 +54645,10 @@
    "related": [
     "en:000000580|1|pt-BR",
     "en:000000058|2|"
-   ]
+   ],
+   "vcu14_rank": 1706,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000603",
@@ -54451,7 +54683,10 @@
    "antonyms": [],
    "related": [
     "en:000000255|2|"
-   ]
+   ],
+   "vcu14_rank": 1314,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000604",
@@ -54555,7 +54790,10 @@
    "antonyms": [],
    "related": [
     "en:000004228|3|"
-   ]
+   ],
+   "vcu14_rank": 1707,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000605",
@@ -54684,7 +54922,10 @@
    "related": [
     "en:000005210|2|",
     "en:000000747|2|"
-   ]
+   ],
+   "vcu14_rank": 1708,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000609",
@@ -54714,7 +54955,10 @@
     "en:000000309|1|ru",
     "en:000000680|1|pt-BR",
     "en:000001022|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1709,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000611",
@@ -54904,7 +55148,10 @@
     "en:000001804|3|",
     "en:000000528|3|",
     "en:000000657|3|"
-   ]
+   ],
+   "vcu14_rank": 1710,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000616",
@@ -54933,7 +55180,10 @@
     "en:000004460|3|",
     "en:000002892|3|",
     "en:000002621|3|"
-   ]
+   ],
+   "vcu14_rank": 1711,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000617",
@@ -55657,7 +55907,10 @@
     "en:000000237|2|",
     "en:000000494|3|",
     "en:000000216|3|"
-   ]
+   ],
+   "vcu14_rank": 1712,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000634",
@@ -56066,7 +56319,10 @@
    "related": [
     "en:000002655|1|de,hi",
     "en:000001115|1|ar,en"
-   ]
+   ],
+   "vcu14_rank": 1713,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000647",
@@ -56215,7 +56471,10 @@
     "en:000000843|3|",
     "en:000002755|3|",
     "en:000001153|3|"
-   ]
+   ],
+   "vcu14_rank": 1714,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000650",
@@ -56337,7 +56596,10 @@
    "related": [
     "en:000005210|2|",
     "en:000005136|2|"
-   ]
+   ],
+   "vcu14_rank": 1715,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000654",
@@ -56635,7 +56897,10 @@
     "en:000002663|3|",
     "en:000000276|3|",
     "en:000000434|3|"
-   ]
+   ],
+   "vcu14_rank": 1716,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000663",
@@ -56759,7 +57024,10 @@
     "en:000000589|2|it,ko,ru",
     "en:000003762|3|",
     "en:000004145|3|"
-   ]
+   ],
+   "vcu14_rank": 1717,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000666",
@@ -57018,7 +57286,10 @@
     "en:000001556|2|ar",
     "en:000001158|3|",
     "en:000000683|3|"
-   ]
+   ],
+   "vcu14_rank": 1718,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000672",
@@ -57268,7 +57539,10 @@
     "en:000001365|3|hi",
     "en:000002898|3|",
     "en:000003663|3|"
-   ]
+   ],
+   "vcu14_rank": 1281,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000679",
@@ -57919,7 +58193,10 @@
     "en:000000776|1|en,zh",
     "en:000000155|1|en",
     "en:000001552|3|"
-   ]
+   ],
+   "vcu14_rank": 1315,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000699",
@@ -57978,7 +58255,10 @@
     "en:000000202|3|",
     "en:000004237|3|",
     "en:000003383|3|"
-   ]
+   ],
+   "vcu14_rank": 1550,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000705",
@@ -58199,7 +58479,10 @@
     "en:000004273|1|pt-BR",
     "en:000000894|2|ar,de,es,fr,hi,it,ru",
     "en:000000587|2|ar,de,fr,hi,ko,ru"
-   ]
+   ],
+   "vcu14_rank": 1368,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000712",
@@ -58361,7 +58644,10 @@
     "en:000000108|3|",
     "en:000002475|3|",
     "en:000001556|3|"
-   ]
+   ],
+   "vcu14_rank": 1551,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000715",
@@ -58465,7 +58751,10 @@
     "en:000000568|3|",
     "en:000002799|3|",
     "en:000002180|3|"
-   ]
+   ],
+   "vcu14_rank": 1369,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000718",
@@ -58494,7 +58783,10 @@
    "related": [
     "en:000002706|1|de,en,es,hi,pt-BR,ru,zh",
     "en:000003517|1|en"
-   ]
+   ],
+   "vcu14_rank": 1552,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000719",
@@ -58567,7 +58859,10 @@
    "related": [
     "en:000000572|1|en,hi,pt-BR,ru,zh",
     "en:000000735|2|"
-   ]
+   ],
+   "vcu14_rank": 1291,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000721",
@@ -58604,7 +58899,10 @@
     "en:000004032|2|",
     "en:000001735|3|",
     "en:000001795|3|"
-   ]
+   ],
+   "vcu14_rank": 1553,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000722",
@@ -58756,7 +59054,10 @@
    "user_hint": "",
    "description": "政府や権威が正式に認めた。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1554,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000725",
@@ -58855,7 +59156,10 @@
    "related": [
     "en:000002904|1|pt-BR",
     "en:000000651|3|"
-   ]
+   ],
+   "vcu14_rank": 1555,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000728",
@@ -59243,7 +59547,10 @@
     "en:000001227|3|",
     "en:000000040|3|",
     "en:000000707|3|"
-   ]
+   ],
+   "vcu14_rank": 1370,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000733",
@@ -59276,7 +59583,10 @@
     "en:000000743|3|",
     "en:000000705|3|",
     "en:000003950|3|"
-   ]
+   ],
+   "vcu14_rank": 1556,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000734",
@@ -59420,7 +59730,10 @@
     "en:000001264|3|",
     "en:000002388|3|",
     "en:000001931|3|"
-   ]
+   ],
+   "vcu14_rank": 1260,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000739",
@@ -59880,7 +60193,10 @@
    "related": [
     "en:000001093|1|ar,en,es,fr,it,ja,ko,pt-BR,ru,zh",
     "en:000002256|2|hi"
-   ]
+   ],
+   "vcu14_rank": 1261,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000743",
@@ -59990,7 +60306,10 @@
     "en:000000283|3|",
     "en:000001011|3|",
     "en:000003309|3|"
-   ]
+   ],
+   "vcu14_rank": 1371,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000747",
@@ -60019,7 +60338,10 @@
     "en:000003204|3|",
     "en:000002144|3|",
     "en:000002665|3|"
-   ]
+   ],
+   "vcu14_rank": 1557,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000748",
@@ -60104,7 +60426,10 @@
    "user_hint": "",
    "description": "小さく似せてつくった物。商品の型の意味もある。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1558,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000751",
@@ -60206,7 +60531,10 @@
    "related": [
     "en:000004198|3|",
     "en:000000431|3|"
-   ]
+   ],
+   "vcu14_rank": 1559,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000754",
@@ -60423,7 +60751,10 @@
    "user_hint": "",
    "description": "友だちなどに、くだけた言いかたで呼びかけたり、注意をひいたりする。「ねえ、聞いて」のように使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1372,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000762",
@@ -60561,7 +60892,10 @@
    "user_hint": "",
    "description": "あるものが変わる、はじからはじまでの幅。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1560,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000767",
@@ -60668,7 +61002,10 @@
    "related": [
     "en:000000459|1|zh",
     "en:000003783|3|"
-   ]
+   ],
+   "vcu14_rank": 1360,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000000771",
@@ -60729,7 +61066,10 @@
     "en:000000974|3|",
     "en:000001058|3|",
     "en:000000605|3|"
-   ]
+   ],
+   "vcu14_rank": 1561,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000773",
@@ -60774,7 +61114,10 @@
     "en:000004441|3|",
     "en:000002480|3|",
     "en:000002214|3|"
-   ]
+   ],
+   "vcu14_rank": 1274,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000774",
@@ -60897,7 +61240,10 @@
     "en:000000697|1|en,zh",
     "en:000002076|2|ru",
     "en:000003496|3|"
-   ]
+   ],
+   "vcu14_rank": 1562,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000777",
@@ -60937,7 +61283,10 @@
     "en:000002892|2|ar",
     "en:000000328|3|",
     "en:000004194|3|"
-   ]
+   ],
+   "vcu14_rank": 1563,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000778",
@@ -61177,7 +61526,10 @@
     "en:000004499|3|",
     "en:000002553|3|",
     "en:000005256|3|"
-   ]
+   ],
+   "vcu14_rank": 1719,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000789",
@@ -61205,7 +61557,10 @@
     "en:000003866|2|",
     "en:000001859|3|",
     "en:000000139|3|"
-   ]
+   ],
+   "vcu14_rank": 1564,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000790",
@@ -61371,7 +61726,10 @@
     "en:000001562|1|en,ja,pt-BR",
     "en:000002701|1|en,hi,ru",
     "en:000002318|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1292,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000792",
@@ -61548,7 +61906,10 @@
     "en:000003951|3|",
     "en:000002749|3|",
     "en:000004426|3|"
-   ]
+   ],
+   "vcu14_rank": 1384,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000794",
@@ -61663,7 +62024,10 @@
     "en:000000321|1|pt-BR",
     "en:000000617|1|ja",
     "en:000000821|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1565,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000798",
@@ -61896,7 +62260,10 @@
     "en:000002207|1|",
     "en:000000807|1|it,zh",
     "en:000001372|2|"
-   ]
+   ],
+   "vcu14_rank": 1720,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000802",
@@ -62321,7 +62688,10 @@
    "antonyms": [],
    "related": [
     "en:000001853|3|"
-   ]
+   ],
+   "vcu14_rank": 1316,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000814",
@@ -62568,7 +62938,10 @@
     "en:000000094|2|",
     "en:000001958|3|",
     "en:000002749|3|"
-   ]
+   ],
+   "vcu14_rank": 1385,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000821",
@@ -62597,7 +62970,10 @@
     "en:000000321|1|es,fr,it,ja,pt-BR,ru,zh",
     "en:000001313|1|de,ja",
     "en:000000797|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1721,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000822",
@@ -62630,7 +63006,10 @@
     "en:000002173|3|",
     "en:000001883|3|",
     "en:000001153|3|"
-   ]
+   ],
+   "vcu14_rank": 1722,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000823",
@@ -62786,7 +63165,10 @@
    "related": [
     "en:000002000|3|",
     "en:000000629|3|"
-   ]
+   ],
+   "vcu14_rank": 1317,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000826",
@@ -62890,7 +63272,10 @@
     "en:000001240|3|",
     "en:000000260|3|",
     "en:000001982|3|"
-   ]
+   ],
+   "vcu14_rank": 1318,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000828",
@@ -63051,7 +63436,10 @@
     "en:000002157|3|",
     "en:000003939|3|",
     "en:000001917|3|"
-   ]
+   ],
+   "vcu14_rank": 1319,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000830",
@@ -63084,7 +63472,10 @@
    "related": [
     "en:000002054|1|de,es,fr,hi,it,pt-BR,ru,zh",
     "en:000001623|1|ru"
-   ]
+   ],
+   "vcu14_rank": 1282,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000832",
@@ -63338,7 +63729,10 @@
     "en:000000289|2|",
     "en:000001538|3|",
     "en:000001034|3|"
-   ]
+   ],
+   "vcu14_rank": 1386,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000838",
@@ -63392,7 +63786,10 @@
    "related": [
     "en:000003114|1|en",
     "en:000004246|1|pt-BR,zh"
-   ]
+   ],
+   "vcu14_rank": 1723,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000840",
@@ -63500,7 +63897,10 @@
     "en:000004278|3|",
     "en:000001554|3|",
     "en:000001208|3|"
-   ]
+   ],
+   "vcu14_rank": 1724,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000845",
@@ -63567,7 +63967,10 @@
    "related": [
     "en:000000420|1|",
     "en:000000231|3|"
-   ]
+   ],
+   "vcu14_rank": 1725,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000847",
@@ -63737,7 +64140,10 @@
     "en:000001660|2|",
     "en:000000961|3|hi",
     "en:000005156|3|"
-   ]
+   ],
+   "vcu14_rank": 1726,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000849",
@@ -63770,7 +64176,10 @@
     "en:000000356|3|",
     "en:000002124|3|",
     "en:000001211|3|"
-   ]
+   ],
+   "vcu14_rank": 1727,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000850",
@@ -64252,7 +64661,10 @@
     "en:000002946|1|hi,zh",
     "en:000000195|1|pt-BR",
     "en:000005209|2|"
-   ]
+   ],
+   "vcu14_rank": 1728,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000860",
@@ -64283,7 +64695,10 @@
     "en:000000133|1|ja",
     "en:000000707|3|",
     "en:000003951|3|"
-   ]
+   ],
+   "vcu14_rank": 1729,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000861",
@@ -64518,7 +64933,10 @@
     "en:000000383|1|ja",
     "en:000000286|3|",
     "en:000000905|3|"
-   ]
+   ],
+   "vcu14_rank": 1730,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000869",
@@ -64587,7 +65005,10 @@
     "en:000002575|3|",
     "en:000002176|3|",
     "en:000002278|3|"
-   ]
+   ],
+   "vcu14_rank": 1731,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000870",
@@ -64940,7 +65361,10 @@
    "antonyms": [],
    "related": [
     "en:000000208|1|pt-BR,zh"
-   ]
+   ],
+   "vcu14_rank": 1732,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000876",
@@ -65018,7 +65442,10 @@
    "related": [
     "en:000004413|1|",
     "en:000001943|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1733,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000880",
@@ -65117,7 +65544,10 @@
    "related": [
     "en:000001105|1|",
     "en:000001491|3|"
-   ]
+   ],
+   "vcu14_rank": 1734,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000884",
@@ -65220,7 +65650,10 @@
    "antonyms": [],
    "related": [
     "en:000001622|1|ja,ko,zh"
-   ]
+   ],
+   "vcu14_rank": 1735,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000889",
@@ -65256,7 +65689,10 @@
     "en:000000717|1|zh",
     "en:000001471|1|en",
     "en:000002520|3|"
-   ]
+   ],
+   "vcu14_rank": 1387,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000890",
@@ -65548,7 +65984,10 @@
    "related": [
     "en:000002884|1|ar,hi,pt-BR,zh",
     "en:000001583|1|de,ru,zh"
-   ]
+   ],
+   "vcu14_rank": 1320,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000897",
@@ -65927,7 +66366,10 @@
    "description": "店などで、客をていねいによぶ言い方。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "core_status": null
+   "core_status": null,
+   "vcu14_rank": 1566,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000905",
@@ -65964,7 +66406,10 @@
     "en:000001698|3|",
     "en:000001167|3|",
     "en:000000867|3|"
-   ]
+   ],
+   "vcu14_rank": 1293,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000906",
@@ -65988,7 +66433,10 @@
    "user_hint": "",
    "description": "〜の方向へ。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1567,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000909",
@@ -66010,7 +66458,10 @@
    "user_hint": "",
    "description": "中に入ったり使ったりするための権利や方法。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1568,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000911",
@@ -66036,7 +66487,10 @@
    "related": [
     "en:000001590|1|ar,fr,hi,it,pt-BR,ru,zh",
     "en:000001599|1|ru,zh"
-   ]
+   ],
+   "vcu14_rank": 1569,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000912",
@@ -66133,7 +66587,10 @@
    "user_hint": "",
    "description": "表面から、下のほうまで遠く続いている。「深い海」のように使い、気持ちや考えが深いときにも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1262,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000917",
@@ -66390,7 +66847,10 @@
    "antonyms": [],
    "related": [
     "en:000002304|3|"
-   ]
+   ],
+   "vcu14_rank": 1570,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000924",
@@ -66995,7 +67455,10 @@
     "en:000004436|3|",
     "en:000000736|3|",
     "en:000000283|3|"
-   ]
+   ],
+   "vcu14_rank": 1263,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000936",
@@ -67021,7 +67484,10 @@
     "en:000002969|1|pt-BR",
     "en:000000314|1|zh",
     "en:000000209|3|"
-   ]
+   ],
+   "vcu14_rank": 1571,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000940",
@@ -67208,7 +67674,10 @@
     "en:000004455|3|",
     "en:000003229|3|",
     "en:000003917|3|"
-   ]
+   ],
+   "vcu14_rank": 1572,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000948",
@@ -67478,7 +67947,10 @@
     "en:000000676|2|",
     "en:000002989|2|",
     "en:000003875|3|"
-   ]
+   ],
+   "vcu14_rank": 1275,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000000957",
@@ -67500,7 +67972,10 @@
    "user_hint": "",
    "description": "「エトセトラ」の略。ほかにも同じようなものがあることを示す。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1573,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000959",
@@ -67863,7 +68338,10 @@
     "en:000000663|1|de,en,es,fr,hi,ko,pt-BR,ru",
     "en:000001878|1|",
     "en:000002815|3|zh"
-   ]
+   ],
+   "vcu14_rank": 1574,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000970",
@@ -68158,7 +68636,10 @@
     "en:000000605|3|",
     "en:000000149|3|",
     "en:000001810|3|"
-   ]
+   ],
+   "vcu14_rank": 1575,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000975",
@@ -68188,7 +68669,10 @@
     "en:000001022|1|en,pt-BR",
     "en:000001323|1|",
     "en:000002378|1|de,en"
-   ]
+   ],
+   "vcu14_rank": 1576,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000976",
@@ -68372,7 +68856,10 @@
    "related": [
     "en:000000533|2|",
     "en:000004386|3|"
-   ]
+   ],
+   "vcu14_rank": 1294,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000979",
@@ -68406,7 +68893,10 @@
     "en:000003646|2|",
     "en:000002115|2|ar",
     "en:000002061|3|"
-   ]
+   ],
+   "vcu14_rank": 1295,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000980",
@@ -68720,7 +69210,10 @@
     "en:000000085|1|en,hi,ja,pt-BR",
     "en:000001697|1|en,ja,pt-BR",
     "en:000001784|2|"
-   ]
+   ],
+   "vcu14_rank": 1577,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000000983",
@@ -68759,7 +69252,10 @@
     "en:000000657|1|en,ja,ko,pt-BR",
     "en:000001239|1|en,hi,ja,pt-BR,zh",
     "en:000002471|3|en,hi,zh"
-   ]
+   ],
+   "vcu14_rank": 1296,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000984",
@@ -69035,7 +69531,10 @@
    "antonyms": [
     "en:000000320",
     "en:000001811"
-   ]
+   ],
+   "vcu14_rank": 1297,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000000994",
@@ -69289,7 +69788,10 @@
    "user_hint": "",
    "description": "ある場所を通って。ある手段を使って。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1578,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001004",
@@ -69523,7 +70025,10 @@
     "en:000002001|3|",
     "en:000000423|3|",
     "en:000000775|3|"
-   ]
+   ],
+   "vcu14_rank": 1298,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001009",
@@ -69666,7 +70171,10 @@
     "en:000002896|1|en,zh",
     "en:000000406|1|hi,pt-BR",
     "en:000000565|2|"
-   ]
+   ],
+   "vcu14_rank": 1579,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001011",
@@ -69702,7 +70210,10 @@
     "en:000000736|3|",
     "en:000000462|3|",
     "en:000002862|3|"
-   ]
+   ],
+   "vcu14_rank": 1388,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001012",
@@ -69754,7 +70265,10 @@
     "en:000004394|3|",
     "en:000002021|3|",
     "en:000001275|3|"
-   ]
+   ],
+   "vcu14_rank": 1580,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001014",
@@ -69816,7 +70330,10 @@
    "related": [
     "en:000002942|1|ar,de,ru,zh",
     "en:000000712|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1361,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001016",
@@ -69876,7 +70393,10 @@
    "user_hint": "",
    "description": "2倍の。ふたり用の。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1581,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001018",
@@ -70123,7 +70643,10 @@
     "en:000000680|1|pt-BR",
     "en:000002523|1|",
     "en:000002378|1|ar,en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1389,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001024",
@@ -70152,7 +70675,10 @@
    "user_hint": "",
    "description": "ある場所に住む人の数。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1276,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000001025",
@@ -70218,7 +70744,10 @@
    "antonyms": [],
    "related": [
     "en:000001886|1|ko,ru,zh"
-   ]
+   ],
+   "vcu14_rank": 1582,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001027",
@@ -70250,7 +70779,10 @@
    "antonyms": [],
    "related": [
     "en:000001669|2|"
-   ]
+   ],
+   "vcu14_rank": 1264,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000001028",
@@ -70281,7 +70813,10 @@
     "en:000004278|3|",
     "en:000000843|3|",
     "en:000002021|3|"
-   ]
+   ],
+   "vcu14_rank": 1583,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001029",
@@ -70613,7 +71148,10 @@
    "user_hint": "",
    "description": "中に入っているもの。ネットの動画や投稿の意味もある。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1584,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001040",
@@ -70794,7 +71332,10 @@
    "user_hint": "",
    "description": "よくないことがあっても。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1585,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001044",
@@ -70823,7 +71364,10 @@
    ],
    "related": [
     "en:000000435|3|en,hi,ja,ko,zh"
-   ]
+   ],
+   "vcu14_rank": 1586,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001045",
@@ -70941,7 +71485,10 @@
     "en:000000773|3|en,hi",
     "en:000002644|3|",
     "en:000002655|3|"
-   ]
+   ],
+   "vcu14_rank": 1587,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001046",
@@ -71285,7 +71832,10 @@
     "en:000002673|1|zh",
     "en:000004257|1|en",
     "en:000001596|1|en"
-   ]
+   ],
+   "vcu14_rank": 1588,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001055",
@@ -71500,7 +72050,10 @@
    "related": [
     "en:000000314|1|en,ja,pt-BR,zh",
     "en:000002466|2|de,hi"
-   ]
+   ],
+   "vcu14_rank": 1299,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001063",
@@ -71538,7 +72091,10 @@
     "en:000000155|1|ar,en,ja,zh",
     "en:000002806|1|ja,zh",
     "en:000003692|2|"
-   ]
+   ],
+   "vcu14_rank": 1300,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001064",
@@ -71568,7 +72124,10 @@
     "en:000000404|3|",
     "en:000000165|3|",
     "en:000000149|3|"
-   ]
+   ],
+   "vcu14_rank": 1589,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001065",
@@ -71850,7 +72409,10 @@
     "en:000000419|3|",
     "en:000002601|3|",
     "en:000000423|3|"
-   ]
+   ],
+   "vcu14_rank": 1590,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001068",
@@ -72132,7 +72694,10 @@
    ],
    "related": [
     "en:000003900|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1591,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001076",
@@ -72238,7 +72803,10 @@
     "en:000001321|1|ar,en,ja,ko,pt-BR,ru,zh",
     "en:000002217|1|ar,de,ko,ru,zh",
     "en:000004664|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1592,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001079",
@@ -72533,7 +73101,10 @@
    "user_hint": "",
    "description": "植物や動物など、人がつくったのではない世界。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1301,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001093",
@@ -72605,7 +73176,10 @@
     "en:000000492|2|",
     "en:000000857|3|",
     "en:000001754|3|"
-   ]
+   ],
+   "vcu14_rank": 1265,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score9"
   },
   {
    "id": "ja:en:000001094",
@@ -74271,7 +74845,10 @@
    "related": [
     "en:000002779|1|de,en,fr,ja,pt-BR,zh",
     "en:000000385|1|de,it,ja,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1302,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001144",
@@ -75176,7 +75753,10 @@
     "en:000001025|3|",
     "en:000002749|3|",
     "en:000000521|3|"
-   ]
+   ],
+   "vcu14_rank": 1303,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001168",
@@ -75385,7 +75965,10 @@
    "antonyms": [],
    "related": [
     "en:000001384|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1327,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001176",
@@ -75537,7 +76120,10 @@
     "en:000002621|1|de,es,fr,ko,ru,zh",
     "en:000004482|1|",
     "en:000000320|1|ja,ko"
-   ]
+   ],
+   "vcu14_rank": 1328,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001181",
@@ -76062,7 +76648,10 @@
    "user_hint": "",
    "description": "その道を仕事にしている人。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1329,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001199",
@@ -76205,7 +76794,10 @@
    "antonyms": [],
    "related": [
     "en:000002976|1|it,ja,ko,pt-BR,ru,zh"
-   ]
+   ],
+   "vcu14_rank": 1284,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001201",
@@ -77919,7 +78511,10 @@
     "en:000004092|1|ja,pt-BR",
     "en:000001665|1|ja",
     "en:000002221|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1330,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001250",
@@ -78298,7 +78893,10 @@
    "antonyms": [],
    "related": [
     "en:000000387|2|"
-   ]
+   ],
+   "vcu14_rank": 1331,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001259",
@@ -78517,7 +79115,10 @@
    "related": [
     "en:000003565|2|",
     "en:000003564|2|"
-   ]
+   ],
+   "vcu14_rank": 1321,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001264",
@@ -78629,7 +79230,10 @@
     "en:000002785|1|fr,ja,ko,pt-BR",
     "en:000002665|2|ru",
     "en:000002737|2|"
-   ]
+   ],
+   "vcu14_rank": 1304,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001268",
@@ -79035,7 +79639,10 @@
    "antonyms": [],
    "related": [
     "en:000001550|1|fr,hi,it,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1305,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001280",
@@ -80415,7 +81022,10 @@
     "en:000000392|3|",
     "en:000005222|3|",
     "en:000003405|3|"
-   ]
+   ],
+   "vcu14_rank": 1332,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001320",
@@ -80838,7 +81448,10 @@
    "related": [
     "en:000001427|2|",
     "en:000000453|3|"
-   ]
+   ],
+   "vcu14_rank": 1333,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001328",
@@ -81556,7 +82169,10 @@
    "user_hint": "",
    "description": "ある活動に必要な道具や機械。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1334,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001359",
@@ -81783,7 +82399,10 @@
     "en:000000419|2|",
     "en:000001584|3|",
     "en:000002701|3|"
-   ]
+   ],
+   "vcu14_rank": 1335,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001372",
@@ -82153,7 +82772,10 @@
     "en:000001665|1|en,pt-BR,zh",
     "en:000000273|2|",
     "en:000002487|3|"
-   ]
+   ],
+   "vcu14_rank": 1336,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001382",
@@ -82394,7 +83016,10 @@
     "en:000002011|3|",
     "en:000000903|3|",
     "en:000003736|3|"
-   ]
+   ],
+   "vcu14_rank": 1306,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001387",
@@ -82460,7 +83085,10 @@
     "en:000002191|3|",
     "en:000000494|3|",
     "en:000000231|3|"
-   ]
+   ],
+   "vcu14_rank": 1307,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001389",
@@ -82492,7 +83120,10 @@
    "antonyms": [],
    "related": [
     "en:000003816|3|"
-   ]
+   ],
+   "vcu14_rank": 1337,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001390",
@@ -82766,7 +83397,10 @@
    "related": [
     "en:000000675|1|ar,de,es,fr,it,pt-BR,ru",
     "en:000002898|3|"
-   ]
+   ],
+   "vcu14_rank": 1308,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001400",
@@ -83232,7 +83866,10 @@
    "antonyms": [],
    "related": [
     "en:000004170|1|ja,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1338,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001416",
@@ -83927,7 +84564,10 @@
     "en:000000145|1|",
     "en:000000631|1|zh",
     "en:000001538|3|"
-   ]
+   ],
+   "vcu14_rank": 1339,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001441",
@@ -84888,7 +85528,10 @@
    "related": [
     "en:000001065|3|",
     "en:000002256|3|"
-   ]
+   ],
+   "vcu14_rank": 1285,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001470",
@@ -85469,7 +86112,10 @@
    "antonyms": [],
    "related": [
     "en:000002802|1|ar,de,es,fr,hi,it,ko,pt-BR,ru"
-   ]
+   ],
+   "vcu14_rank": 1340,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001490",
@@ -85942,7 +86588,10 @@
    "related": [
     "en:000000491|2|",
     "en:000003231|3|"
-   ]
+   ],
+   "vcu14_rank": 1593,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001510",
@@ -87016,7 +87665,10 @@
     "en:000000775|3|",
     "en:000003865|3|",
     "en:000001440|3|"
-   ]
+   ],
+   "vcu14_rank": 1309,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001539",
@@ -87217,7 +87869,10 @@
    ],
    "related": [
     "en:000001821|2|"
-   ]
+   ],
+   "vcu14_rank": 1341,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001545",
@@ -87509,7 +88164,10 @@
     "en:000000671|2|ar",
     "en:000001167|3|es",
     "en:000000713|3|"
-   ]
+   ],
+   "vcu14_rank": 1342,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001557",
@@ -87542,7 +88200,10 @@
    "related": [
     "en:000000497|2|",
     "en:000004433|3|"
-   ]
+   ],
+   "vcu14_rank": 1343,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001558",
@@ -87790,7 +88451,10 @@
    "user_hint": "",
    "description": "物の大事な部分や持ち味。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1344,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001564",
@@ -89586,7 +90250,10 @@
    "user_hint": "",
    "description": "大きくひらく。「布を広げる」。多くの場所に行きわたる意味にも使う：「うわさが広がる」。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1594,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001615",
@@ -90187,7 +90854,10 @@
     "en:000000531|1|en",
     "en:000004470|1|ja,zh",
     "en:000002926|2|ar"
-   ]
+   ],
+   "vcu14_rank": 1345,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001630",
@@ -91475,7 +92145,10 @@
     "en:000003418|2|",
     "en:000001561|3|",
     "en:000002697|3|"
-   ]
+   ],
+   "vcu14_rank": 1346,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001669",
@@ -92353,7 +93026,10 @@
     "en:000005156|3|",
     "en:000000905|3|",
     "en:000000448|3|"
-   ]
+   ],
+   "vcu14_rank": 1347,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001699",
@@ -92736,7 +93412,10 @@
    "related": [
     "en:000000416|1|ar,de,en,es,fr,hi,it,ja,ko,pt-BR,ru,zh",
     "en:000004519|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1286,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001706",
@@ -93151,7 +93830,10 @@
    "antonyms": [],
    "related": [
     "en:000001832|2|hi,ru"
-   ]
+   ],
+   "vcu14_rank": 1310,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001727",
@@ -93184,7 +93866,10 @@
    "related": [
     "en:000000112|1|ar,de,en,es,fr,hi,it,ko,pt-BR,ru",
     "en:000002635|2|de,fr"
-   ]
+   ],
+   "vcu14_rank": 1348,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001728",
@@ -93678,7 +94363,10 @@
    ],
    "related": [
     "en:000002278|1|es,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1311,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001737",
@@ -94282,7 +94970,10 @@
     "en:000003121|1|",
     "en:000001497|1|ko,zh",
     "en:000004610|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1349,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001757",
@@ -95675,7 +96366,10 @@
     "en:000002287|3|",
     "en:000002672|3|",
     "en:000002754|3|"
-   ]
+   ],
+   "vcu14_rank": 1350,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001800",
@@ -95808,7 +96502,10 @@
     "en:000001609|1|en,pt-BR",
     "en:000001309|1|en,pt-BR",
     "en:000000177|1|ja"
-   ]
+   ],
+   "vcu14_rank": 1312,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score8"
   },
   {
    "id": "ja:en:000001801",
@@ -96008,7 +96705,10 @@
    "related": [
     "en:000002722|1|en,ja,pt-BR,zh",
     "en:000004673|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1351,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001804",
@@ -96775,7 +97475,10 @@
     "en:000005250|1|",
     "en:000003496|3|",
     "en:000000800|3|"
-   ]
+   ],
+   "vcu14_rank": 1352,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001823",
@@ -97024,7 +97727,10 @@
    "related": [
     "en:000001726|2|hi,ru",
     "en:000002453|2|hi"
-   ]
+   ],
+   "vcu14_rank": 1353,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001838",
@@ -97085,7 +97791,10 @@
    "user_hint": "",
    "description": "調べるときに見る元の資料。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1595,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001840",
@@ -97120,7 +97829,10 @@
     "en:000004155|2|",
     "en:000003870|2|",
     "en:000003872|3|"
-   ]
+   ],
+   "vcu14_rank": 1596,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001842",
@@ -97348,7 +98060,10 @@
     "en:000004139|1|ja",
     "en:000002011|2|",
     "en:000000903|2|"
-   ]
+   ],
+   "vcu14_rank": 1597,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001853",
@@ -97976,7 +98691,10 @@
    "user_hint": "",
    "description": "船がとまる場所。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1354,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001877",
@@ -98009,7 +98727,10 @@
    "antonyms": [],
    "related": [
     "en:000002691|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1598,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001878",
@@ -99443,7 +100164,10 @@
    "related": [
     "en:000001465|3|",
     "en:000002355|3|"
-   ]
+   ],
+   "vcu14_rank": 1599,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001924",
@@ -100070,7 +100794,10 @@
     "en:000002681|1|pt-BR",
     "en:000001828|2|",
     "en:000002905|3|"
-   ]
+   ],
+   "vcu14_rank": 1322,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001943",
@@ -100334,7 +101061,10 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000002033"
-   ]
+   ],
+   "vcu14_rank": 1323,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000001953",
@@ -100366,7 +101096,10 @@
    "antonyms": [],
    "related": [
     "en:000003817|3|"
-   ]
+   ],
+   "vcu14_rank": 1600,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001955",
@@ -100435,7 +101168,10 @@
    "antonyms": [],
    "related": [
     "en:000001801|1|hi,zh"
-   ]
+   ],
+   "vcu14_rank": 1601,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001958",
@@ -101717,7 +102453,10 @@
    "user_hint": "",
    "description": "ふたつの国を分ける線。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1602,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001993",
@@ -101774,7 +102513,10 @@
    "user_hint": "",
    "description": "相手にするよう言いつける言葉。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1603,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000001995",
@@ -101890,7 +102632,10 @@
     "en:000000814|3|",
     "en:000000824|3|",
     "en:000002621|3|"
-   ]
+   ],
+   "vcu14_rank": 1604,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002001",
@@ -102668,7 +103413,10 @@
    ],
    "related": [
     "en:000002570|3|"
-   ]
+   ],
+   "vcu14_rank": 1324,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002035",
@@ -103262,7 +104010,10 @@
     "en:000000387|1|pt-BR",
     "en:000001318|3|",
     "en:000000534|3|"
-   ]
+   ],
+   "vcu14_rank": 1605,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002054",
@@ -103923,7 +104674,10 @@
    "antonyms": [],
    "related": [
     "en:000002368|2|es,ru"
-   ]
+   ],
+   "vcu14_rank": 1606,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002075",
@@ -104360,7 +105114,10 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000004172"
-   ]
+   ],
+   "vcu14_rank": 1325,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002093",
@@ -104750,7 +105507,10 @@
    "antonyms": [],
    "related": [
     "en:000000979|2|ar"
-   ]
+   ],
+   "vcu14_rank": 1355,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002116",
@@ -105101,7 +105861,10 @@
     "en:000000323|1|es,fr,pt-BR",
     "en:000000509|1|ja",
     "en:000000278|2|de,hi,it"
-   ]
+   ],
+   "vcu14_rank": 1356,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002124",
@@ -106128,7 +106891,10 @@
    "user_hint": "",
    "description": "物にあいた、からっぽのくぼみやあな。「穴を掘る」のように使い、服や靴にあく穴にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1390,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002169",
@@ -107356,7 +108122,10 @@
    "user_hint": "",
    "description": "金属の輪をつなげた物。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1607,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002206",
@@ -108942,7 +109711,10 @@
    "user_hint": "",
    "description": "場所や危険から逃れる。「脱獄する」。気づかれずにすむ意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1357,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002254",
@@ -109784,7 +110556,10 @@
    "related": [
     "en:000001685|1|en,ru",
     "en:000001738|3|es"
-   ]
+   ],
+   "vcu14_rank": 1608,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002280",
@@ -111147,7 +111922,10 @@
     "en:000000690|3|",
     "en:000001031|3|",
     "en:000001297|3|"
-   ]
+   ],
+   "vcu14_rank": 1609,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002334",
@@ -111567,7 +112345,10 @@
     "en:000000891|2|",
     "en:000003681|2|",
     "en:000003679|3|"
-   ]
+   ],
+   "vcu14_rank": 1358,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score7"
   },
   {
    "id": "ja:en:000002357",
@@ -111821,7 +112602,10 @@
    "antonyms": [],
    "related": [
     "en:000001977|1|ar,hi,ko,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1610,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002368",
@@ -113368,7 +114152,10 @@
     "en:000001700|1|ja",
     "en:000000722|1|en",
     "en:000000094|2|"
-   ]
+   ],
+   "vcu14_rank": 1611,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002425",
@@ -114860,7 +115647,10 @@
    "user_hint": "",
    "description": "口から息を出す。「ろうそくを吹き消す」。風が吹く意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1612,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002478",
@@ -115244,7 +116034,10 @@
     "en:000002550|3|",
     "en:000002157|3|",
     "en:000001381|3|"
-   ]
+   ],
+   "vcu14_rank": 1391,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002489",
@@ -116601,7 +117394,10 @@
    "antonyms": [],
    "related": [
     "en:000001004|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1613,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002549",
@@ -118333,7 +119129,10 @@
    "antonyms": [],
    "related": [
     "en:000000497|1|de,en,it,ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1614,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002605",
@@ -120101,7 +120900,10 @@
    "related": [
     "en:000002112|1|ar,de,en,hi",
     "en:000003550|1|en"
-   ]
+   ],
+   "vcu14_rank": 1392,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002665",
@@ -121247,7 +122049,10 @@
    "related": [
     "en:000003989|1|en,ja,pt-BR,zh",
     "en:000001339|1|en,es"
-   ]
+   ],
+   "vcu14_rank": 1615,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002695",
@@ -121772,7 +122577,10 @@
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000003863"
-   ]
+   ],
+   "vcu14_rank": 1616,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002715",
@@ -125136,7 +125944,10 @@
    ],
    "related": [
     "en:000000454|1|ar,de,en,es,fr,ja,pt-BR,ru"
-   ]
+   ],
+   "vcu14_rank": 1617,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000002841",
@@ -134342,7 +135153,10 @@
     "en:000003865|3|",
     "en:000000115|3|",
     "en:000001132|3|"
-   ]
+   ],
+   "vcu14_rank": 1393,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003194",
@@ -134377,7 +135191,10 @@
     "en:000002810|3|",
     "en:000000431|3|",
     "en:000001986|3|"
-   ]
+   ],
+   "vcu14_rank": 1394,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003195",
@@ -134491,7 +135308,10 @@
    "user_hint": "",
    "description": "〜かもしれない。「雨が降るかもしれない」。許可の意味にも使う。",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1618,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003200",
@@ -134530,7 +135350,10 @@
     "en:000001479|3|",
     "en:000000793|3|",
     "en:000003866|3|"
-   ]
+   ],
+   "vcu14_rank": 1395,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003202",
@@ -137005,7 +137828,10 @@
     "en:000003349|2|",
     "en:000003358|2|",
     "en:000003355|3|"
-   ]
+   ],
+   "vcu14_rank": 1396,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003208",
@@ -137036,7 +137862,10 @@
     "en:000004345|2|",
     "en:000002218|2|",
     "en:000001187|3|"
-   ]
+   ],
+   "vcu14_rank": 1397,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003209",
@@ -137065,7 +137894,10 @@
     "en:000003230|2|",
     "en:000000398|2|",
     "en:000004123|3|"
-   ]
+   ],
+   "vcu14_rank": 1398,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003210",
@@ -137122,7 +137954,10 @@
     "en:000002185|3|",
     "en:000001757|3|",
     "en:000001587|3|"
-   ]
+   ],
+   "vcu14_rank": 1399,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003212",
@@ -137154,7 +137989,10 @@
     "en:000003288|3|",
     "en:000004602|3|",
     "en:000001587|3|"
-   ]
+   ],
+   "vcu14_rank": 1400,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003213",
@@ -137178,7 +138016,10 @@
    "antonyms": [],
    "related": [
     "en:000001566|1|pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1401,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003214",
@@ -137202,7 +138043,10 @@
    "antonyms": [],
    "related": [
     "en:000003588|2|"
-   ]
+   ],
+   "vcu14_rank": 1402,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003215",
@@ -137345,7 +138189,10 @@
     "en:000003187|2|",
     "en:000004687|3|",
     "en:000004525|3|"
-   ]
+   ],
+   "vcu14_rank": 1403,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003219",
@@ -137434,7 +138281,10 @@
    "antonyms": [
     "en:000001907",
     "en:000000206"
-   ]
+   ],
+   "vcu14_rank": 1404,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003222",
@@ -137467,7 +138317,10 @@
     "en:000003364|3|",
     "en:000002781|3|",
     "en:000004382|3|"
-   ]
+   ],
+   "vcu14_rank": 1405,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003223",
@@ -137497,7 +138350,10 @@
     "en:000000361|2|",
     "en:000004592|3|",
     "en:000003245|3|"
-   ]
+   ],
+   "vcu14_rank": 1406,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003224",
@@ -137518,7 +138374,10 @@
    "description": "赤ちゃんが落ち着くように、くわえる、ゴムの道具。「おしゃぶりをくわえる」のように使う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1407,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003225",
@@ -137541,7 +138400,10 @@
    "description": "赤ちゃんが、はく、排せつ物を吸いとる布や紙。「おむつを替える」のように使う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1408,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003226",
@@ -137796,7 +138658,10 @@
    "description": "つかまえようと、人や動物のあとを走ってついていく。「ねこを追いかける」のように使い、夢や目標を追う意味でも使う。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1409,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003233",
@@ -137856,7 +138721,10 @@
     "en:000003148|3|",
     "en:000004332|3|",
     "en:000004577|3|"
-   ]
+   ],
+   "vcu14_rank": 1410,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003235",
@@ -137885,7 +138753,10 @@
     "en:000003391|2|",
     "en:000003390|2|",
     "en:000003388|3|"
-   ]
+   ],
+   "vcu14_rank": 1411,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003236",
@@ -137998,7 +138869,10 @@
    "level": "A1",
    "antonyms": [
     "en:000000812"
-   ]
+   ],
+   "vcu14_rank": 1619,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003237",
@@ -138114,7 +138988,10 @@
    "antonyms": [],
    "related": [
     "en:000003456|2|"
-   ]
+   ],
+   "vcu14_rank": 1412,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003238",
@@ -138150,7 +139027,10 @@
     "en:000001895|3|",
     "en:000003191|3|",
     "en:000003278|3|"
-   ]
+   ],
+   "vcu14_rank": 1413,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003240",
@@ -138204,7 +139084,10 @@
     "en:000002983|3|",
     "en:000004202|3|",
     "en:000003161|3|"
-   ]
+   ],
+   "vcu14_rank": 1414,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003242",
@@ -138232,7 +139115,10 @@
     "en:000004328|2|",
     "en:000002293|3|",
     "en:000004550|3|"
-   ]
+   ],
+   "vcu14_rank": 1415,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003243",
@@ -138256,7 +139142,10 @@
    "antonyms": [],
    "related": [
     "en:000003481|3|"
-   ]
+   ],
+   "vcu14_rank": 1416,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003244",
@@ -138286,7 +139175,10 @@
     "en:000004592|3|",
     "en:000004544|3|",
     "en:000002319|3|"
-   ]
+   ],
+   "vcu14_rank": 1417,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003245",
@@ -138313,7 +139205,10 @@
     "en:000003223|3|",
     "en:000004590|3|",
     "en:000002913|3|"
-   ]
+   ],
+   "vcu14_rank": 1620,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003246",
@@ -138337,7 +139232,10 @@
    "antonyms": [],
    "related": [
     "en:000004555|2|"
-   ]
+   ],
+   "vcu14_rank": 1418,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003247",
@@ -138365,7 +139263,10 @@
     "en:000004559|3|",
     "en:000004373|3|",
     "en:000000864|3|"
-   ]
+   ],
+   "vcu14_rank": 1419,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003248",
@@ -138386,7 +139287,10 @@
    "description": "二列の歯をかみ合わせてとめる留め具。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1621,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003249",
@@ -138407,7 +139311,10 @@
    "description": "雨のあと、地面にたまった小さな水。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1420,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003250",
@@ -138437,7 +139344,10 @@
     "en:000001850|3|",
     "en:000002177|3|",
     "en:000002319|3|"
-   ]
+   ],
+   "vcu14_rank": 1421,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003251",
@@ -138548,7 +139458,10 @@
    "description": "急に鼻から息を勢いよく出す。「くしゃみが出る」。かぜやアレルギーのときによく起こる。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1422,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003252",
@@ -138569,7 +139482,10 @@
    "description": "くつも靴下もはいていない。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1423,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003253",
@@ -138592,7 +139508,10 @@
    "description": "食べるときに使う、二本の細い棒。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1424,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003254",
@@ -138616,7 +139535,10 @@
    "antonyms": [],
    "related": [
     "en:000003255|3|"
-   ]
+   ],
+   "vcu14_rank": 1425,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003255",
@@ -138666,7 +139588,10 @@
    "description": "くつをむすぶためのひも。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1426,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003257",
@@ -138690,7 +139615,10 @@
    "antonyms": [],
    "related": [
     "en:000003150|3|"
-   ]
+   ],
+   "vcu14_rank": 1622,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003258",
@@ -138737,7 +139665,10 @@
    "antonyms": [],
    "related": [
     "en:000002605|2|"
-   ]
+   ],
+   "vcu14_rank": 1623,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003260",
@@ -138853,7 +139784,10 @@
    ],
    "related": [
     "en:000000517|2|"
-   ]
+   ],
+   "vcu14_rank": 1624,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003261",
@@ -138966,7 +139900,10 @@
    "level": "A1",
    "antonyms": [
     "en:000003260"
-   ]
+   ],
+   "vcu14_rank": 1625,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003262",
@@ -139008,7 +139945,10 @@
    "description": "移動の途中で、ほかの電車やバスに乗りうつること。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1626,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003264",
@@ -139360,7 +140300,10 @@
     "en:000004318|2|",
     "en:000003534|2|",
     "en:000003767|2|"
-   ]
+   ],
+   "vcu14_rank": 1427,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003275",
@@ -139384,7 +140327,10 @@
    "antonyms": [],
    "related": [
     "en:000004584|1|ja,pt-BR,zh"
-   ]
+   ],
+   "vcu14_rank": 1428,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003276",
@@ -139418,7 +140364,10 @@
     "en:000003766|3|",
     "en:000002793|3|",
     "en:000003191|3|"
-   ]
+   ],
+   "vcu14_rank": 1627,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003277",
@@ -139478,7 +140427,10 @@
     "en:000004072|3|",
     "en:000001895|3|",
     "en:000003238|3|"
-   ]
+   ],
+   "vcu14_rank": 1429,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003279",
@@ -139505,7 +140457,10 @@
    "related": [
     "en:000004072|1|ja,zh",
     "en:000003280|3|"
-   ]
+   ],
+   "vcu14_rank": 1628,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003280",
@@ -139531,7 +140486,10 @@
     "en:000004072|2|",
     "en:000003279|3|",
     "en:000004071|3|"
-   ]
+   ],
+   "vcu14_rank": 1629,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003281",
@@ -139559,7 +140517,10 @@
     "en:000004603|3|",
     "en:000001948|3|",
     "en:000003498|3|"
-   ]
+   ],
+   "vcu14_rank": 1430,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003282",
@@ -139586,7 +140547,10 @@
     "en:000003283|3|",
     "en:000004605|3|",
     "en:000003300|3|"
-   ]
+   ],
+   "vcu14_rank": 1431,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003283",
@@ -139615,7 +140579,10 @@
     "en:000003284|3|",
     "en:000004074|3|",
     "en:000003296|3|"
-   ]
+   ],
+   "vcu14_rank": 1432,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003284",
@@ -139641,7 +140608,10 @@
     "en:000003283|3|",
     "en:000004074|3|",
     "en:000003212|3|"
-   ]
+   ],
+   "vcu14_rank": 1433,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003285",
@@ -139666,7 +140636,10 @@
    "related": [
     "en:000003286|2|",
     "en:000003283|2|"
-   ]
+   ],
+   "vcu14_rank": 1434,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003286",
@@ -139690,7 +140663,10 @@
    "antonyms": [],
    "related": [
     "en:000003285|2|"
-   ]
+   ],
+   "vcu14_rank": 1435,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003287",
@@ -139720,7 +140696,10 @@
     "en:000001587|3|",
     "en:000003288|3|",
     "en:000003289|3|"
-   ]
+   ],
+   "vcu14_rank": 1436,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003288",
@@ -139749,7 +140728,10 @@
     "en:000003212|3|",
     "en:000003287|3|",
     "en:000004604|3|"
-   ]
+   ],
+   "vcu14_rank": 1437,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003289",
@@ -139778,7 +140760,10 @@
     "en:000002290|3|",
     "en:000002666|3|",
     "en:000003287|3|"
-   ]
+   ],
+   "vcu14_rank": 1438,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003290",
@@ -139801,7 +140786,10 @@
    "level": "A2",
    "antonyms": [
     "en:000004546"
-   ]
+   ],
+   "vcu14_rank": 1439,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003291",
@@ -139825,7 +140813,10 @@
    "antonyms": [],
    "related": [
     "en:000003125|3|"
-   ]
+   ],
+   "vcu14_rank": 1440,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003292",
@@ -139851,7 +140842,10 @@
     "en:000003529|2|",
     "en:000003293|2|",
     "en:000004608|3|"
-   ]
+   ],
+   "vcu14_rank": 1441,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003293",
@@ -139876,7 +140870,10 @@
    "related": [
     "en:000003292|2|",
     "en:000004608|3|"
-   ]
+   ],
+   "vcu14_rank": 1442,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003294",
@@ -139900,7 +140897,10 @@
    "antonyms": [],
    "related": [
     "en:000004074|3|"
-   ]
+   ],
+   "vcu14_rank": 1443,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003295",
@@ -139925,7 +140925,10 @@
    "related": [
     "en:000004074|3|",
     "en:000003296|3|"
-   ]
+   ],
+   "vcu14_rank": 1444,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003296",
@@ -139956,7 +140959,10 @@
     "en:000003302|3|",
     "en:000003299|3|",
     "en:000002290|3|"
-   ]
+   ],
+   "vcu14_rank": 1445,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003297",
@@ -139980,7 +140986,10 @@
    "antonyms": [],
    "related": [
     "en:000004605|3|"
-   ]
+   ],
+   "vcu14_rank": 1446,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003298",
@@ -140006,7 +141015,10 @@
     "en:000003299|2|",
     "en:000003300|2|",
     "en:000003296|3|"
-   ]
+   ],
+   "vcu14_rank": 1447,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003299",
@@ -140032,7 +141044,10 @@
     "en:000003298|2|",
     "en:000003300|2|",
     "en:000003296|3|"
-   ]
+   ],
+   "vcu14_rank": 1448,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003300",
@@ -140062,7 +141077,10 @@
     "en:000004102|3|",
     "en:000003296|3|",
     "en:000003282|3|"
-   ]
+   ],
+   "vcu14_rank": 1449,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003301",
@@ -140088,7 +141106,10 @@
     "en:000004571|2|",
     "en:000004606|3|",
     "en:000003300|3|"
-   ]
+   ],
+   "vcu14_rank": 1450,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003302",
@@ -140112,7 +141133,10 @@
    "antonyms": [],
    "related": [
     "en:000003296|3|"
-   ]
+   ],
+   "vcu14_rank": 1451,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003303",
@@ -140138,7 +141162,10 @@
    "antonyms": [],
    "related": [
     "en:000003304|3|"
-   ]
+   ],
+   "vcu14_rank": 1452,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003304",
@@ -140163,7 +141190,10 @@
    "related": [
     "en:000003303|3|",
     "en:000002194|3|"
-   ]
+   ],
+   "vcu14_rank": 1630,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003305",
@@ -140188,7 +141218,10 @@
    "related": [
     "en:000000736|3|",
     "en:000003308|3|"
-   ]
+   ],
+   "vcu14_rank": 1453,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003306",
@@ -140214,7 +141247,10 @@
     "en:000004543|2|",
     "en:000001229|3|",
     "en:000003725|3|"
-   ]
+   ],
+   "vcu14_rank": 1454,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003307",
@@ -140243,7 +141279,10 @@
    "related": [
     "en:000004075|1|",
     "en:000000935|3|"
-   ]
+   ],
+   "vcu14_rank": 1455,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003308",
@@ -140276,7 +141315,10 @@
     "en:000000746|3|",
     "en:000001264|3|",
     "en:000000283|3|"
-   ]
+   ],
+   "vcu14_rank": 1456,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003309",
@@ -140307,7 +141349,10 @@
     "en:000001264|3|",
     "en:000000315|3|",
     "en:000000462|3|"
-   ]
+   ],
+   "vcu14_rank": 1457,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003310",
@@ -140331,7 +141376,10 @@
    "antonyms": [],
    "related": [
     "en:000002679|2|"
-   ]
+   ],
+   "vcu14_rank": 1458,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003311",
@@ -140357,7 +141405,10 @@
    "level": "A2",
    "antonyms": [
     "en:000001447"
-   ]
+   ],
+   "vcu14_rank": 1631,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003312",
@@ -140483,7 +141534,10 @@
    "antonyms": [
     "en:000004532",
     "en:000003312"
-   ]
+   ],
+   "vcu14_rank": 1632,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003314",
@@ -140569,7 +141623,10 @@
    ],
    "related": [
     "en:000005012|1|en"
-   ]
+   ],
+   "vcu14_rank": 1633,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003316",
@@ -140872,7 +141929,10 @@
    "related": [
     "en:000004174|3|",
     "en:000004620|3|"
-   ]
+   ],
+   "vcu14_rank": 1459,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003325",
@@ -141029,7 +142089,10 @@
    "description": "鼻でにおいを感じとる。「花の香りを嗅ぐ」。「怪しいにおいを嗅ぎつける」のようにも使う。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1460,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003328",
@@ -141144,7 +142207,10 @@
    "related": [
     "en:000004598|3|",
     "en:000004597|3|"
-   ]
+   ],
+   "vcu14_rank": 1461,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003329",
@@ -141368,7 +142434,10 @@
    "antonyms": [],
    "related": [
     "en:000004541|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1634,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003334",
@@ -141504,7 +142573,10 @@
    "description": "よいと思う気持ちで両手をたたく。「拍手する」は発表や演奏のあとにするのが基本。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1462,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003336",
@@ -141615,7 +142687,10 @@
    "description": "くちびるをすぼめて、高い音を出す。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1635,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003337",
@@ -141864,7 +142939,10 @@
     "en:000004355|3|",
     "en:000000740|3|",
     "en:000004417|3|"
-   ]
+   ],
+   "vcu14_rank": 1463,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003347",
@@ -141899,7 +142977,10 @@
     "en:000004566|3|",
     "en:000002938|3|",
     "en:000002578|3|"
-   ]
+   ],
+   "vcu14_rank": 1464,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003348",
@@ -141935,7 +143016,10 @@
     "en:000003347|3|",
     "en:000004179|3|",
     "en:000004370|3|"
-   ]
+   ],
+   "vcu14_rank": 1465,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003349",
@@ -141969,7 +143053,10 @@
     "en:000003357|3|",
     "en:000004369|3|",
     "en:000004570|3|"
-   ]
+   ],
+   "vcu14_rank": 1466,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003350",
@@ -142000,7 +143087,10 @@
     "en:000003142|2|",
     "en:000003148|3|",
     "en:000004332|3|"
-   ]
+   ],
+   "vcu14_rank": 1636,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003351",
@@ -142036,7 +143126,10 @@
     "en:000003354|3|",
     "en:000004571|3|",
     "en:000004576|3|"
-   ]
+   ],
+   "vcu14_rank": 1637,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003352",
@@ -142066,7 +143159,10 @@
     "en:000003353|3|",
     "en:000002586|3|",
     "en:000003355|3|"
-   ]
+   ],
+   "vcu14_rank": 1467,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003353",
@@ -142102,7 +143198,10 @@
     "en:000003352|3|",
     "en:000003354|3|",
     "en:000003359|3|"
-   ]
+   ],
+   "vcu14_rank": 1468,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003354",
@@ -142140,7 +143239,10 @@
     "en:000004572|3|",
     "en:000004339|3|",
     "en:000004621|3|"
-   ]
+   ],
+   "vcu14_rank": 1469,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003355",
@@ -142174,7 +143276,10 @@
     "en:000003349|3|",
     "en:000003156|3|",
     "en:000003352|3|"
-   ]
+   ],
+   "vcu14_rank": 1470,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003356",
@@ -142210,7 +143315,10 @@
     "en:000004621|3|",
     "en:000004575|3|",
     "en:000004570|3|"
-   ]
+   ],
+   "vcu14_rank": 1471,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003357",
@@ -142246,7 +143354,10 @@
     "en:000003156|3|",
     "en:000004576|3|",
     "en:000003136|3|"
-   ]
+   ],
+   "vcu14_rank": 1472,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003358",
@@ -142276,7 +143387,10 @@
     "en:000004572|2|",
     "en:000003355|3|",
     "en:000004576|3|"
-   ]
+   ],
+   "vcu14_rank": 1473,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003359",
@@ -142307,7 +143421,10 @@
     "en:000003355|3|",
     "en:000003353|3|",
     "en:000002586|3|"
-   ]
+   ],
+   "vcu14_rank": 1474,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003360",
@@ -142353,7 +143470,10 @@
    "antonyms": [],
    "related": [
     "en:000004577|2|"
-   ]
+   ],
+   "vcu14_rank": 1475,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003362",
@@ -142425,7 +143545,10 @@
     "en:000004382|3|",
     "en:000001287|3|",
     "en:000004357|3|"
-   ]
+   ],
+   "vcu14_rank": 1476,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003364",
@@ -142456,7 +143579,10 @@
     "en:000004312|3|",
     "en:000004568|3|",
     "en:000003458|3|"
-   ]
+   ],
+   "vcu14_rank": 1477,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003365",
@@ -142520,7 +143646,10 @@
     "en:000003369|2|",
     "en:000003370|2|",
     "en:000003371|2|"
-   ]
+   ],
+   "vcu14_rank": 1478,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003367",
@@ -142548,7 +143677,10 @@
     "en:000003370|2|",
     "en:000003368|2|",
     "en:000003371|2|"
-   ]
+   ],
+   "vcu14_rank": 1479,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003368",
@@ -142576,7 +143708,10 @@
     "en:000003372|2|",
     "en:000003371|2|",
     "en:000003367|2|"
-   ]
+   ],
+   "vcu14_rank": 1480,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003369",
@@ -142604,7 +143739,10 @@
     "en:000003371|2|",
     "en:000003367|2|",
     "en:000003366|2|"
-   ]
+   ],
+   "vcu14_rank": 1481,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003370",
@@ -142632,7 +143770,10 @@
     "en:000003367|2|",
     "en:000003376|2|",
     "en:000003366|2|"
-   ]
+   ],
+   "vcu14_rank": 1482,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003371",
@@ -142660,7 +143801,10 @@
     "en:000003372|2|",
     "en:000003373|2|",
     "en:000003374|2|"
-   ]
+   ],
+   "vcu14_rank": 1483,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003372",
@@ -142688,7 +143832,10 @@
     "en:000003368|2|",
     "en:000003373|2|",
     "en:000003371|2|"
-   ]
+   ],
+   "vcu14_rank": 1484,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003373",
@@ -142716,7 +143863,10 @@
     "en:000003369|2|",
     "en:000003371|2|",
     "en:000003368|2|"
-   ]
+   ],
+   "vcu14_rank": 1485,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003374",
@@ -142744,7 +143894,10 @@
     "en:000003369|2|",
     "en:000003368|2|",
     "en:000003371|2|"
-   ]
+   ],
+   "vcu14_rank": 1486,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003375",
@@ -142772,7 +143925,10 @@
     "en:000003377|2|",
     "en:000003376|2|",
     "en:000003380|2|"
-   ]
+   ],
+   "vcu14_rank": 1487,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003376",
@@ -142800,7 +143956,10 @@
     "en:000003378|2|",
     "en:000003370|2|",
     "en:000003379|2|"
-   ]
+   ],
+   "vcu14_rank": 1488,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003377",
@@ -142828,7 +143987,10 @@
     "en:000003380|2|",
     "en:000003376|2|",
     "en:000003379|2|"
-   ]
+   ],
+   "vcu14_rank": 1489,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003378",
@@ -142856,7 +144018,10 @@
     "en:000003377|2|",
     "en:000003379|2|",
     "en:000003381|2|"
-   ]
+   ],
+   "vcu14_rank": 1490,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003379",
@@ -142884,7 +144049,10 @@
     "en:000003377|2|",
     "en:000003376|2|",
     "en:000003381|2|"
-   ]
+   ],
+   "vcu14_rank": 1491,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003380",
@@ -142912,7 +144080,10 @@
     "en:000003377|2|",
     "en:000003381|2|",
     "en:000003376|2|"
-   ]
+   ],
+   "vcu14_rank": 1492,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003381",
@@ -142940,7 +144111,10 @@
     "en:000003379|2|",
     "en:000003375|2|",
     "en:000003377|2|"
-   ]
+   ],
+   "vcu14_rank": 1493,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003382",
@@ -142967,7 +144141,10 @@
    "related": [
     "en:000004644|1|pt-BR",
     "en:000004310|2|"
-   ]
+   ],
+   "vcu14_rank": 1494,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003383",
@@ -143028,7 +144205,10 @@
     "en:000004545|2|",
     "en:000001647|3|",
     "en:000004585|3|"
-   ]
+   ],
+   "vcu14_rank": 1495,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003385",
@@ -143095,7 +144275,10 @@
     "en:000002442|3|",
     "en:000000545|3|",
     "en:000004683|3|"
-   ]
+   ],
+   "vcu14_rank": 1496,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003387",
@@ -143116,7 +144299,10 @@
    "description": "学校で、授業と授業の間の休み。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1497,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003388",
@@ -143142,7 +144328,10 @@
    "antonyms": [],
    "related": [
     "en:000003235|3|"
-   ]
+   ],
+   "vcu14_rank": 1498,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003389",
@@ -143228,7 +144417,10 @@
     "en:000003235|2|",
     "en:000003255|3|",
     "en:000003390|3|"
-   ]
+   ],
+   "vcu14_rank": 1499,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003392",
@@ -143249,7 +144441,10 @@
    "description": "太い先で、絵を描いたり目立たせたりするペン。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1638,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003393",
@@ -143272,7 +144467,10 @@
    "description": "長さを測ったり線を引いたりするための、まっすぐな板。「定規で線を引く」。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1500,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003394",
@@ -143300,7 +144498,10 @@
     "en:000004326|2|",
     "en:000003778|2|",
     "en:000003255|3|"
-   ]
+   ],
+   "vcu14_rank": 1501,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003395",
@@ -143326,7 +144527,10 @@
     "en:000003683|2|",
     "en:000003694|3|",
     "en:000000535|3|"
-   ]
+   ],
+   "vcu14_rank": 1639,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003396",
@@ -143355,7 +144559,10 @@
     "en:000000322|2|",
     "en:000002284|2|",
     "en:000003101|3|"
-   ]
+   ],
+   "vcu14_rank": 1502,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003397",
@@ -143383,7 +144590,10 @@
     "en:000001518|2|",
     "en:000000322|2|",
     "en:000004385|3|"
-   ]
+   ],
+   "vcu14_rank": 1503,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003398",
@@ -143408,7 +144618,10 @@
    "related": [
     "en:000000876|3|",
     "en:000001898|3|"
-   ]
+   ],
+   "vcu14_rank": 1504,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003399",
@@ -143429,7 +144642,10 @@
    "description": "火事を消す仕事をする人。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1505,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003400",
@@ -143459,7 +144675,10 @@
     "en:000004010|3|",
     "en:000001733|3|",
     "en:000000690|3|"
-   ]
+   ],
+   "vcu14_rank": 1506,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003401",
@@ -143509,7 +144728,10 @@
    "antonyms": [],
    "related": [
     "en:000001297|2|"
-   ]
+   ],
+   "vcu14_rank": 1640,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003403",
@@ -143621,7 +144843,10 @@
     "en:000002732|2|",
     "en:000004089|3|",
     "en:000002665|3|"
-   ]
+   ],
+   "vcu14_rank": 1641,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003407",
@@ -143671,7 +144896,10 @@
    "antonyms": [],
    "related": [
     "en:000004384|2|"
-   ]
+   ],
+   "vcu14_rank": 1642,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003409",
@@ -143722,7 +144950,10 @@
    "related": [
     "en:000003411|2|",
     "en:000002510|2|"
-   ]
+   ],
+   "vcu14_rank": 1507,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003411",
@@ -143746,7 +144977,10 @@
    "antonyms": [],
    "related": [
     "en:000003410|2|"
-   ]
+   ],
+   "vcu14_rank": 1643,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003412",
@@ -143862,7 +145096,10 @@
     "en:000005178|3|",
     "en:000003543|3|",
     "en:000000744|3|"
-   ]
+   ],
+   "vcu14_rank": 1644,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003416",
@@ -143916,7 +145153,10 @@
    "antonyms": [],
    "related": [
     "en:000004619|3|"
-   ]
+   ],
+   "vcu14_rank": 1645,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003418",
@@ -143947,7 +145187,10 @@
     "en:000003419|3|",
     "en:000004095|3|",
     "en:000001561|3|"
-   ]
+   ],
+   "vcu14_rank": 1508,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003419",
@@ -144064,7 +145307,10 @@
     "en:000000763|3|",
     "en:000003425|3|",
     "en:000004097|3|"
-   ]
+   ],
+   "vcu14_rank": 1509,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003423",
@@ -144095,7 +145341,10 @@
     "en:000001148|2|",
     "en:000003425|2|",
     "en:000004097|3|"
-   ]
+   ],
+   "vcu14_rank": 1510,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003424",
@@ -144133,7 +145382,10 @@
     "en:000000514|3|",
     "en:000000763|3|",
     "en:000000871|3|"
-   ]
+   ],
+   "vcu14_rank": 1511,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003425",
@@ -144171,7 +145423,10 @@
     "en:000001717|3|",
     "en:000002075|3|",
     "en:000004526|3|"
-   ]
+   ],
+   "vcu14_rank": 1512,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003426",
@@ -144195,7 +145450,10 @@
    "antonyms": [],
    "related": [
     "en:000004166|3|"
-   ]
+   ],
+   "vcu14_rank": 1513,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003427",
@@ -144225,7 +145483,10 @@
     "en:000000166|1|pt-BR,zh",
     "en:000001244|1|",
     "en:000005173|3|"
-   ]
+   ],
+   "vcu14_rank": 1646,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003428",
@@ -144256,7 +145517,10 @@
     "en:000000630|3|",
     "en:000002173|3|",
     "en:000001153|3|"
-   ]
+   ],
+   "vcu14_rank": 1647,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003429",
@@ -144285,7 +145549,10 @@
     "en:000001373|2|",
     "en:000003153|3|",
     "en:000003131|3|"
-   ]
+   ],
+   "vcu14_rank": 1648,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003430",
@@ -144313,7 +145580,10 @@
     "en:000001587|3|",
     "en:000004434|3|",
     "en:000000693|3|"
-   ]
+   ],
+   "vcu14_rank": 1514,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003431",
@@ -144337,7 +145607,10 @@
    "antonyms": [],
    "related": [
     "en:000004344|2|"
-   ]
+   ],
+   "vcu14_rank": 1649,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003432",
@@ -144361,7 +145634,10 @@
    "antonyms": [],
    "related": [
     "en:000004344|2|"
-   ]
+   ],
+   "vcu14_rank": 1650,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003433",
@@ -144382,7 +145658,10 @@
    "description": "城壁や塔のある、大きくて強い建物。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1651,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003434",
@@ -144403,7 +145682,10 @@
    "description": "外国へ行くための公の書類。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1652,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003435",
@@ -144424,7 +145706,10 @@
    "description": "針が北をさす道具。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1653,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003436",
@@ -144503,7 +145788,10 @@
    "antonyms": [],
    "related": [
     "en:000003494|2|"
-   ]
+   ],
+   "vcu14_rank": 1515,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003439",
@@ -144527,7 +145815,10 @@
    "antonyms": [],
    "related": [
     "en:000003440|2|"
-   ]
+   ],
+   "vcu14_rank": 1654,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003440",
@@ -144594,7 +145885,10 @@
    "description": "紙をはった軽いわくで、風にのせて空に上げるもの。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1516,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003443",
@@ -144657,7 +145951,10 @@
    "description": "ひとりが走って、ほかの子にさわろうとする遊び。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1517,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003446",
@@ -144863,7 +146160,10 @@
    "related": [
     "en:000001609|1|pt-BR",
     "en:000001199|2|"
-   ]
+   ],
+   "vcu14_rank": 1518,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003451",
@@ -144977,7 +146277,10 @@
    "antonyms": [],
    "related": [
     "en:000003453|2|"
-   ]
+   ],
+   "vcu14_rank": 1655,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003452",
@@ -145088,7 +146391,10 @@
    "description": "自転車のペダルをふんで進める。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1656,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003453",
@@ -145202,7 +146508,10 @@
    "antonyms": [],
    "related": [
     "en:000003451|2|"
-   ]
+   ],
+   "vcu14_rank": 1657,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003454",
@@ -145363,7 +146672,10 @@
    "related": [
     "en:000003237|2|",
     "en:000003731|3|"
-   ]
+   ],
+   "vcu14_rank": 1658,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003457",
@@ -145384,7 +146696,10 @@
    "description": "板に乗って波をすべるスポーツ。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1659,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003458",
@@ -145503,7 +146818,10 @@
     "en:000004312|3|",
     "en:000004550|3|",
     "en:000003364|3|"
-   ]
+   ],
+   "vcu14_rank": 1519,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003459",
@@ -145622,7 +146940,10 @@
     "en:000004332|3|",
     "en:000004319|3|",
     "en:000004550|3|"
-   ]
+   ],
+   "vcu14_rank": 1520,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003460",
@@ -145814,7 +147135,10 @@
    "description": "ほうきで床のごみを集める。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1521,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003464",
@@ -145928,7 +147252,10 @@
    "antonyms": [],
    "related": [
     "en:000004543|3|"
-   ]
+   ],
+   "vcu14_rank": 1660,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003465",
@@ -146479,7 +147806,10 @@
    ],
    "related": [
     "en:000003481|3|"
-   ]
+   ],
+   "vcu14_rank": 1661,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003481",
@@ -146825,7 +148155,10 @@
    "description": "うっかり入れ物から液体を落とす。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1662,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003484",
@@ -157745,7 +159078,10 @@
     "en:000000946|3|",
     "en:000000452|3|",
     "en:000000204|3|"
-   ]
+   ],
+   "vcu14_rank": 1663,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003919",
@@ -157769,7 +159105,10 @@
    "antonyms": [],
    "related": [
     "en:000004192|1|en,zh"
-   ]
+   ],
+   "vcu14_rank": 1664,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003920",
@@ -157822,7 +159161,10 @@
    "description": "理由を示して「〜だから」。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1666,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003922",
@@ -157843,7 +159185,10 @@
    "description": "何かにふれて、よりかかっている。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1667,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003923",
@@ -157996,7 +159341,10 @@
     "en:000000177|3|",
     "en:000004432|3|",
     "en:000001575|3|"
-   ]
+   ],
+   "vcu14_rank": 1668,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003925",
@@ -158030,7 +159378,10 @@
     "en:000004198|2|",
     "en:000000431|2|",
     "en:000004432|3|"
-   ]
+   ],
+   "vcu14_rank": 1669,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003927",
@@ -158059,7 +159410,10 @@
     "en:000002665|2|",
     "en:000004207|3|",
     "en:000000637|3|"
-   ]
+   ],
+   "vcu14_rank": 1670,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003928",
@@ -158124,7 +159478,10 @@
     "en:000000040|3|",
     "en:000003865|3|",
     "en:000000133|3|"
-   ]
+   ],
+   "vcu14_rank": 1671,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003929",
@@ -158330,7 +159687,10 @@
    "description": "テニスなどの競技をするために線を引いた場所。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1672,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003936",
@@ -158353,7 +159713,10 @@
    "level": "A1",
    "antonyms": [
     "en:000000963"
-   ]
+   ],
+   "vcu14_rank": 1673,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003937",
@@ -158636,7 +159999,10 @@
    "antonyms": [],
    "related": [
     "en:000001997|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1674,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003946",
@@ -158761,7 +160127,10 @@
     "en:000004197|3|",
     "en:000000907|3|",
     "en:000001730|3|"
-   ]
+   ],
+   "vcu14_rank": 1675,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003947",
@@ -158782,7 +160151,10 @@
    "description": "針で薬を体に入れること。とくにワクチン。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1676,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003948",
@@ -158803,7 +160175,10 @@
    "description": "罰として払うお金。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1677,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003949",
@@ -158848,7 +160223,10 @@
    "antonyms": [],
    "related": [
     "en:000000733|3|"
-   ]
+   ],
+   "vcu14_rank": 1678,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003951",
@@ -158913,7 +160291,10 @@
     "en:000000133|3|",
     "en:000000860|3|",
     "en:000000987|3|"
-   ]
+   ],
+   "vcu14_rank": 1679,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003952",
@@ -159050,7 +160431,10 @@
    ],
    "related": [
     "en:000003383|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1680,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003954",
@@ -159113,7 +160497,10 @@
    "description": "こすると火がつく、小さな棒。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1681,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003957",
@@ -159139,7 +160526,10 @@
    "antonyms": [],
    "related": [
     "en:000002709|1|ja,zh"
-   ]
+   ],
+   "vcu14_rank": 1682,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003959",
@@ -159224,7 +160614,10 @@
    "antonyms": [
     "en:000002402"
    ],
-   "part_of_speech": "v"
+   "part_of_speech": "v",
+   "vcu14_rank": 1742,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003963",
@@ -159244,7 +160637,10 @@
    "description": "物を相手の手にわたす。",
    "level": "A2",
    "antonyms": [],
-   "part_of_speech": "v"
+   "part_of_speech": "v",
+   "vcu14_rank": 1743,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003964",
@@ -159265,7 +160661,10 @@
    "description": "数や文字をたてよこに並べて整理したもの。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1683,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003965",
@@ -159290,7 +160689,10 @@
    "related": [
     "en:000004386|3|",
     "en:000001400|3|"
-   ]
+   ],
+   "vcu14_rank": 1684,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003966",
@@ -159406,7 +160808,10 @@
    ],
    "related": [
     "en:000002904|3|"
-   ]
+   ],
+   "vcu14_rank": 1685,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003967",
@@ -159427,7 +160832,10 @@
    "description": "くしゃみやのどの痛みが出る、よくある病気。",
    "novrev_status": "reviewed",
    "level": "A2",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1686,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003969",
@@ -159543,7 +160951,10 @@
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [],
-   "core_status": null
+   "core_status": null,
+   "vcu14_rank": 1687,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003975",
@@ -159595,7 +161006,10 @@
     "en:000003809|3|",
     "en:000004211|3|",
     "en:000000806|3|"
-   ]
+   ],
+   "vcu14_rank": 1688,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000003977",
@@ -162374,7 +163788,10 @@
    "description": "手で動かして、パソコンを操作する道具。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1689,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004059",
@@ -162398,7 +163815,10 @@
    "antonyms": [],
    "related": [
     "en:000004535|3|"
-   ]
+   ],
+   "vcu14_rank": 1690,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004060",
@@ -162419,7 +163839,10 @@
    "description": "小さく固めた、のみ薬。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1691,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004062",
@@ -162964,7 +164387,10 @@
     "en:000004651|3|",
     "en:000002091|3|",
     "en:000005208|3|"
-   ]
+   ],
+   "vcu14_rank": 1522,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004071",
@@ -163633,7 +165059,10 @@
    "antonyms": [],
    "related": [
     "en:000004173|3|"
-   ]
+   ],
+   "vcu14_rank": 1692,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004085",
@@ -165062,7 +166491,10 @@
    "description": "法律などで、認められているもの。",
    "novrev_status": "reviewed",
    "level": "A1",
-   "antonyms": []
+   "antonyms": [],
+   "vcu14_rank": 1693,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004112",
@@ -166570,7 +168002,10 @@
     "en:000000581|3|",
     "en:000001173|3|",
     "en:000000664|3|"
-   ]
+   ],
+   "vcu14_rank": 1382,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166611,7 +168046,10 @@
     "en:000000763|3|",
     "en:000000774|3|",
     "en:000001148|3|"
-   ]
+   ],
+   "vcu14_rank": 1383,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166636,7 +168074,10 @@
    "description": "人や物事がその時点でどのようになっているかを表す。",
    "related": [
     "en:000001415|1|ja,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1373,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166667,7 +168108,10 @@
    "related": [
     "en:000000505|1|ja,pt-BR,zh",
     "en:000001215|1|en,pt-BR"
-   ]
+   ],
+   "vcu14_rank": 1374,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166702,7 +168146,10 @@
     "en:000002587|3|",
     "en:000001766|3|",
     "en:000004498|3|"
-   ]
+   ],
+   "vcu14_rank": 1375,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166734,7 +168181,10 @@
     "en:000004084|3|",
     "en:000000015|3|",
     "en:000001005|3|"
-   ]
+   ],
+   "vcu14_rank": 1376,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166768,7 +168218,10 @@
     "en:000002720|3|",
     "en:000004197|3|",
     "en:000001717|3|"
-   ]
+   ],
+   "vcu14_rank": 1377,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166860,7 +168313,10 @@
     "en:000000565|2|",
     "en:000002467|3|",
     "en:000004030|3|"
-   ]
+   ],
+   "vcu14_rank": 1378,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166882,7 +168338,10 @@
    "reading": "レア",
    "romanization": "rea",
    "alternatives": [],
-   "description": "肉を短い時間だけ焼き、中まで火を通しきらない焼き加減。"
+   "description": "肉を短い時間だけ焼き、中まで火を通しきらない焼き加減。",
+   "vcu14_rank": 1379,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166920,7 +168379,10 @@
     "en:000004370|3|",
     "en:000004567|3|",
     "en:000003234|3|"
-   ]
+   ],
+   "vcu14_rank": 1380,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -166948,7 +168410,10 @@
     "en:000003633|2|",
     "en:000002010|2|",
     "en:000003635|3|"
-   ]
+   ],
+   "vcu14_rank": 1381,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "kind": "word",
@@ -167247,7 +168712,10 @@
     "en:000000158|1|en",
     "en:000002242|1|zh",
     "en:000000381|1|zh"
-   ]
+   ],
+   "vcu14_rank": 1665,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000004193",
@@ -181752,7 +183220,10 @@
    "romanization": "shusshin",
    "related": [
     "en:000000560|2|"
-   ]
+   ],
+   "vcu14_rank": 1362,
+   "vcu14_status": "provisional-editorial",
+   "vcu14_criterion": "v2-score6"
   },
   {
    "id": "ja:en:000005001",
