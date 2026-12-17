@@ -5,7 +5,7 @@
  "language": "hi",
  "region": null,
  "name": "हिन्दी — शब्दावली",
- "version": "1.3.2",
+ "version": "1.3.3",
  "english_explanations": true,
  "status": "provisional",
  "language_info": {
@@ -98423,7 +98423,7 @@
   "Com esforço": "मेहनत से",
   "Lembro": "याद आता है",
   "Domino": "पक्का",
-  "Automático": "अपने-आप",
+  "Automático": "स्वचालित",
   "GS — Grupos salvos": "SG — सहेजे गए समूह",
   "VCU14": "VCU14",
   "O VCU 14 (Vocabulário Cotidiano Universal) é um conceito de organização de vocabulário criado por Gabriel Noboru Ishida para o ISHIDA MULTILANG. É universal porque nasce do cruzamento de quatro idiomas — português do Brasil, inglês americano, japonês e chinês: só entram conceitos que existem e são usados no dia a dia nos quatro, por isso as palavras são compatíveis entre si e servem de base comum para ampliar depois para outros idiomas. A referência é o repertório cotidiano de um adolescente de até 14 anos: com esses conceitos, a pessoa consegue se virar muito bem num país — comprar, se deslocar, conversar, resolver o dia a dia — e daí em diante se desenvolve com o restante do idioma, incluindo termos técnicos e profissionais. Não é uma lista fechada: o VCU está em adaptação contínua, à medida que os dicionários são revisados e o uso real mostra o que é mais útil. Não é uma classificação de idade nem um limite, e sim um critério para escolher e priorizar as palavras que mais rendem na comunicação. Conceito e autoria: Gabriel Noboru Ishida.": "VCU 14 (सार्वभौमिक दैनिक शब्दावली) शब्दावली को व्यवस्थित करने की एक अवधारणा है, जिसे गैब्रिएल नोबोरु इशिदा (Gabriel Noboru Ishida) ने ISHIDA MULTILANG के लिए बनाया। यह सार्वभौमिक है क्योंकि यह चार भाषाओं — ब्राज़ीलियाई पुर्तगाली, अमेरिकी अंग्रेज़ी, जापानी और चीनी — के मिलान से बनी है: केवल वे अवधारणाएँ शामिल हैं जो चारों में मौजूद हैं और रोज़ इस्तेमाल होती हैं, ताकि शब्द एक-दूसरे से मेल खाएँ और बाद में दूसरी भाषाओं तक फैलने का साझा आधार बनें। इसका संदर्भ 14 साल तक के किशोर का रोज़मर्रा का शब्द-भंडार है: इन अवधारणाओं से कोई व्यक्ति किसी देश में बहुत अच्छी तरह काम चला सकता है — ख़रीदारी, आना-जाना, बातचीत, रोज़ के काम — और वहाँ से भाषा के बाकी हिस्से, तकनीकी और पेशेवर शब्दों तक बढ़ सकता है। यह कोई बंद सूची नहीं है: शब्दकोशों की समीक्षा और असली इस्तेमाल के साथ VCU लगातार ढलती रहती है। यह उम्र की रेटिंग या सीमा नहीं, बल्कि संवाद में सबसे ज़्यादा काम आने वाले शब्दों को चुनने और प्राथमिकता देने की कसौटी है। अवधारणा और लेखन: Gabriel Noboru Ishida।",
@@ -98557,7 +98557,19 @@
   "sem vizinhas na seleção": "चयन में कोई पड़ोसी शब्द नहीं",
   "As palavras marcadas não têm vizinhas entre si. Ligue \"Trazer vizinhas de fora da seleção\" nas configurações deste jogo, marque mais grupos ou escolha outro jogo.": "चुने हुए शब्दों के आपस में पड़ोसी शब्द नहीं हैं। इस खेल की सेटिंग में \"चयन के बाहर से पड़ोसी शब्द लाएँ\" चालू करें, और समूह चुनें या कोई दूसरा खेल चुनें।",
   "Trazer vizinhas de fora da seleção": "चयन के बाहर से पड़ोसी शब्द लाएँ",
-  "Desligado: só as palavras dos grupos marcados. Ligado: entram também as vizinhas diretas delas, do dicionário (nunca do \"Já sei\").": "बंद: केवल चुने हुए समूहों के शब्द। चालू: शब्दकोश से उनके सीधे पड़ोसी शब्द भी आते हैं (\"Já sei\" से कभी नहीं)।"
+  "Desligado: só as palavras dos grupos marcados. Ligado: entram também as vizinhas diretas delas, do dicionário (nunca do \"Já sei\").": "बंद: केवल चुने हुए समूहों के शब्द। चालू: शब्दकोश से उनके सीधे पड़ोसी शब्द भी आते हैं (\"Já sei\" से कभी नहीं)।",
+  "Palavras a mais (fora da seleção)": "अतिरिक्त शब्द (चयन के बाहर)",
+  "Seleção": "चयन",
+  "automático": "स्वचालित",
+  "definido por você": "आपके द्वारा तय",
+  "Nunca do \"Já sei\".": "\"Já sei\" से कभी नहीं।",
+  "Antônimos das palavras marcadas.": "चुने हुए शब्दों के विलोम।",
+  "Vizinhas diretas das palavras marcadas, das mais próximas às menos.": "चुने हुए शब्दों के सीधे पड़ोसी, सबसे क़रीबी पहले।",
+  "Só as mais parecidas com as palavras marcadas.": "केवल चुने हुए शब्दों से सबसे मिलते-जुलते।",
+  "As palavras marcadas não têm vizinhas suficientes. Aumente \"Palavras a mais\" nas configurações deste jogo, marque mais grupos ou escolha outro jogo.": "चुने हुए शब्दों के पर्याप्त पड़ोसी नहीं हैं। इस खेल की सेटिंग में \"अतिरिक्त शब्द\" बढ़ाएँ, और समूह चुनें या कोई दूसरा खेल चुनें।",
+  "Aumente \"Palavras a mais\" nas configurações do jogo para trazer os antônimos de fora da seleção.": "चयन के बाहर से विलोम लाने के लिए खेल की सेटिंग में \"अतिरिक्त शब्द\" बढ़ाएँ।",
+  "Antônimos: entram as palavras marcadas cujo antônimo também está no jogo. \"Palavras a mais\" define quantos antônimos de fora da seleção podem entrar (automático: o tamanho da seleção, se ela for pequena).": "विलोम: वे चुने हुए शब्द आते हैं जिनका विलोम भी खेल में है। \"अतिरिक्त शब्द\" तय करता है कि चयन के बाहर से कितने विलोम आ सकते हैं (स्वचालित: चयन छोटा हो तो उसका आकार)।",
+  "Salvar e fechar": "सहेजें और बंद करें"
  },
  "ui_status": "machine-translated"
 }
