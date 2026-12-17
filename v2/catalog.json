@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.15.1",
+  "version": "1.15.2",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -271,9 +271,9 @@
       "name_pt": "Hindi",
       "name_ja": "ヒンディー語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/hi-core-v2.json",
-      "sha256": "e8386d5870290d31fd515d6120db9a8dd0e7cc03990d34f3efdb3b14bc80f175",
-      "version": "1.3.1",
-      "size_bytes": 3360826,
+      "sha256": "dd5be462563e3dcae895402db591f05214f1f81d5a58ba51833ef40064d05c1b",
+      "version": "1.3.2",
+      "size_bytes": 3362041,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
