@@ -5,7 +5,7 @@
  "language": "hi",
  "region": null,
  "name": "हिन्दी — शब्दावली",
- "version": "1.3.6",
+ "version": "1.3.7",
  "english_explanations": true,
  "status": "provisional",
  "language_info": {
@@ -32,7 +32,8 @@
   "2.0.0 (2026-12): rebuilt on the en/pt-BR/ja/zh core structure; same english_ids and VCU14 ranks (append-only). Existing Hindi words kept (Wiktionary: approximate; Argos: machine). New VCU14-gap entries are unreviewed Claude drafts (source_status claude-draft-2026-12). description_en is still the English-pivot text (description_basis) and needs the Q19 per-language review. Concepts with no natural Hindi equivalent were not invented.",
   "2.1.0 (2026-12): every active entry reviewed line by line (word, reading, alternatives, description). Descriptions are now written from the Hindi word's own concept, not copied from the English pivot. Done from model knowledge without consulting Hindi dictionaries: review_confidence/review_note mark doubts; needs native-speaker audit before being called editorial.",
   "2.1.1 (2026-12): added `xcheck` (informational) = external consistency check against blind-backtranslation; confirmed/related/unmatched/absent. Not a native-speaker review.",
-  "1.3.6: 20 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "1.3.6: 20 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "1.3.7: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo."
  ],
  "entries": [
   {
@@ -131,18 +132,14 @@
    "id": "hi:en:000000005",
    "english_id": "en:000000005",
    "english_sense_id": null,
-   "text": "में",
+   "text": "के अंदर",
    "kind": "word",
-   "description_en": "Postposition meaning inside a place, a container, a period of time or a situation.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
-   "alternatives": [
-    "अंदर",
-    "भीतर"
-   ],
-   "source_status": "claude-reviewed-2026-12",
-   "translation_confidence": "claude-reviewed",
-   "sense_note_en": "contained by",
-   "reading": "mein",
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ke andar",
    "part_of_speech": "prep",
    "study_tier": "núcleo inicial",
    "study_priority": 3,
@@ -150,11 +147,7 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "grammar"
-   ],
-   "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
-   "review_status": "claude-2026-12",
-   "review_confidence": "high",
-   "xcheck": "blind-backtranslation:related"
+   ]
   },
   {
    "id": "hi:en:000000006",
@@ -19549,14 +19542,13 @@
    "english_sense_id": null,
    "text": "अंग्रेज़ी",
    "kind": "word",
-   "description_en": "The language of England; the word also names the English people.",
+   "description_en": "The English language.",
    "level": "A2",
    "alternatives": [
     "इंग्लिश"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "claude-reviewed",
-   "sense_note_en": "spinning or rotary motion around the vertical axis",
    "reading": "angrezi",
    "related": [
     "en:000004278|2|",
@@ -41881,17 +41873,14 @@
    "id": "hi:en:000001400",
    "english_id": "en:000001400",
    "english_sense_id": null,
-   "text": "पॉप",
+   "text": "पॉप संगीत",
    "kind": "word",
-   "description_en": "Light, popular music that many young people listen to.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
-   "alternatives": [
-    "पॉप संगीत"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "claude-reviewed",
-   "sense_note_en": "pop music",
-   "reading": "pop",
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "pop sangit",
    "related": [
     "en:000004386|1|zh",
     "en:000003075|1|en",
@@ -41900,11 +41889,7 @@
    ],
    "part_of_speech": "n",
    "study_tier": "cedo",
-   "study_priority": 1312,
-   "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
-   "review_status": "claude-2026-12",
-   "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "study_priority": 1312
   },
   {
    "id": "hi:en:000001401",
@@ -54772,7 +54757,8 @@
    "vcu14_rank": 864,
    "vcu14_status": "provisional-editorial",
    "environments": [
-    "school_learning"
+    "school_learning",
+    "sports"
    ],
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
@@ -66474,7 +66460,8 @@
    "vcu14_rank": 915,
    "vcu14_status": "provisional-editorial",
    "environments": [
-    "places"
+    "places",
+    "sports"
    ],
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
@@ -73780,7 +73767,8 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
@@ -74366,7 +74354,10 @@
    "reading": "golf",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "hi:en:000002641",
@@ -76796,7 +76787,8 @@
    "vcu14_status": "provisional-editorial",
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
@@ -78404,18 +78396,14 @@
    "id": "hi:en:000002799",
    "english_id": "en:000002799",
    "english_sense_id": null,
-   "text": "ज़ोरदार",
+   "text": "शोरगुल वाला",
    "kind": "word",
-   "description_en": "Strong and with a lot of noise or force.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
-   "alternatives": [
-    "तेज़",
-    "ऊँचा"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "claude-reviewed-uncertain",
-   "sense_note_en": "of a sound",
-   "reading": "zordar",
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "shorgul vala",
    "related": [
     "en:000002705|3|",
     "en:000000568|3|",
@@ -78430,11 +78418,7 @@
    "environments": [
     "household_problems"
    ],
-   "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
-   "review_status": "claude-2026-12",
-   "review_confidence": "medium",
-   "review_note": "reading",
-   "xcheck": "blind-backtranslation:confirmed"
+   "review_note": "reading"
   },
   {
    "id": "hi:en:000002800",
@@ -90564,7 +90548,10 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "hi:en:000003408",
@@ -90587,7 +90574,10 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "hi:en:000003410",
@@ -90612,7 +90602,10 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "hi:en:000003411",
@@ -91310,7 +91303,10 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "hi:en:000003458",
@@ -97081,6 +97077,310 @@
    "review_status": "claude-2026-12",
    "review_confidence": "high",
    "xcheck": "blind-backtranslation:confirmed"
+  },
+  {
+   "id": "hi:en:000004437",
+   "english_id": "en:000004437",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3858,
+   "text": "तीखा",
+   "alternatives": [],
+   "description_en": "Having a strong, burning taste from spices.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "tikha"
+  },
+  {
+   "id": "hi:en:000005264",
+   "english_id": "en:000005264",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4353,
+   "study_tier": "fala cotidiana inicial",
+   "text": "बेस्वाद",
+   "alternatives": [],
+   "description_en": "Having no noticeable flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "besvad"
+  },
+  {
+   "id": "hi:en:000005265",
+   "english_id": "en:000005265",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "adj",
+   "study_priority": 4354,
+   "study_tier": "fala cotidiana inicial",
+   "text": "तेल खराब होने की गंध वाला",
+   "alternatives": [],
+   "description_en": "Having an unpleasant taste or smell because fats or oils have gone bad.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "tel kharab hone ki gandh vala"
+  },
+  {
+   "id": "hi:en:000005266",
+   "english_id": "en:000005266",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4355,
+   "study_tier": "fala cotidiana inicial",
+   "text": "नमकीन",
+   "alternatives": [],
+   "description_en": "Tasting of salt, as in salted crackers.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "namkin"
+  },
+  {
+   "id": "hi:en:000005267",
+   "english_id": "en:000005267",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4356,
+   "study_tier": "fala cotidiana inicial",
+   "text": "तेज़ स्वाद वाला",
+   "alternatives": [],
+   "description_en": "Having a pronounced flavor, as in a rich broth.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "tez svad vala"
+  },
+  {
+   "id": "hi:en:000005268",
+   "english_id": "en:000005268",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4357,
+   "study_tier": "fala cotidiana inicial",
+   "text": "हल्के स्वाद वाला",
+   "alternatives": [],
+   "description_en": "Having a gentle, delicate flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "halke svad vala"
+  },
+  {
+   "id": "hi:en:000004375",
+   "english_id": "en:000004375",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3796,
+   "text": "गणित",
+   "alternatives": [],
+   "description_en": "The study of numbers, shapes and calculations.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ganit"
+  },
+  {
+   "id": "hi:en:000003870",
+   "english_id": "en:000003870",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "C1",
+   "part_of_speech": "n",
+   "study_priority": 2890,
+   "study_tier": "intermediário",
+   "text": "दर्शनशास्त्र",
+   "alternatives": [],
+   "description_en": "The study of ideas about knowledge, truth and life.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "darshanshastra"
+  },
+  {
+   "id": "hi:en:000005269",
+   "english_id": "en:000005269",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4358,
+   "study_tier": "fala cotidiana inicial",
+   "text": "कार्यदिवस",
+   "alternatives": [],
+   "description_en": "A day from Monday to Friday.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "karyadivas"
+  },
+  {
+   "id": "hi:en:000005270",
+   "english_id": "en:000005270",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4359,
+   "study_tier": "fala cotidiana inicial",
+   "text": "छुट्टी का दिन",
+   "alternatives": [],
+   "description_en": "A day when someone does not have to work.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "chhutti ka din"
+  },
+  {
+   "id": "hi:en:000004513",
+   "english_id": "en:000004513",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 3934,
+   "text": "सेकंड",
+   "alternatives": [],
+   "description_en": "A unit of time; one sixtieth of a minute.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "sekand"
+  },
+  {
+   "id": "hi:en:000003646",
+   "english_id": "en:000003646",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "n",
+   "study_priority": 2816,
+   "study_tier": "intermediário",
+   "text": "सहस्राब्दी",
+   "alternatives": [],
+   "description_en": "A period of one thousand years.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "sahasrabdi"
+  },
+  {
+   "id": "hi:en:000005271",
+   "english_id": "en:000005271",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4360,
+   "study_tier": "fala cotidiana inicial",
+   "text": "सूर्योदय",
+   "alternatives": [],
+   "description_en": "The time when the sun appears above the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "suryoday"
+  },
+  {
+   "id": "hi:en:000005272",
+   "english_id": "en:000005272",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4361,
+   "study_tier": "fala cotidiana inicial",
+   "text": "सूर्यास्त",
+   "alternatives": [],
+   "description_en": "The time when the sun disappears below the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "suryast"
+  },
+  {
+   "id": "hi:en:000003365",
+   "english_id": "en:000003365",
+   "english_sense_id": null,
+   "kind": "expression",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 787,
+   "study_tier": "inicial",
+   "text": "संतरे का रस",
+   "alternatives": [],
+   "description_en": "Drink made from oranges.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "santre ka ras"
+  },
+  {
+   "id": "hi:en:000004315",
+   "english_id": "en:000004315",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3736,
+   "text": "हॉट चॉकलेट",
+   "alternatives": [],
+   "description_en": "A hot drink made with chocolate or cocoa and milk.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "hot chocolate"
+  },
+  {
+   "id": "hi:en:000004358",
+   "english_id": "en:000004358",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3779,
+   "text": "काली चाय",
+   "alternatives": [],
+   "description_en": "Tea made from dark fermented leaves, drunk without milk or with it.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "kali chay"
+  },
+  {
+   "id": "hi:en:000004088",
+   "english_id": "en:000004088",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 2353,
+   "study_tier": "cedo",
+   "text": "टेनिस",
+   "alternatives": [],
+   "description_en": "A sport played with rackets and a ball over a net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "tennis",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "hi:en:000004384",
+   "english_id": "en:000004384",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 3805,
+   "text": "कराटे",
+   "alternatives": [],
+   "description_en": "A martial art from Japan that uses hands and feet to strike.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "karate",
+   "environments": [
+    "sports"
+   ]
   }
  ],
  "ui": {

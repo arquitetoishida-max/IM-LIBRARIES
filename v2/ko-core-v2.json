@@ -5,7 +5,7 @@
  "language": "ko",
  "region": null,
  "name": "한국어 — 어휘",
- "version": "1.2.1",
+ "version": "1.2.2",
  "english_explanations": true,
  "status": "approximate-functional",
  "language_info": {
@@ -29,7 +29,8 @@
  "notes": [
   "Approximate learning levels. Word pairs are matched by english_id and may be approximate.",
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
-  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "1.2.2: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo."
  ],
  "entries": [
   {
@@ -95,19 +96,14 @@
    "id": "ko:en:000000005",
    "english_id": "en:000000005",
    "english_sense_id": null,
-   "text": "의 안에",
+   "text": "안에",
    "kind": "word",
-   "description_en": "Contained by; inside.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "contained by",
-   "reading": "...ui ane",
-   "frequency": {
-    "zipf": 6.36,
-    "source": "wordfreq"
-   }
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ane"
   },
   {
    "id": "ko:en:000000006",
@@ -886,14 +882,13 @@
    "english_sense_id": null,
    "text": "무엇",
    "kind": "word",
-   "description_en": "Asks about an identity, thing or action.",
+   "description_en": "Asks about a thing, action or type of thing.",
    "level": "A1",
    "alternatives": [
     "뭐"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "what? (interrogative pronoun)",
    "reading": "mueot",
    "frequency": {
     "zipf": 5.19,
@@ -928,12 +923,11 @@
    "english_sense_id": null,
    "text": "언제",
    "kind": "word",
-   "description_en": "Asks about or indicates time.",
+   "description_en": "Asks about a time. As a conjunction, it can introduce a time at which something happens.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what time, as a direct question",
    "reading": "eonje",
    "frequency": {
     "zipf": 5.34,
@@ -1032,12 +1026,11 @@
    "english_sense_id": null,
    "text": "누구",
    "kind": "word",
-   "description_en": "What person or people; which person or people; asks for the identity of someone; used in a direct or indirect question.",
+   "description_en": "Asks which person.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "who? (interrogative pronoun)",
    "reading": "nugu",
    "frequency": {
     "zipf": 5.39,
@@ -1145,12 +1138,11 @@
    "english_sense_id": null,
    "text": "어느",
    "kind": "word",
-   "description_en": "Identifies or asks about one among alternatives.",
+   "description_en": "Asks someone to choose among known or available options.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) what, of those mentioned or implied",
    "reading": "eoneu",
    "frequency": {
     "zipf": 5.24,
@@ -1330,19 +1322,14 @@
    "id": "ko:en:000000065",
    "english_id": "en:000000065",
    "english_sense_id": null,
-   "text": "얼마나",
+   "text": "어떻게",
    "kind": "word",
-   "description_en": "Asks about or indicates manner or extent.",
+   "description_en": "Asks by what method or in what way.",
    "level": "A1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "to what degree — see also to the point",
-   "reading": "eolmana",
-   "frequency": {
-    "zipf": 5.22,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "eotteoke",
    "related": [
     "en:000004678|1|pt-BR",
     "en:000000121|1|zh"
@@ -2219,14 +2206,13 @@
    "english_sense_id": null,
    "text": "어디",
    "kind": "word",
-   "description_en": "Asks about or indicates place.",
+   "description_en": "Asks about a place or introduces a clause that identifies a place.",
    "level": "A1",
    "alternatives": [
     "하처"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what place; to what place; from what place",
    "reading": "eodi",
    "frequency": {
     "zipf": 5.48,
@@ -2457,7 +2443,7 @@
    "english_sense_id": null,
    "text": "년",
    "kind": "word",
-   "description_en": "A period of time akin to the time taken for the Earth to undergo a full cycle of seasons.",
+   "description_en": "A period of twelve months.",
    "level": "A1",
    "alternatives": [
     "연",
@@ -2465,7 +2451,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time it takes for the Earth to complete one revolution around the Sun",
    "reading": "nyeon",
    "frequency": {
     "zipf": 6.35,
@@ -2525,7 +2510,7 @@
    "english_sense_id": null,
    "text": "일주야",
    "kind": "word",
-   "description_en": "The time when the Sun is above the horizon and it lights the sky.",
+   "description_en": "A period of 24 hours.",
    "level": "A1",
    "alternatives": [
     "하루",
@@ -2533,7 +2518,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 24 hours",
    "reading": "iljuya",
    "related": [
     "en:000001120|1|ja,zh",
@@ -2634,12 +2618,11 @@
    "english_sense_id": null,
    "text": "왜",
    "kind": "word",
-   "description_en": "Introducing a complete question.",
+   "description_en": "Asks for the reason.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) for what reason",
    "reading": "wae",
    "frequency": {
     "zipf": 5.91,
@@ -4920,12 +4903,11 @@
    "english_sense_id": null,
    "text": "밤",
    "kind": "word",
-   "description_en": "The time when the Sun is below the horizon when the sky is dark.",
+   "description_en": "The dark part of the day.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period between sunset and sunrise",
    "reading": "bam",
    "frequency": {
     "zipf": 5.52,
@@ -5615,14 +5597,13 @@
    "english_sense_id": null,
    "text": "주",
    "kind": "word",
-   "description_en": "Any period of seven consecutive days.",
+   "description_en": "Seven days.",
    "level": "A1",
    "alternatives": [
     "주일"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of seven days",
    "reading": "ju",
    "frequency": {
     "zipf": 6.43,
@@ -6228,12 +6209,11 @@
    "english_sense_id": null,
    "text": "음악",
    "kind": "word",
-   "description_en": "A series of sounds organized in time, usually employing some combination of harmony, melody, rhythm, tempo, timbre, sound design, lyrics…",
+   "description_en": "Sounds arranged as an art, usually with elements such as rhythm, melody or harmony.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "sound, organized in time in a melodious way",
    "reading": "eumak",
    "frequency": {
     "zipf": 5.25,
@@ -6358,12 +6338,11 @@
    "english_sense_id": null,
    "text": "물",
    "kind": "word",
-   "description_en": "An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain…",
+   "description_en": "A liquid needed by living things, used for drinking, cooking, and washing.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "inorganic compound H₂O",
    "reading": "mul",
    "frequency": {
     "zipf": 5.63,
@@ -9026,14 +9005,13 @@
    "english_sense_id": null,
    "text": "역사",
    "kind": "word",
-   "description_en": "The aggregate of past events, both unrecorded and recorded.",
+   "description_en": "Events of the past; a school subject.",
    "level": "A1",
    "alternatives": [
     "력사"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "aggregate of past events",
    "reading": "yeoksa",
    "frequency": {
     "zipf": 5.33,
@@ -10781,14 +10759,13 @@
    "english_sense_id": null,
    "text": "아침",
    "kind": "word",
-   "description_en": "The early part of the day, especially from midnight to noon.",
+   "description_en": "The early part of the day.",
    "level": "A1",
    "alternatives": [
     "오전"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "the part of the day after midnight and before midday — see also AM",
    "reading": "achim",
    "frequency": {
     "zipf": 5.29,
@@ -11651,14 +11628,13 @@
    "english_sense_id": null,
    "text": "미술",
    "kind": "word",
-   "description_en": "The conscious production or arrangement of sounds, colours, forms, movements, or other elements in a manner that affects the senses and…",
+   "description_en": "Painting, drawing, music and other creative work.",
    "level": "A1",
    "alternatives": [
     "아트"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "conscious production or arrangement",
    "reading": "misul",
    "frequency": {
     "zipf": 4.68,
@@ -12905,7 +12881,7 @@
    "english_sense_id": null,
    "text": "달",
    "kind": "word",
-   "description_en": "A period into which a year is divided, historically based on the phases of the moon.",
+   "description_en": "One of the twelve divisions of a calendar year. Also a period of roughly that length.",
    "level": "A2",
    "alternatives": [
     "월",
@@ -12913,7 +12889,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period into which a year is divided",
    "reading": "dal",
    "frequency": {
     "zipf": 5.7,
@@ -13195,12 +13170,11 @@
    "english_sense_id": null,
    "text": "순간",
    "kind": "word",
-   "description_en": "A particular point of space; a spot.",
+   "description_en": "A very short period of time.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "very brief period of time",
    "reading": "sun'gan",
    "frequency": {
     "zipf": 5.2,
@@ -14939,21 +14913,14 @@
    "id": "ko:en:000000630",
    "english_id": "en:000000630",
    "english_sense_id": null,
-   "text": "영국 의",
+   "text": "영어",
    "kind": "word",
-   "description_en": "Spinning or rotary motion given to a ball around the vertical axis, as in pool, billiards or bowling; spin, sidespin.",
+   "description_en": "The English language.",
    "level": "A2",
-   "alternatives": [
-    "영"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of or pertaining to England",
-   "reading": "Yeonggug-ui",
-   "frequency": {
-    "zipf": 5.0,
-    "source": "wordfreq"
-   },
+   "reading": "yeongeo",
    "related": [
     "en:000004278|2|",
     "en:000004283|2|",
@@ -15465,21 +15432,14 @@
    "id": "ko:en:000000652",
    "english_id": "en:000000652",
    "english_sense_id": null,
-   "text": "시",
+   "text": "시간",
    "kind": "word",
-   "description_en": "A unit of time of one twenty-fourth of a day (sixty minutes).",
+   "description_en": "Sixty minutes.",
    "level": "A2",
-   "alternatives": [
-    "시간"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time period of sixty minutes",
-   "reading": "si",
-   "frequency": {
-    "zipf": 6.37,
-    "source": "wordfreq"
-   },
+   "reading": "sigan",
    "related": [
     "en:000000058|1|ja,ko,pt-BR,ru",
     "en:000004680|1|pt-BR",
@@ -18094,12 +18054,11 @@
    "english_sense_id": null,
    "text": "과학",
    "kind": "word",
-   "description_en": "A particular discipline or branch of knowledge that is natural, measurable or consisting of systematic principles rather than intuition or…",
+   "description_en": "Study of the natural world through facts and experiments.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "particular discipline or branch of learning",
    "reading": "gwahak",
    "frequency": {
     "zipf": 5.13,
@@ -18932,14 +18891,13 @@
    "english_sense_id": null,
    "text": "언어",
    "kind": "word",
-   "description_en": "A body of words, and set of methods of combining them (called a grammar), understood by a community and used as a form of communication.",
+   "description_en": "The words and grammar people use to speak.",
    "level": "A2",
    "alternatives": [
     "말"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of words used as a form of communication",
    "reading": "eoneo",
    "frequency": {
     "zipf": 4.88,
@@ -20958,14 +20916,13 @@
    "english_sense_id": null,
    "text": "누구의",
    "kind": "word",
-   "description_en": "Asks or states to whom something belongs.",
+   "description_en": "Asks to whom something belongs.",
    "level": "A2",
    "alternatives": [
     "누구 것"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of whom (interrogative)",
    "reading": "nuguui",
    "frequency": {
     "zipf": 5.38,
@@ -22970,12 +22927,11 @@
    "english_sense_id": null,
    "text": "세기",
    "kind": "word",
-   "description_en": "A period of one hundred consecutive years; often specifically a numbered period with conventional start and end dates, e.g., the twentieth…",
+   "description_en": "One hundred years.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 100 years",
    "reading": "segi",
    "frequency": {
     "zipf": 4.79,
@@ -25523,12 +25479,11 @@
    "english_sense_id": null,
    "text": "분",
    "kind": "word",
-   "description_en": "A unit of time which is one sixtieth of an hour (sixty seconds).",
+   "description_en": "Sixty seconds.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "unit of time",
    "reading": "bun",
    "frequency": {
     "zipf": 5.98,
@@ -26437,14 +26392,13 @@
    "english_sense_id": null,
    "text": "금요일",
    "kind": "word",
-   "description_en": "The sixth day of the week in many religious traditions, and the fifth day of the week in systems using the ISO 8601 norm; the Muslim…",
+   "description_en": "The day after Thursday.",
    "level": "B1",
    "alternatives": [
     "금요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "geumyoil",
    "frequency": {
     "zipf": 4.38,
@@ -28486,12 +28440,11 @@
    "english_sense_id": null,
    "text": "주말",
    "kind": "word",
-   "description_en": "The break in the working week, usually two days including the traditional holy or sabbath day. Thus in Western countries, Saturday and…",
+   "description_en": "Saturday and Sunday.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "break in the working week",
    "reading": "jumal",
    "frequency": {
     "zipf": 4.81,
@@ -29190,14 +29143,13 @@
    "english_sense_id": null,
    "text": "일요일",
    "kind": "word",
-   "description_en": "The first day of the week in many religious traditions, and the seventh day of the week in systems using the ISO 8601 standard; the…",
+   "description_en": "The day after Saturday.",
    "level": "B1",
    "alternatives": [
     "일요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "iryoil",
    "frequency": {
     "zipf": 4.53,
@@ -29966,19 +29918,14 @@
    "id": "ko:en:000001287",
    "english_id": "en:000001287",
    "english_sense_id": null,
-   "text": "감미롭다",
+   "text": "달다",
    "kind": "word",
-   "description_en": "Tasting of sugars.",
+   "description_en": "Having a taste like sugar or honey.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "having a pleasant sound",
-   "reading": "gammiropda",
-   "frequency": {
-    "zipf": 3.15,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "dalda",
    "related": [
     "en:000003312|1|",
     "en:000002210|1|de,en",
@@ -32483,23 +32430,20 @@
    "id": "ko:en:000001400",
    "english_id": "en:000001400",
    "english_sense_id": null,
-   "text": "뚱 베어",
+   "text": "팝 음악",
    "kind": "word",
-   "description_en": "A loud, sharp sound, as of a cork coming out of a bottle, especially when the contents are pressurized by fizziness.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "argos-translate",
-   "translation_confidence": "machine",
-   "frequency": {
-    "zipf": 3.7,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "related": [
     "en:000004386|1|zh",
     "en:000003075|1|en",
     "en:000003965|3|",
     "en:000000269|3|"
-   ]
+   ],
+   "reading": "pap eumak"
   },
   {
    "id": "ko:en:000001401",
@@ -32544,14 +32488,13 @@
    "english_sense_id": null,
    "text": "토요일",
    "kind": "word",
-   "description_en": "The seventh day of the week in many religious traditions, and the sixth day of the week in systems using the ISO 8601 norm; the Jewish…",
+   "description_en": "The day after Friday.",
    "level": "B1",
    "alternatives": [
     "토요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "toyoil",
    "frequency": {
     "zipf": 4.51,
@@ -32792,15 +32735,14 @@
    "id": "ko:en:000001413",
    "english_id": "en:000001413",
    "english_sense_id": null,
-   "text": "커피콩",
+   "text": "커피",
    "kind": "word",
-   "description_en": "A beverage made by infusing the beans of the coffee plant in hot water.",
+   "description_en": "A drink made with ground roasted coffee beans, served hot or cold.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "beans",
-   "reading": "keopikong",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "keopi",
    "related": [
     "en:000002387|1|pt-BR",
     "en:000004098|1|pt-BR",
@@ -32883,12 +32825,11 @@
    "english_sense_id": null,
    "text": "저녁",
    "kind": "word",
-   "description_en": "The time of day between afternoon and night.",
+   "description_en": "The end of the day before night.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time of day between the approximate time of midwinter dusk and midnight",
    "reading": "jeonyeok",
    "frequency": {
     "zipf": 5.11,
@@ -37484,14 +37425,13 @@
    "english_sense_id": null,
    "text": "월요일",
    "kind": "word",
-   "description_en": "The second day of the week in many religious traditions, and the first day of the week in systems using the ISO 8601 norm. It follows…",
+   "description_en": "The day after Sunday.",
    "level": "B1",
    "alternatives": [
     "월요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "woryoil",
    "frequency": {
     "zipf": 4.37,
@@ -42100,14 +42040,13 @@
    "english_sense_id": null,
    "text": "포도주",
    "kind": "word",
-   "description_en": "An alcoholic beverage made by fermenting grape juice, with an ABV ranging from 5.5–16%.",
+   "description_en": "An alcoholic drink made from grapes.",
    "level": "B2",
    "alternatives": [
     "와인"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic beverage made from grapes — see also port wine, chianti",
    "reading": "podoju",
    "frequency": {
     "zipf": 3.78,
@@ -42893,14 +42832,13 @@
    "english_sense_id": null,
    "text": "운동",
    "kind": "word",
-   "description_en": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+   "description_en": "A game with physical activity.",
    "level": "B2",
    "alternatives": [
     "스포츠"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "any athletic activity that uses physical skills",
    "reading": "undong",
    "frequency": {
     "zipf": 5.33,
@@ -42908,6 +42846,9 @@
    },
    "related": [
     "en:000001202|1|de,fr,hi,it,ja,ru,zh"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -42983,7 +42924,7 @@
    "english_sense_id": null,
    "text": "차",
    "kind": "word",
-   "description_en": "The tea plant (Camellia sinensis); (countable) a variety of this plant.",
+   "description_en": "A drink made by steeping leaves in water, especially leaves of the tea plant. It can be served hot or cold.",
    "level": "B2",
    "alternatives": [
     "찻잎",
@@ -42991,7 +42932,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "dried leaves of tea plant",
    "reading": "cha",
    "frequency": {
     "zipf": 5.82,
@@ -43037,12 +42977,11 @@
    "english_sense_id": null,
    "text": "오후",
    "kind": "word",
-   "description_en": "The part of the day from noon or lunchtime until sunset, evening, or suppertime or 6pm.",
+   "description_en": "The time between noon and evening.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "part of the day between noon and evening",
    "reading": "ohu",
    "frequency": {
     "zipf": 5.08,
@@ -45238,12 +45177,11 @@
    "english_sense_id": null,
    "text": "맥주",
    "kind": "word",
-   "description_en": "An alcoholic drink fermented from starch material, commonly barley malt; often with hops or some other substance (like gruit) to impart a…",
+   "description_en": "An alcoholic drink made from grain.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic drink made of malt",
    "reading": "maekju",
    "frequency": {
     "zipf": 4.59,
@@ -49264,23 +49202,14 @@
    "id": "ko:en:000002185",
    "english_id": "en:000002185",
    "english_sense_id": null,
-   "text": "젖",
+   "text": "우유",
    "kind": "word",
-   "description_en": "A white liquid produced by the mammary glands of female mammals to nourish their young. From certain animals, especially cows, it is also…",
+   "description_en": "The white liquid obtained from cows, commonly drunk or used to make dairy products.",
    "level": "B2",
-   "alternatives": [
-    "유즙",
-    "밀크",
-    "우유"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "liquid",
-   "reading": "jeot",
-   "frequency": {
-    "zipf": 4.52,
-    "source": "wordfreq"
-   },
+   "reading": "uyu",
    "related": [
     "en:000004568|2|",
     "en:000004305|2|",
@@ -52338,14 +52267,13 @@
    "english_sense_id": null,
    "text": "경기장",
    "kind": "word",
-   "description_en": "A venue where sporting events are held.",
+   "description_en": "A big place with seats for sports.",
    "level": "B2",
    "alternatives": [
     "스타디움"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "venue where sporting events are held",
    "reading": "gyeonggijang",
    "frequency": {
     "zipf": 4.34,
@@ -52353,6 +52281,9 @@
    },
    "related": [
     "en:000000693|3|ko"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -52423,14 +52354,13 @@
    "english_sense_id": null,
    "text": "화요일",
    "kind": "word",
-   "description_en": "The third day of the week in many religious traditions, and the second day of the week in systems that use the ISO 8601 norm; it follows…",
+   "description_en": "The day after Monday.",
    "level": "B2",
    "alternatives": [
     "화요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "hwayoil",
    "frequency": {
     "zipf": 4.12,
@@ -52817,12 +52747,11 @@
    "english_sense_id": null,
    "text": "문학",
    "kind": "word",
-   "description_en": "The body of all written works.",
+   "description_en": "Books, poems and plays.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of all written works",
    "reading": "munhak",
    "frequency": {
     "zipf": 4.68,
@@ -53189,14 +53118,13 @@
    "english_sense_id": null,
    "text": "목요일",
    "kind": "word",
-   "description_en": "The fifth day of the week in many religious traditions, and the fourth day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Wednesday.",
    "level": "B2",
    "alternatives": [
     "목요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "mogyoil",
    "frequency": {
     "zipf": 4.18,
@@ -56332,14 +56260,13 @@
    "english_sense_id": null,
    "text": "수요일",
    "kind": "word",
-   "description_en": "The fourth day of the week in many religious traditions, and the third day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Tuesday.",
    "level": "C1",
    "alternatives": [
     "수요"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "suyoil",
    "frequency": {
     "zipf": 4.15,
@@ -58263,15 +58190,14 @@
    "id": "ko:en:000002618",
    "english_id": "en:000002618",
    "english_sense_id": null,
-   "text": "농구공",
+   "text": "농구",
    "kind": "word",
-   "description_en": "A sport in which two opposing teams of five players strive to put a ball through a hoop.",
+   "description_en": "A game where you throw a ball through a high ring.",
    "level": "C1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "the ball used in the sport",
-   "reading": "nonggugong",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "nonggu",
    "related": [
     "en:000003406|2|",
     "en:000003204|2|",
@@ -58281,6 +58207,9 @@
     "en:000002737|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -58721,12 +58650,11 @@
    "english_sense_id": null,
    "text": "골프",
    "kind": "word",
-   "description_en": "A ball game played by individuals competing against one another in which the object is to hit a ball into each of a series of (usually 18…",
+   "description_en": "A sport where you hit a small ball into holes.",
    "level": "C1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "reading": "golpeu",
    "frequency": {
     "zipf": 4.28,
@@ -58734,6 +58662,9 @@
    },
    "related": [
     "en:000004088|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -60684,14 +60615,13 @@
    "english_sense_id": null,
    "text": "야구",
    "kind": "word",
-   "description_en": "A sport common in North America, the Caribbean, and East Asia, in which the objective is to strike a ball so that one of a nine-person team…",
+   "description_en": "A game with a bat and a ball and four bases.",
    "level": "C1",
    "alternatives": [
     "베이스볼"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "reading": "yagu",
    "frequency": {
     "zipf": 4.97,
@@ -60704,6 +60634,9 @@
     "en:000001202|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -61977,12 +61910,11 @@
    "english_sense_id": null,
    "text": "시끄럽다",
    "kind": "word",
-   "description_en": "Of great intensity.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of a sound",
    "reading": "sikkeureopda",
    "frequency": {
     "zipf": 3.95,
@@ -67026,21 +66958,14 @@
    "id": "ko:en:000003075",
    "english_id": "en:000003075",
    "english_sense_id": null,
-   "text": "소다",
+   "text": "탄산음료",
    "kind": "expression",
-   "description_en": "Common term for a carbonated soft drink.",
+   "description_en": "A sweet fizzy drink.",
    "level": null,
-   "alternatives": [
-    "탄산 나트륨"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "sodium carbonate",
-   "reading": "soda",
-   "frequency": {
-    "zipf": 3.58,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "tansaneumnyo",
    "related": [
     "en:000001400|1|en",
     "en:000004338|2|",
@@ -67323,6 +67248,597 @@
     "zipf": 3.7,
     "source": "wordfreq"
    }
+  },
+  {
+   "id": "ko:en:000004674",
+   "english_id": "en:000004674",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "adv",
+   "study_priority": 4121,
+   "study_tier": "fala cotidiana inicial",
+   "text": "몇 개",
+   "alternatives": [],
+   "description_en": "Asks for a number of things; also age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "myeot gae"
+  },
+  {
+   "id": "ko:en:000004679",
+   "english_id": "en:000004679",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4126,
+   "study_tier": "fala cotidiana inicial",
+   "text": "몇 시",
+   "alternatives": [],
+   "description_en": "Asks the hour.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "myeot si"
+  },
+  {
+   "id": "ko:en:000004682",
+   "english_id": "en:000004682",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4129,
+   "study_tier": "fala cotidiana inicial",
+   "text": "몇 살",
+   "alternatives": [],
+   "description_en": "Asks someone's age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "myeot sal"
+  },
+  {
+   "id": "ko:en:000004532",
+   "english_id": "en:000004532",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3979,
+   "study_tier": "fala cotidiana inicial",
+   "text": "맛있다",
+   "alternatives": [],
+   "description_en": "Very good to eat or drink.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "masitda"
+  },
+  {
+   "id": "ko:en:000004531",
+   "english_id": "en:000004531",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3978,
+   "study_tier": "fala cotidiana inicial",
+   "text": "쓰다",
+   "alternatives": [],
+   "description_en": "Having a strong, sharp taste, like coffee without sugar.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "sseuda"
+  },
+  {
+   "id": "ko:en:000004621",
+   "english_id": "en:000004621",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4068,
+   "study_tier": "fala cotidiana inicial",
+   "text": "시다",
+   "alternatives": [],
+   "description_en": "Having a sharp taste, like a lemon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "sida"
+  },
+  {
+   "id": "ko:en:000004437",
+   "english_id": "en:000004437",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3858,
+   "text": "맵다",
+   "alternatives": [],
+   "description_en": "Having a strong, burning taste from spices.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "maepda"
+  },
+  {
+   "id": "ko:en:000005264",
+   "english_id": "en:000005264",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4353,
+   "study_tier": "fala cotidiana inicial",
+   "text": "맛이 나지 않다",
+   "alternatives": [],
+   "description_en": "Having no noticeable flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "masi naji anta"
+  },
+  {
+   "id": "ko:en:000005265",
+   "english_id": "en:000005265",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "adj",
+   "study_priority": 4354,
+   "study_tier": "fala cotidiana inicial",
+   "text": "산패하다",
+   "alternatives": [],
+   "description_en": "Having an unpleasant taste or smell because fats or oils have gone bad.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "sanpaehada"
+  },
+  {
+   "id": "ko:en:000005266",
+   "english_id": "en:000005266",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4355,
+   "study_tier": "fala cotidiana inicial",
+   "text": "짜다",
+   "alternatives": [],
+   "description_en": "Tasting of salt, as in salted crackers.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "jjada"
+  },
+  {
+   "id": "ko:en:000005267",
+   "english_id": "en:000005267",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4356,
+   "study_tier": "fala cotidiana inicial",
+   "text": "맛이 진하다",
+   "alternatives": [],
+   "description_en": "Having a pronounced flavor, as in a rich broth.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "masi jinhada"
+  },
+  {
+   "id": "ko:en:000005268",
+   "english_id": "en:000005268",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4357,
+   "study_tier": "fala cotidiana inicial",
+   "text": "담백하다",
+   "alternatives": [],
+   "description_en": "Having a gentle, delicate flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "dambaekhada"
+  },
+  {
+   "id": "ko:en:000004375",
+   "english_id": "en:000004375",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3796,
+   "text": "수학",
+   "alternatives": [],
+   "description_en": "The study of numbers, shapes and calculations.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "suhak"
+  },
+  {
+   "id": "ko:en:000004613",
+   "english_id": "en:000004613",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4060,
+   "study_tier": "fala cotidiana inicial",
+   "text": "지리",
+   "alternatives": [],
+   "description_en": "The school subject about the Earth, countries and places.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "jiri"
+  },
+  {
+   "id": "ko:en:000003870",
+   "english_id": "en:000003870",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "C1",
+   "part_of_speech": "n",
+   "study_priority": 2890,
+   "study_tier": "intermediário",
+   "text": "철학",
+   "alternatives": [],
+   "description_en": "The study of ideas about knowledge, truth and life.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "cheolhak"
+  },
+  {
+   "id": "ko:en:000005269",
+   "english_id": "en:000005269",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4358,
+   "study_tier": "fala cotidiana inicial",
+   "text": "평일",
+   "alternatives": [],
+   "description_en": "A day from Monday to Friday.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "pyeongil"
+  },
+  {
+   "id": "ko:en:000005270",
+   "english_id": "en:000005270",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4359,
+   "study_tier": "fala cotidiana inicial",
+   "text": "쉬는 날",
+   "alternatives": [],
+   "description_en": "A day when someone does not have to work.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "swineun nal"
+  },
+  {
+   "id": "ko:en:000004513",
+   "english_id": "en:000004513",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 3934,
+   "text": "초",
+   "alternatives": [],
+   "description_en": "A unit of time; one sixtieth of a minute.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "cho"
+  },
+  {
+   "id": "ko:en:000003646",
+   "english_id": "en:000003646",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "n",
+   "study_priority": 2816,
+   "study_tier": "intermediário",
+   "text": "천 년",
+   "alternatives": [],
+   "description_en": "A period of one thousand years.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "cheon nyeon"
+  },
+  {
+   "id": "ko:en:000004627",
+   "english_id": "en:000004627",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4074,
+   "study_tier": "fala cotidiana inicial",
+   "text": "정오",
+   "alternatives": [],
+   "description_en": "Twelve o'clock in the day.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "jeongo"
+  },
+  {
+   "id": "ko:en:000004626",
+   "english_id": "en:000004626",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4073,
+   "study_tier": "fala cotidiana inicial",
+   "text": "자정",
+   "alternatives": [],
+   "description_en": "Twelve o'clock at night.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "jajeong"
+  },
+  {
+   "id": "ko:en:000004520",
+   "english_id": "en:000004520",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3967,
+   "study_tier": "fala cotidiana inicial",
+   "text": "동틀 무렵",
+   "alternatives": [],
+   "description_en": "The time in the early morning when the sky starts to get light.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "dongteul muryeop"
+  },
+  {
+   "id": "ko:en:000004521",
+   "english_id": "en:000004521",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3968,
+   "study_tier": "fala cotidiana inicial",
+   "text": "새벽",
+   "alternatives": [],
+   "description_en": "The hours after midnight and before the sun comes up.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "saebyeok"
+  },
+  {
+   "id": "ko:en:000005271",
+   "english_id": "en:000005271",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4360,
+   "study_tier": "fala cotidiana inicial",
+   "text": "일출",
+   "alternatives": [],
+   "description_en": "The time when the sun appears above the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ilchul"
+  },
+  {
+   "id": "ko:en:000005272",
+   "english_id": "en:000005272",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4361,
+   "study_tier": "fala cotidiana inicial",
+   "text": "일몰",
+   "alternatives": [],
+   "description_en": "The time when the sun disappears below the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ilmol"
+  },
+  {
+   "id": "ko:en:000003136",
+   "english_id": "en:000003136",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 655,
+   "study_tier": "inicial",
+   "text": "주스",
+   "alternatives": [],
+   "description_en": "Liquid from fruit.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "juseu"
+  },
+  {
+   "id": "ko:en:000003365",
+   "english_id": "en:000003365",
+   "english_sense_id": null,
+   "kind": "expression",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 787,
+   "study_tier": "inicial",
+   "text": "오렌지 주스",
+   "alternatives": [],
+   "description_en": "Drink made from oranges.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "orenji juseu"
+  },
+  {
+   "id": "ko:en:000004315",
+   "english_id": "en:000004315",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3736,
+   "text": "핫초코",
+   "alternatives": [],
+   "description_en": "A hot drink made with chocolate or cocoa and milk.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "hatchoko"
+  },
+  {
+   "id": "ko:en:000004358",
+   "english_id": "en:000004358",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3779,
+   "text": "홍차",
+   "alternatives": [],
+   "description_en": "Tea made from dark fermented leaves, drunk without milk or with it.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "hongcha"
+  },
+  {
+   "id": "ko:en:000003406",
+   "english_id": "en:000003406",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2034,
+   "study_tier": "cedo",
+   "text": "배구",
+   "alternatives": [],
+   "description_en": "A sport where two teams hit a ball over a high net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "baegu",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000003408",
+   "english_id": "en:000003408",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2036,
+   "study_tier": "cedo",
+   "text": "유도",
+   "alternatives": [],
+   "description_en": "A Japanese martial art of throws and holds.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "yudo",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000003410",
+   "english_id": "en:000003410",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 822,
+   "study_tier": "inicial",
+   "text": "메달",
+   "alternatives": [],
+   "description_en": "A metal disc given as a prize.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "medal",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000003457",
+   "english_id": "en:000003457",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2059,
+   "study_tier": "cedo",
+   "text": "서핑",
+   "alternatives": [],
+   "description_en": "The sport of riding waves on a board.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "seoping",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000004088",
+   "english_id": "en:000004088",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 2353,
+   "study_tier": "cedo",
+   "text": "테니스",
+   "alternatives": [],
+   "description_en": "A sport played with rackets and a ball over a net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "teniseu",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000004384",
+   "english_id": "en:000004384",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 3805,
+   "text": "가라테",
+   "alternatives": [],
+   "description_en": "A martial art from Japan that uses hands and feet to strike.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "garate",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ko:en:000004686",
+   "english_id": "en:000004686",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4133,
+   "study_tier": "fala cotidiana inicial",
+   "text": "마라톤",
+   "alternatives": [],
+   "description_en": "A long running race of about 42 km.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "maraton",
+   "environments": [
+    "sports"
+   ]
   }
  ],
  "ui": {

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "53db153c1096d6e3b6da2bae4bfd88d0ac6dca2739fb0c4b858287d5eef5d5d4",
-      "version": "2.13.5",
-      "size_bytes": 3141147
+      "sha256": "c06e08e0acd3e3891483067cee7c03543f4595f58530f7c4501a957d413579eb",
+      "version": "2.13.6",
+      "size_bytes": 3141579
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "3d859f58c55a9762e64d4a45e4c4c8de4ed99e81f1a6e36a1038bdf2365c2b5a",
-      "version": "2.13.6",
-      "size_bytes": 3138299
+      "sha256": "07a6287984f0a61b60c3d309de03508eb6867cd4d710368fb6696a022545a858",
+      "version": "2.13.7",
+      "size_bytes": 3138358
     },
     {
       "id": "ja-core-v2",
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "f3dca2c7ec24468173dc269a4b37b86bbf8c4131fc6e7db80feba83dc370096b",
-      "version": "2.13.9",
-      "size_bytes": 4966911
+      "sha256": "c5cd8663d92487daa2bb1c1ac73de21e897584a79a33e9213da6947fac43bc69",
+      "version": "2.13.10",
+      "size_bytes": 4964945
     },
     {
       "id": "es-core-v2",
@@ -79,7 +79,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 3035,
+      "entry_count": 3071,
       "has_ui": true,
       "flag": "🇪🇸",
       "locale": "es-ES",
@@ -88,9 +88,9 @@
       "name_pt": "Espanhol",
       "name_ja": "スペイン語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/es-core-v2.json",
-      "sha256": "98d65a87df6f7d9e8185e5f9f62e471d54734752f4e6dd8d70aae8ebff8971f3",
-      "version": "1.2.1",
-      "size_bytes": 1744240,
+      "sha256": "80dfb03091dc3a8a2bea66930703b3614aa4a676bd1cda59470a1f4d4a553ac7",
+      "version": "1.2.2",
+      "size_bytes": 1754218,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -102,7 +102,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 3042,
+      "entry_count": 3078,
       "has_ui": true,
       "flag": "🇫🇷",
       "locale": "fr-FR",
@@ -111,9 +111,9 @@
       "name_pt": "Francês",
       "name_ja": "フランス語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/fr-core-v2.json",
-      "sha256": "6a90f65e0576c2cbba26fb5dec3f2090f8a019409796bf99c616c6900b8e98d5",
-      "version": "1.2.1",
-      "size_bytes": 1725412,
+      "sha256": "c9ce8f94fb7aef8bf967c7caba5188d5fb2417a4f84df6b4360f0acd730aa889",
+      "version": "1.2.2",
+      "size_bytes": 1735672,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -125,7 +125,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 3021,
+      "entry_count": 3058,
       "has_ui": true,
       "flag": "🇮🇹",
       "locale": "it-IT",
@@ -134,9 +134,9 @@
       "name_pt": "Italiano",
       "name_ja": "イタリア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/it-core-v2.json",
-      "sha256": "2ed3c054dda39a184280349c05ba425303d5bd6bda6e87f16dc008f1611d239c",
-      "version": "1.2.1",
-      "size_bytes": 1718918,
+      "sha256": "37b1bbeac8f02638b23a5616bed02977328d1cb1c9b2d5b7f0d0b5e057509f37",
+      "version": "1.2.2",
+      "size_bytes": 1729775,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -148,7 +148,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 3040,
+      "entry_count": 3076,
       "has_ui": true,
       "flag": "🇩🇪",
       "locale": "de-DE",
@@ -157,9 +157,9 @@
       "name_pt": "Alemão",
       "name_ja": "ドイツ語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/de-core-v2.json",
-      "sha256": "70a4c4b4cb69fcf0e4d26faea91016b638e3a6eaeb757f06e0189e873dad912c",
-      "version": "1.2.1",
-      "size_bytes": 1744009,
+      "sha256": "ad3950683b5b0e6b77a16ade7edb7c914e8f59ff70396f9557f0b55f2568ea84",
+      "version": "1.2.2",
+      "size_bytes": 1754257,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -180,9 +180,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "89f7e75accfe01007581d729a48631d817c52030caed5aa9967093f8e4d7c1b9",
-      "version": "2.13.7",
-      "size_bytes": 3937124
+      "sha256": "0a92d22ba33bdf1cbd600f04bc40f68e4f8da815c403592d89120347de7f66b7",
+      "version": "2.13.8",
+      "size_bytes": 3935843
     },
     {
       "id": "ko-core-v2",
@@ -193,7 +193,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 2997,
+      "entry_count": 3033,
       "has_ui": true,
       "flag": "🇰🇷",
       "locale": "ko-KR",
@@ -202,9 +202,9 @@
       "name_pt": "Coreano",
       "name_ja": "韓国語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ko-core-v2.json",
-      "sha256": "9f0aa87f756d511189d8172cfd45a4e752c018d9a66f6d7d4051e6627c3e09d0",
-      "version": "1.2.1",
-      "size_bytes": 1743528,
+      "sha256": "8b98bdb73e628bca4268594497337c58bd3aef89bc55bef80eb3e94604a4a1fd",
+      "version": "1.2.2",
+      "size_bytes": 1754666,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -216,7 +216,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 3032,
+      "entry_count": 3068,
       "has_ui": true,
       "flag": "🇷🇺",
       "locale": "ru-RU",
@@ -225,9 +225,9 @@
       "name_pt": "Russo",
       "name_ja": "ロシア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ru-core-v2.json",
-      "sha256": "bcb58f68e3b27f0671eae78ca2b1b930b4f689e0cdef918a9cf30a4e49b927d0",
-      "version": "1.2.1",
-      "size_bytes": 1888759,
+      "sha256": "d9629ac236cf96bdca8700b4b307b9ec70eb9cef579190e74fe39d7a2bd9ae00",
+      "version": "1.2.2",
+      "size_bytes": 1900049,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -239,7 +239,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": false,
-      "entry_count": 2949,
+      "entry_count": 2985,
       "has_ui": true,
       "flag": "🇸🇦",
       "locale": "ar-SA",
@@ -248,9 +248,9 @@
       "name_pt": "Árabe",
       "name_ja": "アラビア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ar-core-v2.json",
-      "sha256": "1f02e6360b32cd8e8836d029f0c5702bb98ac12231462560f5b5d6a36bd6f16e",
-      "version": "1.2.1",
-      "size_bytes": 1778876,
+      "sha256": "ab49ddca1a25512f79c0030aa3e9697026f7c02707e8f8a85e174a6fe2b56aff",
+      "version": "1.2.2",
+      "size_bytes": 1789920,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -262,7 +262,7 @@
       "kind": "ishida-monolingual",
       "schema_version": 2,
       "available": true,
-      "entry_count": 3495,
+      "entry_count": 3514,
       "has_ui": true,
       "flag": "🇮🇳",
       "locale": "hi-IN",
@@ -271,9 +271,9 @@
       "name_pt": "Hindi",
       "name_ja": "ヒンディー語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/hi-core-v2.json",
-      "sha256": "307bc8230ca3a3464fe490e34ff9aad5a66c13fb9d8e47dacad3330d9d6e5e41",
-      "version": "1.3.6",
-      "size_bytes": 3372514,
+      "sha256": "553a9fcb8c6a0741177332d48fdd1efbb3794cfa05b082c1820c0f7107a69466",
+      "version": "1.3.7",
+      "size_bytes": 3380823,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -713,9 +713,9 @@
         "zh": "葡萄牙语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-expressions-v2.json",
-      "sha256": "0b6e1cb561431a54859521c999536808e98ca06bee62fee7b4693c5944e185f4",
-      "version": "1.1.2",
-      "size_bytes": 27118,
+      "sha256": "9c3409147ed9e8887342bee1b4c24dcf07e0ab9a93fe3776da4169b35ca5ae07",
+      "version": "1.1.3",
+      "size_bytes": 27174,
       "description": {
         "pt": "Expressões e gírias em português: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Portuguese: studied only as a target language, with the explanation translated.",
@@ -779,9 +779,9 @@
         "zh": "日语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-expressions-v2.json",
-      "sha256": "f23cc7334784f8bafbaebe4e23ed5c619f1e2a738d88c0f6d1aaa4d1c688bbc1",
-      "version": "1.1.2",
-      "size_bytes": 29156,
+      "sha256": "d146a5f7caa4f04c8332c4d307b14757d6885a9981743ad935d334c9a0880096",
+      "version": "1.1.3",
+      "size_bytes": 29146,
       "description": {
         "pt": "Expressões e gírias em japonês: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Japanese: studied only as a target language, with the explanation translated.",
@@ -812,9 +812,9 @@
         "zh": "中文的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-expressions-v2.json",
-      "sha256": "f9dff1cb239c8a4d5a2b65fba69aea5ba82c6a3ad8db97d737acc59f18feffe1",
-      "version": "1.1.1",
-      "size_bytes": 29830,
+      "sha256": "9945e5aba4003c87444a76e9500026198dd7536b8f72bd9004bdf4a00be1c086",
+      "version": "1.1.2",
+      "size_bytes": 29918,
       "description": {
         "pt": "Expressões e gírias em mandarim: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Mandarin: studied only as a target language, with the explanation translated.",
@@ -912,6 +912,8 @@
     "1.20.0: partículas e construções palavra+partícula aposentadas (ja, zh, pt-BR).",
     "1.21.0: alternatives_readings (ja, zh).",
     "1.21.1: relatos do APK — sentidos, pronomes e expressões em ja, en, pt-BR e zh.",
-    "1.22.0: nove conceitos para grupos de estudo em en, pt-BR, ja e zh."
+    "1.22.0: nove conceitos para grupos de estudo em en, pt-BR, ja e zh.",
+    "1.23.0: Esportes com 12 conceitos nos 12 idiomas. Cobertura dos sete grupos de estudo e revisão dos sentidos.",
+    "1.23.0: revisão de alternativas repetidas nos núcleos e expressões."
   ]
 }

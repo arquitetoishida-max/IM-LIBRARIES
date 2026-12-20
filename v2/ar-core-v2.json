@@ -5,7 +5,7 @@
  "language": "ar",
  "region": null,
  "name": "العربية — مفردات",
- "version": "1.2.1",
+ "version": "1.2.2",
  "english_explanations": true,
  "status": "approximate-functional",
  "language_info": {
@@ -29,7 +29,8 @@
  "notes": [
   "Approximate learning levels. Word pairs are matched by english_id and may be approximate.",
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
-  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "1.2.2: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo."
  ],
  "entries": [
   {
@@ -93,19 +94,14 @@
    "id": "ar:en:000000005",
    "english_id": "en:000000005",
    "english_sense_id": null,
-   "text": "فِي",
+   "text": "داخل",
    "kind": "word",
-   "description_en": "Contained by; inside.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "contained by",
-   "reading": "fī",
-   "frequency": {
-    "zipf": 7.54,
-    "source": "wordfreq"
-   }
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "dākhil"
   },
   {
    "id": "ar:en:000000006",
@@ -891,19 +887,14 @@
    "id": "ar:en:000000044",
    "english_id": "en:000000044",
    "english_sense_id": null,
-   "text": "يَا لَ",
+   "text": "ماذا",
    "kind": "word",
-   "description_en": "Asks about an identity, thing or action.",
+   "description_en": "Asks about a thing, action or type of thing.",
    "level": "A1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "beginning an exclamation",
-   "reading": "yā la",
-   "frequency": {
-    "zipf": 5.6,
-    "source": "wordfreq"
-   }
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "mādhā"
   },
   {
    "id": "ar:en:000000045",
@@ -933,7 +924,7 @@
    "english_sense_id": null,
    "text": "مَتَى",
    "kind": "word",
-   "description_en": "Asks about or indicates time.",
+   "description_en": "Asks about a time. As a conjunction, it can introduce a time at which something happens.",
    "level": "A1",
    "alternatives": [
     "إمتى",
@@ -942,7 +933,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what time, as a direct question",
    "reading": "matā",
    "frequency": {
     "zipf": 5.17,
@@ -1037,23 +1027,14 @@
    "id": "ar:en:000000051",
    "english_id": "en:000000051",
    "english_sense_id": null,
-   "text": "اَلَّذِي",
+   "text": "مَن",
    "kind": "word",
-   "description_en": "What person or people; which person or people; asks for the identity of someone; used in a direct or indirect question.",
+   "description_en": "Asks which person.",
    "level": "A1",
-   "alternatives": [
-    "اَلَّتِي",
-    "اَللَّذَانِ",
-    "اَللَّتَانِ"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "who (relative pronoun)",
-   "reading": "allaḏī",
-   "frequency": {
-    "zipf": 6.54,
-    "source": "wordfreq"
-   }
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "man"
   },
   {
    "id": "ar:en:000000052",
@@ -1163,12 +1144,11 @@
    "english_sense_id": null,
    "text": "أَيّ",
    "kind": "word",
-   "description_en": "Identifies or asks about one among alternatives.",
+   "description_en": "Asks someone to choose among known or available options.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) what, of those mentioned or implied",
    "reading": "ʔayy",
    "frequency": {
     "zipf": 6.21,
@@ -1364,23 +1344,14 @@
    "id": "ar:en:000000065",
    "english_id": "en:000000065",
    "english_sense_id": null,
-   "text": "كَيْفَ",
+   "text": "كيف",
    "kind": "word",
-   "description_en": "Asks about or indicates manner or extent.",
+   "description_en": "Asks by what method or in what way.",
    "level": "A1",
-   "alternatives": [
-    "ازاي",
-    "كيف",
-    "كيفاش"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "to what degree — see also to the point",
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "reading": "kayfa",
-   "frequency": {
-    "zipf": 5.89,
-    "source": "wordfreq"
-   },
    "related": [
     "en:000004678|1|pt-BR",
     "en:000000121|1|zh"
@@ -2280,7 +2251,7 @@
    "english_sense_id": null,
    "text": "أَيْن",
    "kind": "word",
-   "description_en": "Asks about or indicates place.",
+   "description_en": "Asks about a place or introduces a clause that identifies a place.",
    "level": "A1",
    "alternatives": [
     "فين",
@@ -2289,7 +2260,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what place; to what place; from what place",
    "reading": "ʔayna, ʔayn",
    "frequency": {
     "zipf": 5.11,
@@ -2528,23 +2498,14 @@
    "id": "ar:en:000000113",
    "english_id": "en:000000113",
    "english_sense_id": null,
-   "text": "أَعْوَام",
+   "text": "سنة",
    "kind": "word",
-   "description_en": "A period of time akin to the time taken for the Earth to undergo a full cycle of seasons.",
+   "description_en": "A period of twelve months.",
    "level": "A1",
-   "alternatives": [
-    "سَنَوَات",
-    "عَام",
-    "سَنَة"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time it takes for the Earth to complete one revolution around the Sun",
-   "reading": "ʔaʕwām",
-   "frequency": {
-    "zipf": 4.66,
-    "source": "wordfreq"
-   },
+   "reading": "sana",
    "related": [
     "en:000000457|1|ja",
     "en:000003229|2|",
@@ -2605,7 +2566,7 @@
    "english_sense_id": null,
    "text": "يَوْم",
    "kind": "word",
-   "description_en": "The time when the Sun is above the horizon and it lights the sky.",
+   "description_en": "A period of 24 hours.",
    "level": "A1",
    "alternatives": [
     "يوم",
@@ -2613,7 +2574,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 24 hours",
    "reading": "yawm",
    "frequency": {
     "zipf": 6.11,
@@ -2724,7 +2684,7 @@
    "english_sense_id": null,
    "text": "لِمَاذَا",
    "kind": "word",
-   "description_en": "Introducing a complete question.",
+   "description_en": "Asks for the reason.",
    "level": "A1",
    "alternatives": [
     "لِمَ",
@@ -2733,7 +2693,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) for what reason",
    "reading": "limāḏā",
    "frequency": {
     "zipf": 5.45,
@@ -5056,7 +5015,7 @@
    "english_sense_id": null,
    "text": "لَيْلَة",
    "kind": "word",
-   "description_en": "The time when the Sun is below the horizon when the sky is dark.",
+   "description_en": "The dark part of the day.",
    "level": "A1",
    "alternatives": [
     "لَيْل",
@@ -5065,7 +5024,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period between sunset and sunrise",
    "reading": "layla",
    "frequency": {
     "zipf": 5.15,
@@ -5758,7 +5716,7 @@
    "english_sense_id": null,
    "text": "أُسْبُوع",
    "kind": "word",
-   "description_en": "Any period of seven consecutive days.",
+   "description_en": "Seven days.",
    "level": "A1",
    "alternatives": [
     "جُمْعَة",
@@ -5767,7 +5725,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of seven days",
    "reading": "ʔusbūʕ",
    "frequency": {
     "zipf": 4.81,
@@ -6382,22 +6339,14 @@
    "id": "ar:en:000000269",
    "english_id": "en:000000269",
    "english_sense_id": null,
-   "text": "طَرَب",
+   "text": "موسيقى",
    "kind": "word",
-   "description_en": "A series of sounds organized in time, usually employing some combination of harmony, melody, rhythm, tempo, timbre, sound design, lyrics…",
+   "description_en": "Sounds arranged as an art, usually with elements such as rhythm, melody or harmony.",
    "level": "A1",
-   "alternatives": [
-    "مزّيكا",
-    "موسيقى"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "sound, organized in time in a melodious way",
-   "reading": "ṭarab",
-   "frequency": {
-    "zipf": 3.37,
-    "source": "wordfreq"
-   },
+   "reading": "mūsīqā",
    "related": [
     "en:000000533|1|pt-BR",
     "en:000004386|2|",
@@ -6518,7 +6467,7 @@
    "english_sense_id": null,
    "text": "مَاء",
    "kind": "word",
-   "description_en": "An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain…",
+   "description_en": "A liquid needed by living things, used for drinking, cooking, and washing.",
    "level": "A1",
    "alternatives": [
     "مية",
@@ -6527,7 +6476,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "inorganic compound H₂O",
    "reading": "māʔ",
    "frequency": {
     "zipf": 4.83,
@@ -9258,14 +9206,13 @@
    "english_sense_id": null,
    "text": "تَارِيخ",
    "kind": "word",
-   "description_en": "The aggregate of past events, both unrecorded and recorded.",
+   "description_en": "Events of the past; a school subject.",
    "level": "A1",
    "alternatives": [
     "تاريخ"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "aggregate of past events",
    "reading": "tārīḵ",
    "frequency": {
     "zipf": 5.4,
@@ -11017,7 +10964,7 @@
    "english_sense_id": null,
    "text": "صَبَاح",
    "kind": "word",
-   "description_en": "The early part of the day, especially from midnight to noon.",
+   "description_en": "The early part of the day.",
    "level": "A1",
    "alternatives": [
     "شُرُوق",
@@ -11025,7 +10972,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "the part of the day after midnight and before midday — see also AM",
    "reading": "ṣabāḥ",
    "frequency": {
     "zipf": 5.35,
@@ -11918,14 +11864,13 @@
    "english_sense_id": null,
    "text": "فَنّ",
    "kind": "word",
-   "description_en": "The conscious production or arrangement of sounds, colours, forms, movements, or other elements in a manner that affects the senses and…",
+   "description_en": "Painting, drawing, music and other creative work.",
    "level": "A1",
    "alternatives": [
     "فُنُون"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "conscious production or arrangement",
    "reading": "fann",
    "frequency": {
     "zipf": 4.77,
@@ -13180,12 +13125,11 @@
    "english_sense_id": null,
    "text": "شَهْر",
    "kind": "word",
-   "description_en": "A period into which a year is divided, historically based on the phases of the moon.",
+   "description_en": "One of the twelve divisions of a calendar year. Also a period of roughly that length.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period into which a year is divided",
    "reading": "šahr",
    "frequency": {
     "zipf": 5.43,
@@ -13478,7 +13422,7 @@
    "english_sense_id": null,
    "text": "لَحْظَة",
    "kind": "word",
-   "description_en": "A particular point of space; a spot.",
+   "description_en": "A very short period of time.",
    "level": "A2",
    "alternatives": [
     "دَقِيقَة",
@@ -13486,7 +13430,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "very brief period of time",
    "reading": "laḥẓa",
    "frequency": {
     "zipf": 5.09,
@@ -15191,15 +15134,14 @@
    "id": "ar:en:000000630",
    "english_id": "en:000000630",
    "english_sense_id": null,
-   "text": "إنْقِليزي",
+   "text": "اللغة الإنجليزية",
    "kind": "word",
-   "description_en": "Spinning or rotary motion given to a ball around the vertical axis, as in pool, billiards or bowling; spin, sidespin.",
+   "description_en": "The English language.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of or pertaining to England",
-   "reading": "ingilīzi",
+   "reading": "al-lugha al-injlīziyya",
    "related": [
     "en:000004278|2|",
     "en:000004283|2|",
@@ -15720,12 +15662,11 @@
    "english_sense_id": null,
    "text": "سَاعَة",
    "kind": "word",
-   "description_en": "A unit of time of one twenty-fourth of a day (sixty minutes).",
+   "description_en": "Sixty minutes.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time period of sixty minutes",
    "reading": "sāʕa",
    "frequency": {
     "zipf": 5.4,
@@ -18397,12 +18338,11 @@
    "english_sense_id": null,
    "text": "عِلْم",
    "kind": "word",
-   "description_en": "A particular discipline or branch of knowledge that is natural, measurable or consisting of systematic principles rather than intuition or…",
+   "description_en": "Study of the natural world through facts and experiments.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "particular discipline or branch of learning",
    "reading": "ʕilm",
    "frequency": {
     "zipf": 5.36,
@@ -19251,7 +19191,7 @@
    "english_sense_id": null,
    "text": "لُغَة",
    "kind": "word",
-   "description_en": "A body of words, and set of methods of combining them (called a grammar), understood by a community and used as a form of communication.",
+   "description_en": "The words and grammar people use to speak.",
    "level": "A2",
    "alternatives": [
     "لِسَان",
@@ -19259,7 +19199,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of words used as a form of communication",
    "reading": "luḡa",
    "frequency": {
     "zipf": 5.02,
@@ -21309,12 +21248,11 @@
    "english_sense_id": null,
    "text": "لِمَن",
    "kind": "word",
-   "description_en": "Asks or states to whom something belongs.",
+   "description_en": "Asks to whom something belongs.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of whom (interrogative)",
    "reading": "liman",
    "frequency": {
     "zipf": 5.16,
@@ -23338,14 +23276,13 @@
    "english_sense_id": null,
    "text": "قَرْن",
    "kind": "word",
-   "description_en": "A period of one hundred consecutive years; often specifically a numbered period with conventional start and end dates, e.g., the twentieth…",
+   "description_en": "One hundred years.",
    "level": "A2",
    "alternatives": [
     "عَصْر"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 100 years",
    "reading": "qarn",
    "frequency": {
     "zipf": 4.33,
@@ -25903,7 +25840,7 @@
    "english_sense_id": null,
    "text": "دَقِيقَة",
    "kind": "word",
-   "description_en": "A unit of time which is one sixtieth of an hour (sixty seconds).",
+   "description_en": "Sixty seconds.",
    "level": "A2",
    "alternatives": [
     "دِقيقة",
@@ -25912,7 +25849,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "unit of time",
    "reading": "daqīqa",
    "frequency": {
     "zipf": 5.09,
@@ -26865,7 +26801,7 @@
    "english_sense_id": null,
    "text": "الْجُمُعَة",
    "kind": "word",
-   "description_en": "The sixth day of the week in many religious traditions, and the fifth day of the week in systems using the ISO 8601 norm; the Muslim…",
+   "description_en": "The day after Thursday.",
    "level": "B1",
    "alternatives": [
     "الجُمْعَة",
@@ -26874,7 +26810,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "al-jumuʕa",
    "frequency": {
     "zipf": 5.14,
@@ -28925,14 +28860,13 @@
    "english_sense_id": null,
    "text": "نِهَايَة الْأُسْبُوع",
    "kind": "word",
-   "description_en": "The break in the working week, usually two days including the traditional holy or sabbath day. Thus in Western countries, Saturday and…",
+   "description_en": "Saturday and Sunday.",
    "level": "B1",
    "alternatives": [
     "عَطْلَة الْأُسْبُوع"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "break in the working week",
    "reading": "nihāyat al-ʔusbūʕ",
    "frequency": {
     "zipf": 4.98,
@@ -29638,14 +29572,13 @@
    "english_sense_id": null,
    "text": "الْأَحَد",
    "kind": "word",
-   "description_en": "The first day of the week in many religious traditions, and the seventh day of the week in systems using the ISO 8601 standard; the…",
+   "description_en": "The day after Saturday.",
    "level": "B1",
    "alternatives": [
     "يَوْم الْأَحَد"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "al-ʔaḥad",
    "frequency": {
     "zipf": 4.99,
@@ -30432,19 +30365,14 @@
    "id": "ar:en:000001287",
    "english_id": "en:000001287",
    "english_sense_id": null,
-   "text": "حُلْو",
+   "text": "حلو",
    "kind": "word",
-   "description_en": "Tasting of sugars.",
+   "description_en": "Having a taste like sugar or honey.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "having a pleasant taste",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "reading": "ḥulw",
-   "frequency": {
-    "zipf": 4.12,
-    "source": "wordfreq"
-   },
    "related": [
     "en:000003312|1|",
     "en:000002210|1|de,en",
@@ -32976,21 +32904,14 @@
    "id": "ar:en:000001400",
    "english_id": "en:000001400",
    "english_sense_id": null,
-   "text": "بُوب",
+   "text": "موسيقى البوب",
    "kind": "word",
-   "description_en": "A loud, sharp sound, as of a cork coming out of a bottle, especially when the contents are pressurized by fizziness.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
-   "alternatives": [
-    "مُوسِيقَى شَعْبِيَّة"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "pop music",
-   "reading": "būb",
-   "frequency": {
-    "zipf": 4.64,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "mūsīqā al-būb",
    "related": [
     "en:000004386|1|zh",
     "en:000003075|1|en",
@@ -33040,14 +32961,13 @@
    "english_sense_id": null,
    "text": "السَّبْت",
    "kind": "word",
-   "description_en": "The seventh day of the week in many religious traditions, and the sixth day of the week in systems using the ISO 8601 norm; the Jewish…",
+   "description_en": "The day after Friday.",
    "level": "B1",
    "alternatives": [
     "يَوْم السَّبْت"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "as-sabt",
    "frequency": {
     "zipf": 4.86,
@@ -33284,19 +33204,14 @@
    "id": "ar:en:000001413",
    "english_id": "en:000001413",
    "english_sense_id": null,
-   "text": "بُنّ",
+   "text": "قهوة",
    "kind": "word",
-   "description_en": "A beverage made by infusing the beans of the coffee plant in hot water.",
+   "description_en": "A drink made with ground roasted coffee beans, served hot or cold.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "beans",
-   "reading": "bunn",
-   "frequency": {
-    "zipf": 6.07,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "qahwa",
    "related": [
     "en:000002387|1|pt-BR",
     "en:000004098|1|pt-BR",
@@ -33381,12 +33296,11 @@
    "english_sense_id": null,
    "text": "مَسَاء",
    "kind": "word",
-   "description_en": "The time of day between afternoon and night.",
+   "description_en": "The end of the day before night.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time of day between dusk and night",
    "reading": "masāʔ",
    "frequency": {
     "zipf": 5.27,
@@ -38023,14 +37937,13 @@
    "english_sense_id": null,
    "text": "الْاِثْنَيْن",
    "kind": "word",
-   "description_en": "The second day of the week in many religious traditions, and the first day of the week in systems using the ISO 8601 norm. It follows…",
+   "description_en": "The day after Sunday.",
    "level": "B1",
    "alternatives": [
     "يَوْم الْاِثْنَيْن"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "al-iṯnayn",
    "frequency": {
     "zipf": 4.81,
@@ -42678,7 +42591,7 @@
    "english_sense_id": null,
    "text": "نَبِيذ",
    "kind": "word",
-   "description_en": "An alcoholic beverage made by fermenting grape juice, with an ABV ranging from 5.5–16%.",
+   "description_en": "An alcoholic drink made from grapes.",
    "level": "B2",
    "alternatives": [
     "خَمْر",
@@ -42687,7 +42600,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic beverage made from grapes — see also port wine, chianti",
    "reading": "nabīḏ",
    "frequency": {
     "zipf": 3.74,
@@ -43465,12 +43377,11 @@
    "english_sense_id": null,
    "text": "رِيَاضَة",
    "kind": "word",
-   "description_en": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+   "description_en": "A game with physical activity.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "any athletic activity that uses physical skills",
    "reading": "riyāḍa",
    "frequency": {
     "zipf": 4.47,
@@ -43478,6 +43389,9 @@
    },
    "related": [
     "en:000001202|1|de,fr,hi,it,ja,ru,zh"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -43554,19 +43468,14 @@
    "id": "ar:en:000001888",
    "english_id": "en:000001888",
    "english_sense_id": null,
-   "text": "شَاي",
+   "text": "شاي",
    "kind": "word",
-   "description_en": "The tea plant (Camellia sinensis); (countable) a variety of this plant.",
+   "description_en": "A drink made by steeping leaves in water, especially leaves of the tea plant. It can be served hot or cold.",
    "level": "B2",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "dried leaves of tea plant",
-   "reading": "šāy",
-   "frequency": {
-    "zipf": 4.3,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "shāy",
    "related": [
     "en:000004358|2|",
     "en:000001413|2|",
@@ -43609,7 +43518,7 @@
    "english_sense_id": null,
    "text": "بَعْد الظُّهْر",
    "kind": "word",
-   "description_en": "The part of the day from noon or lunchtime until sunset, evening, or suppertime or 6pm.",
+   "description_en": "The time between noon and evening.",
    "level": "B2",
    "alternatives": [
     "بَعْدَ الزَّوَال",
@@ -43618,7 +43527,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "part of the day between noon and evening",
    "reading": "baʕd aẓ-ẓuhr",
    "frequency": {
     "zipf": 4.62,
@@ -45860,7 +45768,7 @@
    "english_sense_id": null,
    "text": "بِيرَة",
    "kind": "word",
-   "description_en": "An alcoholic drink fermented from starch material, commonly barley malt; often with hops or some other substance (like gruit) to impart a…",
+   "description_en": "An alcoholic drink made from grain.",
    "level": "B2",
    "alternatives": [
     "جِعَة",
@@ -45869,7 +45777,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic drink made of malt",
    "reading": "bīra",
    "frequency": {
     "zipf": 3.07,
@@ -49883,14 +49790,13 @@
    "english_sense_id": null,
    "text": "حَلِيب",
    "kind": "word",
-   "description_en": "A white liquid produced by the mammary glands of female mammals to nourish their young. From certain animals, especially cows, it is also…",
+   "description_en": "The white liquid obtained from cows, commonly drunk or used to make dairy products.",
    "level": "B2",
    "alternatives": [
     "لَبَن"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "liquid",
    "reading": "ḥalīb",
    "frequency": {
     "zipf": 4.2,
@@ -52960,14 +52866,13 @@
    "english_sense_id": null,
    "text": "مَلْعَب",
    "kind": "word",
-   "description_en": "A venue where sporting events are held.",
+   "description_en": "A big place with seats for sports.",
    "level": "B2",
    "alternatives": [
     "إِسْتَاد"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "venue where sporting events are held",
    "reading": "malʕab",
    "frequency": {
     "zipf": 4.73,
@@ -52975,6 +52880,9 @@
    },
    "related": [
     "en:000000693|3|ko"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -53045,7 +52953,7 @@
    "english_sense_id": null,
    "text": "الثُّلَاثَاء",
    "kind": "word",
-   "description_en": "The third day of the week in many religious traditions, and the second day of the week in systems that use the ISO 8601 norm; it follows…",
+   "description_en": "The day after Monday.",
    "level": "B2",
    "alternatives": [
     "الثَّلَاثَاء",
@@ -53053,7 +52961,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "aṯ-ṯulāṯāʔ",
    "frequency": {
     "zipf": 4.76,
@@ -53419,14 +53326,13 @@
    "english_sense_id": null,
    "text": "أَدَب",
    "kind": "word",
-   "description_en": "The body of all written works.",
+   "description_en": "Books, poems and plays.",
    "level": "B2",
    "alternatives": [
     "أَدَبِيَّات"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of all written works",
    "reading": "ʔadab",
    "frequency": {
     "zipf": 4.29,
@@ -53789,14 +53695,13 @@
    "english_sense_id": null,
    "text": "الْخَمِيس",
    "kind": "word",
-   "description_en": "The fifth day of the week in many religious traditions, and the fourth day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Wednesday.",
    "level": "B2",
    "alternatives": [
     "يَوْم الْخَمِيس"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "al-ḵamīs",
    "frequency": {
     "zipf": 4.9,
@@ -56986,14 +56891,13 @@
    "english_sense_id": null,
    "text": "الْأَرْبِعَاء",
    "kind": "word",
-   "description_en": "The fourth day of the week in many religious traditions, and the third day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Tuesday.",
    "level": "C1",
    "alternatives": [
     "يَوْم الْأَرْبِعَاء"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "reading": "al-ʔarbiʕāʔ",
    "frequency": {
     "zipf": 4.68,
@@ -58909,19 +58813,14 @@
    "id": "ar:en:000002618",
    "english_id": "en:000002618",
    "english_sense_id": null,
-   "text": "كُرَة اَلسَّلَّة",
+   "text": "كرة السلة",
    "kind": "word",
-   "description_en": "A sport in which two opposing teams of five players strive to put a ball through a hoop.",
+   "description_en": "A game where you throw a ball through a high ring.",
    "level": "C1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "the ball used in the sport",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "reading": "kurat as-salla",
-   "frequency": {
-    "zipf": 4.25,
-    "source": "wordfreq"
-   },
    "related": [
     "en:000003406|2|",
     "en:000003204|2|",
@@ -58931,6 +58830,9 @@
     "en:000002737|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -59374,20 +59276,22 @@
    "english_sense_id": null,
    "text": "جُولْف",
    "kind": "word",
-   "description_en": "A ball game played by individuals competing against one another in which the object is to hit a ball into each of a series of (usually 18…",
+   "description_en": "A sport where you hit a small ball into holes.",
    "level": "C1",
    "alternatives": [
     "غُولْف"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "frequency": {
     "zipf": 3.25,
     "source": "wordfreq"
    },
    "related": [
     "en:000004088|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -61321,12 +61225,11 @@
    "english_sense_id": null,
    "text": "بَيْسْبُول",
    "kind": "word",
-   "description_en": "A sport common in North America, the Caribbean, and East Asia, in which the objective is to strike a ball so that one of a nine-person team…",
+   "description_en": "A game with a bat and a ball and four bases.",
    "level": "C1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "reading": "baysbūl",
    "frequency": {
     "zipf": 3.08,
@@ -61339,6 +61242,9 @@
     "en:000001202|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -62617,21 +62523,14 @@
    "id": "ar:en:000002799",
    "english_id": "en:000002799",
    "english_sense_id": null,
-   "text": "عَالٍ",
+   "text": "صاخب",
    "kind": "word",
-   "description_en": "Of great intensity.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
-   "alternatives": [
-    "اَلْعَالِي"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "of a sound",
-   "reading": "ʕālin",
-   "frequency": {
-    "zipf": 4.36,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ṣākhib",
    "related": [
     "en:000002705|3|",
     "en:000000568|3|",
@@ -67427,21 +67326,14 @@
    "id": "ar:en:000003075",
    "english_id": "en:000003075",
    "english_sense_id": null,
-   "text": "صُودَا",
+   "text": "مشروب غازي",
    "kind": "expression",
-   "description_en": "Common term for a carbonated soft drink.",
+   "description_en": "A sweet fizzy drink.",
    "level": null,
-   "alternatives": [
-    "كَرْبُونَات اَلصُّودْيُوم"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "sodium carbonate",
-   "reading": "ṣōdā",
-   "frequency": {
-    "zipf": 3.12,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "mashrūb ghāzī",
    "related": [
     "en:000001400|1|en",
     "en:000004338|2|",
@@ -67660,6 +67552,597 @@
     "zipf": 6.03,
     "source": "wordfreq"
    }
+  },
+  {
+   "id": "ar:en:000004674",
+   "english_id": "en:000004674",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "adv",
+   "study_priority": 4121,
+   "study_tier": "fala cotidiana inicial",
+   "text": "كم عدد",
+   "alternatives": [],
+   "description_en": "Asks for a number of things; also age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "kam ʿadad"
+  },
+  {
+   "id": "ar:en:000004679",
+   "english_id": "en:000004679",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4126,
+   "study_tier": "fala cotidiana inicial",
+   "text": "كم الساعة",
+   "alternatives": [],
+   "description_en": "Asks the hour.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "kam as-sāʿa"
+  },
+  {
+   "id": "ar:en:000004682",
+   "english_id": "en:000004682",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4129,
+   "study_tier": "fala cotidiana inicial",
+   "text": "كم العمر",
+   "alternatives": [],
+   "description_en": "Asks someone's age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "kam al-ʿumr"
+  },
+  {
+   "id": "ar:en:000004532",
+   "english_id": "en:000004532",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3979,
+   "study_tier": "fala cotidiana inicial",
+   "text": "لذيذ",
+   "alternatives": [],
+   "description_en": "Very good to eat or drink.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ladhīdh"
+  },
+  {
+   "id": "ar:en:000004531",
+   "english_id": "en:000004531",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3978,
+   "study_tier": "fala cotidiana inicial",
+   "text": "مُرّ",
+   "alternatives": [],
+   "description_en": "Having a strong, sharp taste, like coffee without sugar.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "murr"
+  },
+  {
+   "id": "ar:en:000004621",
+   "english_id": "en:000004621",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4068,
+   "study_tier": "fala cotidiana inicial",
+   "text": "حامض",
+   "alternatives": [],
+   "description_en": "Having a sharp taste, like a lemon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ḥāmiḍ"
+  },
+  {
+   "id": "ar:en:000004437",
+   "english_id": "en:000004437",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3858,
+   "text": "حارّ",
+   "alternatives": [],
+   "description_en": "Having a strong, burning taste from spices.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ḥārr"
+  },
+  {
+   "id": "ar:en:000005264",
+   "english_id": "en:000005264",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4353,
+   "study_tier": "fala cotidiana inicial",
+   "text": "بلا طعم",
+   "alternatives": [],
+   "description_en": "Having no noticeable flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "bilā ṭaʿm"
+  },
+  {
+   "id": "ar:en:000005265",
+   "english_id": "en:000005265",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "adj",
+   "study_priority": 4354,
+   "study_tier": "fala cotidiana inicial",
+   "text": "زَنِخ",
+   "alternatives": [],
+   "description_en": "Having an unpleasant taste or smell because fats or oils have gone bad.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "zanikh"
+  },
+  {
+   "id": "ar:en:000005266",
+   "english_id": "en:000005266",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4355,
+   "study_tier": "fala cotidiana inicial",
+   "text": "مالح",
+   "alternatives": [],
+   "description_en": "Tasting of salt, as in salted crackers.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "māliḥ"
+  },
+  {
+   "id": "ar:en:000005267",
+   "english_id": "en:000005267",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4356,
+   "study_tier": "fala cotidiana inicial",
+   "text": "قويّ النكهة",
+   "alternatives": [],
+   "description_en": "Having a pronounced flavor, as in a rich broth.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "qawiyy an-nakha"
+  },
+  {
+   "id": "ar:en:000005268",
+   "english_id": "en:000005268",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4357,
+   "study_tier": "fala cotidiana inicial",
+   "text": "خفيف النكهة",
+   "alternatives": [],
+   "description_en": "Having a gentle, delicate flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "khafīf an-nakha"
+  },
+  {
+   "id": "ar:en:000004375",
+   "english_id": "en:000004375",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3796,
+   "text": "الرياضيات",
+   "alternatives": [],
+   "description_en": "The study of numbers, shapes and calculations.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ar-riyāḍiyyāt"
+  },
+  {
+   "id": "ar:en:000004613",
+   "english_id": "en:000004613",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4060,
+   "study_tier": "fala cotidiana inicial",
+   "text": "الجغرافيا",
+   "alternatives": [],
+   "description_en": "The school subject about the Earth, countries and places.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-jughrāfiyā"
+  },
+  {
+   "id": "ar:en:000003870",
+   "english_id": "en:000003870",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "C1",
+   "part_of_speech": "n",
+   "study_priority": 2890,
+   "study_tier": "intermediário",
+   "text": "الفلسفة",
+   "alternatives": [],
+   "description_en": "The study of ideas about knowledge, truth and life.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-falsafa"
+  },
+  {
+   "id": "ar:en:000005269",
+   "english_id": "en:000005269",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4358,
+   "study_tier": "fala cotidiana inicial",
+   "text": "يوم عمل",
+   "alternatives": [],
+   "description_en": "A day from Monday to Friday.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "yawm ʿamal"
+  },
+  {
+   "id": "ar:en:000005270",
+   "english_id": "en:000005270",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4359,
+   "study_tier": "fala cotidiana inicial",
+   "text": "يوم إجازة",
+   "alternatives": [],
+   "description_en": "A day when someone does not have to work.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "yawm ijāza"
+  },
+  {
+   "id": "ar:en:000004513",
+   "english_id": "en:000004513",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 3934,
+   "text": "ثانية",
+   "alternatives": [],
+   "description_en": "A unit of time; one sixtieth of a minute.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "thāniya"
+  },
+  {
+   "id": "ar:en:000003646",
+   "english_id": "en:000003646",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "n",
+   "study_priority": 2816,
+   "study_tier": "intermediário",
+   "text": "ألفية",
+   "alternatives": [],
+   "description_en": "A period of one thousand years.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "alfiyya"
+  },
+  {
+   "id": "ar:en:000004627",
+   "english_id": "en:000004627",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4074,
+   "study_tier": "fala cotidiana inicial",
+   "text": "الظهر",
+   "alternatives": [],
+   "description_en": "Twelve o'clock in the day.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "aẓ-ẓuhr"
+  },
+  {
+   "id": "ar:en:000004626",
+   "english_id": "en:000004626",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4073,
+   "study_tier": "fala cotidiana inicial",
+   "text": "منتصف الليل",
+   "alternatives": [],
+   "description_en": "Twelve o'clock at night.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "muntaṣaf al-layl"
+  },
+  {
+   "id": "ar:en:000004520",
+   "english_id": "en:000004520",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3967,
+   "study_tier": "fala cotidiana inicial",
+   "text": "الفجر",
+   "alternatives": [],
+   "description_en": "The time in the early morning when the sky starts to get light.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-fajr"
+  },
+  {
+   "id": "ar:en:000004521",
+   "english_id": "en:000004521",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3968,
+   "study_tier": "fala cotidiana inicial",
+   "text": "الصباح الباكر",
+   "alternatives": [],
+   "description_en": "The hours after midnight and before the sun comes up.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "aṣ-ṣabāḥ al-bākir"
+  },
+  {
+   "id": "ar:en:000005271",
+   "english_id": "en:000005271",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4360,
+   "study_tier": "fala cotidiana inicial",
+   "text": "شروق الشمس",
+   "alternatives": [],
+   "description_en": "The time when the sun appears above the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "shurūq ash-shams"
+  },
+  {
+   "id": "ar:en:000005272",
+   "english_id": "en:000005272",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4361,
+   "study_tier": "fala cotidiana inicial",
+   "text": "غروب الشمس",
+   "alternatives": [],
+   "description_en": "The time when the sun disappears below the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ghurūb ash-shams"
+  },
+  {
+   "id": "ar:en:000003136",
+   "english_id": "en:000003136",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 655,
+   "study_tier": "inicial",
+   "text": "عصير",
+   "alternatives": [],
+   "description_en": "Liquid from fruit.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ʿaṣīr"
+  },
+  {
+   "id": "ar:en:000003365",
+   "english_id": "en:000003365",
+   "english_sense_id": null,
+   "kind": "expression",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 787,
+   "study_tier": "inicial",
+   "text": "عصير البرتقال",
+   "alternatives": [],
+   "description_en": "Drink made from oranges.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "ʿaṣīr al-burtuqāl"
+  },
+  {
+   "id": "ar:en:000004315",
+   "english_id": "en:000004315",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3736,
+   "text": "شوكولاتة ساخنة",
+   "alternatives": [],
+   "description_en": "A hot drink made with chocolate or cocoa and milk.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "shūkūlāta sākhina"
+  },
+  {
+   "id": "ar:en:000004358",
+   "english_id": "en:000004358",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3779,
+   "text": "شاي أسود",
+   "alternatives": [],
+   "description_en": "Tea made from dark fermented leaves, drunk without milk or with it.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "shāy aswad"
+  },
+  {
+   "id": "ar:en:000003406",
+   "english_id": "en:000003406",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2034,
+   "study_tier": "cedo",
+   "text": "الكرة الطائرة",
+   "alternatives": [],
+   "description_en": "A sport where two teams hit a ball over a high net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-kura aṭ-ṭāʾira",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000003408",
+   "english_id": "en:000003408",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2036,
+   "study_tier": "cedo",
+   "text": "الجودو",
+   "alternatives": [],
+   "description_en": "A Japanese martial art of throws and holds.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-jūdū",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000003410",
+   "english_id": "en:000003410",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 822,
+   "study_tier": "inicial",
+   "text": "ميدالية",
+   "alternatives": [],
+   "description_en": "A metal disc given as a prize.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "mīdāliya",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000003457",
+   "english_id": "en:000003457",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2059,
+   "study_tier": "cedo",
+   "text": "ركوب الأمواج",
+   "alternatives": [],
+   "description_en": "The sport of riding waves on a board.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "rukūb al-amwāj",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000004088",
+   "english_id": "en:000004088",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 2353,
+   "study_tier": "cedo",
+   "text": "التنس",
+   "alternatives": [],
+   "description_en": "A sport played with rackets and a ball over a net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "at-tinis",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000004384",
+   "english_id": "en:000004384",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 3805,
+   "text": "الكاراتيه",
+   "alternatives": [],
+   "description_en": "A martial art from Japan that uses hands and feet to strike.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "al-karātīh",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "ar:en:000004686",
+   "english_id": "en:000004686",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4133,
+   "study_tier": "fala cotidiana inicial",
+   "text": "ماراثون",
+   "alternatives": [],
+   "description_en": "A long running race of about 42 km.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "reading": "mārāthūn",
+   "environments": [
+    "sports"
+   ]
   }
  ],
  "ui": {

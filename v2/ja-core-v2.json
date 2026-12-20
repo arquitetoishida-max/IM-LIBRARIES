@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.13.9",
+ "version": "2.13.10",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -65,7 +65,9 @@
   "2.13.6: 50 partículas e construções palavra+partícula aposentadas (ids mantidos).",
   "2.13.7: alternatives_readings — leitura e romanização das formas alternativas (2001; 760 por JMdict ambíguo/fallback).",
   "2.13.8: revisão dos relatos do APK sobre sentidos e exemplos de uso.",
-  "2.13.9: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia."
+  "2.13.9: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia.",
+  "2.13.10: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo.",
+  "2.13.10: Removidas repetições da grafia principal nas alternativas."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -461,7 +463,7 @@
    "english_id": "en:000000005",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Inside something, as in 箱の中に (inside the box). More specific than a general indication of location.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "part_of_speech": "prep",
    "source_status": "editorial-reviewed",
@@ -501,7 +503,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜のために",
    "alternatives": [
-    "〜のために",
     "〜用の"
    ],
    "reading": "のために",
@@ -608,7 +609,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "それ",
    "alternatives": [
-    "それ",
     "あれ"
    ],
    "reading": "それ",
@@ -679,7 +679,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜と一緒に",
    "alternatives": [
-    "〜と一緒に",
     "〜で"
    ],
    "reading": "といっしょに",
@@ -1362,7 +1361,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "とても",
    "alternatives": [
-    "とても",
     "そんなに"
    ],
    "reading": "とても",
@@ -1847,7 +1845,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜について",
    "alternatives": [
-    "〜について",
     "約"
    ],
    "reading": "について",
@@ -2819,7 +2816,7 @@
    "english_id": "en:000000064",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "People. A group of persons, as in “many people gathered”.",
+   "description_en": "People. More than one person.",
    "level": "A1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -3120,8 +3117,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "他の",
    "alternatives": [
-    "別の",
-    "他の"
+    "別の"
    ],
    "reading": "ほかの",
    "romanization": "hoka no",
@@ -3552,7 +3548,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜の中へ",
    "alternatives": [
-    "〜の中へ",
     "〜に"
    ],
    "reading": "のなかへ",
@@ -3907,7 +3902,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "作る",
    "alternatives": [
-    "作る",
     "つくる",
     "させる"
    ],
@@ -4232,7 +4226,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "どれでも",
    "alternatives": [
-    "どれでも",
     "なにか"
    ],
    "reading": "どれでも",
@@ -4269,7 +4262,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "それから",
    "alternatives": [
-    "それから",
     "そのとき"
    ],
    "reading": "それから",
@@ -4352,7 +4344,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "戻って",
    "alternatives": [
-    "戻って",
     "もとへ"
    ],
    "reading": "もどって",
@@ -4777,7 +4768,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "上手に",
    "alternatives": [
-    "上手に",
     "よく"
    ],
    "reading": "じょうずに",
@@ -5051,7 +5041,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜さえ",
    "alternatives": [
-    "〜さえ",
     "〜でも"
    ],
    "reading": "〜さえ",
@@ -5093,7 +5082,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜したほうがいい",
    "alternatives": [
-    "〜したほうがいい",
     "〜べき"
    ],
    "reading": "〜したほうがいい",
@@ -6484,7 +6472,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜を通って",
    "alternatives": [
-    "〜を通って",
     "〜を経て"
    ],
    "reading": "〜をとおって",
@@ -6578,7 +6565,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜している間",
    "alternatives": [
-    "〜している間",
     "一方"
    ],
    "reading": "〜しているあいだ",
@@ -7706,7 +7692,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "周りに",
    "alternatives": [
-    "周りに",
     "〜ごろ"
    ],
    "reading": "まわりに",
@@ -7748,7 +7733,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜の間に",
    "alternatives": [
-    "〜の間に",
     "〜の間で"
    ],
    "reading": "〜のあいだに",
@@ -8141,7 +8125,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "高い",
    "alternatives": [
-    "高い",
     "高く"
    ],
    "reading": "たかい",
@@ -8311,7 +8294,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "古い",
    "alternatives": [
-    "古い",
     "年とった"
    ],
    "reading": "ふるい",
@@ -8438,8 +8420,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "もう一つの",
    "alternatives": [
-    "別の",
-    "もう一つの"
+    "別の"
    ],
    "reading": "もうひとつの",
    "romanization": "mou hitotsu no",
@@ -9047,7 +9028,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "次の",
    "alternatives": [
-    "次の",
     "今度の"
    ],
    "reading": "つぎの",
@@ -9186,7 +9166,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜なしで",
    "alternatives": [
-    "〜なしで",
     "〜がなくて"
    ],
    "reading": "〜なしで",
@@ -9298,7 +9277,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜しなければならない",
    "alternatives": [
-    "〜しなければならない",
     "〜に違いない"
    ],
    "reading": "〜しなければならない",
@@ -9566,7 +9544,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "感じる",
    "alternatives": [
-    "感じる",
     "思う"
    ],
    "reading": "かんじる",
@@ -9814,7 +9791,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "今までに",
    "alternatives": [
-    "今までに",
     "かつて"
    ],
    "reading": "いままでに",
@@ -10039,7 +10015,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜かもしれない",
    "alternatives": [
-    "〜かもしれない",
     "〜だろう"
    ],
    "reading": "〜かもしれない",
@@ -14914,7 +14889,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "サービス",
    "alternatives": [
-    "サービス",
     "接客"
    ],
    "reading": "サービス",
@@ -15437,8 +15411,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "エリア",
    "alternatives": [
-    "地域",
-    "エリア"
+    "地域"
    ],
    "reading": "エリア",
    "romanization": "eria",
@@ -15570,7 +15543,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "次の",
    "alternatives": [
-    "次の",
     "下記の"
    ],
    "reading": "つぎの",
@@ -15964,7 +15936,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "種類",
    "alternatives": [
-    "種類",
     "タイプ"
    ],
    "reading": "しゅるい",
@@ -16137,8 +16108,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "話",
    "alternatives": [
-    "物語",
-    "話"
+    "物語"
    ],
    "reading": "はなし",
    "romanization": "hanashi",
@@ -16292,7 +16262,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "〜といいな",
    "alternatives": [
-    "〜といいな",
     "願う"
    ],
    "reading": "〜といいな",
@@ -18550,7 +18519,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "歴史",
    "alternatives": [
-    "歴史",
     "経歴"
    ],
    "reading": "れきし",
@@ -25185,7 +25153,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "番組",
    "alternatives": [
-    "番組",
     "プログラム"
    ],
    "reading": "ばんぐみ",
@@ -25444,7 +25411,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "過程",
    "alternatives": [
-    "過程",
     "手順"
    ],
    "reading": "かてい",
@@ -27020,7 +26986,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "問題",
    "alternatives": [
-    "問題",
     "号"
    ],
    "reading": "もんだい",
@@ -27149,7 +27114,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "空間",
    "alternatives": [
-    "空間",
     "スペース"
    ],
    "reading": "くうかん",
@@ -27243,7 +27207,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "学期",
    "alternatives": [
-    "学期",
     "用語"
    ],
    "reading": "がっき",
@@ -28092,7 +28055,7 @@
    "english_id": "en:000000601",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Parents. Both parents together, as in “my parents”.",
+   "description_en": "Parents. The plural of parent.",
    "level": "A2",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -32836,7 +32799,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "価値",
    "alternatives": [
-    "価値",
     "価"
    ],
    "reading": "かち",
@@ -33698,7 +33660,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "量",
    "alternatives": [
-    "量",
     "金額"
    ],
    "reading": "りょう",
@@ -34359,7 +34320,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "気持ち",
    "alternatives": [
-    "気持ち",
     "感じ",
     "気"
    ],
@@ -35289,7 +35249,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "注意",
    "alternatives": [
-    "注意",
     "関心"
    ],
    "reading": "ちゅうい",
@@ -41653,8 +41612,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "リスク",
    "alternatives": [
-    "危険",
-    "リスク"
+    "危険"
    ],
    "reading": "リスク",
    "romanization": "risuku",
@@ -44811,7 +44769,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "重さ",
    "alternatives": [
-    "重さ",
     "重み"
    ],
    "reading": "おもさ",
@@ -49297,7 +49254,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "場面",
    "alternatives": [
-    "場面",
     "光景"
    ],
    "reading": "ばめん",
@@ -49466,7 +49422,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "声明",
    "alternatives": [
-    "声明",
     "明細"
    ],
    "reading": "せいめい",
@@ -49648,8 +49603,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "コーチ",
    "alternatives": [
-    "指導者",
-    "コーチ"
+    "指導者"
    ],
    "reading": "コーチ",
    "romanization": "koochi",
@@ -59483,7 +59437,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "細胞",
    "alternatives": [
-    "細胞",
     "独房"
    ],
    "reading": "さいぼう",
@@ -59984,7 +59937,7 @@
    "english_id": "en:000001400",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Popular music.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -60481,7 +60434,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "状態",
    "alternatives": [
-    "状態",
     "条件"
    ],
    "reading": "じょうたい",
@@ -60714,7 +60666,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "熱",
    "alternatives": [
-    "熱",
     "暑さ"
    ],
    "reading": "ねつ",
@@ -60759,7 +60710,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "面接",
    "alternatives": [
-    "面接",
     "取材"
    ],
    "reading": "めんせつ",
@@ -61180,7 +61130,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "現れる",
    "alternatives": [
-    "現れる",
     "見える"
    ],
    "reading": "あらわれる",
@@ -69689,7 +69638,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "防ぐ",
    "alternatives": [
-    "防ぐ",
     "止める"
    ],
    "reading": "ふせぐ",
@@ -69870,7 +69818,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "テレビ",
    "alternatives": [
-    "テレビ",
     "TV"
    ],
    "reading": "テレビ",
@@ -70016,7 +69963,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "離れて",
    "alternatives": [
-    "離れて",
     "ばらばらに"
    ],
    "reading": "はなれて",
@@ -70054,7 +70000,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "気づいている",
    "alternatives": [
-    "気づいている",
     "承知している"
    ],
    "reading": "きづいている",
@@ -70694,7 +70639,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "生産する",
    "alternatives": [
-    "生産する",
     "作る"
    ],
    "reading": "せいさんする",
@@ -71130,8 +71074,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "閉める",
    "alternatives": [
-    "閉じる",
-    "閉める"
+    "閉じる"
    ],
    "reading": "しめる",
    "romanization": "shimeru",
@@ -71942,7 +71885,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "どちらも〜ない",
    "alternatives": [
-    "どちらも〜ない",
     "どれも〜ない"
    ],
    "reading": "どちらも〜ない",
@@ -72013,7 +71955,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "我慢強い",
    "alternatives": [
-    "我慢強い",
     "患者"
    ],
    "reading": "がまんづよい",
@@ -72130,7 +72071,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "証明する",
    "alternatives": [
-    "証明する",
     "示す"
    ],
    "reading": "しょうめいする",
@@ -72266,8 +72206,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "珍しい",
    "alternatives": [
-    "まれな",
-    "珍しい"
+    "まれな"
    ],
    "reading": "めずらしい",
    "romanization": "mezurashii",
@@ -73554,9 +73493,7 @@
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
    "text": "十億",
-   "alternatives": [
-    "十億"
-   ],
+   "alternatives": [],
    "reading": "じゅうおく",
    "romanization": "juuoku",
    "study_tier": "cedo",
@@ -74619,7 +74556,6 @@
    "text": "上げる",
    "alternatives": [
     "持ち上げる",
-    "上げる",
     "あげる"
    ],
    "reading": "あげる",
@@ -74801,7 +74737,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "転がる",
    "alternatives": [
-    "転がる",
     "巻く"
    ],
    "reading": "ころがる",
@@ -74934,8 +74869,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "少し",
    "alternatives": [
-    "やや",
-    "少し"
+    "やや"
    ],
    "reading": "すこし",
    "romanization": "sukoshi",
@@ -74983,7 +74917,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "提案する",
    "alternatives": [
-    "提案する",
     "すすめる"
    ],
    "reading": "ていあんする",
@@ -75449,7 +75382,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "感謝する",
    "alternatives": [
-    "感謝する",
     "評価する"
    ],
    "reading": "かんしゃする",
@@ -76641,8 +76573,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "優れた",
    "alternatives": [
-    "すばらしい",
-    "優れた"
+    "すばらしい"
    ],
    "reading": "すぐれた",
    "romanization": "sugureta",
@@ -76689,7 +76620,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "存在する",
    "alternatives": [
-    "存在する",
     "生きる"
    ],
    "reading": "そんざいする",
@@ -76962,7 +76892,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "言及する",
    "alternatives": [
-    "言及する",
     "触れる"
    ],
    "reading": "げんきゅうする",
@@ -77273,7 +77202,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "減らす",
    "alternatives": [
-    "減らす",
     "下げる"
    ],
    "reading": "へらす",
@@ -77526,7 +77454,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "固い",
    "alternatives": [
-    "固い",
     "しっかりした"
    ],
    "reading": "かたい",
@@ -77630,7 +77557,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 864,
    "environments": [
-    "school_learning"
+    "school_learning",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "スポーツ",
@@ -79443,7 +79371,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "〜する気がある",
    "alternatives": [
-    "〜する気がある",
     "いとわない"
    ],
    "reading": "〜するきがある",
@@ -79653,7 +79580,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "どこでも",
    "alternatives": [
-    "どこでも",
     "どこにも"
    ],
    "reading": "どこでも",
@@ -80499,8 +80425,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "約束する",
    "alternatives": [
-    "誓う",
-    "約束する"
+    "誓う"
    ],
    "reading": "やくそくする",
    "romanization": "yakusoku suru",
@@ -80663,8 +80588,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "購入する",
    "alternatives": [
-    "買う",
-    "購入する"
+    "買う"
    ],
    "reading": "こうにゅうする",
    "romanization": "kounyuu suru",
@@ -81006,8 +80930,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "ひどい",
    "alternatives": [
-    "最悪な",
-    "ひどい"
+    "最悪な"
    ],
    "reading": "ひどい",
    "romanization": "hidoi",
@@ -83789,8 +83712,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "表現する",
    "alternatives": [
-    "述べる",
-    "表現する"
+    "述べる"
    ],
    "reading": "ひょうげんする",
    "romanization": "hyougen suru",
@@ -85498,7 +85420,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "〜に関して",
    "alternatives": [
-    "〜に関して",
     "〜について"
    ],
    "reading": "〜にかんして",
@@ -86171,7 +86092,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "話し合う",
    "alternatives": [
-    "話し合う",
     "議論する"
    ],
    "reading": "はなしあう",
@@ -87332,7 +87252,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "打つ",
    "alternatives": [
-    "打つ",
     "ストをする"
    ],
    "reading": "うつ",
@@ -88166,8 +88085,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "等しい",
    "alternatives": [
-    "同じ",
-    "等しい"
+    "同じ"
    ],
    "reading": "ひとしい",
    "romanization": "hitoshii",
@@ -88245,7 +88163,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "偽の",
    "alternatives": [
-    "偽の",
     "模造の"
    ],
    "reading": "にせの",
@@ -88473,7 +88390,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "維持する",
    "alternatives": [
-    "維持する",
     "保つ"
    ],
    "reading": "いじする",
@@ -88786,8 +88702,7 @@
    "alternatives": [
     "静かな",
     "しずかな",
-    "物静かな",
-    "静か"
+    "物静かな"
    ],
    "reading": "しずか",
    "romanization": "shizuka",
@@ -88901,7 +88816,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "分ける",
    "alternatives": [
-    "分ける",
     "割る"
    ],
    "reading": "わける",
@@ -89445,7 +89359,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "逃げる",
    "alternatives": [
-    "逃げる",
     "のがれる"
    ],
    "reading": "にげる",
@@ -89696,7 +89609,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "満たす",
    "alternatives": [
-    "満たす",
     "埋める"
    ],
    "reading": "みたす",
@@ -90802,7 +90714,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "責める",
    "alternatives": [
-    "責める",
     "とがめる"
    ],
    "reading": "せめる",
@@ -91117,7 +91028,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "決定する",
    "alternatives": [
-    "決定する",
     "突き止める"
    ],
    "reading": "けっていする",
@@ -91919,7 +91829,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 915,
    "environments": [
-    "places"
+    "places",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "スタジアム",
@@ -93749,7 +93660,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "失敗する",
    "alternatives": [
-    "失敗する",
     "落ちる"
    ],
    "reading": "しっぱいする",
@@ -94306,7 +94216,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "求める",
    "alternatives": [
-    "求める",
     "探す"
    ],
    "reading": "もとめる",
@@ -95221,7 +95130,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "予約する",
    "alternatives": [
-    "予約する",
     "取っておく"
    ],
    "reading": "よやくする",
@@ -95615,7 +95523,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "影響する",
    "alternatives": [
-    "影響する",
     "作用する"
    ],
    "reading": "えいきょうする",
@@ -95914,7 +95821,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "吹く",
    "alternatives": [
-    "吹く",
     "吹きつける"
    ],
    "reading": "ふく",
@@ -96508,7 +96414,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "〜に値する",
    "alternatives": [
-    "〜に値する",
     "受けるに足る"
    ],
    "reading": "〜にあたいする",
@@ -98173,7 +98078,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "代表する",
    "alternatives": [
-    "代表する",
     "表す"
    ],
    "reading": "だいひょうする",
@@ -98470,8 +98374,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "達成する",
    "alternatives": [
-    "成し遂げる",
-    "達成する"
+    "成し遂げる"
    ],
    "reading": "たっせいする",
    "romanization": "tassei suru",
@@ -99587,7 +99490,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "個人的に",
    "alternatives": [
-    "個人的に",
     "自分で"
    ],
    "reading": "こじんてきに",
@@ -100197,7 +100099,8 @@
    "vcu14_rank": 765,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "バスケットボール",
@@ -100571,7 +100474,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "描写する",
    "alternatives": [
-    "描写する",
     "述べる"
    ],
    "reading": "びょうしゃする",
@@ -100846,7 +100748,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "しばしば",
    "alternatives": [
-    "しばしば",
     "たびたび"
    ],
    "reading": "しばしば",
@@ -100906,7 +100807,10 @@
    "related": [
     "en:000004088|3|"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000002641",
@@ -100983,8 +100887,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "特定する",
    "alternatives": [
-    "見分ける",
-    "特定する"
+    "見分ける"
    ],
    "reading": "とくていする",
    "romanization": "tokutei suru",
@@ -101934,7 +101837,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "出席する",
    "alternatives": [
-    "出席する",
     "通う",
     "出る"
    ],
@@ -102066,8 +101968,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "禁止する",
    "alternatives": [
-    "禁じる",
-    "禁止する"
+    "禁じる"
    ],
    "reading": "きんしする",
    "romanization": "kinshi suru",
@@ -102462,8 +102363,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "配達する",
    "alternatives": [
-    "届ける",
-    "配達する"
+    "届ける"
    ],
    "reading": "はいたつする",
    "romanization": "haitatsu suru",
@@ -103164,7 +103064,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "近くに",
    "alternatives": [
-    "近くに",
     "すぐそばに"
    ],
    "reading": "ちかくに",
@@ -103738,7 +103637,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "やや",
    "alternatives": [
-    "やや",
     "いくぶん"
    ],
    "reading": "やや",
@@ -103991,7 +103889,8 @@
    "vcu14_rank": 780,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "野球",
@@ -104686,7 +104585,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "管理する",
    "alternatives": [
-    "管理する",
     "やりくりする"
    ],
    "reading": "かんりする",
@@ -106157,7 +106055,7 @@
    "english_id": "en:000002799",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Noisy or annoyingly loud, as in construction noise.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -107005,7 +106903,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "自動的に",
    "alternatives": [
-    "自動的に",
     "無意識に"
    ],
    "reading": "じどうてきに",
@@ -107588,7 +107485,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "つかむ",
    "alternatives": [
-    "つかむ",
     "ひったくる"
    ],
    "reading": "つかむ",
@@ -108957,8 +108853,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "倒す",
    "alternatives": [
-    "勝つ",
-    "倒す"
+    "勝つ"
    ],
    "reading": "たおす",
    "romanization": "taosu",
@@ -110014,7 +109909,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "賢い",
    "alternatives": [
-    "賢い",
     "分別のある"
    ],
    "reading": "かしこい",
@@ -110272,7 +110166,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "含む",
    "alternatives": [
-    "含む",
     "おさえる"
    ],
    "reading": "ふくむ",
@@ -110655,7 +110548,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "かなり",
    "alternatives": [
-    "かなり",
     "公正に"
    ],
    "reading": "かなり",
@@ -110757,7 +110649,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "卒業する",
    "alternatives": [
-    "卒業する",
     "修了する"
    ],
    "reading": "そつぎょうする",
@@ -111108,7 +110999,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "操作する",
    "alternatives": [
-    "操作する",
     "運営する"
    ],
    "reading": "そうさする",
@@ -111489,8 +111379,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "取り除く",
    "alternatives": [
-    "処分する",
-    "取り除く"
+    "処分する"
    ],
    "reading": "とりのぞく",
    "romanization": "torinozoku",
@@ -111933,8 +111822,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "ほとんど〜ない",
    "alternatives": [
-    "かろうじて",
-    "ほとんど〜ない"
+    "かろうじて"
    ],
    "reading": "ほとんど〜ない",
    "romanization": "hotondo ~ nai",
@@ -113626,8 +113514,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "いつでも",
    "alternatives": [
-    "〜するたびに",
-    "いつでも"
+    "〜するたびに"
    ],
    "reading": "いつでも",
    "romanization": "itsu demo",
@@ -114839,7 +114726,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "ゆるい",
    "alternatives": [
-    "ゆるい",
     "ゆったりした"
    ],
    "reading": "ゆるい",
@@ -116100,8 +115986,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "マイナス",
    "alternatives": [
-    "〜を引いた",
-    "マイナス"
+    "〜を引いた"
    ],
    "reading": "マイナス",
    "romanization": "mainasu",
@@ -117316,8 +117201,7 @@
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
    "alternatives": [
-    "〜してもよい",
-    "〜かもしれない"
+    "〜してもよい"
    ],
    "allocation": "ALLOC-001",
    "text": "〜かもしれない",
@@ -124020,7 +123904,6 @@
    "description_en": "Not smooth to the touch.",
    "text": "ざらざらした",
    "alternatives": [
-    "ざらざらした",
     "大まかな"
    ],
    "source_status": "base4-reviewed",
@@ -124769,7 +124652,6 @@
    "description_en": "To tell someone about a danger.",
    "text": "警告する",
    "alternatives": [
-    "警告する",
     "注意する"
    ],
    "source_status": "base4-reviewed",
@@ -127449,7 +127331,10 @@
      "reading": "バレー",
      "romanization": "barē"
     }
-   }
+   },
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000003407",
@@ -127504,7 +127389,10 @@
    "vcu14_rank": 1642,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000003409",
@@ -127566,7 +127454,10 @@
      "reading": "くんしょう",
      "romanization": "kunshō"
     }
-   }
+   },
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000003411",
@@ -129411,7 +129302,10 @@
    "vcu14_rank": 1659,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000003458",
@@ -148873,7 +148767,10 @@
     "en:000001202|3|",
     "en:000004089|3|"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000004089",
@@ -157736,7 +157633,10 @@
     "en:000003408|2|",
     "en:000003409|2|"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "ja:en:000004385",
@@ -158565,8 +158465,7 @@
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
    "alternatives": [
-    "にぎやかな",
-    "にぎやか"
+    "にぎやかな"
    ],
    "reading": "にぎやか",
    "romanization": "nigiyaka",
@@ -174217,7 +174116,7 @@
    "concept_key": "time.sunset.1",
    "translation_confidence": "editorial-reviewed",
    "reading": "ひのいり",
-   "romanization": "hino iri"
+   "romanization": "hinoiri"
   }
  ],
  "families": {

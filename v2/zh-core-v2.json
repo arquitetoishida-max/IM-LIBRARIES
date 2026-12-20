@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "中文 — 词汇",
- "version": "2.13.7",
+ "version": "2.13.8",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -61,7 +61,9 @@
   "2.13.4: 14 partículas e construções palavra+partícula aposentadas (ids mantidos).",
   "2.13.5: alternatives_readings — leitura e romanização das formas alternativas (2472; 0 por JMdict ambíguo/fallback).",
   "2.13.6: revisão dos relatos do APK sobre sentidos e exemplos de uso.",
-  "2.13.7: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia."
+  "2.13.7: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia.",
+  "2.13.8: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo.",
+  "2.13.8: Removidas repetições da grafia principal nas alternativas."
  ],
  "entries": [
   {
@@ -199,7 +201,7 @@
    "english_id": "en:000000005",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Within a place, container, period or situation. The spatial sense here is “inside”.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "part_of_speech": "prep",
    "source_status": "editorial-reviewed",
@@ -822,8 +824,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "被",
    "alternatives": [
-    "由",
-    "被"
+    "由"
    ],
    "reading": "bèi",
    "romanization": "bèi",
@@ -1167,7 +1168,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "这么",
    "alternatives": [
-    "这么",
     "那么"
    ],
    "reading": "zhème",
@@ -1508,7 +1508,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "只",
    "alternatives": [
-    "只",
     "仅"
    ],
    "reading": "zhǐ",
@@ -1622,7 +1621,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "关于",
    "alternatives": [
-    "关于",
     "约"
    ],
    "reading": "guānyú",
@@ -1720,8 +1718,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "出去",
    "alternatives": [
-    "外面",
-    "出去"
+    "外面"
    ],
    "reading": "chūqu",
    "romanization": "chūqu",
@@ -2430,7 +2427,7 @@
    "english_id": "en:000000064",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Men, women and children; persons.",
+   "description_en": "People. More than one person.",
    "level": "A1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -2620,7 +2617,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "也",
    "alternatives": [
-    "也",
     "同样"
    ],
    "reading": "yě",
@@ -3544,7 +3540,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "任何",
    "alternatives": [
-    "任何",
     "随便"
    ],
    "reading": "rènhé",
@@ -3680,7 +3675,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "回",
    "alternatives": [
-    "回",
     "返回"
    ],
    "reading": "huí",
@@ -3974,7 +3968,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "好",
    "alternatives": [
-    "好",
     "很好"
    ],
    "reading": "hǎo",
@@ -4377,7 +4370,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "可以",
    "alternatives": [
-    "可以",
     "可能"
    ],
    "reading": "kěyǐ",
@@ -4850,7 +4842,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "也",
    "alternatives": [
-    "也",
     "太"
    ],
    "reading": "yě",
@@ -6387,7 +6378,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "部分",
    "alternatives": [
-    "部分",
     "一块"
    ],
    "reading": "bùfen",
@@ -7684,9 +7674,7 @@
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
    "text": "先生",
-   "alternatives": [
-    "先生"
-   ],
+   "alternatives": [],
    "reading": "xiānsheng",
    "romanization": "xiānsheng",
    "classifications": [
@@ -8308,7 +8296,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "保持",
    "alternatives": [
-    "保持",
     "留着",
     "继续"
    ],
@@ -10530,7 +10517,7 @@
    "english_id": "en:000000260",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Not good.",
+   "description_en": "Bad in quality, condition or behavior.",
    "level": "A1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -12046,7 +12033,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "服务",
    "alternatives": [
-    "服务",
     "接待"
    ],
    "reading": "fúwù",
@@ -12421,7 +12407,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "地区",
    "alternatives": [
-    "地区",
     "区域"
    ],
    "reading": "dìqū",
@@ -12971,7 +12956,7 @@
    "english_id": "en:000000326",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Perhaps.",
+   "description_en": "Maybe or perhaps. Expresses a possibility.",
    "level": "A1",
    "part_of_speech": "adv",
    "source_status": "editorial-reviewed",
@@ -13115,7 +13100,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "故事",
    "alternatives": [
-    "故事",
     "叙述"
    ],
    "reading": "gùshi",
@@ -13400,8 +13384,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "新闻",
    "alternatives": [
-    "消息",
-    "新闻"
+    "消息"
    ],
    "reading": "xīnwén",
    "romanization": "xīnwén",
@@ -15253,7 +15236,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "历史",
    "alternatives": [
-    "历史",
     "过往"
    ],
    "reading": "lìshǐ",
@@ -19950,8 +19932,7 @@
    "text": "可用",
    "alternatives": [
     "可用的",
-    "有空",
-    "可用"
+    "有空"
    ],
    "reading": "kěyòng",
    "romanization": "kěyòng",
@@ -20741,7 +20722,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "节目",
    "alternatives": [
-    "节目",
     "程序"
    ],
    "reading": "jiémù",
@@ -21033,7 +21013,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "过程",
    "alternatives": [
-    "过程",
     "流程"
    ],
    "reading": "guòchéng",
@@ -21755,7 +21734,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "田野",
    "alternatives": [
-    "田野",
     "场地"
    ],
    "reading": "tiányě",
@@ -22419,7 +22397,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "问题",
    "alternatives": [
-    "问题",
     "议题"
    ],
    "reading": "wèntí",
@@ -22557,7 +22534,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "空间",
    "alternatives": [
-    "空间",
     "空位"
    ],
    "reading": "kōngjiān",
@@ -22653,7 +22629,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "学期",
    "alternatives": [
-    "学期",
     "术语"
    ],
    "reading": "xuéqī",
@@ -23347,7 +23322,7 @@
    "english_id": "en:000000601",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Mother and father.",
+   "description_en": "Parents. The plural of parent.",
    "level": "A2",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -27234,7 +27209,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "来源",
    "alternatives": [
-    "来源",
     "出处"
    ],
    "reading": "láiyuán",
@@ -27332,7 +27306,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "价值",
    "alternatives": [
-    "价值",
     "价格"
    ],
    "reading": "jiàzhí",
@@ -27464,8 +27437,7 @@
    "text": "官方",
    "alternatives": [
     "官方的",
-    "正式的",
-    "官方"
+    "正式的"
    ],
    "reading": "guānfāng",
    "romanization": "guānfāng",
@@ -27927,7 +27899,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "数量",
    "alternatives": [
-    "数量",
     "金额"
    ],
    "reading": "shùliàng",
@@ -28263,7 +28234,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "感觉",
    "alternatives": [
-    "感觉",
     "情绪"
    ],
    "reading": "gǎnjué",
@@ -29255,7 +29225,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "注意",
    "alternatives": [
-    "注意",
     "关注"
    ],
    "reading": "zhùyì",
@@ -29395,7 +29364,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "角色",
    "alternatives": [
-    "角色",
     "性格"
    ],
    "reading": "juésè",
@@ -29649,8 +29617,7 @@
    "text": "自然",
    "alternatives": [
     "自然的",
-    "天然的",
-    "自然"
+    "天然的"
    ],
    "reading": "zìrán",
    "romanization": "zìrán",
@@ -29872,7 +29839,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "风格",
    "alternatives": [
-    "风格",
     "样式"
    ],
    "reading": "fēnggé",
@@ -34397,7 +34363,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "风险",
    "alternatives": [
-    "风险",
     "危险"
    ],
    "reading": "fēngxiǎn",
@@ -35522,8 +35487,7 @@
    "text": "已婚",
    "alternatives": [
     "已婚的",
-    "结婚了",
-    "已婚"
+    "结婚了"
    ],
    "reading": "yǐhūn",
    "romanization": "yǐhūn",
@@ -36386,7 +36350,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "效果",
    "alternatives": [
-    "效果",
     "影响"
    ],
    "reading": "xiàoguǒ",
@@ -36632,7 +36595,6 @@
    "text": "有限",
    "alternatives": [
     "有限的",
-    "有限",
     "受限的"
    ],
    "reading": "yǒuxiàn",
@@ -37088,7 +37050,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "重量",
    "alternatives": [
-    "重量",
     "分量"
    ],
    "reading": "zhòngliàng",
@@ -39302,7 +39263,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "部分",
    "alternatives": [
-    "部分",
     "区"
    ],
    "reading": "bùfen",
@@ -39975,8 +39935,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "绝对",
    "alternatives": [
-    "完全",
-    "绝对"
+    "完全"
    ],
    "reading": "juéduì",
    "romanization": "juéduì",
@@ -40072,7 +40031,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "超过",
    "alternatives": [
-    "超过",
     "在…那边"
    ],
    "reading": "chāoguò",
@@ -40149,7 +40107,6 @@
    "text": "额外",
    "alternatives": [
     "额外的",
-    "额外",
     "另外"
    ],
    "reading": "éwài",
@@ -40477,7 +40434,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "除非",
    "alternatives": [
-    "除非",
     "若不"
    ],
    "reading": "chúfēi",
@@ -41056,7 +41012,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "场景",
    "alternatives": [
-    "场景",
     "情景"
    ],
    "reading": "chǎngjǐng",
@@ -41154,7 +41109,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "声明",
    "alternatives": [
-    "声明",
     "对账单"
    ],
    "reading": "shēngmíng",
@@ -41321,7 +41275,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "教练",
    "alternatives": [
-    "教练",
     "指导者"
    ],
    "reading": "jiàoliàn",
@@ -42272,7 +42225,6 @@
    "text": "全球",
    "alternatives": [
     "全球的",
-    "全球",
     "世界性的"
    ],
    "reading": "quánqiú",
@@ -43061,8 +43013,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "不再",
    "alternatives": [
-    "再也",
-    "不再"
+    "再也"
    ],
    "reading": "bú zài",
    "romanization": "bú zài",
@@ -43092,7 +43043,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "酒吧",
    "alternatives": [
-    "酒吧",
     "吧台"
    ],
    "reading": "jiǔbā",
@@ -43937,8 +43887,7 @@
    "text": "成功",
    "alternatives": [
     "成功的",
-    "有成就的",
-    "成功"
+    "有成就的"
    ],
    "reading": "chénggōng",
    "romanization": "chénggōng",
@@ -44718,7 +44667,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "乐队",
    "alternatives": [
-    "乐队",
     "带"
    ],
    "reading": "yuèduì",
@@ -45455,8 +45403,7 @@
    "text": "年长",
    "alternatives": [
     "年长的",
-    "高级的",
-    "年长"
+    "高级的"
    ],
    "reading": "niánzhǎng",
    "romanization": "niánzhǎng",
@@ -49607,7 +49554,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "细胞",
    "alternatives": [
-    "细胞",
     "小室"
    ],
    "reading": "xìbāo",
@@ -50125,7 +50071,7 @@
    "english_id": "en:000001400",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Popular music.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -50642,7 +50588,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "状况",
    "alternatives": [
-    "状况",
     "条件"
    ],
    "reading": "zhuàngkuàng",
@@ -50875,7 +50820,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "热",
    "alternatives": [
-    "热",
     "热度"
    ],
    "reading": "rè",
@@ -50919,8 +50863,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "采访",
    "alternatives": [
-    "面试",
-    "采访"
+    "面试"
    ],
    "reading": "cǎifǎng",
    "romanization": "cǎifǎng",
@@ -51372,7 +51315,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "频道",
    "alternatives": [
-    "频道",
     "渠道"
    ],
    "reading": "píndào",
@@ -51766,7 +51708,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "保护",
    "alternatives": [
-    "保护",
     "防护"
    ],
    "reading": "bǎohù",
@@ -52328,8 +52269,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "对",
    "alternatives": [
-    "对阵",
-    "对"
+    "对阵"
    ],
    "reading": "duì",
    "romanization": "duì",
@@ -56585,7 +56525,6 @@
    "text": "健康",
    "alternatives": [
     "健康的",
-    "健康",
     "有益健康的"
    ],
    "reading": "jiànkāng",
@@ -57901,7 +57840,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "直到",
    "alternatives": [
-    "直到",
     "到…为止"
    ],
    "reading": "zhídào",
@@ -58036,7 +57974,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "分开",
    "alternatives": [
-    "分开",
     "相隔"
    ],
    "reading": "fēnkāi",
@@ -58584,7 +58521,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "生产",
    "alternatives": [
-    "生产",
     "制造"
    ],
    "reading": "shēngchǎn",
@@ -58725,7 +58661,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "需要",
    "alternatives": [
-    "需要",
     "要求"
    ],
    "reading": "xūyào",
@@ -59533,8 +59468,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "有耐心",
    "alternatives": [
-    "耐心的",
-    "有耐心"
+    "耐心的"
    ],
    "reading": "yǒu nàixīn",
    "romanization": "yǒu nàixīn",
@@ -59625,7 +59559,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "证明",
    "alternatives": [
-    "证明",
     "证实"
    ],
    "reading": "zhèngmíng",
@@ -59917,7 +59850,6 @@
    "text": "活着",
    "alternatives": [
     "活着的",
-    "活着",
     "在世"
    ],
    "reading": "huózhe",
@@ -60874,9 +60806,7 @@
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
    "text": "十亿",
-   "alternatives": [
-    "十亿"
-   ],
+   "alternatives": [],
    "reading": "shíyì",
    "romanization": "shíyì",
    "study_tier": "cedo",
@@ -61625,7 +61555,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "举起",
    "alternatives": [
-    "举起",
     "提高"
    ],
    "reading": "jǔqǐ",
@@ -61704,7 +61633,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "滚",
    "alternatives": [
-    "滚",
     "卷"
    ],
    "reading": "gǔn",
@@ -61746,7 +61674,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "稍微",
    "alternatives": [
-    "稍微",
     "略微"
    ],
    "reading": "shāowēi",
@@ -61794,8 +61721,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "建议",
    "alternatives": [
-    "提议",
-    "建议"
+    "提议"
    ],
    "reading": "jiànyì",
    "romanization": "jiànyì",
@@ -62128,7 +62054,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "感激",
    "alternatives": [
-    "感激",
     "欣赏"
    ],
    "reading": "gǎnjī",
@@ -63315,7 +63240,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "存在",
    "alternatives": [
-    "存在",
     "生存"
    ],
    "reading": "cúnzài",
@@ -63762,7 +63686,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "减少",
    "alternatives": [
-    "减少",
     "降低"
    ],
    "reading": "jiǎnshǎo",
@@ -63923,7 +63846,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 864,
    "environments": [
-    "school_learning"
+    "school_learning",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "运动",
@@ -64278,7 +64202,6 @@
    "text": "经典",
    "alternatives": [
     "经典的",
-    "经典",
     "典型的"
    ],
    "reading": "jīngdiǎn",
@@ -65420,7 +65343,6 @@
    "text": "有用",
    "alternatives": [
     "有用的",
-    "有用",
     "实用"
    ],
    "reading": "yǒuyòng",
@@ -65733,7 +65655,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "任何地方",
    "alternatives": [
-    "任何地方",
     "哪里"
    ],
    "reading": "rènhé dìfang",
@@ -66444,7 +66365,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "答应",
    "alternatives": [
-    "答应",
     "保证"
    ],
    "reading": "dāying",
@@ -66516,7 +66436,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "购买",
    "alternatives": [
-    "购买",
     "买"
    ],
    "reading": "gòumǎi",
@@ -66625,7 +66544,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "去掉",
    "alternatives": [
-    "去掉",
     "移除"
    ],
    "reading": "qùdiào",
@@ -67281,7 +67199,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "确保",
    "alternatives": [
-    "确保",
     "保证"
    ],
    "reading": "quèbǎo",
@@ -69206,7 +69123,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "表达",
    "alternatives": [
-    "表达",
     "表示"
    ],
    "reading": "biǎodá",
@@ -70280,7 +70196,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "喂",
    "alternatives": [
-    "喂",
     "供给"
    ],
    "reading": "wèi",
@@ -70716,7 +70631,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "关于",
    "alternatives": [
-    "关于",
     "至于"
    ],
    "reading": "guānyú",
@@ -72353,7 +72267,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "打",
    "alternatives": [
-    "打",
     "击"
    ],
    "reading": "dǎ",
@@ -72529,7 +72442,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "前进",
    "alternatives": [
-    "前进",
     "推进"
    ],
    "reading": "qiánjìn",
@@ -72917,7 +72829,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "假的",
    "alternatives": [
-    "假的",
     "伪造的"
    ],
    "reading": "jiǎ de",
@@ -73177,7 +73088,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "保持",
    "alternatives": [
-    "保持",
     "维护"
    ],
    "reading": "bǎochí",
@@ -73957,7 +73867,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "逃跑",
    "alternatives": [
-    "逃跑",
     "逃脱"
    ],
    "reading": "táopǎo",
@@ -74106,7 +74015,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "装满",
    "alternatives": [
-    "装满",
     "填满"
    ],
    "reading": "zhuāngmǎn",
@@ -74344,7 +74252,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "纯的",
    "alternatives": [
-    "纯的",
     "纯净的"
    ],
    "reading": "chún de",
@@ -75033,7 +74940,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "责怪",
    "alternatives": [
-    "责怪",
     "归咎"
    ],
    "reading": "zéguài",
@@ -76022,7 +75928,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 915,
    "environments": [
-    "places"
+    "places",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "体育场",
@@ -77769,7 +77676,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "失败",
    "alternatives": [
-    "失败",
     "不及格"
    ],
    "reading": "shībài",
@@ -78192,8 +78098,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "寻找",
    "alternatives": [
-    "寻求",
-    "寻找"
+    "寻求"
    ],
    "reading": "xúnzhǎo",
    "romanization": "xúnzhǎo",
@@ -79028,7 +78933,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "预订",
    "alternatives": [
-    "预订",
     "预留"
    ],
    "reading": "yùdìng",
@@ -79379,7 +79283,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "影响",
    "alternatives": [
-    "影响",
     "作用于"
    ],
    "reading": "yǐngxiǎng",
@@ -79614,7 +79517,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "吹",
    "alternatives": [
-    "吹",
     "呼气"
    ],
    "reading": "chuī",
@@ -81634,7 +81536,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "代表",
    "alternatives": [
-    "代表",
     "象征"
    ],
    "reading": "dàibiǎo",
@@ -81869,7 +81770,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "实现",
    "alternatives": [
-    "实现",
     "达到"
    ],
    "reading": "shíxiàn",
@@ -81911,8 +81811,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "买得起",
    "alternatives": [
-    "负担得起",
-    "买得起"
+    "负担得起"
    ],
    "reading": "mǎi de qǐ",
    "romanization": "mǎi de qǐ",
@@ -83258,7 +83157,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "最终",
    "alternatives": [
-    "最终",
     "归根结底"
    ],
    "reading": "zuìzhōng",
@@ -83469,7 +83367,8 @@
    "vcu14_rank": 765,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "篮球",
@@ -84170,7 +84069,10 @@
    "related": [
     "en:000004088|3|"
    ],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000002641",
@@ -84226,8 +84128,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "希望",
    "alternatives": [
-    "但愿",
-    "希望"
+    "但愿"
    ],
    "reading": "xīwàng",
    "romanization": "xīwàng",
@@ -84818,7 +84719,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "猜想",
    "alternatives": [
-    "猜想",
     "假设"
    ],
    "reading": "cāixiǎng",
@@ -85025,7 +84925,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "逮捕",
    "alternatives": [
-    "逮捕",
     "拘留"
    ],
    "reading": "dàibǔ",
@@ -85069,7 +84968,6 @@
    "text": "参加",
    "alternatives": [
     "出席",
-    "参加",
     "上"
    ],
    "reading": "cānjiā",
@@ -85117,7 +85015,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "禁止",
    "alternatives": [
-    "禁止",
     "禁令"
    ],
    "reading": "jìnzhǐ",
@@ -86091,7 +85988,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "附近",
    "alternatives": [
-    "附近",
     "旁边"
    ],
    "reading": "fùjìn",
@@ -86652,8 +86548,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "有点",
    "alternatives": [
-    "稍微",
-    "有点"
+    "稍微"
    ],
    "reading": "yǒudiǎn",
    "romanization": "yǒudiǎn",
@@ -86725,7 +86620,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "一定",
    "alternatives": [
-    "一定",
     "当然"
    ],
    "reading": "yídìng",
@@ -86918,7 +86812,8 @@
    "vcu14_rank": 780,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "棒球",
@@ -88385,7 +88280,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "仔细地",
    "alternatives": [
-    "仔细地",
     "紧紧地"
    ],
    "reading": "zǐxì de",
@@ -88530,7 +88424,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "几乎不",
    "alternatives": [
-    "几乎不",
     "勉强"
    ],
    "reading": "jīhū bù",
@@ -88709,7 +88602,7 @@
    "english_id": "en:000002799",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Making a lot of noise.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -88727,7 +88620,7 @@
    "romanization": "chǎo",
    "study_tier": "inicial",
    "study_priority": 625,
-   "description": "声音很大，让人觉得吵。如“吵闹的音乐”“声音太吵了”。",
+   "description": "声音嘈杂，让人觉得烦。如“外面太吵了”。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
@@ -89122,7 +89015,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "回应",
    "alternatives": [
-    "回应",
     "答复"
    ],
    "reading": "huíyìng",
@@ -89515,7 +89407,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "自动地",
    "alternatives": [
-    "自动地",
     "机械地"
    ],
    "reading": "zìdòng de",
@@ -91227,7 +91118,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "打败",
    "alternatives": [
-    "打败",
     "战胜"
    ],
    "reading": "dǎbài",
@@ -92356,7 +92246,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "包含",
    "alternatives": [
-    "包含",
     "容纳"
    ],
    "reading": "bāohán",
@@ -92665,7 +92554,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "相当",
    "alternatives": [
-    "相当",
     "公平地"
    ],
    "reading": "xiāngdāng",
@@ -92770,7 +92658,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "毕业",
    "alternatives": [
-    "毕业",
     "完成学业"
    ],
    "reading": "bìyè",
@@ -92895,8 +92782,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "举起",
    "alternatives": [
-    "抬起",
-    "举起"
+    "抬起"
    ],
    "reading": "jǔqǐ",
    "romanization": "jǔqǐ",
@@ -93042,7 +92928,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "操作",
    "alternatives": [
-    "操作",
     "运行"
    ],
    "reading": "cāozuò",
@@ -93246,7 +93131,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "回复",
    "alternatives": [
-    "回复",
     "答复"
    ],
    "reading": "huífù",
@@ -93679,8 +93563,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "几乎不",
    "alternatives": [
-    "勉强",
-    "几乎不"
+    "勉强"
    ],
    "reading": "jīhū bù",
    "romanization": "miǎnqiǎng",
@@ -95583,7 +95466,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "每当",
    "alternatives": [
-    "每当",
     "无论何时"
    ],
    "reading": "měidāng",
@@ -97768,7 +97650,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "上传",
    "alternatives": [
-    "上传",
     "发送"
    ],
    "reading": "shàngchuán",
@@ -101347,7 +101228,6 @@
    "description_en": "Possibly: \"It may rain tomorrow\".",
    "text": "可能",
    "alternatives": [
-    "可能",
     "可以"
    ],
    "source_status": "base4-reviewed",
@@ -103377,7 +103257,6 @@
    "description_en": "To arrange things in order; to tidy up.",
    "text": "整理",
    "alternatives": [
-    "整理",
     "组织"
    ],
    "source_status": "base4-reviewed",
@@ -105233,7 +105112,6 @@
    "description_en": "To tell someone about a danger.",
    "text": "警告",
    "alternatives": [
-    "警告",
     "提醒"
    ],
    "source_status": "base4-reviewed",
@@ -107546,7 +107424,10 @@
    "vcu14_rank": 1641,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000003407",
@@ -107601,7 +107482,10 @@
    "vcu14_rank": 1642,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000003409",
@@ -107655,7 +107539,10 @@
    "vcu14_rank": 1507,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000003411",
@@ -109060,7 +108947,10 @@
    "vcu14_rank": 1659,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000003458",
@@ -109758,7 +109648,7 @@
    "english_id": "en:000003485",
    "english_sense_id": null,
    "kind": "expression",
-   "description_en": "Polite words to get attention or pass by someone.",
+   "description_en": "Excuse me. Used to get attention or ask to pass.",
    "text": "不好意思",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -120941,7 +120831,7 @@
    "english_id": "en:000003912",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "The speaker referring to themselves (subject).",
+   "description_en": "I. The person speaking, as the subject.",
    "text": "我",
    "alternatives": [
     "咱",
@@ -125267,7 +125157,10 @@
     "en:000001202|3|",
     "en:000004089|3|"
    ],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000004089",
@@ -133408,7 +133301,10 @@
     "en:000003408|2|",
     "en:000003409|2|"
    ],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "zh:en:000004385",
