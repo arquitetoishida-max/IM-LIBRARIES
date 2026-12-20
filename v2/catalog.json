@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -22,9 +22,9 @@
       "name_pt": "Inglês",
       "name_ja": "英語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/en-core-v2.json",
-      "sha256": "9c633ba5554f18ffb0c8358cf3d874afe8621b5496ae2d7367fd9508e6a3c8f4",
-      "version": "2.13.2",
-      "size_bytes": 3134240
+      "sha256": "a6b02c56936c225d6bf6f49081a2e2f065ead691f819e202d1de57e861ea96c3",
+      "version": "2.13.3",
+      "size_bytes": 3135711
     },
     {
       "id": "pt-BR-core-v2",
@@ -44,9 +44,9 @@
       "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "cb6db95a509726c9402252b257aeb4b1e268848c3083070c5f507eaa9a430d1a",
-      "version": "2.13.2",
-      "size_bytes": 3130011
+      "sha256": "8bffdbeed4bc2da6f93177a148892db4522a4e6e7ac0bc1261f233a7b2b04914",
+      "version": "2.13.3",
+      "size_bytes": 3131387
     },
     {
       "id": "ja-core-v2",
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "8992cf8d7e818eb0971b2ccb61c254ae52050f986ca2bfeb1b61ff235ea02e74",
-      "version": "2.13.3",
-      "size_bytes": 4952055
+      "sha256": "975b49f780c7d9828d644fb8016fcd0ddf3931da47de8d1ecf6c2e1bd783c18d",
+      "version": "2.13.4",
+      "size_bytes": 4952601
     },
     {
       "id": "es-core-v2",
@@ -180,9 +180,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "00df5428c262c2cf0464ea9d78142b687f38df52950c3483ad0109ea4891a097",
-      "version": "2.13.2",
-      "size_bytes": 3653230
+      "sha256": "81c56712d7cf9b13af1035914b7d6c040d0bbc74239f944bd16c096d5809edd3",
+      "version": "2.13.3",
+      "size_bytes": 3654226
     },
     {
       "id": "ko-core-v2",
@@ -906,6 +906,7 @@
     "Núcleos: 10 nomes de cidade/bairro aposentados (06/12/2026).",
     "1.18.0: núcleos +1 conceito (en:000005263, ね / né / right? / 对吧: confirmação no fim da frase), 4 idiomas.",
     "1.16.0: ja-core 2.13.2 — construções de registro (formal/informal) removidas (#612).",
-    "1.17.0: nomes de lugar e gentílicos aposentados em todos os pacotes (#610)."
+    "1.17.0: nomes de lugar e gentílicos aposentados em todos os pacotes (#610).",
+    "1.18.0: famílias passada 1 (verbo) #601."
   ]
 }
