@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.13.3",
+ "version": "2.13.4",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -56,7 +56,8 @@
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
   "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
-  "2.13.3: famílias, passada 1 (posição verbo, #601): 4 verbos em famílias existentes, 4 famílias novas. Nada apagado."
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 4 verbos em famílias existentes, 4 famílias novas. Nada apagado.",
+  "2.13.4: 5 partículas e construções palavra+partícula aposentadas (ids mantidos)."
  ],
  "entries": [
   {
@@ -1797,7 +1798,9 @@
    "description": "Refere-se a pessoas ou coisas já mencionadas como objeto, como em “fale com eles”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "pt-BR:en:000000070",
@@ -2143,7 +2146,9 @@
    "user_hint": "",
    "antonyms": [
     "en:000000124"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "pt-BR:en:000000081",
@@ -2575,7 +2580,9 @@
    "description": "Quem fala e outros, como objeto (\"ajude-nos\").",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "pt-BR:en:000000094",
@@ -24415,7 +24422,9 @@
    "description": "Indica algo que pertence a quem fala quando o substantivo fica implícito, como em “é meu”.",
    "novrev_status": "reviewed",
    "user_hint": "",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "pt-BR:en:000000941",
@@ -36546,7 +36555,8 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "pt-BR:en:000001479",
