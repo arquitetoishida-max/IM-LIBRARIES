@@ -1,0 +1,1155 @@
+{
+ "schema_version": 2,
+ "package_id": "ja-expressions-v2",
+ "package_type": "ishida-monolingual",
+ "language": "ja",
+ "region": null,
+ "name": "Expressions and slang in Japanese",
+ "version": "1.1.1",
+ "english_explanations": true,
+ "status": "draft-editorial",
+ "language_info": {
+  "code": "ja",
+  "flag": "🇯🇵",
+  "locale": "ja-JP",
+  "name_native": "日本語",
+  "name_en": "Japanese",
+  "name_pt": "Japonês",
+  "name_ja": "日本語",
+  "script": "japanese"
+ },
+ "role": "expressions",
+ "license": "ISHIDA MULTILANG editorial content, (c) 2026 ISHIDA MULTILANG. Use and redistribution under the project terms (legal/terms.html).",
+ "sources": [
+  "Moved from the ja core (expression entries and composite headwords)"
+ ],
+ "notes": [
+  "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
+  "1.1.1: 3 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+ ],
+ "entries": [
+  {
+   "id": "ja:x:100001",
+   "text": "〜の後ろに",
+   "kind": "expression",
+   "alternatives": [
+    "〜のうしろに",
+    "〜の裏に"
+   ],
+   "description": "At the back of.",
+   "reading": "〜のうしろに",
+   "romanization": "~ no ushiro ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000490",
+    "english_id": "en:000000490",
+    "from": "core",
+    "core_priority": 137,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 1
+  },
+  {
+   "id": "ja:x:100002",
+   "text": "〜の近くに",
+   "kind": "expression",
+   "alternatives": [
+    "〜のそばに",
+    "〜の付近に"
+   ],
+   "description": "Close to.",
+   "reading": "〜のちかくに",
+   "romanization": "~ no chikaku ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000495",
+    "english_id": "en:000000495",
+    "from": "core",
+    "core_priority": 139,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 2
+  },
+  {
+   "id": "ja:x:100003",
+   "text": "〜の上に",
+   "kind": "expression",
+   "alternatives": [
+    "〜の上方に",
+    "〜より上に"
+   ],
+   "description": "Higher than.",
+   "reading": "〜のうえに",
+   "romanization": "~ no ue ni",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000607",
+    "english_id": "en:000000607",
+    "from": "core",
+    "core_priority": 178,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 3
+  },
+  {
+   "id": "ja:x:100004",
+   "text": "〜の下に",
+   "kind": "expression",
+   "description": "Lower than.",
+   "reading": "〜のしたに",
+   "romanization": "~ no shita ni",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000912",
+    "english_id": "en:000000912",
+    "from": "core",
+    "core_priority": 300,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 4
+  },
+  {
+   "id": "ja:x:100043",
+   "text": "すみません",
+   "kind": "expression",
+   "description": "Polite words to get attention or pass by someone.",
+   "reading": "すみません",
+   "romanization": "sumimasen",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003485",
+    "english_id": "en:000003485",
+    "from": "core",
+    "core_priority": 853
+   },
+   "study_priority": 43
+  },
+  {
+   "id": "ja:x:100049",
+   "text": "〜の上に",
+   "kind": "expression",
+   "alternatives": [
+    "〜の上に",
+    "〜に"
+   ],
+   "description": "Touching the top surface of something (\"on the table\").",
+   "reading": "のうえに",
+   "romanization": "~ no ue ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000011",
+    "english_id": "en:000000011",
+    "from": "core",
+    "core_priority": 921,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 49
+  },
+  {
+   "id": "ja:x:100050",
+   "text": "〜の前に",
+   "kind": "expression",
+   "alternatives": [
+    "〜の前に",
+    "以前に"
+   ],
+   "description": "Earlier than.",
+   "reading": "〜のまえに",
+   "romanization": "~ no mae ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000119",
+    "english_id": "en:000000119",
+    "from": "core",
+    "core_priority": 971,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 50
+  },
+  {
+   "id": "ja:x:100051",
+   "text": "〜の下に",
+   "kind": "expression",
+   "alternatives": [
+    "〜の下に",
+    "〜未満の"
+   ],
+   "description": "Below something.",
+   "reading": "〜のしたに",
+   "romanization": "~ no shita ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000172",
+    "english_id": "en:000000172",
+    "from": "core",
+    "core_priority": 991,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 51
+  },
+  {
+   "id": "ja:x:100052",
+   "text": "〜以内に",
+   "kind": "expression",
+   "alternatives": [
+    "〜以内に",
+    "〜の中で"
+   ],
+   "description": "Inside a space or time limit.",
+   "reading": "〜いないに",
+   "romanization": "~ inai ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000339",
+    "english_id": "en:000000339",
+    "from": "core",
+    "core_priority": 1016,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 52
+  },
+  {
+   "id": "ja:x:100053",
+   "text": "〜によると",
+   "kind": "expression",
+   "description": "\"According to\" = as said by.",
+   "reading": "〜によると",
+   "romanization": "~ ni yoru to",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000504",
+    "english_id": "en:000000504",
+    "from": "core",
+    "core_priority": 1038,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 53
+  },
+  {
+   "id": "ja:x:100054",
+   "text": "〜じゅう",
+   "kind": "expression",
+   "description": "In every part of; during the whole time.",
+   "reading": "〜じゅう",
+   "romanization": "~ juu",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000001077",
+    "english_id": "en:000001077",
+    "from": "core",
+    "core_priority": 1180,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 54
+  },
+  {
+   "id": "ja:x:100055",
+   "text": "〜のほかに",
+   "kind": "expression",
+   "description": "In addition to someone or something that has already been mentioned.",
+   "reading": "〜のほかに",
+   "romanization": "~ no hoka ni",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000002289",
+    "english_id": "en:000002289",
+    "from": "core",
+    "core_priority": 1639,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 55
+  },
+  {
+   "id": "ja:x:100056",
+   "text": "〜によって",
+   "kind": "expression",
+   "description": "\"Depending on\" = it changes with.",
+   "reading": "〜によって",
+   "romanization": "~ ni yotte",
+   "level": "C1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000002630",
+    "english_id": "en:000002630",
+    "from": "core",
+    "core_priority": 1779,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 56
+  },
+  {
+   "id": "ja:x:100058",
+   "text": "〜のそばに",
+   "kind": "expression",
+   "alternatives": [
+    "〜の横に",
+    "〜のそばに"
+   ],
+   "description": "Next to.",
+   "reading": "〜のそばに",
+   "romanization": "~ no soba ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003097",
+    "english_id": "en:000003097",
+    "from": "core",
+    "core_priority": 1936,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 58
+  },
+  {
+   "id": "ja:x:100059",
+   "text": "〜の下に",
+   "kind": "expression",
+   "description": "Under.",
+   "reading": "〜のしたに",
+   "romanization": "~ no shita ni",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003172",
+    "english_id": "en:000003172",
+    "from": "core",
+    "core_priority": 1977,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 59
+  },
+  {
+   "id": "ja:x:100113",
+   "text": "私も〜ない",
+   "kind": "expression",
+   "description": "Not me either (agreeing with a negative).",
+   "reading": "わたしも〜ない",
+   "romanization": "watashi mo ~ nai",
+   "level": "B1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000004014",
+    "english_id": "en:000004014",
+    "from": "core",
+    "core_priority": 2314
+   },
+   "study_priority": 113
+  },
+  {
+   "id": "ja:x:100118",
+   "text": "〜したものだ",
+   "kind": "expression",
+   "description": "\"Used to\": did regularly in the past (nostalgic).",
+   "reading": "〜したものだ",
+   "romanization": "~ shita mono da",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000000150",
+    "english_id": "en:000000150",
+    "from": "core",
+    "core_priority": 2392,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 118
+  },
+  {
+   "id": "ja:x:100119",
+   "text": "〜の資格がある",
+   "kind": "expression",
+   "description": "Having the right to something.",
+   "reading": "〜のしかくがある",
+   "romanization": "~ no shikaku ga aru",
+   "level": "C2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000002900",
+    "english_id": "en:000002900",
+    "from": "core",
+    "core_priority": 2719,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 119
+  },
+  {
+   "id": "ja:x:100139",
+   "text": "名曲",
+   "kind": "expression",
+   "description": "A very good song.",
+   "reading": "めいきょく",
+   "romanization": "meikyoku",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003068",
+    "english_id": "en:000003068",
+    "from": "core",
+    "core_priority": 3040
+   },
+   "study_priority": 139
+  },
+  {
+   "id": "ja:x:100154",
+   "text": "また今度",
+   "kind": "expression",
+   "description": "A promise to accept an invitation at a later time.",
+   "reading": "またこんど",
+   "romanization": "mata kondo",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003090",
+    "english_id": "en:000003090",
+    "from": "core",
+    "core_priority": 3330
+   },
+   "study_priority": 154
+  },
+  {
+   "id": "ja:x:100157",
+   "text": "大丈夫",
+   "kind": "expression",
+   "description": "It is fine; no problem.",
+   "reading": "だいじょうぶ",
+   "romanization": "daijoubu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003011",
+    "english_id": "en:000003011",
+    "from": "core",
+    "core_priority": 3344
+   },
+   "study_priority": 157
+  },
+  {
+   "id": "ja:x:100158",
+   "text": "元気？",
+   "kind": "expression",
+   "description": "How are you?",
+   "reading": "げんき？",
+   "romanization": "genki?",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003012",
+    "english_id": "en:000003012",
+    "from": "core",
+    "core_priority": 3345
+   },
+   "study_priority": 158
+  },
+  {
+   "id": "ja:x:100160",
+   "text": "軽く食べる",
+   "kind": "expression",
+   "description": "To eat something quickly.",
+   "reading": "かるくたべる",
+   "romanization": "karuku taberu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003014",
+    "english_id": "en:000003014",
+    "from": "core",
+    "core_priority": 3347
+   },
+   "study_priority": 160
+  },
+  {
+   "id": "ja:x:100161",
+   "text": "もうくたくた",
+   "kind": "expression",
+   "description": "Very tired.",
+   "reading": "もうくたくた",
+   "romanization": "mou kutakuta",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003015",
+    "english_id": "en:000003015",
+    "from": "core",
+    "core_priority": 3348
+   },
+   "study_priority": 161
+  },
+  {
+   "id": "ja:x:100162",
+   "text": "ごめん、私のせい",
+   "kind": "expression",
+   "description": "\"My mistake.\"",
+   "reading": "ごめん、わたしのせい",
+   "romanization": "gomen, watashi no sei",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003016",
+    "english_id": "en:000003016",
+    "from": "core",
+    "core_priority": 3349
+   },
+   "study_priority": 162
+  },
+  {
+   "id": "ja:x:100163",
+   "text": "また今度にする",
+   "kind": "expression",
+   "description": "To say no for now, maybe later.",
+   "reading": "またこんどにする",
+   "romanization": "mata kondo ni suru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003026",
+    "english_id": "en:000003026",
+    "from": "core",
+    "core_priority": 3353
+   },
+   "study_priority": 163
+  },
+  {
+   "id": "ja:x:100164",
+   "text": "うわさ話をする",
+   "kind": "expression",
+   "description": "To tell gossip.",
+   "reading": "うわさばなしをする",
+   "romanization": "uwasabanashi o suru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003027",
+    "english_id": "en:000003027",
+    "from": "core",
+    "core_priority": 3354
+   },
+   "study_priority": 164
+  },
+  {
+   "id": "ja:x:100165",
+   "text": "ひそかに",
+   "kind": "expression",
+   "description": "Secretly.",
+   "reading": "ひそかに",
+   "romanization": "hisoka ni",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003028",
+    "english_id": "en:000003028",
+    "from": "core",
+    "core_priority": 3355
+   },
+   "study_priority": 165
+  },
+  {
+   "id": "ja:x:100166",
+   "text": "急に連絡を絶つ",
+   "kind": "expression",
+   "alternatives": [
+    "既読無視する"
+   ],
+   "description": "To stop answering someone suddenly.",
+   "reading": "きゅうにれんらくをたつ",
+   "romanization": "kyuu ni renraku o tatsu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003030",
+    "english_id": "en:000003030",
+    "from": "core",
+    "core_priority": 3357
+   },
+   "study_priority": 166
+  },
+  {
+   "id": "ja:x:100167",
+   "text": "見せびらかす",
+   "kind": "expression",
+   "description": "To show off.",
+   "reading": "みせびらかす",
+   "romanization": "misebirakasu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003031",
+    "english_id": "en:000003031",
+    "from": "core",
+    "core_priority": 3358
+   },
+   "study_priority": 167
+  },
+  {
+   "id": "ja:x:100168",
+   "text": "ムカついてる",
+   "kind": "expression",
+   "description": "To hold a grudge.",
+   "reading": "ムカついてる",
+   "romanization": "mukatsuiteru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003032",
+    "english_id": "en:000003032",
+    "from": "core",
+    "core_priority": 3359
+   },
+   "study_priority": 168
+  },
+  {
+   "id": "ja:x:100169",
+   "text": "本物の",
+   "kind": "expression",
+   "description": "Real; genuine.",
+   "reading": "ほんものの",
+   "romanization": "honmono no",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003033",
+    "english_id": "en:000003033",
+    "from": "core",
+    "core_priority": 3360
+   },
+   "study_priority": 169
+  },
+  {
+   "id": "ja:x:100170",
+   "text": "最高に盛り上がってる",
+   "kind": "expression",
+   "description": "Very exciting and fun.",
+   "reading": "さいこうにもりあがってる",
+   "romanization": "saikou ni moriagatteru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003035",
+    "english_id": "en:000003035",
+    "from": "core",
+    "core_priority": 3361
+   },
+   "study_priority": 170
+  },
+  {
+   "id": "ja:x:100171",
+   "text": "怪しい",
+   "kind": "expression",
+   "description": "Suspicious (slang).",
+   "reading": "あやしい",
+   "romanization": "ayashii",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003036",
+    "english_id": "en:000003036",
+    "from": "core",
+    "core_priority": 3362
+   },
+   "study_priority": 171
+  },
+  {
+   "id": "ja:x:100172",
+   "text": "ガチで",
+   "kind": "expression",
+   "description": "Seriously; for real.",
+   "reading": "ガチで",
+   "romanization": "gachi de",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003038",
+    "english_id": "en:000003038",
+    "from": "core",
+    "core_priority": 3363
+   },
+   "study_priority": 172
+  },
+  {
+   "id": "ja:x:100173",
+   "text": "仲間",
+   "kind": "expression",
+   "description": "A close group of friends.",
+   "reading": "なかま",
+   "romanization": "nakama",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003040",
+    "english_id": "en:000003040",
+    "from": "core",
+    "core_priority": 3364
+   },
+   "study_priority": 173
+  },
+  {
+   "id": "ja:x:100174",
+   "text": "兄弟",
+   "kind": "expression",
+   "description": "Brother; a friend (slang).",
+   "reading": "きょうだい",
+   "romanization": "kyoudai",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003041",
+    "english_id": "en:000003041",
+    "from": "core",
+    "core_priority": 3365
+   },
+   "study_priority": 174
+  },
+  {
+   "id": "ja:x:100175",
+   "text": "お腹がすいてイライラする",
+   "kind": "expression",
+   "description": "Angry because you are hungry.",
+   "reading": "おなかがすいていらいらする",
+   "romanization": "onaka ga suite iraira suru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003043",
+    "english_id": "en:000003043",
+    "from": "core",
+    "core_priority": 3366
+   },
+   "study_priority": 175
+  },
+  {
+   "id": "ja:x:100177",
+   "text": "出発する",
+   "kind": "expression",
+   "description": "To leave on a trip.",
+   "reading": "しゅっぱつする",
+   "romanization": "shuppatsu suru",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003045",
+    "english_id": "en:000003045",
+    "from": "core",
+    "core_priority": 3368
+   },
+   "study_priority": 177
+  },
+  {
+   "id": "ja:x:100178",
+   "text": "朝飯前",
+   "kind": "expression",
+   "description": "Very easy.",
+   "reading": "あさめしまえ",
+   "romanization": "asameshimae",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003046",
+    "english_id": "en:000003046",
+    "from": "core",
+    "core_priority": 3369
+   },
+   "study_priority": 178
+  },
+  {
+   "id": "ja:x:100179",
+   "text": "頑張って",
+   "kind": "expression",
+   "description": "Do your best.",
+   "reading": "がんばって",
+   "romanization": "ganbatte",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003047",
+    "english_id": "en:000003047",
+    "from": "core",
+    "core_priority": 3370
+   },
+   "study_priority": 179
+  },
+  {
+   "id": "ja:x:100180",
+   "text": "体調がよくない",
+   "kind": "expression",
+   "description": "Feeling a little sick.",
+   "reading": "たいちょうがよくない",
+   "romanization": "taichou ga yokunai",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003048",
+    "english_id": "en:000003048",
+    "from": "core",
+    "core_priority": 3371
+   },
+   "study_priority": 180
+  },
+  {
+   "id": "ja:x:100181",
+   "text": "ちょっと待って",
+   "kind": "expression",
+   "description": "\"Wait a second, please.\"",
+   "reading": "ちょっとまって",
+   "romanization": "chotto matte",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003049",
+    "english_id": "en:000003049",
+    "from": "core",
+    "core_priority": 3372
+   },
+   "study_priority": 181
+  },
+  {
+   "id": "ja:x:100182",
+   "text": "私のおごり",
+   "kind": "expression",
+   "description": "\"I'll pay for you.\"",
+   "reading": "わたしのおごり",
+   "romanization": "watashi no ogori",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003050",
+    "english_id": "en:000003050",
+    "from": "core",
+    "core_priority": 3373
+   },
+   "study_priority": 182
+  },
+  {
+   "id": "ja:x:100183",
+   "text": "サービスです",
+   "kind": "expression",
+   "alternatives": [
+    "店のおごり"
+   ],
+   "description": "Free, paid by the restaurant or bar.",
+   "reading": "サービスです",
+   "romanization": "saabisu desu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003051",
+    "english_id": "en:000003051",
+    "from": "core",
+    "core_priority": 3374
+   },
+   "study_priority": 183
+  },
+  {
+   "id": "ja:x:100184",
+   "text": "コーヒーでも飲む",
+   "kind": "expression",
+   "description": "To meet for a coffee.",
+   "reading": "コーヒーでものむ",
+   "romanization": "koohii demo nomu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003052",
+    "english_id": "en:000003052",
+    "from": "core",
+    "core_priority": 3375
+   },
+   "study_priority": 184
+  },
+  {
+   "id": "ja:x:100185",
+   "text": "大したことない",
+   "kind": "expression",
+   "description": "\"It's not a problem.\"",
+   "reading": "たいしたことない",
+   "romanization": "taishita koto nai",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003089",
+    "english_id": "en:000003089",
+    "from": "core",
+    "core_priority": 3381
+   },
+   "study_priority": 185
+  },
+  {
+   "id": "ja:x:100189",
+   "text": "古代ローマ",
+   "kind": "expression",
+   "description": "The civilization of Rome in ancient times.",
+   "reading": "こだいローマ",
+   "romanization": "kodairooma",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003656",
+    "english_id": "en:000003656",
+    "from": "core",
+    "core_priority": 3386
+   },
+   "study_priority": 189,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+  },
+  {
+   "id": "ja:x:100190",
+   "text": "古代ギリシャ",
+   "kind": "expression",
+   "description": "The civilization of Greece in ancient times.",
+   "reading": "こだいギリシャ",
+   "romanization": "kodaigirisha",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003657",
+    "english_id": "en:000003657",
+    "from": "core",
+    "core_priority": 3387
+   },
+   "study_priority": 190
+  },
+  {
+   "id": "ja:x:100191",
+   "text": "古代中国",
+   "kind": "expression",
+   "description": "China in ancient times.",
+   "reading": "こだいちゅうごく",
+   "romanization": "kodaichuugoku",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003658",
+    "english_id": "en:000003658",
+    "from": "core",
+    "core_priority": 3388
+   },
+   "study_priority": 191
+  },
+  {
+   "id": "ja:x:100192",
+   "text": "古代日本",
+   "kind": "expression",
+   "description": "Japan in ancient times.",
+   "reading": "こだいにほん",
+   "romanization": "kodainihon",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003659",
+    "english_id": "en:000003659",
+    "from": "core",
+    "core_priority": 3389
+   },
+   "study_priority": 192
+  },
+  {
+   "id": "ja:x:100193",
+   "text": "アマゾン川",
+   "kind": "expression",
+   "description": "The great river of South America.",
+   "reading": "アマゾンがわ",
+   "romanization": "amazongawa",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003744",
+    "english_id": "en:000003744",
+    "from": "core",
+    "core_priority": 3397
+   },
+   "study_priority": 193
+  },
+  {
+   "id": "ja:x:100194",
+   "text": "富士山",
+   "kind": "expression",
+   "description": "The highest mountain in Japan.",
+   "reading": "ふじさん",
+   "romanization": "fujisan",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003745",
+    "english_id": "en:000003745",
+    "from": "core",
+    "core_priority": 3398
+   },
+   "study_priority": 194
+  },
+  {
+   "id": "ja:x:100195",
+   "text": "コルコバードのキリスト像",
+   "kind": "expression",
+   "description": "The large statue of Christ over Rio de Janeiro.",
+   "reading": "コルコバードのキリストぞう",
+   "romanization": "korukobaadonokirisutozou",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003746",
+    "english_id": "en:000003746",
+    "from": "core",
+    "core_priority": 3399
+   },
+   "study_priority": 195,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+  },
+  {
+   "id": "ja:x:100196",
+   "text": "万里の長城",
+   "kind": "expression",
+   "description": "The ancient wall across northern China.",
+   "reading": "ばんりのちょうじょう",
+   "romanization": "banrinochoujou",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003747",
+    "english_id": "en:000003747",
+    "from": "core",
+    "core_priority": 3400
+   },
+   "study_priority": 196
+  },
+  {
+   "id": "ja:x:100197",
+   "text": "エッフェル塔",
+   "kind": "expression",
+   "description": "The iron tower in Paris.",
+   "reading": "エッフェルとう",
+   "romanization": "efferutou",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003748",
+    "english_id": "en:000003748",
+    "from": "core",
+    "core_priority": 3401
+   },
+   "study_priority": 197,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+  },
+  {
+   "id": "ja:x:100198",
+   "text": "ギザのピラミッド",
+   "kind": "expression",
+   "description": "The ancient pyramids near Cairo.",
+   "reading": "ギザのピラミッド",
+   "romanization": "gizanopiramiddo",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003750",
+    "english_id": "en:000003750",
+    "from": "core",
+    "core_priority": 3403
+   },
+   "study_priority": 198
+  },
+  {
+   "id": "ja:x:100199",
+   "text": "タージ・マハル",
+   "kind": "expression",
+   "description": "The white marble monument in Agra, India.",
+   "reading": "タージ・マハル",
+   "romanization": "taaji maharu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003752",
+    "english_id": "en:000003752",
+    "from": "core",
+    "core_priority": 3405
+   },
+   "study_priority": 199
+  },
+  {
+   "id": "ja:x:100200",
+   "text": "マチュ・ピチュ",
+   "kind": "expression",
+   "description": "The Inca city in the mountains of Peru.",
+   "reading": "マチュ・ピチュ",
+   "romanization": "machu pichu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "ja:en:000003753",
+    "english_id": "en:000003753",
+    "from": "core",
+    "core_priority": 3406
+   },
+   "study_priority": 200
+  }
+ ]
+}

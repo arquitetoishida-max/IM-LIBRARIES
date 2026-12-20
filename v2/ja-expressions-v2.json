@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "Expressions and slang in Japanese",
- "version": "1.1.1",
+ "version": "1.1.2",
  "english_explanations": true,
  "status": "draft-editorial",
  "language_info": {
@@ -26,7 +26,8 @@
  "notes": [
   "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
   "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
-  "1.1.1: 3 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "1.1.1: 3 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "1.1.2: revisão dos relatos do APK sobre expressões."
  ],
  "entries": [
   {
@@ -121,7 +122,7 @@
    "id": "ja:x:100043",
    "text": "すみません",
    "kind": "expression",
-   "description": "Polite words to get attention or pass by someone.",
+   "description": "Excuse me. Used to get someone’s attention or ask to pass.",
    "reading": "すみません",
    "romanization": "sumimasen",
    "level": "A2",
@@ -163,12 +164,11 @@
    "text": "〜の前に",
    "kind": "expression",
    "alternatives": [
-    "〜の前に",
     "以前に"
    ],
-   "description": "Earlier than.",
-   "reading": "〜のまえに",
-   "romanization": "~ no mae ni",
+   "description": "Before an event or time. 食事の前に (shokuji no mae ni) means “before a meal”.",
+   "reading": "のまえに",
+   "romanization": "no mae ni",
    "level": "A1",
    "part_of_speech": "exp",
    "region_tags": [],
