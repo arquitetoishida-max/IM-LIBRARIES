@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "53a8ca46460ce6381d3cebb9513a3622903e4d7c8025920fe9436a7803556b95",
-      "version": "2.13.6",
-      "size_bytes": 4728681
+      "sha256": "1a503d7385010e2d34c66bd5ee7113403314ec8e39a708af2dcce5dd74f74b60",
+      "version": "2.13.7",
+      "size_bytes": 4959032
     },
     {
       "id": "es-core-v2",
@@ -180,9 +180,9 @@
       "name_pt": "Mandarim",
       "name_ja": "中国語（標準語）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-core-v2.json",
-      "sha256": "ea2a6ded0e15d90c1b136196c26ddf469c57b02088b41d4e0f74b79cdaa4ec18",
-      "version": "2.13.4",
-      "size_bytes": 3656286
+      "sha256": "7b6668cddcfb7862925796930e731b899f2846b80db242ae215259466f69c271",
+      "version": "2.13.5",
+      "size_bytes": 3930715
     },
     {
       "id": "ko-core-v2",
@@ -909,6 +909,7 @@
     "1.17.0: nomes de lugar e gentílicos aposentados em todos os pacotes (#610).",
     "1.18.0: famílias passada 1 (verbo) #601.",
     "1.19.0: ja-core 2.13.5 — construções de registro (formal/informal) removidas (#612).",
-    "1.20.0: partículas e construções palavra+partícula aposentadas (ja, zh, pt-BR)."
+    "1.20.0: partículas e construções palavra+partícula aposentadas (ja, zh, pt-BR).",
+    "1.21.0: alternatives_readings (ja, zh)."
   ]
 }
