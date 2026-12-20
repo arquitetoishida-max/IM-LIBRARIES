@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.13.7",
+ "version": "2.13.8",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -63,7 +63,8 @@
   "2.13.5: 325 construções só de registro (formal/informal: 白い→白いです, している→しています) removidas; permanecem as formas simples e as flexões dentro do card. Nada apagado dos verbetes.",
   "2.13.5: 2 entradas palavra+だ aposentadas (重要だ, 〜つもりだ).",
   "2.13.6: 50 partículas e construções palavra+partícula aposentadas (ids mantidos).",
-  "2.13.7: alternatives_readings — leitura e romanização das formas alternativas (2001; 760 por JMdict ambíguo/fallback)."
+  "2.13.7: alternatives_readings — leitura e romanização das formas alternativas (2001; 760 por JMdict ambíguo/fallback).",
+  "2.13.8: revisão dos relatos do APK sobre sentidos e exemplos de uso."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -459,7 +460,7 @@
    "english_id": "en:000000005",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Within a place, container, period or situation. The spatial sense here is “inside”.",
+   "description_en": "Inside something, as in 箱の中に (inside the box). More specific than a general indication of location.",
    "level": "A1",
    "part_of_speech": "prep",
    "source_status": "editorial-reviewed",
@@ -476,7 +477,7 @@
    "class_real": "postpositional construction",
    "study_tier": "núcleo inicial",
    "study_priority": 3,
-   "description": "ある場所や物の内側にいる、またはあることを示す。「箱の中にある」。",
+   "description": "物や場所の内側に。「箱の中にある」。場所を示す「に」と違い、内側であることをはっきり示す。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
@@ -2817,7 +2818,7 @@
    "english_id": "en:000000064",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Men, women and children; persons.",
+   "description_en": "People. A group of persons, as in “many people gathered”.",
    "level": "A1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -12745,7 +12746,7 @@
    "english_id": "en:000000260",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Not good.",
+   "description_en": "Bad in quality, condition or behavior. For food that tastes bad, まずい is common.",
    "level": "A1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -12796,7 +12797,7 @@
    ],
    "study_priority": 3106,
    "user_hint": "",
-   "description": "よくない。",
+   "description": "質や状態、行いなどがよくない。「体調が悪い」「態度が悪い」。味には「味が悪い」とも言うが、料理がおいしくないときは「まずい」が自然。",
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000000076"
@@ -16011,7 +16012,7 @@
    "english_id": "en:000000326",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Perhaps.",
+   "description_en": "Maybe, perhaps. In a question, “by any chance” when checking a guess.",
    "level": "A1",
    "part_of_speech": "adv",
    "source_status": "editorial-reviewed",
@@ -16033,7 +16034,7 @@
    "class_real": "adverb",
    "study_tier": "inicial",
    "study_priority": 85,
-   "description": "はっきりとはわからないが、そうなる可能性がある。「もしかしたら雨が降るかもしれない」のように使う。",
+   "description": "確かではないが、可能性があることを表す。「もしかしたら雨が降るかもしれない」。質問では「もしかしたら、田中さんですか」のように、推測を確かめる。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
@@ -28090,7 +28091,7 @@
    "english_id": "en:000000601",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Mother and father.",
+   "description_en": "Parents. Both parents together, as in “my parents”.",
    "level": "A2",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -106155,7 +106156,7 @@
    "english_id": "en:000002799",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Making a lot of noise.",
+   "description_en": "Noisy or annoyingly loud, as in construction noise.",
    "level": "C1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -106204,7 +106205,7 @@
    ],
    "study_tier": "inicial",
    "study_priority": 625,
-   "description": "音や声が大きい。周りが気になるほど大きいときによく使う。",
+   "description": "音や声が大きくて、気になる。「工事の音がうるさい」。単に音が大きいだけでなく、迷惑に感じることを表す。",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
@@ -130914,7 +130915,7 @@
    "english_id": "en:000003485",
    "english_sense_id": null,
    "kind": "expression",
-   "description_en": "Polite words to get attention or pass by someone.",
+   "description_en": "Excuse me. Used to get attention or ask to pass.",
    "text": "すみません",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -130925,7 +130926,7 @@
    "study_priority": 853,
    "part_of_speech": "exp",
    "user_hint": "",
-   "description": "人に声をかけたり、前を通ったりするときのていねいな言葉。",
+   "description": "「すみません、通ります」のように、人に声をかけたり、通してもらったりするときの言葉。",
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [],
@@ -142348,9 +142349,14 @@
    "english_id": "en:000003912",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "The speaker referring to themselves (subject).",
+   "description_en": "I. Watashi is neutral or polite. Watakushi is formal. Boku is often masculine and softer than ore, which is very casual and can sound rough. Atashi is casual and often feminine.",
    "text": "私",
-   "alternatives": [],
+   "alternatives": [
+    "わたくし",
+    "僕",
+    "俺",
+    "あたし"
+   ],
    "source_status": "base4-reviewed",
    "translation_confidence": "editorial-reviewed",
    "reading": "わたし",
@@ -142359,11 +142365,29 @@
    "study_priority": 903,
    "part_of_speech": "pron",
    "user_hint": "",
-   "description": "話している人が、自分のことを指して言う言葉。",
+   "description": "自分を指す言葉。私（わたし）は一般的で、私（わたくし）はより改まった言い方。僕（ぼく）は主に男性が使い、俺（おれ）は親しい間柄で使うくだけた男性的な言い方。あたしは主に女性が使うくだけた言い方。",
    "novrev_status": "reviewed",
    "level": "B1",
    "antonyms": [],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "alternatives_readings": {
+    "わたくし": {
+     "reading": "わたくし",
+     "romanization": "watakushi"
+    },
+    "僕": {
+     "reading": "ぼく",
+     "romanization": "boku"
+    },
+    "俺": {
+     "reading": "おれ",
+     "romanization": "ore"
+    },
+    "あたし": {
+     "reading": "あたし",
+     "romanization": "atashi"
+    }
+   }
   },
   {
    "id": "ja:en:000003913",

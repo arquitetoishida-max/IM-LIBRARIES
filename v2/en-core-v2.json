@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "English — core and expressions",
- "version": "2.13.3",
+ "version": "2.13.4",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -56,7 +56,8 @@
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
   "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
-  "2.13.3: famílias, passada 1 (posição verbo, #601): 5 verbos em famílias existentes, 4 famílias novas. Nada apagado."
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 5 verbos em famílias existentes, 4 famílias novas. Nada apagado.",
+  "2.13.4: revisão dos relatos do APK sobre sentidos e exemplos de uso."
  ],
  "grammatical_keys_version": 1,
  "entries": [
@@ -1705,7 +1706,7 @@
    "study_tier": "expansão estruturante",
    "key_pending": false,
    "study_priority": 941,
-   "description": "Men, women and children; persons.",
+   "description": "More than one person. “Many people came to the meeting.”",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
@@ -7854,7 +7855,7 @@
    "part_of_speech": "adj",
    "study_priority": 3128,
    "user_hint": "",
-   "description": "Not good.",
+   "description": "Poor in quality, unpleasant or wrong. Food can taste bad, and behavior can be bad. A bad person may be unkind or dishonest.",
    "novrev_status": "reviewed",
    "antonyms": [
     "en:000000076"
@@ -17270,7 +17271,7 @@
    "key_pending": true,
    "study_tier": "fala cotidiana inicial",
    "study_priority": 176,
-   "description": "The mother and father; the plural of parent.",
+   "description": "The plural of parent. “My parents raised me.”",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
@@ -37295,7 +37296,7 @@
    "study_tier": "cedo",
    "study_priority": 1312,
    "user_hint": "",
-   "description": "Popular music.",
+   "description": "Pop music, a genre often featuring catchy melodies and repeated choruses. Here “pop” refers to music.",
    "novrev_status": "reviewed",
    "antonyms": [],
    "related": [
@@ -65810,7 +65811,7 @@
    "part_of_speech": "adj",
    "study_tier": "inicial",
    "study_priority": 621,
-   "description": "Making a lot of noise: \"loud music\". Also describes bright colors or a person who speaks forcefully.",
+   "description": "Strong in volume, as in “loud music”. Use “noisy” for a place or person making a lot of unwanted noise.",
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [
@@ -84594,7 +84595,7 @@
    "study_priority": 850,
    "part_of_speech": "exp",
    "user_hint": "",
-   "description": "Polite words to get attention or pass by someone.",
+   "description": "Excuse me. Use it to get someone’s attention or ask to pass.",
    "novrev_status": "reviewed",
    "level": "A2",
    "antonyms": [],
