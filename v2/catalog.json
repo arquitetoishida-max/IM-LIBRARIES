@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.15.5",
+  "version": "1.16.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "696c36c2ede82994f74fcbdf40dc6255fc485f64a20d1b1b92d1a7e5c1588f56",
-      "version": "2.13.1",
-      "size_bytes": 5360278
+      "sha256": "6584bf81981858f5ab0988da0ca584e780fc77bc801cd6216dd4bda1d6beeb41",
+      "version": "2.13.2",
+      "size_bytes": 4946065
     },
     {
       "id": "es-core-v2",
@@ -904,6 +904,7 @@
     "1.11.0: pacotes de gírias NY/CA/TX/GB 1.4.0 verificados por fonte (só uso atual).",
     "1.12.0: core 2.11.0 — enriquecimento de famílias por dados e evidência; slot paciente; anteriores em v2/previous/.",
     "Núcleos: 10 nomes de cidade/bairro aposentados (06/12/2026).",
-    "1.18.0: núcleos +1 conceito (en:000005263, ね / né / right? / 对吧: confirmação no fim da frase), 4 idiomas."
+    "1.18.0: núcleos +1 conceito (en:000005263, ね / né / right? / 对吧: confirmação no fim da frase), 4 idiomas.",
+    "1.16.0: ja-core 2.13.2 — construções de registro (formal/informal) removidas (#612)."
   ]
 }
