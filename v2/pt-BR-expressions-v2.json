@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Expressões e gírias em português",
- "version": "1.1.0",
+ "version": "1.1.1",
  "english_explanations": true,
  "status": "draft-editorial",
  "language_info": {
@@ -25,7 +25,8 @@
  ],
  "notes": [
   "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
-  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
+  "1.1.1: 4 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -891,7 +892,9 @@
     "from": "core",
     "core_priority": 3398
    },
-   "study_priority": 188
+   "study_priority": 188,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:x:100189",
@@ -971,7 +974,9 @@
     "from": "core",
     "core_priority": 3410
    },
-   "study_priority": 193
+   "study_priority": 193,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:x:100194",
@@ -987,7 +992,9 @@
     "from": "core",
     "core_priority": 3411
    },
-   "study_priority": 194
+   "study_priority": 194,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:x:100195",
@@ -1019,7 +1026,9 @@
     "from": "core",
     "core_priority": 3413
    },
-   "study_priority": 196
+   "study_priority": 196,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:x:100197",

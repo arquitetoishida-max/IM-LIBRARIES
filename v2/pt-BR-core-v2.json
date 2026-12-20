@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.13.1",
+ "version": "2.13.2",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -54,7 +54,8 @@
   "2.10.0: antônimos por conceito — 225 pares novos (simétricos; só oposto real, na prática). Nada apagado.",
   "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (27 direto em famílias), 1 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado.",
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
-  "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md."
+  "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
+  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -8149,7 +8150,9 @@
    ],
    "related": [
     "en:000004397|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000000294",
@@ -17351,7 +17354,9 @@
    ],
    "vcu14_rank": 1714,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000000650",
@@ -22168,7 +22173,9 @@
    ],
    "vcu14_rank": 1724,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000000845",
@@ -26156,7 +26163,9 @@
    ],
    "vcu14_rank": 1580,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001014",
@@ -26546,7 +26555,9 @@
    ],
    "vcu14_rank": 1583,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001029",
@@ -29515,7 +29526,9 @@
     "en:000001603|3|",
     "en:000004285|3|",
     "en:000000822|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001154",
@@ -30793,7 +30806,9 @@
     "en:000002755|3|",
     "en:000001554|3|",
     "en:000000843|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001209",
@@ -32327,7 +32342,9 @@
     "en:000002021|3|",
     "en:000001554|3|",
     "en:000001013|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001276",
@@ -37963,7 +37980,9 @@
     "en:000000843|3|",
     "en:000001208|3|",
     "en:000001275|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001556",
@@ -38913,7 +38932,9 @@
     "en:000001028|3|",
     "en:000002173|3|",
     "en:000004278|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001605",
@@ -44506,7 +44527,9 @@
     "en:000001153|3|",
     "en:000000822|3|",
     "en:000004278|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001884",
@@ -46756,7 +46779,9 @@
    "related": [
     "en:000001208|3|",
     "en:000004700|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000001994",
@@ -47320,7 +47345,9 @@
     "en:000004389|3|",
     "en:000001013|3|",
     "en:000001028|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000002022",
@@ -49945,7 +49972,9 @@
     "en:000002958|3|",
     "en:000004278|3|",
     "en:000003428|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000002175",
@@ -60915,7 +60944,9 @@
    "related": [
     "en:000001208|3|",
     "en:000000648|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000002757",
@@ -64563,7 +64594,9 @@
    ],
    "related": [
     "en:000002173|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000002960",
@@ -64906,7 +64939,9 @@
    "user_hint": "",
    "description": "Da Roma antiga.",
    "novrev_status": "reviewed",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000002982",
@@ -82722,7 +82757,9 @@
    "description": "País do norte da África.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003656",
@@ -83871,7 +83908,9 @@
    "related": [
     "en:000003736|2|",
     "en:000003709|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003706",
@@ -83893,7 +83932,8 @@
    "antonyms": [
     "en:000003705"
    ],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003707",
@@ -84548,7 +84588,9 @@
    "description": "O oceano entre as Américas e a Europa e a África.",
    "novrev_status": "reviewed",
    "level": "B2",
-   "antonyms": []
+   "antonyms": [],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003735",
@@ -84654,7 +84696,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003739",
@@ -84674,7 +84717,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003740",
@@ -84694,7 +84738,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003741",
@@ -84714,7 +84759,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003742",
@@ -84734,7 +84780,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003743",
@@ -84754,7 +84801,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003744",
@@ -84901,7 +84949,8 @@
    "novrev_status": "reviewed",
    "level": "B2",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000003752",
@@ -93694,7 +93743,9 @@
    "antonyms": [],
    "related": [
     "en:000003735|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004141",
@@ -93714,7 +93765,8 @@
    "novrev_status": "reviewed",
    "level": "B1",
    "antonyms": [],
-   "core_status": "search_only"
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004142",
@@ -99822,7 +99874,9 @@
     "en:000004399|3|",
     "en:000004402|3|",
     "en:000002021|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004390",
@@ -99846,7 +99900,9 @@
     "en:000001365|3|",
     "en:000000302|3|",
     "en:000000861|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004391",
@@ -99868,7 +99924,9 @@
    "related": [
     "en:000004395|3|",
     "en:000004394|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004392",
@@ -99886,7 +99944,9 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": []
+   "alternatives": [],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004393",
@@ -99908,7 +99968,9 @@
    "related": [
     "en:000004394|3|",
     "en:000004395|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004394",
@@ -99936,7 +99998,9 @@
     "en:000004699|3|",
     "en:000001013|3|",
     "en:000004400|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004395",
@@ -99963,7 +100027,9 @@
     "en:000004393|3|",
     "en:000004399|3|",
     "en:000004400|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004396",
@@ -99981,7 +100047,9 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": []
+   "alternatives": [],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004397",
@@ -100004,7 +100072,9 @@
     "en:000004700|2|",
     "en:000004398|3|",
     "en:000000293|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004398",
@@ -100027,7 +100097,9 @@
     "en:000004399|3|",
     "en:000004397|3|",
     "en:000000843|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004399",
@@ -100053,7 +100125,9 @@
     "en:000004389|3|",
     "en:000004278|3|",
     "en:000004395|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004400",
@@ -107467,7 +107541,9 @@
     "en:000000481|3|",
     "en:000001618|3|",
     "en:000001376|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004655",
@@ -107502,7 +107578,9 @@
     "en:000000435|3|",
     "en:000000142|3|",
     "en:000001618|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004656",
@@ -107532,7 +107610,9 @@
     "en:000004654|2|",
     "en:000004655|3|",
     "en:000004685|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004657",
@@ -108833,7 +108913,9 @@
     "en:000000693|2|",
     "en:000004697|3|",
     "en:000004694|3|"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "pt-BR:en:000004699",
