@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "Expressions and slang in Japanese",
- "version": "1.1.2",
+ "version": "1.1.3",
  "english_explanations": true,
  "status": "draft-editorial",
  "language_info": {
@@ -27,7 +27,8 @@
   "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
   "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
   "1.1.1: 3 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
-  "1.1.2: revisão dos relatos do APK sobre expressões."
+  "1.1.2: revisão dos relatos do APK sobre expressões.",
+  "1.1.3: Removidas repetições da grafia principal nas alternativas."
  ],
  "entries": [
   {
@@ -141,7 +142,6 @@
    "text": "〜の上に",
    "kind": "expression",
    "alternatives": [
-    "〜の上に",
     "〜に"
    ],
    "description": "Touching the top surface of something (\"on the table\").",
@@ -186,7 +186,6 @@
    "text": "〜の下に",
    "kind": "expression",
    "alternatives": [
-    "〜の下に",
     "〜未満の"
    ],
    "description": "Below something.",
@@ -209,7 +208,6 @@
    "text": "〜以内に",
    "kind": "expression",
    "alternatives": [
-    "〜以内に",
     "〜の中で"
    ],
    "description": "Inside a space or time limit.",
@@ -308,8 +306,7 @@
    "text": "〜のそばに",
    "kind": "expression",
    "alternatives": [
-    "〜の横に",
-    "〜のそばに"
+    "〜の横に"
    ],
    "description": "Next to.",
    "reading": "〜のそばに",

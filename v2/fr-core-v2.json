@@ -5,7 +5,7 @@
  "language": "fr",
  "region": null,
  "name": "Français — vocabulaire",
- "version": "1.2.1",
+ "version": "1.2.2",
  "english_explanations": true,
  "status": "approximate-functional",
  "language_info": {
@@ -29,7 +29,8 @@
  "notes": [
   "Approximate learning levels. Word pairs are matched by english_id and may be approximate.",
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
-  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "1.2.1: 17 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "1.2.2: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo."
  ],
  "entries": [
   {
@@ -111,18 +112,13 @@
    "id": "fr:en:000000005",
    "english_id": "en:000000005",
    "english_sense_id": null,
-   "text": "dans",
+   "text": "à l’intérieur de",
    "kind": "word",
-   "description_en": "Contained by; inside.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "contained by",
-   "frequency": {
-    "zipf": 6.91,
-    "source": "wordfreq"
-   }
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
   },
   {
    "id": "fr:en:000000006",
@@ -874,20 +870,13 @@
    "id": "fr:en:000000044",
    "english_id": "en:000000044",
    "english_sense_id": null,
-   "text": "quel",
+   "text": "quoi",
    "kind": "word",
-   "description_en": "Asks about an identity, thing or action.",
+   "description_en": "Asks about a thing, action or type of thing.",
    "level": "A1",
-   "alternatives": [
-    "quelle"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "beginning an exclamation",
-   "frequency": {
-    "zipf": 5.45,
-    "source": "wordfreq"
-   }
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
   },
   {
    "id": "fr:en:000000045",
@@ -912,12 +901,11 @@
    "english_sense_id": null,
    "text": "quand",
    "kind": "word",
-   "description_en": "Asks about or indicates time.",
+   "description_en": "Asks about a time. As a conjunction, it can introduce a time at which something happens.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what time, as a direct question",
    "frequency": {
     "zipf": 6.13,
     "source": "wordfreq"
@@ -1013,12 +1001,11 @@
    "english_sense_id": null,
    "text": "qui",
    "kind": "word",
-   "description_en": "What person or people; which person or people; asks for the identity of someone; used in a direct or indirect question.",
+   "description_en": "Asks which person.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "who (relative pronoun)",
    "frequency": {
     "zipf": 6.89,
     "source": "wordfreq"
@@ -1123,22 +1110,13 @@
    "id": "fr:en:000000057",
    "english_id": "en:000000057",
    "english_sense_id": null,
-   "text": "quel",
+   "text": "lequel",
    "kind": "word",
-   "description_en": "Identifies or asks about one among alternatives.",
+   "description_en": "Asks someone to choose among known or available options.",
    "level": "A1",
-   "alternatives": [
-    "quelle",
-    "quels",
-    "quelles"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) what, of those mentioned or implied",
-   "frequency": {
-    "zipf": 5.45,
-    "source": "wordfreq"
-   }
+   "translation_confidence": "approximate"
   },
   {
    "id": "fr:en:000000058",
@@ -1318,12 +1296,11 @@
    "english_sense_id": null,
    "text": "comment",
    "kind": "word",
-   "description_en": "Asks about or indicates manner or extent.",
+   "description_en": "Asks by what method or in what way.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "to what degree — see also to the point",
    "frequency": {
     "zipf": 5.74,
     "source": "wordfreq"
@@ -2186,12 +2163,11 @@
    "english_sense_id": null,
    "text": "où",
    "kind": "word",
-   "description_en": "Asks about or indicates place.",
+   "description_en": "Asks about a place or introduces a clause that identifies a place.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "at what place; to what place; from what place",
    "frequency": {
     "zipf": 6.07,
     "source": "wordfreq"
@@ -2414,14 +2390,13 @@
    "english_sense_id": null,
    "text": "année",
    "kind": "word",
-   "description_en": "A period of time akin to the time taken for the Earth to undergo a full cycle of seasons.",
+   "description_en": "A period of twelve months.",
    "level": "A1",
    "alternatives": [
     "an"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time it takes for the Earth to complete one revolution around the Sun",
    "frequency": {
     "zipf": 5.66,
     "source": "wordfreq"
@@ -2485,14 +2460,13 @@
    "english_sense_id": null,
    "text": "jour",
    "kind": "word",
-   "description_en": "The time when the Sun is above the horizon and it lights the sky.",
+   "description_en": "A period of 24 hours.",
    "level": "A1",
    "alternatives": [
     "journée"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 24 hours",
    "frequency": {
     "zipf": 5.75,
     "source": "wordfreq"
@@ -2596,12 +2570,11 @@
    "english_sense_id": null,
    "text": "pourquoi",
    "kind": "word",
-   "description_en": "Introducing a complete question.",
+   "description_en": "Asks for the reason.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "(interrogative) for what reason",
    "frequency": {
     "zipf": 5.66,
     "source": "wordfreq"
@@ -4760,12 +4733,11 @@
    "english_sense_id": null,
    "text": "nuit",
    "kind": "word",
-   "description_en": "The time when the Sun is below the horizon when the sky is dark.",
+   "description_en": "The dark part of the day.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period between sunset and sunrise",
    "frequency": {
     "zipf": 5.38,
     "source": "wordfreq"
@@ -5429,14 +5401,13 @@
    "english_sense_id": null,
    "text": "semaine",
    "kind": "word",
-   "description_en": "Any period of seven consecutive days.",
+   "description_en": "Seven days.",
    "level": "A1",
    "alternatives": [
     "huit jours"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of seven days",
    "frequency": {
     "zipf": 5.42,
     "source": "wordfreq"
@@ -6017,12 +5988,11 @@
    "english_sense_id": null,
    "text": "musique",
    "kind": "word",
-   "description_en": "A series of sounds organized in time, usually employing some combination of harmony, melody, rhythm, tempo, timbre, sound design, lyrics…",
+   "description_en": "Sounds arranged as an art, usually with elements such as rhythm, melody or harmony.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "sound, organized in time in a melodious way",
    "frequency": {
     "zipf": 5.26,
     "source": "wordfreq"
@@ -6138,14 +6108,13 @@
    "english_sense_id": null,
    "text": "eau",
    "kind": "word",
-   "description_en": "An inorganic compound (of molecular formula H₂O) found at room temperature and pressure as a clear liquid; it is present naturally as rain…",
+   "description_en": "A liquid needed by living things, used for drinking, cooking, and washing.",
    "level": "A1",
    "alternatives": [
     "aigue"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "inorganic compound H₂O",
    "frequency": {
     "zipf": 5.46,
     "source": "wordfreq"
@@ -8709,12 +8678,11 @@
    "english_sense_id": null,
    "text": "histoire",
    "kind": "word",
-   "description_en": "The aggregate of past events, both unrecorded and recorded.",
+   "description_en": "Events of the past; a school subject.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "aggregate of past events",
    "frequency": {
     "zipf": 5.64,
     "source": "wordfreq"
@@ -10404,14 +10372,13 @@
    "english_sense_id": null,
    "text": "matin",
    "kind": "word",
-   "description_en": "The early part of the day, especially from midnight to noon.",
+   "description_en": "The early part of the day.",
    "level": "A1",
    "alternatives": [
     "matinée"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "the part of the day after midnight and before midday — see also AM",
    "frequency": {
     "zipf": 5.32,
     "source": "wordfreq"
@@ -11255,12 +11222,11 @@
    "english_sense_id": null,
    "text": "art",
    "kind": "word",
-   "description_en": "The conscious production or arrangement of sounds, colours, forms, movements, or other elements in a manner that affects the senses and…",
+   "description_en": "Painting, drawing, music and other creative work.",
    "level": "A1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "conscious production or arrangement",
    "frequency": {
     "zipf": 5.26,
     "source": "wordfreq"
@@ -12485,12 +12451,11 @@
    "english_sense_id": null,
    "text": "mois",
    "kind": "word",
-   "description_en": "A period into which a year is divided, historically based on the phases of the moon.",
+   "description_en": "One of the twelve divisions of a calendar year. Also a period of roughly that length.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period into which a year is divided",
    "frequency": {
     "zipf": 5.65,
     "source": "wordfreq"
@@ -12764,14 +12729,13 @@
    "english_sense_id": null,
    "text": "instant",
    "kind": "word",
-   "description_en": "A particular point of space; a spot.",
+   "description_en": "A very short period of time.",
    "level": "A2",
    "alternatives": [
     "moment"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "very brief period of time",
    "frequency": {
     "zipf": 4.97,
     "source": "wordfreq"
@@ -14461,12 +14425,11 @@
    "english_sense_id": null,
    "text": "anglais",
    "kind": "word",
-   "description_en": "Spinning or rotary motion given to a ball around the vertical axis, as in pool, billiards or bowling; spin, sidespin.",
+   "description_en": "The English language.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of or pertaining to England",
    "frequency": {
     "zipf": 5.23,
     "source": "wordfreq"
@@ -14967,12 +14930,11 @@
    "english_sense_id": null,
    "text": "heure",
    "kind": "word",
-   "description_en": "A unit of time of one twenty-fourth of a day (sixty minutes).",
+   "description_en": "Sixty minutes.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time period of sixty minutes",
    "frequency": {
     "zipf": 5.39,
     "source": "wordfreq"
@@ -17544,12 +17506,11 @@
    "english_sense_id": null,
    "text": "science",
    "kind": "word",
-   "description_en": "A particular discipline or branch of knowledge that is natural, measurable or consisting of systematic principles rather than intuition or…",
+   "description_en": "Study of the natural world through facts and experiments.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "particular discipline or branch of learning",
    "frequency": {
     "zipf": 4.84,
     "source": "wordfreq"
@@ -18361,12 +18322,11 @@
    "english_sense_id": null,
    "text": "langue",
    "kind": "word",
-   "description_en": "A body of words, and set of methods of combining them (called a grammar), understood by a community and used as a form of communication.",
+   "description_en": "The words and grammar people use to speak.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of words used as a form of communication",
    "frequency": {
     "zipf": 5.12,
     "source": "wordfreq"
@@ -20314,12 +20274,11 @@
    "english_sense_id": null,
    "text": "à qui",
    "kind": "word",
-   "description_en": "Asks or states to whom something belongs.",
+   "description_en": "Asks to whom something belongs.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "of whom (interrogative)",
    "frequency": {
     "zipf": 6.74,
     "source": "wordfreq"
@@ -22242,12 +22201,11 @@
    "english_sense_id": null,
    "text": "siècle",
    "kind": "word",
-   "description_en": "A period of one hundred consecutive years; often specifically a numbered period with conventional start and end dates, e.g., the twentieth…",
+   "description_en": "One hundred years.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "period of 100 years",
    "frequency": {
     "zipf": 5.19,
     "source": "wordfreq"
@@ -24718,12 +24676,11 @@
    "english_sense_id": null,
    "text": "minute",
    "kind": "word",
-   "description_en": "A unit of time which is one sixtieth of an hour (sixty seconds).",
+   "description_en": "Sixty seconds.",
    "level": "A2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "unit of time",
    "frequency": {
     "zipf": 4.67,
     "source": "wordfreq"
@@ -25638,12 +25595,11 @@
    "english_sense_id": null,
    "text": "vendredi",
    "kind": "word",
-   "description_en": "The sixth day of the week in many religious traditions, and the fifth day of the week in systems using the ISO 8601 norm; the Muslim…",
+   "description_en": "The day after Thursday.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.95,
     "source": "wordfreq"
@@ -27630,7 +27586,7 @@
    "english_sense_id": null,
    "text": "week-end",
    "kind": "word",
-   "description_en": "The break in the working week, usually two days including the traditional holy or sabbath day. Thus in Western countries, Saturday and…",
+   "description_en": "Saturday and Sunday.",
    "level": "B1",
    "alternatives": [
     "weekend",
@@ -27638,7 +27594,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "break in the working week",
    "frequency": {
     "zipf": 4.53,
     "source": "wordfreq"
@@ -28317,12 +28272,11 @@
    "english_sense_id": null,
    "text": "dimanche",
    "kind": "word",
-   "description_en": "The first day of the week in many religious traditions, and the seventh day of the week in systems using the ISO 8601 standard; the…",
+   "description_en": "The day after Saturday.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 5.03,
     "source": "wordfreq"
@@ -29056,20 +29010,13 @@
    "id": "fr:en:000001287",
    "english_id": "en:000001287",
    "english_sense_id": null,
-   "text": "doux",
+   "text": "sucré",
    "kind": "word",
-   "description_en": "Tasting of sugars.",
+   "description_en": "Having a taste like sugar or honey.",
    "level": "B1",
-   "alternatives": [
-    "mélodieux"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "having a pleasant sound",
-   "frequency": {
-    "zipf": 4.55,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "related": [
     "en:000003312|1|",
     "en:000002210|1|de,en",
@@ -31514,18 +31461,13 @@
    "id": "fr:en:000001400",
    "english_id": "en:000001400",
    "english_sense_id": null,
-   "text": "pop",
+   "text": "musique pop",
    "kind": "word",
-   "description_en": "A loud, sharp sound, as of a cork coming out of a bottle, especially when the contents are pressurized by fizziness.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "pop music",
-   "frequency": {
-    "zipf": 4.37,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "related": [
     "en:000004386|1|zh",
     "en:000003075|1|en",
@@ -31572,12 +31514,11 @@
    "english_sense_id": null,
    "text": "samedi",
    "kind": "word",
-   "description_en": "The seventh day of the week in many religious traditions, and the sixth day of the week in systems using the ISO 8601 norm; the Jewish…",
+   "description_en": "The day after Friday.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.98,
     "source": "wordfreq"
@@ -31806,12 +31747,11 @@
    "english_sense_id": null,
    "text": "café",
    "kind": "word",
-   "description_en": "A beverage made by infusing the beans of the coffee plant in hot water.",
+   "description_en": "A drink made with ground roasted coffee beans, served hot or cold.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "beans",
    "frequency": {
     "zipf": 4.76,
     "source": "wordfreq"
@@ -31893,20 +31833,13 @@
    "id": "fr:en:000001417",
    "english_id": "en:000001417",
    "english_sense_id": null,
-   "text": "crépuscule",
+   "text": "soir",
    "kind": "word",
-   "description_en": "The time of day between afternoon and night.",
+   "description_en": "The end of the day before night.",
    "level": "B1",
-   "alternatives": [
-    "soir"
-   ],
+   "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "time of day between dusk and night",
-   "frequency": {
-    "zipf": 3.54,
-    "source": "wordfreq"
-   },
    "related": [
     "en:000000213|1|en,ja,pt-BR,zh",
     "en:000001890|2|",
@@ -36456,12 +36389,11 @@
    "english_sense_id": null,
    "text": "lundi",
    "kind": "word",
-   "description_en": "The second day of the week in many religious traditions, and the first day of the week in systems using the ISO 8601 norm. It follows…",
+   "description_en": "The day after Sunday.",
    "level": "B1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.91,
     "source": "wordfreq"
@@ -41059,12 +40991,11 @@
    "english_sense_id": null,
    "text": "vin",
    "kind": "word",
-   "description_en": "An alcoholic beverage made by fermenting grape juice, with an ABV ranging from 5.5–16%.",
+   "description_en": "An alcoholic drink made from grapes.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic beverage made from grapes — see also port wine, chianti",
    "frequency": {
     "zipf": 4.79,
     "source": "wordfreq"
@@ -41809,18 +41740,20 @@
    "english_sense_id": null,
    "text": "sport",
    "kind": "word",
-   "description_en": "Any activity that uses physical exertion or skills competitively under a set of rules that is not based on aesthetics.",
+   "description_en": "A game with physical activity.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "any athletic activity that uses physical skills",
    "frequency": {
     "zipf": 5.0,
     "source": "wordfreq"
    },
    "related": [
     "en:000001202|1|de,fr,hi,it,ja,ru,zh"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -41898,12 +41831,11 @@
    "english_sense_id": null,
    "text": "thé",
    "kind": "word",
-   "description_en": "The tea plant (Camellia sinensis); (countable) a variety of this plant.",
+   "description_en": "A drink made by steeping leaves in water, especially leaves of the tea plant. It can be served hot or cold.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "dried leaves of tea plant",
    "frequency": {
     "zipf": 4.34,
     "source": "wordfreq"
@@ -41947,12 +41879,11 @@
    "english_sense_id": null,
    "text": "après-midi",
    "kind": "word",
-   "description_en": "The part of the day from noon or lunchtime until sunset, evening, or suppertime or 6pm.",
+   "description_en": "The time between noon and evening.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "part of the day between noon and evening",
    "frequency": {
     "zipf": 4.96,
     "source": "wordfreq"
@@ -44121,12 +44052,11 @@
    "english_sense_id": null,
    "text": "bière",
    "kind": "word",
-   "description_en": "An alcoholic drink fermented from starch material, commonly barley malt; often with hops or some other substance (like gruit) to impart a…",
+   "description_en": "An alcoholic drink made from grain.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "alcoholic drink made of malt",
    "frequency": {
     "zipf": 4.46,
     "source": "wordfreq"
@@ -48087,12 +48017,11 @@
    "english_sense_id": null,
    "text": "lait",
    "kind": "word",
-   "description_en": "A white liquid produced by the mammary glands of female mammals to nourish their young. From certain animals, especially cows, it is also…",
+   "description_en": "The white liquid obtained from cows, commonly drunk or used to make dairy products.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "liquid",
    "frequency": {
     "zipf": 4.61,
     "source": "wordfreq"
@@ -51120,18 +51049,20 @@
    "english_sense_id": null,
    "text": "stade",
    "kind": "word",
-   "description_en": "A venue where sporting events are held.",
+   "description_en": "A big place with seats for sports.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "venue where sporting events are held",
    "frequency": {
     "zipf": 4.85,
     "source": "wordfreq"
    },
    "related": [
     "en:000000693|3|ko"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -51202,12 +51133,11 @@
    "english_sense_id": null,
    "text": "mardi",
    "kind": "word",
-   "description_en": "The third day of the week in many religious traditions, and the second day of the week in systems that use the ISO 8601 norm; it follows…",
+   "description_en": "The day after Monday.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.73,
     "source": "wordfreq"
@@ -51598,12 +51528,11 @@
    "english_sense_id": null,
    "text": "littérature",
    "kind": "word",
-   "description_en": "The body of all written works.",
+   "description_en": "Books, poems and plays.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "body of all written works",
    "frequency": {
     "zipf": 4.59,
     "source": "wordfreq"
@@ -51951,12 +51880,11 @@
    "english_sense_id": null,
    "text": "jeudi",
    "kind": "word",
-   "description_en": "The fifth day of the week in many religious traditions, and the fourth day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Wednesday.",
    "level": "B2",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.77,
     "source": "wordfreq"
@@ -55049,12 +54977,11 @@
    "english_sense_id": null,
    "text": "mercredi",
    "kind": "word",
-   "description_en": "The fourth day of the week in many religious traditions, and the third day of the week in systems using the ISO 8601 norm; it follows…",
+   "description_en": "The day after Tuesday.",
    "level": "C1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "day of the week",
    "frequency": {
     "zipf": 4.75,
     "source": "wordfreq"
@@ -56951,7 +56878,7 @@
    "english_sense_id": null,
    "text": "basket-ball",
    "kind": "word",
-   "description_en": "A sport in which two opposing teams of five players strive to put a ball through a hoop.",
+   "description_en": "A game where you throw a ball through a high ring.",
    "level": "C1",
    "alternatives": [
     "basketball",
@@ -56959,7 +56886,6 @@
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "the sport",
    "frequency": {
     "zipf": 3.86,
     "source": "wordfreq"
@@ -56973,6 +56899,9 @@
     "en:000002737|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -57415,18 +57344,20 @@
    "english_sense_id": null,
    "text": "golf",
    "kind": "word",
-   "description_en": "A ball game played by individuals competing against one another in which the object is to hit a ball into each of a series of (usually 18…",
+   "description_en": "A sport where you hit a small ball into holes.",
    "level": "C1",
    "alternatives": [],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "frequency": {
     "zipf": 4.25,
     "source": "wordfreq"
    },
    "related": [
     "en:000004088|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -59362,14 +59293,13 @@
    "english_sense_id": null,
    "text": "baseball",
    "kind": "word",
-   "description_en": "A sport common in North America, the Caribbean, and East Asia, in which the objective is to strike a ball so that one of a nine-person team…",
+   "description_en": "A game with a bat and a ball and four bases.",
    "level": "C1",
    "alternatives": [
     "base-ball"
    ],
    "source_status": "wiktionary",
    "translation_confidence": "approximate",
-   "sense_note_en": "ball game",
    "frequency": {
     "zipf": 3.95,
     "source": "wordfreq"
@@ -59381,6 +59311,9 @@
     "en:000001202|3|",
     "en:000000930|3|",
     "en:000000174|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -60656,18 +60589,13 @@
    "id": "fr:en:000002799",
    "english_id": "en:000002799",
    "english_sense_id": null,
-   "text": "fort",
+   "text": "bruyant",
    "kind": "word",
-   "description_en": "Of great intensity.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "alternatives": [],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "of a sound",
-   "frequency": {
-    "zipf": 5.34,
-    "source": "wordfreq"
-   },
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "related": [
     "en:000002705|3|",
     "en:000000568|3|",
@@ -65754,20 +65682,13 @@
    "id": "fr:en:000003075",
    "english_id": "en:000003075",
    "english_sense_id": null,
-   "text": "carbonate de soude",
+   "text": "soda",
    "kind": "expression",
-   "description_en": "Common term for a carbonated soft drink.",
+   "description_en": "A sweet fizzy drink.",
    "level": null,
-   "alternatives": [
-    "soude"
-   ],
-   "source_status": "wiktionary",
-   "translation_confidence": "approximate",
-   "sense_note_en": "sodium carbonate",
-   "frequency": {
-    "zipf": 2.77,
-    "source": "wordfreq"
-   },
+   "alternatives": [],
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
    "related": [
     "en:000001400|1|en",
     "en:000004338|2|",
@@ -66069,6 +65990,561 @@
     "zipf": 6.56,
     "source": "wordfreq"
    }
+  },
+  {
+   "id": "fr:en:000004674",
+   "english_id": "en:000004674",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "adv",
+   "study_priority": 4121,
+   "study_tier": "fala cotidiana inicial",
+   "text": "combien",
+   "alternatives": [],
+   "description_en": "Asks for a number of things; also age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004679",
+   "english_id": "en:000004679",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4126,
+   "study_tier": "fala cotidiana inicial",
+   "text": "quelle heure",
+   "alternatives": [],
+   "description_en": "Asks the hour.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004682",
+   "english_id": "en:000004682",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 4129,
+   "study_tier": "fala cotidiana inicial",
+   "text": "quel âge",
+   "alternatives": [],
+   "description_en": "Asks someone's age.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004532",
+   "english_id": "en:000004532",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3979,
+   "study_tier": "fala cotidiana inicial",
+   "text": "délicieux",
+   "alternatives": [],
+   "description_en": "Very good to eat or drink.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004531",
+   "english_id": "en:000004531",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3978,
+   "study_tier": "fala cotidiana inicial",
+   "text": "amer",
+   "alternatives": [],
+   "description_en": "Having a strong, sharp taste, like coffee without sugar.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004621",
+   "english_id": "en:000004621",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4068,
+   "study_tier": "fala cotidiana inicial",
+   "text": "acide",
+   "alternatives": [],
+   "description_en": "Having a sharp taste, like a lemon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004437",
+   "english_id": "en:000004437",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 3858,
+   "text": "épicé",
+   "alternatives": [],
+   "description_en": "Having a strong, burning taste from spices.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005264",
+   "english_id": "en:000005264",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4353,
+   "study_tier": "fala cotidiana inicial",
+   "text": "insipide",
+   "alternatives": [],
+   "description_en": "Having no noticeable flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005265",
+   "english_id": "en:000005265",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "adj",
+   "study_priority": 4354,
+   "study_tier": "fala cotidiana inicial",
+   "text": "rance",
+   "alternatives": [],
+   "description_en": "Having an unpleasant taste or smell because fats or oils have gone bad.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005266",
+   "english_id": "en:000005266",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4355,
+   "study_tier": "fala cotidiana inicial",
+   "text": "salé",
+   "alternatives": [],
+   "description_en": "Tasting of salt, as in salted crackers.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005267",
+   "english_id": "en:000005267",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4356,
+   "study_tier": "fala cotidiana inicial",
+   "text": "au goût prononcé",
+   "alternatives": [],
+   "description_en": "Having a pronounced flavor, as in a rich broth.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005268",
+   "english_id": "en:000005268",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "adj",
+   "study_priority": 4357,
+   "study_tier": "fala cotidiana inicial",
+   "text": "doux",
+   "alternatives": [],
+   "description_en": "Having a gentle, delicate flavor.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004375",
+   "english_id": "en:000004375",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3796,
+   "text": "mathématiques",
+   "alternatives": [],
+   "description_en": "The study of numbers, shapes and calculations.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004613",
+   "english_id": "en:000004613",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4060,
+   "study_tier": "fala cotidiana inicial",
+   "text": "géographie",
+   "alternatives": [],
+   "description_en": "The school subject about the Earth, countries and places.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000003870",
+   "english_id": "en:000003870",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "C1",
+   "part_of_speech": "n",
+   "study_priority": 2890,
+   "study_tier": "intermediário",
+   "text": "philosophie",
+   "alternatives": [],
+   "description_en": "The study of ideas about knowledge, truth and life.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005269",
+   "english_id": "en:000005269",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4358,
+   "study_tier": "fala cotidiana inicial",
+   "text": "jour de semaine",
+   "alternatives": [],
+   "description_en": "A day from Monday to Friday.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005270",
+   "english_id": "en:000005270",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4359,
+   "study_tier": "fala cotidiana inicial",
+   "text": "jour de congé",
+   "alternatives": [],
+   "description_en": "A day when someone does not have to work.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004513",
+   "english_id": "en:000004513",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 3934,
+   "text": "seconde",
+   "alternatives": [],
+   "description_en": "A unit of time; one sixtieth of a minute.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000003646",
+   "english_id": "en:000003646",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B2",
+   "part_of_speech": "n",
+   "study_priority": 2816,
+   "study_tier": "intermediário",
+   "text": "millénaire",
+   "alternatives": [],
+   "description_en": "A period of one thousand years.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004627",
+   "english_id": "en:000004627",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4074,
+   "study_tier": "fala cotidiana inicial",
+   "text": "midi",
+   "alternatives": [],
+   "description_en": "Twelve o'clock in the day.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004626",
+   "english_id": "en:000004626",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4073,
+   "study_tier": "fala cotidiana inicial",
+   "text": "minuit",
+   "alternatives": [],
+   "description_en": "Twelve o'clock at night.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004520",
+   "english_id": "en:000004520",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3967,
+   "study_tier": "fala cotidiana inicial",
+   "text": "aube",
+   "alternatives": [],
+   "description_en": "The time in the early morning when the sky starts to get light.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004521",
+   "english_id": "en:000004521",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3968,
+   "study_tier": "fala cotidiana inicial",
+   "text": "petit matin",
+   "alternatives": [],
+   "description_en": "The hours after midnight and before the sun comes up.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005271",
+   "english_id": "en:000005271",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4360,
+   "study_tier": "fala cotidiana inicial",
+   "text": "lever du soleil",
+   "alternatives": [],
+   "description_en": "The time when the sun appears above the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000005272",
+   "english_id": "en:000005272",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4361,
+   "study_tier": "fala cotidiana inicial",
+   "text": "coucher du soleil",
+   "alternatives": [],
+   "description_en": "The time when the sun disappears below the horizon.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000003136",
+   "english_id": "en:000003136",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A1",
+   "part_of_speech": "n",
+   "study_priority": 655,
+   "study_tier": "inicial",
+   "text": "jus",
+   "alternatives": [],
+   "description_en": "Liquid from fruit.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000003365",
+   "english_id": "en:000003365",
+   "english_sense_id": null,
+   "kind": "expression",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 787,
+   "study_tier": "inicial",
+   "text": "jus d’orange",
+   "alternatives": [],
+   "description_en": "Drink made from oranges.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004315",
+   "english_id": "en:000004315",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3736,
+   "text": "chocolat chaud",
+   "alternatives": [],
+   "description_en": "A hot drink made with chocolate or cocoa and milk.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000004358",
+   "english_id": "en:000004358",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 3779,
+   "text": "thé noir",
+   "alternatives": [],
+   "description_en": "Tea made from dark fermented leaves, drunk without milk or with it.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed"
+  },
+  {
+   "id": "fr:en:000003406",
+   "english_id": "en:000003406",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2034,
+   "study_tier": "cedo",
+   "text": "volley-ball",
+   "alternatives": [],
+   "description_en": "A sport where two teams hit a ball over a high net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000003408",
+   "english_id": "en:000003408",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2036,
+   "study_tier": "cedo",
+   "text": "judo",
+   "alternatives": [],
+   "description_en": "A Japanese martial art of throws and holds.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000003410",
+   "english_id": "en:000003410",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 822,
+   "study_tier": "inicial",
+   "text": "médaille",
+   "alternatives": [],
+   "description_en": "A metal disc given as a prize.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000003457",
+   "english_id": "en:000003457",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 2059,
+   "study_tier": "cedo",
+   "text": "surf",
+   "alternatives": [],
+   "description_en": "The sport of riding waves on a board.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000004088",
+   "english_id": "en:000004088",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 2353,
+   "study_tier": "cedo",
+   "text": "tennis",
+   "alternatives": [],
+   "description_en": "A sport played with rackets and a ball over a net.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000004384",
+   "english_id": "en:000004384",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "B1",
+   "part_of_speech": "n",
+   "study_priority": 3805,
+   "text": "karaté",
+   "alternatives": [],
+   "description_en": "A martial art from Japan that uses hands and feet to strike.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
+  },
+  {
+   "id": "fr:en:000004686",
+   "english_id": "en:000004686",
+   "english_sense_id": null,
+   "kind": "word",
+   "level": "A2",
+   "part_of_speech": "n",
+   "study_priority": 4133,
+   "study_tier": "fala cotidiana inicial",
+   "text": "marathon",
+   "alternatives": [],
+   "description_en": "A long running race of about 42 km.",
+   "source_status": "editorial-reviewed",
+   "translation_confidence": "editorial-reviewed",
+   "environments": [
+    "sports"
+   ]
   }
  ],
  "ui": {

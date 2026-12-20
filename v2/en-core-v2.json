@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "English — core and expressions",
- "version": "2.13.5",
+ "version": "2.13.6",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -58,7 +58,8 @@
   "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
   "2.13.3: famílias, passada 1 (posição verbo, #601): 5 verbos em famílias existentes, 4 famílias novas. Nada apagado.",
   "2.13.4: revisão dos relatos do APK sobre sentidos e exemplos de uso.",
-  "2.13.5: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia."
+  "2.13.5: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia.",
+  "2.13.6: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo."
  ],
  "grammatical_keys_version": 1,
  "entries": [
@@ -138,7 +139,7 @@
    "english_id": "en:000000005",
    "text": "in",
    "kind": "word",
-   "description_en": "Within a place, container, period or situation. The spatial sense here is “inside”.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -1690,7 +1691,7 @@
    "english_id": "en:000000064",
    "text": "people",
    "kind": "form",
-   "description_en": "Men, women and children; persons.",
+   "description_en": "People. More than one person.",
    "level": "A1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -7849,7 +7850,7 @@
    "english_id": "en:000000260",
    "text": "bad",
    "kind": "word",
-   "description_en": "Not good.",
+   "description_en": "Bad in quality, condition or behavior.",
    "level": "A1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -9704,7 +9705,7 @@
    "english_id": "en:000000326",
    "text": "maybe",
    "kind": "word",
-   "description_en": "Perhaps.",
+   "description_en": "Maybe or perhaps. Expresses a possibility.",
    "level": "A1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -17251,7 +17252,7 @@
    "english_id": "en:000000601",
    "text": "parents",
    "kind": "form",
-   "description_en": "The plural of parent; often means mother and father.",
+   "description_en": "Parents. The plural of parent.",
    "level": "A2",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -37289,7 +37290,7 @@
    "english_id": "en:000001400",
    "text": "pop",
    "kind": "word",
-   "description_en": "Popular music.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -47435,7 +47436,8 @@
    "source_status": "editorial-reviewed",
    "vcu14_rank": 864,
    "environments": [
-    "school_learning"
+    "school_learning",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "part_of_speech": "n",
@@ -56442,7 +56444,8 @@
    "source_status": "editorial-reviewed",
    "vcu14_rank": 915,
    "environments": [
-    "places"
+    "places",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "part_of_speech": "n",
@@ -61838,7 +61841,8 @@
    "vcu14_rank": 765,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "part_of_speech": "n",
@@ -62348,6 +62352,9 @@
    "antonyms": [],
    "related": [
     "en:000004088|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -64398,7 +64405,8 @@
    "vcu14_rank": 780,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "part_of_speech": "n",
@@ -65800,7 +65808,7 @@
    "english_id": "en:000002799",
    "text": "loud",
    "kind": "word",
-   "description_en": "Making a lot of noise.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "region_tags": [],
    "source_status": "editorial-reviewed",
@@ -82022,7 +82030,10 @@
    ],
    "vcu14_rank": 1641,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "en:000003407",
@@ -82071,7 +82082,10 @@
    ],
    "vcu14_rank": 1642,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "en:000003409",
@@ -82119,7 +82133,10 @@
    ],
    "vcu14_rank": 1507,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "en:000003411",
@@ -83546,7 +83563,10 @@
    "antonyms": [],
    "vcu14_rank": 1659,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "en:000003458",
@@ -84587,7 +84607,7 @@
    "english_id": "en:000003485",
    "english_sense_id": null,
    "kind": "expression",
-   "description_en": "Polite words to get attention or pass by someone.",
+   "description_en": "Excuse me. Used to get attention or ask to pass.",
    "text": "excuse me",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -94234,7 +94254,7 @@
    "english_id": "en:000003912",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "The speaker referring to themselves (subject).",
+   "description_en": "I. The person speaking, as the subject.",
    "text": "I",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -98661,6 +98681,9 @@
     "en:000002640|3|",
     "en:000001202|3|",
     "en:000004089|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -105531,6 +105554,9 @@
    "related": [
     "en:000003408|2|",
     "en:000003409|2|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {

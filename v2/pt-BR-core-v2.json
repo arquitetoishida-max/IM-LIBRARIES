@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.13.6",
+ "version": "2.13.7",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -59,7 +59,9 @@
   "2.13.3: famílias, passada 1 (posição verbo, #601): 4 verbos em famílias existentes, 4 famílias novas. Nada apagado.",
   "2.13.4: 5 partículas e construções palavra+partícula aposentadas (ids mantidos).",
   "2.13.5: revisão dos relatos do APK sobre sentidos e exemplos de uso.",
-  "2.13.6: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia."
+  "2.13.6: Pares → Grupos. Cinco sabores, dois tipos de dia e dois momentos do dia.",
+  "2.13.7: Esportes com 12 conceitos. Revisão de sentidos e cobertura dos grupos de estudo.",
+  "2.13.7: Removidas repetições da grafia principal nas alternativas."
  ],
  "entries": [
   {
@@ -146,7 +148,7 @@
    "english_id": "en:000000005",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Within a place, container, period or situation. The spatial sense here is “inside”.",
+   "description_en": "Inside something, as in “in the box”.",
    "level": "A1",
    "part_of_speech": "prep",
    "source_status": "editorial-reviewed",
@@ -1625,7 +1627,7 @@
    "english_id": "en:000000064",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Men, women and children; persons.",
+   "description_en": "People. More than one person.",
    "level": "A1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -5632,8 +5634,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "alguma vez",
    "alternatives": [
-    "já",
-    "alguma vez"
+    "já"
    ],
    "study_tier": "cedo",
    "study_priority": 998,
@@ -5747,8 +5748,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "pode ser que",
    "alternatives": [
-    "talvez",
-    "pode ser que"
+    "talvez"
    ],
    "study_tier": "cedo",
    "study_priority": 1000,
@@ -7267,7 +7267,7 @@
    "english_id": "en:000000260",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Not good.",
+   "description_en": "Bad in quality, condition or behavior.",
    "level": "A1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -9000,7 +9000,7 @@
    "english_id": "en:000000326",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Perhaps.",
+   "description_en": "Maybe or perhaps. Expresses a possibility.",
    "level": "A1",
    "part_of_speech": "adv",
    "source_status": "editorial-reviewed",
@@ -9300,7 +9300,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "notícia",
    "alternatives": [
-    "notícia",
     "novidade",
     "jornal"
    ],
@@ -15106,7 +15105,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "campo",
    "alternatives": [
-    "campo",
     "gramado"
    ],
    "study_tier": "cedo",
@@ -16198,7 +16196,7 @@
    "english_id": "en:000000601",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Mother and father.",
+   "description_en": "Parents. The plural of parent.",
    "level": "A2",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -18297,9 +18295,7 @@
    ],
    "vcu14_status": "provisional-editorial",
    "text": "quente",
-   "alternatives": [
-    "quente"
-   ],
+   "alternatives": [],
    "study_tier": "fala cotidiana inicial",
    "study_priority": 206,
    "description": "Com temperatura muito alta: “café quente”. Também indica sensação de calor, pimenta forte ou algo muito procurado.",
@@ -19471,7 +19467,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "quantidade",
    "alternatives": [
-    "quantidade",
     "soma"
    ],
    "study_tier": "cedo",
@@ -20513,7 +20508,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "personagem",
    "alternatives": [
-    "personagem",
     "caráter"
    ],
    "study_tier": "cedo",
@@ -27865,7 +27859,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "passeio",
    "alternatives": [
-    "passeio",
     "excursão"
    ],
    "study_tier": "cedo",
@@ -28696,7 +28689,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "cena",
    "alternatives": [
-    "cena",
     "paisagem"
    ],
    "study_tier": "cedo",
@@ -28762,7 +28754,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "declaração",
    "alternatives": [
-    "declaração",
     "extrato"
    ],
    "study_tier": "cedo",
@@ -30114,8 +30105,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "não mais",
    "alternatives": [
-    "já não",
-    "não mais"
+    "já não"
    ],
    "study_tier": "cedo",
    "study_priority": 1219,
@@ -34990,7 +34980,7 @@
    "english_id": "en:000001400",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Popular music.",
+   "description_en": "Pop music, the musical genre.",
    "level": "B1",
    "part_of_speech": "n",
    "source_status": "editorial-reviewed",
@@ -35543,7 +35533,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "calor",
    "alternatives": [
-    "calor",
     "temperatura"
    ],
    "study_tier": "cedo",
@@ -35787,7 +35776,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "real",
    "alternatives": [
-    "real",
     "verdadeiro"
    ],
    "study_tier": "cedo",
@@ -37516,7 +37504,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "principalmente",
    "alternatives": [
-    "principalmente",
     "em grande parte"
    ],
    "study_tier": "cedo",
@@ -39990,8 +39977,7 @@
    "vcu14_status": "provisional-editorial",
    "text": "perigoso",
    "alternatives": [
-    "arriscado",
-    "perigoso"
+    "arriscado"
    ],
    "study_tier": "inicial",
    "study_priority": 449,
@@ -40277,8 +40263,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "evitar",
    "alternatives": [
-    "impedir",
-    "evitar"
+    "impedir"
    ],
    "study_tier": "cedo",
    "study_priority": 1408,
@@ -40371,9 +40356,7 @@
    "source_status": "editorial-reviewed",
    "translation_confidence": "editorial-reviewed",
    "text": "até",
-   "alternatives": [
-    "até"
-   ],
+   "alternatives": [],
    "study_tier": "cedo",
    "study_priority": 1410,
    "user_hint": "",
@@ -40455,8 +40438,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "separado",
    "alternatives": [
-    "afastado",
-    "separado"
+    "afastado"
    ],
    "study_tier": "cedo",
    "study_priority": 1413,
@@ -40646,8 +40628,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "do leste",
    "alternatives": [
-    "oriental",
-    "do leste"
+    "oriental"
    ],
    "study_tier": "cedo",
    "study_priority": 1415,
@@ -41484,7 +41465,6 @@
    "vcu14_status": "provisional-editorial",
    "text": "nenhum dos dois",
    "alternatives": [
-    "nenhum dos dois",
     "nem um nem outro"
    ],
    "study_tier": "cedo",
@@ -44556,7 +44536,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 864,
    "environments": [
-    "school_learning"
+    "school_learning",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "esporte",
@@ -51914,7 +51895,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "protegido",
    "alternatives": [
-    "protegido",
     "firme"
    ],
    "study_tier": "cedo",
@@ -52978,7 +52958,8 @@
    "translation_confidence": "editorial-reviewed",
    "vcu14_rank": 915,
    "environments": [
-    "places"
+    "places",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "estádio",
@@ -54255,8 +54236,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "falhar",
    "alternatives": [
-    "não passar",
-    "falhar"
+    "não passar"
    ],
    "study_tier": "cedo",
    "study_priority": 1675,
@@ -55402,8 +55382,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "de lado",
    "alternatives": [
-    "à parte",
-    "de lado"
+    "à parte"
    ],
    "study_tier": "cedo",
    "study_priority": 1704,
@@ -58027,7 +58006,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "diferente de",
    "alternatives": [
-    "diferente de",
     "ao contrário de"
    ],
    "study_tier": "cedo",
@@ -58145,7 +58123,8 @@
    "vcu14_rank": 765,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "basquete",
@@ -58628,6 +58607,9 @@
    "articles": "o,os",
    "related": [
     "en:000004088|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -58668,7 +58650,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "tomara",
    "alternatives": [
-    "tomara",
     "oxalá"
    ],
    "study_tier": "cedo",
@@ -59026,7 +59007,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "grave",
    "alternatives": [
-    "grave",
     "rigoroso"
    ],
    "study_tier": "cedo",
@@ -60495,7 +60475,8 @@
    "vcu14_rank": 780,
    "environments": [
     "leisure",
-    "play_nature"
+    "play_nature",
+    "sports"
    ],
    "vcu14_status": "provisional-editorial",
    "text": "beisebol",
@@ -61493,8 +61474,7 @@
    "translation_confidence": "editorial-reviewed",
    "text": "de perto",
    "alternatives": [
-    "atentamente",
-    "de perto"
+    "atentamente"
    ],
    "study_tier": "cedo",
    "study_priority": 1840,
@@ -61717,7 +61697,7 @@
    "english_id": "en:000002799",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "Making a lot of noise.",
+   "description_en": "Noisy or annoyingly loud.",
    "level": "C1",
    "part_of_speech": "adj",
    "source_status": "editorial-reviewed",
@@ -62532,7 +62512,6 @@
    "translation_confidence": "editorial-reviewed",
    "text": "noivo",
    "alternatives": [
-    "noivo",
     "ocupado"
    ],
    "study_tier": "cedo",
@@ -74276,7 +74255,6 @@
    "description_en": "Having little fat on the body.",
    "text": "magro",
    "alternatives": [
-    "magro",
     "fino"
    ],
    "source_status": "base4-reviewed",
@@ -74385,7 +74363,6 @@
    "description_en": "Not smooth to the touch.",
    "text": "áspero",
    "alternatives": [
-    "áspero",
     "bruto"
    ],
    "source_status": "base4-reviewed",
@@ -76926,7 +76903,10 @@
    ],
    "vcu14_rank": 1641,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "pt-BR:en:000003407",
@@ -76977,7 +76957,10 @@
    ],
    "vcu14_rank": 1642,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "pt-BR:en:000003409",
@@ -77027,7 +77010,10 @@
    ],
    "vcu14_rank": 1507,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "pt-BR:en:000003411",
@@ -78247,7 +78233,10 @@
    "articles": "o,os",
    "vcu14_rank": 1659,
    "vcu14_status": "provisional-editorial",
-   "vcu14_criterion": "v2-score6"
+   "vcu14_criterion": "v2-score6",
+   "environments": [
+    "sports"
+   ]
   },
   {
    "id": "pt-BR:en:000003458",
@@ -78874,7 +78863,7 @@
    "english_id": "en:000003485",
    "english_sense_id": null,
    "kind": "expression",
-   "description_en": "Polite words to get attention or pass by someone.",
+   "description_en": "Excuse me. Used to get attention or ask to pass.",
    "text": "com licença",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -88814,7 +88803,7 @@
    "english_id": "en:000003912",
    "english_sense_id": null,
    "kind": "word",
-   "description_en": "The speaker referring to themselves (subject).",
+   "description_en": "I. The person speaking, as the subject.",
    "text": "eu",
    "alternatives": [],
    "source_status": "base4-reviewed",
@@ -92532,6 +92521,9 @@
     "en:000002640|3|",
     "en:000001202|3|",
     "en:000004089|3|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
@@ -99759,6 +99751,9 @@
    "related": [
     "en:000003408|2|",
     "en:000003409|2|"
+   ],
+   "environments": [
+    "sports"
    ]
   },
   {
