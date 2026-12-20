@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.13.5",
+ "version": "2.13.6",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -61,7 +61,8 @@
   "2.13.3: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
   "2.13.4: famílias, passada 1 (posição verbo, #601): 0 verbos em famílias existentes, 2 famílias novas. Nada apagado.",
   "2.13.5: 325 construções só de registro (formal/informal: 白い→白いです, している→しています) removidas; permanecem as formas simples e as flexões dentro do card. Nada apagado dos verbetes.",
-  "2.13.5: 2 entradas palavra+だ aposentadas (重要だ, 〜つもりだ)."
+  "2.13.5: 2 entradas palavra+だ aposentadas (重要だ, 〜つもりだ).",
+  "2.13.6: 50 partículas e construções palavra+partícula aposentadas (ids mantidos)."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -370,7 +371,9 @@
    "antonyms": [
     "en:000000024"
    ],
-   "xcheck": "JMdict:related"
+   "xcheck": "JMdict:related",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000003",
@@ -407,7 +410,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:unmatched"
+   "xcheck": "JMdict:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000004",
@@ -444,7 +449,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:related"
+   "xcheck": "JMdict:related",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000005",
@@ -734,7 +741,9 @@
     "en:000004173|3|",
     "en:000000179|3|"
    ],
-   "xcheck": "JMdict:unmatched"
+   "xcheck": "JMdict:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000016",
@@ -919,7 +928,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:unmatched"
+   "xcheck": "JMdict:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000020",
@@ -1086,7 +1097,9 @@
    "antonyms": [
     "en:000000002"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000025",
@@ -1115,7 +1128,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000026",
@@ -1212,7 +1227,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000030",
@@ -1319,7 +1336,9 @@
    "antonyms": [
     "en:000000056"
    ],
-   "xcheck": "JMdict:unmatched"
+   "xcheck": "JMdict:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000033",
@@ -1410,7 +1429,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000035",
@@ -1771,7 +1792,9 @@
    "antonyms": [
     "en:000000132"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000043",
@@ -1811,7 +1834,9 @@
     "en:000000543|1|ar,en,hi,pt-BR,zh",
     "en:000000206|1|en,es"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000044",
@@ -2163,7 +2188,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000055",
@@ -2238,7 +2265,9 @@
    "antonyms": [
     "en:000000032"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000057",
@@ -2766,7 +2795,9 @@
     "en:000005123|1|pt-BR",
     "en:000000472|1|ja"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000069",
@@ -2817,7 +2848,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000070",
@@ -2957,7 +2990,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000075",
@@ -2995,7 +3030,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000076",
@@ -3110,7 +3147,9 @@
     "en:000000039|1|en,ja,pt-BR,zh",
     "en:000000858|1|"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000078",
@@ -3244,7 +3283,9 @@
    "antonyms": [
     "en:000000124"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000081",
@@ -4118,7 +4159,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000094",
@@ -5190,7 +5233,9 @@
    "related": [
     "en:000000068|1|ar,de,en,es,fr,hi,it,ja,ko,pt-BR,ru,zh"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000119",
@@ -5837,7 +5882,9 @@
    "antonyms": [
     "en:000000042"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000133",
@@ -7705,7 +7752,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000168",
@@ -9890,7 +9939,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000216",
@@ -12983,13 +13034,14 @@
    "antonyms": [
     "en:000000420"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000001365",
    "related": [
     "en:000002032|1|pt-BR",
     "en:000000302|3|zh"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000281",
@@ -17419,7 +17471,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000392",
@@ -22622,7 +22676,9 @@
    "vcu14_rank": 1536,
    "vcu14_status": "provisional-editorial",
    "vcu14_criterion": "v2-score6",
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000509",
@@ -29373,9 +29429,10 @@
    "description": "最初のもの。まねではない。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000002706",
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000693",
@@ -32185,7 +32242,9 @@
     "en:000001006|1|pt-BR",
     "en:000004232|1|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000761",
@@ -37283,7 +37342,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000891",
@@ -39112,7 +39173,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000000941",
@@ -42626,7 +42689,7 @@
    "antonyms": [
     "en:000001682"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000502",
    "related": [
     "en:000001505|2|",
@@ -42634,7 +42697,8 @@
     "en:000000378|3|",
     "en:000000441|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001033",
@@ -43679,7 +43743,9 @@
     "en:000003229|3|",
     "en:000001910|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001060",
@@ -48411,9 +48477,10 @@
    "antonyms": [
     "en:000001529"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000368",
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001198",
@@ -56849,14 +56916,15 @@
    "antonyms": [
     "en:000001505"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000441",
    "related": [
     "en:000001682|2|",
     "en:000001032|2|",
     "en:000000378|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001457",
@@ -56918,7 +56986,9 @@
     "en:000001059|1|en,it,ja,pt-BR",
     "en:000000316|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001459",
@@ -57750,8 +57820,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "core_status": "search_only",
-   "xcheck": "JMdict:absent"
+   "core_status": "retired",
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001479",
@@ -58520,14 +58591,15 @@
    "antonyms": [
     "en:000001454"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000378",
    "related": [
     "en:000001682|2|",
     "en:000001032|2|",
     "en:000000441|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001506",
@@ -59296,14 +59368,15 @@
    "antonyms": [
     "en:000001197"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000364",
    "related": [
     "en:000002161|3|",
     "en:000000333|3|",
     "en:000003863|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001532",
@@ -64338,7 +64411,9 @@
    "description": "ある時までずっと：「月曜まで待つ」。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001671",
@@ -64815,7 +64890,7 @@
    "antonyms": [
     "en:000001032"
    ],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000000685",
    "related": [
     "en:000001454|2|",
@@ -64823,7 +64898,8 @@
     "en:000000378|3|",
     "en:000000441|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001683",
@@ -70924,7 +71000,9 @@
    "description": "原子の力に関する。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001876",
@@ -72822,7 +72900,9 @@
     "en:000000164|1|pt-BR",
     "en:000004175|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000001936",
@@ -88104,7 +88184,9 @@
     "en:000001675|1|en,es",
     "en:000000206|1|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000002475",
@@ -88830,7 +88912,9 @@
    "antonyms": [
     "en:000000252"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000002498",
@@ -97926,7 +98010,7 @@
    "description": "海に関する。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "core_status": "search_only",
+   "core_status": "retired",
    "family_of": "en:000002011",
    "related": [
     "en:000003731|3|",
@@ -97934,7 +98018,8 @@
     "en:000003737|3|",
     "en:000000903|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000002802",
@@ -101521,7 +101606,9 @@
     "en:000000166|1|de,en,es",
     "en:000001244|1|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000002935",
@@ -107822,7 +107909,9 @@
    "related": [
     "en:000000091|1|pt-BR"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000003184",
@@ -157762,7 +157851,9 @@
    "environments": [
     "people"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "ja:en:000004702",
@@ -164078,14 +164169,6 @@
     }
    },
    {
-    "base": "en:000000364",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001529",
-     "substantivo": "en:000000364"
-    }
-   },
-   {
     "base": "en:000000379",
     "base_slot": "adjetivo",
     "slots": {
@@ -164447,14 +164530,6 @@
     }
    },
    {
-    "base": "en:000001059",
-    "base_slot": "adjetivo",
-    "slots": {
-     "adjetivo": "en:000001059",
-     "adverbio": "en:000001536"
-    }
-   },
-   {
     "base": "en:000001061",
     "base_slot": "substantivo",
     "slots": {
@@ -164635,14 +164710,6 @@
      "adjetivo": "en:000000311",
      "substantivo": "en:000001354",
      "agente": "en:000005201"
-    }
-   },
-   {
-    "base": "en:000001365",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000000280",
-     "substantivo": "en:000001365"
     }
    },
    {
@@ -164897,7 +164964,6 @@
     "base": "en:000002706",
     "base_slot": "substantivo",
     "slots": {
-     "adjetivo": "en:000000692",
      "substantivo": "en:000002706",
      "adverbio": "en:000002046"
     }
@@ -165611,14 +165677,6 @@
     }
    },
    {
-    "base": "en:000000685",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001682",
-     "substantivo": "en:000000685"
-    }
-   },
-   {
     "base": "en:000002378",
     "base_slot": "adjetivo",
     "slots": {
@@ -165675,22 +165733,6 @@
     }
    },
    {
-    "base": "en:000000378",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001505",
-     "substantivo": "en:000000378"
-    }
-   },
-   {
-    "base": "en:000000502",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001032",
-     "substantivo": "en:000000502"
-    }
-   },
-   {
     "base": "en:000002827",
     "base_slot": "adjetivo",
     "slots": {
@@ -165728,14 +165770,6 @@
     "slots": {
      "adjetivo": "en:000002002",
      "substantivo": "en:000001389"
-    }
-   },
-   {
-    "base": "en:000000441",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001454",
-     "substantivo": "en:000000441"
     }
    },
    {
@@ -165972,27 +166006,11 @@
     }
    },
    {
-    "base": "en:000000368",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000001197",
-     "substantivo": "en:000000368"
-    }
-   },
-   {
     "base": "en:000002679",
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000000729",
      "substantivo": "en:000002679"
-    }
-   },
-   {
-    "base": "en:000002011",
-    "base_slot": "substantivo",
-    "slots": {
-     "adjetivo": "en:000002801",
-     "substantivo": "en:000002011"
     }
    },
    {

@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "中文 — 词汇",
- "version": "2.13.3",
+ "version": "2.13.4",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -57,7 +57,8 @@
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
   "2.13.1 (2026-12): added `xcheck` (informational) = external consistency check against CC-CEDICT; confirmed/related/unmatched/absent. Not a native-speaker review.",
   "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
-  "2.13.3: famílias, passada 1 (posição verbo, #601): 0 verbos em famílias existentes, 4 famílias novas. Nada apagado."
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 0 verbos em famílias existentes, 4 famílias novas. Nada apagado.",
+  "2.13.4: 14 partículas e construções palavra+partícula aposentadas (ids mantidos)."
  ],
  "entries": [
   {
@@ -174,7 +175,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:unmatched"
+   "xcheck": "CC-CEDICT:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000005",
@@ -850,7 +853,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000026",
@@ -956,7 +961,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000030",
@@ -1074,7 +1081,9 @@
    "antonyms": [
     "en:000000056"
    ],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000033",
@@ -1152,7 +1161,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000035",
@@ -1791,7 +1802,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000055",
@@ -1864,7 +1877,9 @@
    "antonyms": [
     "en:000000032"
    ],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000057",
@@ -2351,7 +2366,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:unmatched"
+   "xcheck": "CC-CEDICT:unmatched",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000070",
@@ -2491,7 +2508,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000075",
@@ -2731,7 +2750,9 @@
    "antonyms": [
     "en:000000124"
    ],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000081",
@@ -3284,7 +3305,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000094",
@@ -29449,7 +29472,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000891",
@@ -30905,7 +30930,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "xcheck": "CC-CEDICT:absent"
+   "xcheck": "CC-CEDICT:absent",
+   "core_status": "retired",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000000941",
@@ -46228,8 +46255,9 @@
    "novrev_status": "reviewed",
    "user_hint": "",
    "antonyms": [],
-   "core_status": "search_only",
-   "xcheck": "CC-CEDICT:unmatched"
+   "core_status": "retired",
+   "xcheck": "CC-CEDICT:unmatched",
+   "retired_reason": "partícula/construção palavra+partícula não é verbete (decisão do dono, 20/12/2026)"
   },
   {
    "id": "zh:en:000001479",
