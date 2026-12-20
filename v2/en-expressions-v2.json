@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "Expressions and slang in English",
- "version": "1.1.0",
+ "version": "1.1.1",
  "english_explanations": true,
  "status": "draft-editorial",
  "language_info": {
@@ -26,7 +26,8 @@
  ],
  "notes": [
   "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
-  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
+  "1.1.1: 5 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -664,7 +665,9 @@
     "from": "core",
     "core_priority": 3399
    },
-   "study_priority": 174
+   "study_priority": 174,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:100175",
@@ -744,7 +747,9 @@
     "from": "core",
     "core_priority": 3411
    },
-   "study_priority": 179
+   "study_priority": 179,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:100180",
@@ -760,7 +765,9 @@
     "from": "core",
     "core_priority": 3412
    },
-   "study_priority": 180
+   "study_priority": 180,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:100181",
@@ -776,7 +783,9 @@
     "from": "core",
     "core_priority": 3413
    },
-   "study_priority": 181
+   "study_priority": 181,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:100182",
@@ -792,7 +801,9 @@
     "from": "core",
     "core_priority": 3414
    },
-   "study_priority": 182
+   "study_priority": 182,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:100183",

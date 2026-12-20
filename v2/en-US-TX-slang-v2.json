@@ -5,7 +5,7 @@
  "language": "en",
  "region": "en-US-TX",
  "name": "Texas — slang and expressions",
- "version": "1.4.0",
+ "version": "1.4.1",
  "english_explanations": true,
  "status": "verified-web",
  "language_info": {
@@ -30,7 +30,8 @@
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
   "1.2.0: standalone downloadable regional pack; not merged into the general English expressions package. Descriptions in English, translated online at runtime.",
   "1.3.0: +37 entradas pesquisadas (rascunho editorial, sem verificação em fonte primária; revisar). Ids próprios en:x:400001+.",
-  "1.4.0: verificação por fonte na web (dicionários, guias e imprensa): {'keep': 12, 'remove': 26, 'fix': 3}, +10 entradas novas. Só uso atual; datado, caricatura e gíria nacional saíram. Entradas 'verified-web-partial' têm fonte parcial; revisar."
+  "1.4.0: verificação por fonte na web (dicionários, guias e imprensa): {'keep': 12, 'remove': 26, 'fix': 3}, +10 entradas novas. Só uso atual; datado, caricatura e gíria nacional saíram. Entradas 'verified-web-partial' têm fonte parcial; revisar.",
+  "1.4.1: 1 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -307,7 +308,9 @@
    "usage": "regional term",
    "sources": [
     "https://www.tshaonline.org/handbook/entries/rio-grande-valley"
-   ]
+   ],
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "en:x:400037",

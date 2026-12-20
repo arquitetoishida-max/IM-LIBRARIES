@@ -1,0 +1,1014 @@
+{
+ "schema_version": 2,
+ "package_id": "en-expressions-v2",
+ "package_type": "ishida-monolingual",
+ "language": "en",
+ "region": null,
+ "name": "Expressions and slang in English",
+ "version": "1.1.0",
+ "english_explanations": true,
+ "status": "draft-editorial",
+ "language_info": {
+  "code": "en",
+  "flag": "🇺🇸",
+  "locale": "en-US",
+  "name_native": "English",
+  "name_en": "English",
+  "name_pt": "Inglês",
+  "name_ja": "英語",
+  "script": "latin"
+ },
+ "role": "expressions",
+ "license": "ISHIDA MULTILANG editorial content, (c) 2026 ISHIDA MULTILANG. Use and redistribution under the project terms (legal/terms.html).",
+ "sources": [
+  "Moved from the en core (expression entries and composite headwords)",
+  "en-GB/US-NY/CA/TX slang packs (fused)"
+ ],
+ "notes": [
+  "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+ ],
+ "entries": [
+  {
+   "id": "en:x:100040",
+   "text": "excuse me",
+   "kind": "expression",
+   "description": "Polite words to get attention or pass by someone.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003485",
+    "english_id": "en:000003485",
+    "from": "core",
+    "core_priority": 850
+   },
+   "study_priority": 40
+  },
+  {
+   "id": "en:x:100046",
+   "text": "according to",
+   "kind": "expression",
+   "description": "\"According to\" = as said by.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000000504",
+    "english_id": "en:000000504",
+    "from": "core",
+    "core_priority": 1035,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 46
+  },
+  {
+   "id": "en:x:100047",
+   "text": "depending on",
+   "kind": "expression",
+   "description": "\"Depending on\" = it changes with.",
+   "level": "C1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000002630",
+    "english_id": "en:000002630",
+    "from": "core",
+    "core_priority": 1776,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 47
+  },
+  {
+   "id": "en:x:100106",
+   "text": "me neither",
+   "kind": "expression",
+   "description": "Not me either (agreeing with a negative).",
+   "level": "B1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000004014",
+    "english_id": "en:000004014",
+    "from": "core",
+    "core_priority": 2315
+   },
+   "study_priority": 106
+  },
+  {
+   "id": "en:x:100111",
+   "text": "used to",
+   "kind": "expression",
+   "description": "Did regularly in the past, but not now: \"I used to swim\".",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000000150",
+    "english_id": "en:000000150",
+    "from": "core",
+    "core_priority": 2395,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 111
+  },
+  {
+   "id": "en:x:100130",
+   "text": "no worries",
+   "kind": "expression",
+   "description": "\"No problem; don't worry.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "AU",
+    "GB",
+    "US"
+   ],
+   "source": {
+    "core_id": "en:000003011",
+    "english_id": "en:000003011",
+    "from": "core",
+    "core_priority": 3050
+   },
+   "study_priority": 130
+  },
+  {
+   "id": "en:x:100131",
+   "text": "what's up?",
+   "kind": "expression",
+   "description": "\"Hi, how are you?\" (very informal).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003012",
+    "english_id": "en:000003012",
+    "from": "core",
+    "core_priority": 3051
+   },
+   "study_priority": 131
+  },
+  {
+   "id": "en:x:100133",
+   "text": "grab a bite",
+   "kind": "expression",
+   "description": "To eat something quickly.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003014",
+    "english_id": "en:000003014",
+    "from": "core",
+    "core_priority": 3053
+   },
+   "study_priority": 133
+  },
+  {
+   "id": "en:x:100134",
+   "text": "hit the road",
+   "kind": "expression",
+   "description": "To leave on a trip.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003045",
+    "english_id": "en:000003045",
+    "from": "core",
+    "core_priority": 3054
+   },
+   "study_priority": 134
+  },
+  {
+   "id": "en:x:100135",
+   "text": "piece of cake",
+   "kind": "expression",
+   "description": "Something very easy.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003046",
+    "english_id": "en:000003046",
+    "from": "core",
+    "core_priority": 3055
+   },
+   "study_priority": 135
+  },
+  {
+   "id": "en:x:100136",
+   "text": "under the weather",
+   "kind": "expression",
+   "description": "Feeling a little sick.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003048",
+    "english_id": "en:000003048",
+    "from": "core",
+    "core_priority": 3056
+   },
+   "study_priority": 136
+  },
+  {
+   "id": "en:x:100137",
+   "text": "give me a sec",
+   "kind": "expression",
+   "description": "\"Wait a second, please.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003049",
+    "english_id": "en:000003049",
+    "from": "core",
+    "core_priority": 3057
+   },
+   "study_priority": 137
+  },
+  {
+   "id": "en:x:100138",
+   "text": "my treat",
+   "kind": "expression",
+   "description": "\"I'll pay for you.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003050",
+    "english_id": "en:000003050",
+    "from": "core",
+    "core_priority": 3058
+   },
+   "study_priority": 138
+  },
+  {
+   "id": "en:x:100139",
+   "text": "on the house",
+   "kind": "expression",
+   "description": "Free, paid by the restaurant or bar.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003051",
+    "english_id": "en:000003051",
+    "from": "core",
+    "core_priority": 3059
+   },
+   "study_priority": 139
+  },
+  {
+   "id": "en:x:100140",
+   "text": "grab a coffee",
+   "kind": "expression",
+   "description": "To meet for a coffee.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003052",
+    "english_id": "en:000003052",
+    "from": "core",
+    "core_priority": 3060
+   },
+   "study_priority": 140
+  },
+  {
+   "id": "en:x:100151",
+   "text": "rain check",
+   "kind": "expression",
+   "description": "A promise to accept an invitation at a later time.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003090",
+    "english_id": "en:000003090",
+    "from": "core",
+    "core_priority": 3354
+   },
+   "study_priority": 151
+  },
+  {
+   "id": "en:x:100154",
+   "text": "I'm beat",
+   "kind": "expression",
+   "description": "An informal expression meaning I am very tired.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US"
+   ],
+   "source": {
+    "core_id": "en:000003015",
+    "english_id": "en:000003015",
+    "from": "core",
+    "core_priority": 3368
+   },
+   "study_priority": 154
+  },
+  {
+   "id": "en:x:100155",
+   "text": "my bad",
+   "kind": "expression",
+   "description": "\"My mistake.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003016",
+    "english_id": "en:000003016",
+    "from": "core",
+    "core_priority": 3369
+   },
+   "study_priority": 155
+  },
+  {
+   "id": "en:x:100156",
+   "text": "take a rain check",
+   "kind": "expression",
+   "description": "To politely say no now but maybe later.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003026",
+    "english_id": "en:000003026",
+    "from": "core",
+    "core_priority": 3373
+   },
+   "study_priority": 156
+  },
+  {
+   "id": "en:x:100157",
+   "text": "spill the tea",
+   "kind": "expression",
+   "description": "To tell gossip.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003027",
+    "english_id": "en:000003027",
+    "from": "core",
+    "core_priority": 3374
+   },
+   "study_priority": 157
+  },
+  {
+   "id": "en:x:100158",
+   "text": "low-key",
+   "kind": "expression",
+   "description": "Quietly; a little (secretly).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003028",
+    "english_id": "en:000003028",
+    "from": "core",
+    "core_priority": 3375
+   },
+   "study_priority": 158
+  },
+  {
+   "id": "en:x:100159",
+   "text": "ghost someone",
+   "kind": "expression",
+   "description": "To stop answering someone suddenly.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003030",
+    "english_id": "en:000003030",
+    "from": "core",
+    "core_priority": 3377
+   },
+   "study_priority": 159
+  },
+  {
+   "id": "en:x:100160",
+   "text": "flex",
+   "kind": "expression",
+   "description": "To show off.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003031",
+    "english_id": "en:000003031",
+    "from": "core",
+    "core_priority": 3378
+   },
+   "study_priority": 160
+  },
+  {
+   "id": "en:x:100161",
+   "text": "salty",
+   "kind": "expression",
+   "description": "Annoyed or bitter about something.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003032",
+    "english_id": "en:000003032",
+    "from": "core",
+    "core_priority": 3379
+   },
+   "study_priority": 161
+  },
+  {
+   "id": "en:x:100162",
+   "text": "legit",
+   "kind": "expression",
+   "description": "Real; really good.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003033",
+    "english_id": "en:000003033",
+    "from": "core",
+    "core_priority": 3380
+   },
+   "study_priority": 162
+  },
+  {
+   "id": "en:x:100163",
+   "text": "lit",
+   "kind": "expression",
+   "description": "Very exciting and fun.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003035",
+    "english_id": "en:000003035",
+    "from": "core",
+    "core_priority": 3381
+   },
+   "study_priority": 163
+  },
+  {
+   "id": "en:x:100164",
+   "text": "sus",
+   "kind": "expression",
+   "description": "Suspicious (slang).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "internet",
+    "US"
+   ],
+   "source": {
+    "core_id": "en:000003036",
+    "english_id": "en:000003036",
+    "from": "core",
+    "core_priority": 3382
+   },
+   "study_priority": 164
+  },
+  {
+   "id": "en:x:100165",
+   "text": "no cap",
+   "kind": "expression",
+   "description": "Slang: \"no lie; for real\".",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "internet"
+   ],
+   "source": {
+    "core_id": "en:000003038",
+    "english_id": "en:000003038",
+    "from": "core",
+    "core_priority": 3383
+   },
+   "study_priority": 165
+  },
+  {
+   "id": "en:x:100166",
+   "text": "fam",
+   "kind": "expression",
+   "description": "Close friends; \"family\" (slang).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "GB",
+    "US"
+   ],
+   "source": {
+    "core_id": "en:000003040",
+    "english_id": "en:000003040",
+    "from": "core",
+    "core_priority": 3384
+   },
+   "study_priority": 166
+  },
+  {
+   "id": "en:x:100167",
+   "text": "bro",
+   "kind": "expression",
+   "description": "Friendly way to call a male friend.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003041",
+    "english_id": "en:000003041",
+    "from": "core",
+    "core_priority": 3385
+   },
+   "study_priority": 167
+  },
+  {
+   "id": "en:x:100168",
+   "text": "hangry",
+   "kind": "expression",
+   "description": "Angry because you are hungry.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "source": {
+    "core_id": "en:000003043",
+    "english_id": "en:000003043",
+    "from": "core",
+    "core_priority": 3386
+   },
+   "study_priority": 168
+  },
+  {
+   "id": "en:x:100170",
+   "text": "break a leg",
+   "kind": "expression",
+   "description": "An informal way to wish someone good luck before a performance.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003047",
+    "english_id": "en:000003047",
+    "from": "core",
+    "core_priority": 3388
+   },
+   "study_priority": 170
+  },
+  {
+   "id": "en:x:100171",
+   "text": "no biggie",
+   "kind": "expression",
+   "description": "\"It's not a problem.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "source": {
+    "core_id": "en:000003089",
+    "english_id": "en:000003089",
+    "from": "core",
+    "core_priority": 3395
+   },
+   "study_priority": 171
+  },
+  {
+   "id": "en:x:100174",
+   "text": "ancient Rome",
+   "kind": "expression",
+   "description": "The civilization of Rome in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003656",
+    "english_id": "en:000003656",
+    "from": "core",
+    "core_priority": 3399
+   },
+   "study_priority": 174
+  },
+  {
+   "id": "en:x:100175",
+   "text": "ancient Greece",
+   "kind": "expression",
+   "description": "The civilization of Greece in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003657",
+    "english_id": "en:000003657",
+    "from": "core",
+    "core_priority": 3400
+   },
+   "study_priority": 175
+  },
+  {
+   "id": "en:x:100176",
+   "text": "ancient China",
+   "kind": "expression",
+   "description": "China in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003658",
+    "english_id": "en:000003658",
+    "from": "core",
+    "core_priority": 3401
+   },
+   "study_priority": 176
+  },
+  {
+   "id": "en:x:100177",
+   "text": "ancient Japan",
+   "kind": "expression",
+   "description": "Japan in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003659",
+    "english_id": "en:000003659",
+    "from": "core",
+    "core_priority": 3402
+   },
+   "study_priority": 177
+  },
+  {
+   "id": "en:x:100178",
+   "text": "Amazon River",
+   "kind": "expression",
+   "description": "The great river of South America.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003744",
+    "english_id": "en:000003744",
+    "from": "core",
+    "core_priority": 3410
+   },
+   "study_priority": 178
+  },
+  {
+   "id": "en:x:100179",
+   "text": "Mount Fuji",
+   "kind": "expression",
+   "description": "The highest mountain in Japan.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003745",
+    "english_id": "en:000003745",
+    "from": "core",
+    "core_priority": 3411
+   },
+   "study_priority": 179
+  },
+  {
+   "id": "en:x:100180",
+   "text": "Christ the Redeemer",
+   "kind": "expression",
+   "description": "The large statue of Christ over Rio de Janeiro.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003746",
+    "english_id": "en:000003746",
+    "from": "core",
+    "core_priority": 3412
+   },
+   "study_priority": 180
+  },
+  {
+   "id": "en:x:100181",
+   "text": "Great Wall of China",
+   "kind": "expression",
+   "description": "The ancient wall across northern China.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003747",
+    "english_id": "en:000003747",
+    "from": "core",
+    "core_priority": 3413
+   },
+   "study_priority": 181
+  },
+  {
+   "id": "en:x:100182",
+   "text": "Eiffel Tower",
+   "kind": "expression",
+   "description": "The iron tower in Paris.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003748",
+    "english_id": "en:000003748",
+    "from": "core",
+    "core_priority": 3414
+   },
+   "study_priority": 182
+  },
+  {
+   "id": "en:x:100183",
+   "text": "Pyramids of Giza",
+   "kind": "expression",
+   "description": "The ancient pyramids near Cairo.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003750",
+    "english_id": "en:000003750",
+    "from": "core",
+    "core_priority": 3416
+   },
+   "study_priority": 183
+  },
+  {
+   "id": "en:x:100184",
+   "text": "Taj Mahal",
+   "kind": "expression",
+   "description": "The white marble monument in Agra, India.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003752",
+    "english_id": "en:000003752",
+    "from": "core",
+    "core_priority": 3418
+   },
+   "study_priority": 184
+  },
+  {
+   "id": "en:x:100185",
+   "text": "Machu Picchu",
+   "kind": "expression",
+   "description": "The Inca city in the mountains of Peru.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000003753",
+    "english_id": "en:000003753",
+    "from": "core",
+    "core_priority": 3419
+   },
+   "study_priority": 185
+  },
+  {
+   "id": "en:x:100199",
+   "text": "go to bed",
+   "kind": "expression",
+   "description": "To lie down in bed to sleep.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000004647",
+    "english_id": "en:000004647",
+    "from": "core",
+    "core_priority": 4094,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 199
+  },
+  {
+   "id": "en:x:100200",
+   "text": "please treat me well",
+   "kind": "expression",
+   "description": "Polite phrase said when meeting someone or asking for a favor.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000004659",
+    "english_id": "en:000004659",
+    "from": "core",
+    "core_priority": 4106,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 200
+  },
+  {
+   "id": "en:x:100202",
+   "text": "what kind of",
+   "kind": "expression",
+   "description": "Asks about the type or nature of something.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "en:000004676",
+    "english_id": "en:000004676",
+    "from": "core",
+    "core_priority": 4123,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 202
+  },
+  {
+   "id": "en:x:100205",
+   "text": "gonna",
+   "kind": "expression",
+   "description": "Informal spoken form of going to.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-GB-slang-v2",
+    "english_id": "en:000000493",
+    "source_id": "en:000000493:regional:0"
+   },
+   "study_priority": 205
+  },
+  {
+   "id": "en:x:100206",
+   "text": "wanna",
+   "kind": "expression",
+   "description": "Informal spoken form of want to.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-GB-slang-v2",
+    "english_id": "en:000000951",
+    "source_id": "en:000000951:regional:1"
+   },
+   "study_priority": 206
+  },
+  {
+   "id": "en:x:100207",
+   "text": "awesome",
+   "kind": "expression",
+   "description": "Enthusiastic positive evaluation.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB",
+    "AU"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-GB-slang-v2",
+    "english_id": "en:000001227",
+    "source_id": "en:000001227:regional:2"
+   },
+   "study_priority": 207
+  },
+  {
+   "id": "en:x:100208",
+   "text": "ain't",
+   "kind": "expression",
+   "description": "Nonstandard contraction with several meanings.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-GB-slang-v2",
+    "english_id": "en:000001349",
+    "source_id": "en:000001349:regional:3"
+   },
+   "study_priority": 208
+  },
+  {
+   "id": "en:x:100209",
+   "text": "dude",
+   "kind": "expression",
+   "description": "Very informal address to someone.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US",
+    "GB"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-GB-slang-v2",
+    "english_id": "en:000001594",
+    "source_id": "en:000001594:regional:4"
+   },
+   "study_priority": 209
+  },
+  {
+   "id": "en:x:100210",
+   "text": "mad",
+   "kind": "expression",
+   "description": "Colloquial intensifier meaning very.",
+   "level": null,
+   "part_of_speech": "exp",
+   "region_tags": [
+    "US-NY",
+    "US"
+   ],
+   "usage": "slang",
+   "source": {
+    "from": "en-US-NY-slang-v2",
+    "english_id": "en:000001831",
+    "source_id": "en:000001831:regional:0"
+   },
+   "study_priority": 210
+  }
+ ]
+}

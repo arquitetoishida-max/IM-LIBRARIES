@@ -1,0 +1,1216 @@
+{
+ "schema_version": 2,
+ "package_id": "zh-expressions-v2",
+ "package_type": "ishida-monolingual",
+ "language": "zh",
+ "region": null,
+ "name": "Expressions and slang in Chinese",
+ "version": "1.1.0",
+ "english_explanations": true,
+ "status": "draft-editorial",
+ "language_info": {
+  "code": "zh",
+  "flag": "🇨🇳",
+  "locale": "zh-CN",
+  "name_native": "中文（普通话）",
+  "name_en": "Mandarin Chinese",
+  "name_pt": "Mandarim",
+  "name_ja": "中国語（標準語）",
+  "script": "han"
+ },
+ "role": "expressions",
+ "license": "ISHIDA MULTILANG editorial content, (c) 2026 ISHIDA MULTILANG. Use and redistribution under the project terms (legal/terms.html).",
+ "sources": [
+  "Moved from the zh core (expression entries and composite headwords)"
+ ],
+ "notes": [
+  "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+ ],
+ "entries": [
+  {
+   "id": "zh:x:100001",
+   "text": "在…后面",
+   "kind": "expression",
+   "alternatives": [
+    "在…之后",
+    "背后"
+   ],
+   "description": "At the back of.",
+   "reading": "zài…hòumiàn",
+   "romanization": "zài…hòumiàn",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000490",
+    "english_id": "en:000000490",
+    "from": "core",
+    "core_priority": 137,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 1
+  },
+  {
+   "id": "zh:x:100002",
+   "text": "在…附近",
+   "kind": "expression",
+   "alternatives": [
+    "靠近",
+    "附近"
+   ],
+   "description": "Close to.",
+   "reading": "zài…fùjìn",
+   "romanization": "zài…fùjìn",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000495",
+    "english_id": "en:000000495",
+    "from": "core",
+    "core_priority": 139,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 2
+  },
+  {
+   "id": "zh:x:100003",
+   "text": "在…上面",
+   "kind": "expression",
+   "alternatives": [
+    "上面"
+   ],
+   "description": "Higher than.",
+   "reading": "zài…shàngmiàn",
+   "romanization": "zài…shàngmiàn",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000607",
+    "english_id": "en:000000607",
+    "from": "core",
+    "core_priority": 178,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 3
+  },
+  {
+   "id": "zh:x:100004",
+   "text": "在…下面",
+   "kind": "expression",
+   "alternatives": [
+    "以下"
+   ],
+   "description": "Lower than.",
+   "reading": "zài…xiàmiàn",
+   "romanization": "zài…xiàmiàn",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000912",
+    "english_id": "en:000000912",
+    "from": "core",
+    "core_priority": 300,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 4
+  },
+  {
+   "id": "zh:x:100043",
+   "text": "不好意思",
+   "kind": "expression",
+   "description": "Polite words to get attention or pass by someone.",
+   "reading": "bù hǎoyìsi",
+   "romanization": "bùhǎoyìsī",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003485",
+    "english_id": "en:000003485",
+    "from": "core",
+    "core_priority": 853
+   },
+   "study_priority": 43
+  },
+  {
+   "id": "zh:x:100049",
+   "text": "在…上",
+   "kind": "expression",
+   "alternatives": [
+    "在…上面",
+    "在"
+   ],
+   "description": "Touching the top surface of something (\"on the table\").",
+   "reading": "zài…shàng",
+   "romanization": "zài…shàng",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000011",
+    "english_id": "en:000000011",
+    "from": "core",
+    "core_priority": 921,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 49
+  },
+  {
+   "id": "zh:x:100050",
+   "text": "在…以前",
+   "kind": "expression",
+   "alternatives": [
+    "之前",
+    "以前"
+   ],
+   "description": "Earlier than.",
+   "reading": "zài…yǐqián",
+   "romanization": "zài…yǐqián",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000119",
+    "english_id": "en:000000119",
+    "from": "core",
+    "core_priority": 971,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 50
+  },
+  {
+   "id": "zh:x:100051",
+   "text": "在…下面",
+   "kind": "expression",
+   "alternatives": [
+    "在…下",
+    "低于"
+   ],
+   "description": "Below something.",
+   "reading": "zài…xiàmiàn",
+   "romanization": "zài…xiàmiàn",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000172",
+    "english_id": "en:000000172",
+    "from": "core",
+    "core_priority": 991,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 51
+  },
+  {
+   "id": "zh:x:100052",
+   "text": "在…之内",
+   "kind": "expression",
+   "description": "Inside a space or time limit.",
+   "reading": "zài…zhīnèi",
+   "romanization": "zài…zhīnèi",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000339",
+    "english_id": "en:000000339",
+    "from": "core",
+    "core_priority": 1016,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 52
+  },
+  {
+   "id": "zh:x:100053",
+   "text": "整个…期间",
+   "kind": "expression",
+   "alternatives": [
+    "遍及"
+   ],
+   "description": "In every part of; during the whole time.",
+   "reading": "zhěnggè…qījiān",
+   "romanization": "zhěnggè…qījiān",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000001077",
+    "english_id": "en:000001077",
+    "from": "core",
+    "core_priority": 1180,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 53
+  },
+  {
+   "id": "zh:x:100054",
+   "text": "除了…以外",
+   "kind": "expression",
+   "description": "In addition to someone or something that has already been mentioned.",
+   "reading": "chúle…yǐwài",
+   "romanization": "chúle…yǐwài",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000002289",
+    "english_id": "en:000002289",
+    "from": "core",
+    "core_priority": 1639,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 54
+  },
+  {
+   "id": "zh:x:100056",
+   "text": "在…旁边",
+   "kind": "expression",
+   "alternatives": [
+    "旁边",
+    "紧靠"
+   ],
+   "description": "Next to.",
+   "reading": "zài…pángbiān",
+   "romanization": "zài…pángbiān",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003097",
+    "english_id": "en:000003097",
+    "from": "core",
+    "core_priority": 1936,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 56
+  },
+  {
+   "id": "zh:x:100057",
+   "text": "在…下面",
+   "kind": "expression",
+   "description": "Under.",
+   "reading": "zài…xiàmiàn",
+   "romanization": "zài…xiàmiàn",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003172",
+    "english_id": "en:000003172",
+    "from": "core",
+    "core_priority": 1977,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 57
+  },
+  {
+   "id": "zh:x:100111",
+   "text": "我也不",
+   "kind": "expression",
+   "description": "Not me either (agreeing with a negative).",
+   "reading": "wǒyěbù",
+   "romanization": "wǒyěbù",
+   "level": "B1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000004014",
+    "english_id": "en:000004014",
+    "from": "core",
+    "core_priority": 2314
+   },
+   "study_priority": 111
+  },
+  {
+   "id": "zh:x:100116",
+   "text": "以前常常",
+   "kind": "expression",
+   "alternatives": [
+    "曾经"
+   ],
+   "description": "\"Used to\": did regularly in the past; also not new.",
+   "reading": "yǐqián chángcháng",
+   "romanization": "yǐqián chángcháng",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000000150",
+    "english_id": "en:000000150",
+    "from": "core",
+    "core_priority": 2392,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 116
+  },
+  {
+   "id": "zh:x:100117",
+   "text": "有权的",
+   "kind": "expression",
+   "description": "Having the right to something.",
+   "reading": "yǒu quán de",
+   "romanization": "yǒu quán de",
+   "level": "C2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000002900",
+    "english_id": "en:000002900",
+    "from": "core",
+    "core_priority": 2691,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 117
+  },
+  {
+   "id": "zh:x:100137",
+   "text": "神曲",
+   "kind": "expression",
+   "alternatives": [
+    "热门歌"
+   ],
+   "description": "A very good, exciting song.",
+   "reading": "shénqǔ",
+   "romanization": "shénqǔ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003068",
+    "english_id": "en:000003068",
+    "from": "core",
+    "core_priority": 3008
+   },
+   "study_priority": 137
+  },
+  {
+   "id": "zh:x:100152",
+   "text": "改天吧",
+   "kind": "expression",
+   "description": "A promise to accept an invitation at a later time.",
+   "reading": "gǎitiān ba",
+   "romanization": "gǎitiānba",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003090",
+    "english_id": "en:000003090",
+    "from": "core",
+    "core_priority": 3299
+   },
+   "study_priority": 152
+  },
+  {
+   "id": "zh:x:100155",
+   "text": "没关系",
+   "kind": "expression",
+   "alternatives": [
+    "别担心"
+   ],
+   "description": "\"No problem; don't worry.\"",
+   "reading": "méi guānxi",
+   "romanization": "méi guānxi",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003011",
+    "english_id": "en:000003011",
+    "from": "core",
+    "core_priority": 3313
+   },
+   "study_priority": 155
+  },
+  {
+   "id": "zh:x:100156",
+   "text": "最近怎么样",
+   "kind": "expression",
+   "description": "\"Hi, how are you?\" (very informal).",
+   "reading": "zuìjìn zěnmeyàng",
+   "romanization": "zuìjìn zěnmeyàng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003012",
+    "english_id": "en:000003012",
+    "from": "core",
+    "core_priority": 3314
+   },
+   "study_priority": 156
+  },
+  {
+   "id": "zh:x:100158",
+   "text": "随便吃点儿",
+   "kind": "expression",
+   "description": "To eat something quickly.",
+   "reading": "suíbiàn chī diǎnr",
+   "romanization": "suíbiàn chī diǎnr",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003014",
+    "english_id": "en:000003014",
+    "from": "core",
+    "core_priority": 3316
+   },
+   "study_priority": 158
+  },
+  {
+   "id": "zh:x:100159",
+   "text": "我累死了",
+   "kind": "expression",
+   "description": "\"I'm beat\" = I am very tired.",
+   "reading": "wǒ lèi sǐ le",
+   "romanization": "wǒ lèi sǐ le",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003015",
+    "english_id": "en:000003015",
+    "from": "core",
+    "core_priority": 3317
+   },
+   "study_priority": 159
+  },
+  {
+   "id": "zh:x:100160",
+   "text": "我的错",
+   "kind": "expression",
+   "description": "\"My mistake.\"",
+   "reading": "wǒ de cuò",
+   "romanization": "wǒ de cuò",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003016",
+    "english_id": "en:000003016",
+    "from": "core",
+    "core_priority": 3318
+   },
+   "study_priority": 160
+  },
+  {
+   "id": "zh:x:100161",
+   "text": "改天吧",
+   "kind": "expression",
+   "alternatives": [
+    "下次"
+   ],
+   "description": "To politely say no now but maybe later.",
+   "reading": "gǎitiān ba",
+   "romanization": "gǎitiān ba",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003026",
+    "english_id": "en:000003026",
+    "from": "core",
+    "core_priority": 3322
+   },
+   "study_priority": 161
+  },
+  {
+   "id": "zh:x:100162",
+   "text": "八卦",
+   "kind": "expression",
+   "alternatives": [
+    "说闲话"
+   ],
+   "description": "To tell gossip.",
+   "reading": "bāguà",
+   "romanization": "bāguà",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003027",
+    "english_id": "en:000003027",
+    "from": "core",
+    "core_priority": 3323
+   },
+   "study_priority": 162
+  },
+  {
+   "id": "zh:x:100163",
+   "text": "有点儿",
+   "kind": "expression",
+   "alternatives": [
+    "偷偷地"
+   ],
+   "description": "Quietly; a little (secretly).",
+   "reading": "yǒudiǎnr",
+   "romanization": "yǒudiǎnr",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003028",
+    "english_id": "en:000003028",
+    "from": "core",
+    "core_priority": 3324
+   },
+   "study_priority": 163
+  },
+  {
+   "id": "zh:x:100164",
+   "text": "突然消失",
+   "kind": "expression",
+   "alternatives": [
+    "玩消失"
+   ],
+   "description": "To stop answering someone suddenly.",
+   "reading": "tūrán xiāoshī",
+   "romanization": "tūrán xiāoshī",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003030",
+    "english_id": "en:000003030",
+    "from": "core",
+    "core_priority": 3326
+   },
+   "study_priority": 164
+  },
+  {
+   "id": "zh:x:100165",
+   "text": "炫耀",
+   "kind": "expression",
+   "alternatives": [
+    "显摆"
+   ],
+   "description": "To show off.",
+   "reading": "xuànyào",
+   "romanization": "xuànyào",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003031",
+    "english_id": "en:000003031",
+    "from": "core",
+    "core_priority": 3327
+   },
+   "study_priority": 165
+  },
+  {
+   "id": "zh:x:100166",
+   "text": "不爽",
+   "kind": "expression",
+   "alternatives": [
+    "生气"
+   ],
+   "description": "Annoyed or bitter about something.",
+   "reading": "bù shuǎng",
+   "romanization": "bù shuǎng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003032",
+    "english_id": "en:000003032",
+    "from": "core",
+    "core_priority": 3328
+   },
+   "study_priority": 166
+  },
+  {
+   "id": "zh:x:100167",
+   "text": "真的",
+   "kind": "expression",
+   "alternatives": [
+    "靠谱"
+   ],
+   "description": "Real; really good.",
+   "reading": "zhēn de",
+   "romanization": "zhēn de",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003033",
+    "english_id": "en:000003033",
+    "from": "core",
+    "core_priority": 3329
+   },
+   "study_priority": 167
+  },
+  {
+   "id": "zh:x:100168",
+   "text": "嗨翻了",
+   "kind": "expression",
+   "alternatives": [
+    "超热闹"
+   ],
+   "description": "Very exciting and fun.",
+   "reading": "hāi fān le",
+   "romanization": "hāi fān le",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003035",
+    "english_id": "en:000003035",
+    "from": "core",
+    "core_priority": 3330
+   },
+   "study_priority": 168
+  },
+  {
+   "id": "zh:x:100169",
+   "text": "可疑",
+   "kind": "expression",
+   "description": "Suspicious (slang).",
+   "reading": "kěyí",
+   "romanization": "kěyí",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003036",
+    "english_id": "en:000003036",
+    "from": "core",
+    "core_priority": 3331
+   },
+   "study_priority": 169
+  },
+  {
+   "id": "zh:x:100170",
+   "text": "不骗你",
+   "kind": "expression",
+   "alternatives": [
+    "真的"
+   ],
+   "description": "Slang: \"no lie; for real\".",
+   "reading": "bú piàn nǐ",
+   "romanization": "bú piàn nǐ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003038",
+    "english_id": "en:000003038",
+    "from": "core",
+    "core_priority": 3332
+   },
+   "study_priority": 170
+  },
+  {
+   "id": "zh:x:100171",
+   "text": "家人",
+   "kind": "expression",
+   "alternatives": [
+    "哥们儿"
+   ],
+   "description": "Close friends; \"family\" (slang).",
+   "reading": "jiārén",
+   "romanization": "jiārén",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003040",
+    "english_id": "en:000003040",
+    "from": "core",
+    "core_priority": 3333
+   },
+   "study_priority": 171
+  },
+  {
+   "id": "zh:x:100172",
+   "text": "兄弟",
+   "kind": "expression",
+   "alternatives": [
+    "哥们儿"
+   ],
+   "description": "Friendly way to call a male friend.",
+   "reading": "xiōngdi",
+   "romanization": "xiōngdi",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003041",
+    "english_id": "en:000003041",
+    "from": "core",
+    "core_priority": 3334
+   },
+   "study_priority": 172
+  },
+  {
+   "id": "zh:x:100173",
+   "text": "饿得发火",
+   "kind": "expression",
+   "description": "Angry because you are hungry.",
+   "reading": "è de fāhuǒ",
+   "romanization": "è de fāhuǒ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003043",
+    "english_id": "en:000003043",
+    "from": "core",
+    "core_priority": 3335
+   },
+   "study_priority": 173
+  },
+  {
+   "id": "zh:x:100175",
+   "text": "上路",
+   "kind": "expression",
+   "alternatives": [
+    "出发"
+   ],
+   "description": "To leave on a trip.",
+   "reading": "shànglù",
+   "romanization": "shànglù",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003045",
+    "english_id": "en:000003045",
+    "from": "core",
+    "core_priority": 3337
+   },
+   "study_priority": 175
+  },
+  {
+   "id": "zh:x:100176",
+   "text": "小菜一碟",
+   "kind": "expression",
+   "description": "Something very easy.",
+   "reading": "xiǎocài yì dié",
+   "romanization": "xiǎocài yì dié",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003046",
+    "english_id": "en:000003046",
+    "from": "core",
+    "core_priority": 3338
+   },
+   "study_priority": 176
+  },
+  {
+   "id": "zh:x:100177",
+   "text": "祝你演出成功",
+   "kind": "expression",
+   "alternatives": [
+    "加油"
+   ],
+   "description": "\"Good luck!\" said before a performance.",
+   "reading": "zhù nǐ yǎnchū chénggōng",
+   "romanization": "zhù nǐ yǎnchū chénggōng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003047",
+    "english_id": "en:000003047",
+    "from": "core",
+    "core_priority": 3339
+   },
+   "study_priority": 177
+  },
+  {
+   "id": "zh:x:100178",
+   "text": "不舒服",
+   "kind": "expression",
+   "description": "Feeling a little sick.",
+   "reading": "bù shūfu",
+   "romanization": "bù shūfu",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003048",
+    "english_id": "en:000003048",
+    "from": "core",
+    "core_priority": 3340
+   },
+   "study_priority": 178
+  },
+  {
+   "id": "zh:x:100179",
+   "text": "等一下",
+   "kind": "expression",
+   "description": "\"Wait a second, please.\"",
+   "reading": "děng yíxià",
+   "romanization": "děng yíxià",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003049",
+    "english_id": "en:000003049",
+    "from": "core",
+    "core_priority": 3341
+   },
+   "study_priority": 179
+  },
+  {
+   "id": "zh:x:100180",
+   "text": "我请客",
+   "kind": "expression",
+   "description": "\"I'll pay for you.\"",
+   "reading": "wǒ qǐngkè",
+   "romanization": "wǒ qǐngkè",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003050",
+    "english_id": "en:000003050",
+    "from": "core",
+    "core_priority": 3342
+   },
+   "study_priority": 180
+  },
+  {
+   "id": "zh:x:100181",
+   "text": "免费赠送",
+   "kind": "expression",
+   "alternatives": [
+    "店家请客"
+   ],
+   "description": "Free, paid by the restaurant or bar.",
+   "reading": "miǎnfèi zèngsòng",
+   "romanization": "miǎnfèi zèngsòng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003051",
+    "english_id": "en:000003051",
+    "from": "core",
+    "core_priority": 3343
+   },
+   "study_priority": 181
+  },
+  {
+   "id": "zh:x:100182",
+   "text": "喝杯咖啡",
+   "kind": "expression",
+   "description": "To meet for a coffee.",
+   "reading": "hē bēi kāfēi",
+   "romanization": "hē bēi kāfēi",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003052",
+    "english_id": "en:000003052",
+    "from": "core",
+    "core_priority": 3344
+   },
+   "study_priority": 182
+  },
+  {
+   "id": "zh:x:100183",
+   "text": "没什么大不了",
+   "kind": "expression",
+   "description": "\"It's not a problem.\"",
+   "reading": "méi shénme dàbuliǎo",
+   "romanization": "méi shénme dàbuliǎo",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003089",
+    "english_id": "en:000003089",
+    "from": "core",
+    "core_priority": 3350
+   },
+   "study_priority": 183
+  },
+  {
+   "id": "zh:x:100187",
+   "text": "古罗马",
+   "kind": "expression",
+   "description": "The civilization of Rome in ancient times.",
+   "reading": "gǔluómǎ",
+   "romanization": "gǔluómǎ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003656",
+    "english_id": "en:000003656",
+    "from": "core",
+    "core_priority": 3355
+   },
+   "study_priority": 187
+  },
+  {
+   "id": "zh:x:100188",
+   "text": "古希腊",
+   "kind": "expression",
+   "description": "The civilization of Greece in ancient times.",
+   "reading": "gǔxīlà",
+   "romanization": "gǔxīlà",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003657",
+    "english_id": "en:000003657",
+    "from": "core",
+    "core_priority": 3356
+   },
+   "study_priority": 188
+  },
+  {
+   "id": "zh:x:100189",
+   "text": "古代中国",
+   "kind": "expression",
+   "description": "China in ancient times.",
+   "reading": "gǔdàizhōngguó",
+   "romanization": "gǔzhōngguó",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003658",
+    "english_id": "en:000003658",
+    "from": "core",
+    "core_priority": 3357
+   },
+   "study_priority": 189
+  },
+  {
+   "id": "zh:x:100190",
+   "text": "古代日本",
+   "kind": "expression",
+   "description": "Japan in ancient times.",
+   "reading": "gǔdàirìběn",
+   "romanization": "gǔrìběn",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003659",
+    "english_id": "en:000003659",
+    "from": "core",
+    "core_priority": 3358
+   },
+   "study_priority": 190
+  },
+  {
+   "id": "zh:x:100191",
+   "text": "亚马逊河",
+   "kind": "expression",
+   "description": "The great river of South America.",
+   "reading": "yàmǎxùnhé",
+   "romanization": "yàmǎxùnhé",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003744",
+    "english_id": "en:000003744",
+    "from": "core",
+    "core_priority": 3366
+   },
+   "study_priority": 191
+  },
+  {
+   "id": "zh:x:100192",
+   "text": "富士山",
+   "kind": "expression",
+   "description": "The highest mountain in Japan.",
+   "reading": "fùshìshān",
+   "romanization": "fùshìshān",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003745",
+    "english_id": "en:000003745",
+    "from": "core",
+    "core_priority": 3367
+   },
+   "study_priority": 192
+  },
+  {
+   "id": "zh:x:100193",
+   "text": "救世基督像",
+   "kind": "expression",
+   "description": "The large statue of Christ over Rio de Janeiro.",
+   "reading": "jiùshìjīdūxiàng",
+   "romanization": "jiùshìjīdūxiàng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003746",
+    "english_id": "en:000003746",
+    "from": "core",
+    "core_priority": 3368
+   },
+   "study_priority": 193
+  },
+  {
+   "id": "zh:x:100194",
+   "text": "长城",
+   "kind": "expression",
+   "description": "The ancient wall across northern China.",
+   "reading": "chángchéng",
+   "romanization": "chángchéng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003747",
+    "english_id": "en:000003747",
+    "from": "core",
+    "core_priority": 3369
+   },
+   "study_priority": 194
+  },
+  {
+   "id": "zh:x:100195",
+   "text": "埃菲尔铁塔",
+   "kind": "expression",
+   "description": "The iron tower in Paris.",
+   "reading": "āifēiěrtiětǎ",
+   "romanization": "āifēiěrtiětǎ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003748",
+    "english_id": "en:000003748",
+    "from": "core",
+    "core_priority": 3370
+   },
+   "study_priority": 195
+  },
+  {
+   "id": "zh:x:100196",
+   "text": "吉萨金字塔",
+   "kind": "expression",
+   "description": "The ancient pyramids near Cairo.",
+   "reading": "jísàjīnzìtǎ",
+   "romanization": "jísàjīnzìtǎ",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003750",
+    "english_id": "en:000003750",
+    "from": "core",
+    "core_priority": 3372
+   },
+   "study_priority": 196
+  },
+  {
+   "id": "zh:x:100197",
+   "text": "泰姬陵",
+   "kind": "expression",
+   "description": "The white marble monument in Agra, India.",
+   "reading": "tàijīlíng",
+   "romanization": "tàijīlíng",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003752",
+    "english_id": "en:000003752",
+    "from": "core",
+    "core_priority": 3374
+   },
+   "study_priority": 197
+  },
+  {
+   "id": "zh:x:100198",
+   "text": "马丘比丘",
+   "kind": "expression",
+   "description": "The Inca city in the mountains of Peru.",
+   "reading": "mǎqiūbǐqiū",
+   "romanization": "mǎqiūbǐqiū",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000003753",
+    "english_id": "en:000003753",
+    "from": "core",
+    "core_priority": 3375
+   },
+   "study_priority": 198
+  },
+  {
+   "id": "zh:x:100211",
+   "text": "上床睡觉",
+   "kind": "expression",
+   "alternatives": [
+    "睡觉"
+   ],
+   "description": "To lie down in bed to sleep.",
+   "reading": "shàngchuáng shuìjiào",
+   "romanization": "shàngchuáng shuìjiào",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000004647",
+    "english_id": "en:000004647",
+    "from": "core",
+    "core_priority": 4094,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 211
+  },
+  {
+   "id": "zh:x:100212",
+   "text": "请多关照",
+   "kind": "expression",
+   "description": "Polite phrase said when meeting someone or asking for a favor.",
+   "reading": "qǐng duō guānzhào",
+   "romanization": "qǐng duō guānzhào",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000004659",
+    "english_id": "en:000004659",
+    "from": "core",
+    "core_priority": 4106,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 212
+  },
+  {
+   "id": "zh:x:100214",
+   "text": "什么样的",
+   "kind": "expression",
+   "description": "Asks about the type or nature of something.",
+   "reading": "shénmeyàng de",
+   "romanization": "shénmeyàng de",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "zh:en:000004676",
+    "english_id": "en:000004676",
+    "from": "core",
+    "core_priority": 4123,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 214
+  }
+ ]
+}

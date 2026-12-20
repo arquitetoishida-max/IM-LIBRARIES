@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "Expressions and slang in Chinese",
- "version": "1.1.0",
+ "version": "1.1.1",
  "english_explanations": true,
  "status": "draft-editorial",
  "language_info": {
@@ -25,7 +25,8 @@
  ],
  "notes": [
   "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
-  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form.",
+  "1.1.1: 3 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -952,7 +953,9 @@
     "from": "core",
     "core_priority": 3355
    },
-   "study_priority": 187
+   "study_priority": 187,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "zh:x:100188",
@@ -1060,7 +1063,9 @@
     "from": "core",
     "core_priority": 3368
    },
-   "study_priority": 193
+   "study_priority": 193,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "zh:x:100194",
@@ -1096,7 +1101,9 @@
     "from": "core",
     "core_priority": 3370
    },
-   "study_priority": 195
+   "study_priority": 195,
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "zh:x:100196",

@@ -5,7 +5,7 @@
  "language": "hi",
  "region": null,
  "name": "हिन्दी — शब्दावली",
- "version": "1.3.5",
+ "version": "1.3.6",
  "english_explanations": true,
  "status": "provisional",
  "language_info": {
@@ -31,7 +31,8 @@
   "translation_confidence: editorial (curated), approximate (dictionary), machine (Argos Translate fallback).",
   "2.0.0 (2026-12): rebuilt on the en/pt-BR/ja/zh core structure; same english_ids and VCU14 ranks (append-only). Existing Hindi words kept (Wiktionary: approximate; Argos: machine). New VCU14-gap entries are unreviewed Claude drafts (source_status claude-draft-2026-12). description_en is still the English-pivot text (description_basis) and needs the Q19 per-language review. Concepts with no natural Hindi equivalent were not invented.",
   "2.1.0 (2026-12): every active entry reviewed line by line (word, reading, alternatives, description). Descriptions are now written from the Hindi word's own concept, not copied from the English pivot. Done from model knowledge without consulting Hindi dictionaries: review_confidence/review_note mark doubts; needs native-speaker audit before being called editorial.",
-  "2.1.1 (2026-12): added `xcheck` (informational) = external consistency check against blind-backtranslation; confirmed/related/unmatched/absent. Not a native-speaker review."
+  "2.1.1 (2026-12): added `xcheck` (informational) = external consistency check against blind-backtranslation; confirmed/related/unmatched/absent. Not a native-speaker review.",
+  "1.3.6: 20 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
  ],
  "entries": [
   {
@@ -9073,7 +9074,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000000294",
@@ -20110,7 +20113,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000000649",
@@ -25928,7 +25933,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000000844",
@@ -30888,7 +30895,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001014",
@@ -31343,7 +31352,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001029",
@@ -34996,7 +35007,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001154",
@@ -36541,7 +36554,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001209",
@@ -38449,7 +38464,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001276",
@@ -45990,7 +46007,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001555",
@@ -47285,7 +47304,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001604",
@@ -54722,7 +54743,9 @@
    "review_status": "claude-2026-12",
    "review_confidence": "medium",
    "review_note": "forma mais usada; variantes mantidas",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001884",
@@ -57770,7 +57793,9 @@
    "reading": "kanadai",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000001994",
@@ -58536,7 +58561,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000002022",
@@ -62323,7 +62350,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000002174",
@@ -77379,7 +77408,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000002756",
@@ -82378,7 +82409,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000002959",
@@ -82917,7 +82950,9 @@
    "review_status": "claude-2026-12",
    "review_confidence": "medium",
    "review_note": "रोमन mais usado hoje",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000002981",
@@ -96157,7 +96192,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000004655",
@@ -96184,7 +96221,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "medium",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000004656",
@@ -96209,7 +96248,9 @@
    "description_basis": "hindi-concept (written from the Hindi word own meaning; not checked against a Hindi dictionary)",
    "review_status": "claude-2026-12",
    "review_confidence": "high",
-   "xcheck": "blind-backtranslation:confirmed"
+   "xcheck": "blind-backtranslation:confirmed",
+   "core_status": "retired",
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
   },
   {
    "id": "hi:en:000004657",

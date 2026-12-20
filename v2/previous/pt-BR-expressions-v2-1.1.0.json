@@ -1,0 +1,1135 @@
+{
+ "schema_version": 2,
+ "package_id": "pt-BR-expressions-v2",
+ "package_type": "ishida-monolingual",
+ "language": "pt-BR",
+ "region": null,
+ "name": "Expressões e gírias em português",
+ "version": "1.1.0",
+ "english_explanations": true,
+ "status": "draft-editorial",
+ "language_info": {
+  "code": "pt-BR",
+  "flag": "🇧🇷",
+  "locale": "pt-BR",
+  "name_native": "Português (Brasil)",
+  "name_en": "Portuguese (Brazil)",
+  "name_pt": "Port. (Brasileiro)",
+  "name_ja": "ポルトガル語（ブラジル）",
+  "script": "latin"
+ },
+ "role": "expressions",
+ "license": "ISHIDA MULTILANG editorial content, (c) 2026 ISHIDA MULTILANG. Use and redistribution under the project terms (legal/terms.html).",
+ "sources": [
+  "Moved from the pt-BR core (expression entries and composite headwords)"
+ ],
+ "notes": [
+  "Descriptions, readings and romanization are in English and are translated online at runtime; the URL search button is the escape hatch for mistranslations.",
+  "Independent per language; own ID space {lang}:x:100001+; no cross-language sync; no inter-group mobility (studied alone). Usage/vulgarity labels are free-form."
+ ],
+ "entries": [
+  {
+   "id": "pt-BR:x:100001",
+   "text": "atrás de",
+   "kind": "expression",
+   "alternatives": [
+    "por trás de"
+   ],
+   "description": "At the back of.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000490",
+    "english_id": "en:000000490",
+    "from": "core",
+    "core_priority": 137,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 1
+  },
+  {
+   "id": "pt-BR:x:100002",
+   "text": "perto de",
+   "kind": "expression",
+   "alternatives": [
+    "próximo de"
+   ],
+   "description": "Close to.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000495",
+    "english_id": "en:000000495",
+    "from": "core",
+    "core_priority": 139,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 2
+  },
+  {
+   "id": "pt-BR:x:100003",
+   "text": "acima de",
+   "kind": "expression",
+   "alternatives": [
+    "em cima de",
+    "sobre"
+   ],
+   "description": "Higher than.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000607",
+    "english_id": "en:000000607",
+    "from": "core",
+    "core_priority": 178,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 3
+  },
+  {
+   "id": "pt-BR:x:100004",
+   "text": "abaixo de",
+   "kind": "expression",
+   "alternatives": [
+    "embaixo",
+    "debaixo de"
+   ],
+   "description": "Lower than.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000912",
+    "english_id": "en:000000912",
+    "from": "core",
+    "core_priority": 296,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 4
+  },
+  {
+   "id": "pt-BR:x:100043",
+   "text": "com licença",
+   "kind": "expression",
+   "description": "Polite words to get attention or pass by someone.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003485",
+    "english_id": "en:000003485",
+    "from": "core",
+    "core_priority": 849
+   },
+   "study_priority": 43
+  },
+  {
+   "id": "pt-BR:x:100049",
+   "text": "em cima de",
+   "kind": "expression",
+   "alternatives": [
+    "sobre",
+    "em"
+   ],
+   "description": "Touching the top surface of something (\"on the table\").",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000011",
+    "english_id": "en:000000011",
+    "from": "core",
+    "core_priority": 917,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 49
+  },
+  {
+   "id": "pt-BR:x:100050",
+   "text": "antes de",
+   "kind": "expression",
+   "alternatives": [
+    "antes",
+    "diante de"
+   ],
+   "description": "Earlier than.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000119",
+    "english_id": "en:000000119",
+    "from": "core",
+    "core_priority": 967,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 50
+  },
+  {
+   "id": "pt-BR:x:100051",
+   "text": "embaixo de",
+   "kind": "expression",
+   "alternatives": [
+    "sob",
+    "debaixo de"
+   ],
+   "description": "Below something.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000172",
+    "english_id": "en:000000172",
+    "from": "core",
+    "core_priority": 987,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 51
+  },
+  {
+   "id": "pt-BR:x:100052",
+   "text": "dentro de",
+   "kind": "expression",
+   "alternatives": [
+    "dentro de",
+    "em até"
+   ],
+   "description": "Inside a space or time limit.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000339",
+    "english_id": "en:000000339",
+    "from": "core",
+    "core_priority": 1012,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 52
+  },
+  {
+   "id": "pt-BR:x:100053",
+   "text": "de acordo com",
+   "kind": "expression",
+   "alternatives": [
+    "segundo",
+    "conforme"
+   ],
+   "description": "\"According to\" = as said by.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000000504",
+    "english_id": "en:000000504",
+    "from": "core",
+    "core_priority": 1034,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 53
+  },
+  {
+   "id": "pt-BR:x:100054",
+   "text": "durante todo",
+   "kind": "expression",
+   "alternatives": [
+    "por todo"
+   ],
+   "description": "In every part of; during the whole time.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000001077",
+    "english_id": "en:000001077",
+    "from": "core",
+    "core_priority": 1176,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 54
+  },
+  {
+   "id": "pt-BR:x:100055",
+   "text": "além de",
+   "kind": "expression",
+   "description": "In addition to someone or something that has already been mentioned.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000002289",
+    "english_id": "en:000002289",
+    "from": "core",
+    "core_priority": 1635,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 55
+  },
+  {
+   "id": "pt-BR:x:100056",
+   "text": "dependendo de",
+   "kind": "expression",
+   "description": "\"Depending on\" = it changes with.",
+   "level": "C1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000002630",
+    "english_id": "en:000002630",
+    "from": "core",
+    "core_priority": 1775,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 56
+  },
+  {
+   "id": "pt-BR:x:100058",
+   "text": "ao lado de",
+   "kind": "expression",
+   "alternatives": [
+    "junto de",
+    "perto de"
+   ],
+   "description": "Next to.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003097",
+    "english_id": "en:000003097",
+    "from": "core",
+    "core_priority": 1932,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 58
+  },
+  {
+   "id": "pt-BR:x:100059",
+   "text": "embaixo de",
+   "kind": "expression",
+   "alternatives": [
+    "debaixo de"
+   ],
+   "description": "Under.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003172",
+    "english_id": "en:000003172",
+    "from": "core",
+    "core_priority": 1973,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 59
+  },
+  {
+   "id": "pt-BR:x:100113",
+   "text": "nem eu",
+   "kind": "expression",
+   "description": "Not me either (agreeing with a negative).",
+   "level": "B1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000004014",
+    "english_id": "en:000004014",
+    "from": "core",
+    "core_priority": 2310
+   },
+   "study_priority": 113
+  },
+  {
+   "id": "pt-BR:x:100118",
+   "text": "com direito a",
+   "kind": "expression",
+   "description": "Having the right to something.",
+   "level": "C2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000002900",
+    "english_id": "en:000002900",
+    "from": "core",
+    "core_priority": 2726,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 118
+  },
+  {
+   "id": "pt-BR:x:100138",
+   "text": "música chiclete",
+   "kind": "expression",
+   "alternatives": [
+    "hit"
+   ],
+   "description": "A very good, exciting song.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003068",
+    "english_id": "en:000003068",
+    "from": "core",
+    "core_priority": 3047
+   },
+   "study_priority": 138
+  },
+  {
+   "id": "pt-BR:x:100153",
+   "text": "deixar para outra vez",
+   "kind": "expression",
+   "description": "A promise to accept an invitation at a later time.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003090",
+    "english_id": "en:000003090",
+    "from": "core",
+    "core_priority": 3342
+   },
+   "study_priority": 153
+  },
+  {
+   "id": "pt-BR:x:100156",
+   "text": "sem problema",
+   "kind": "expression",
+   "alternatives": [
+    "tranquilo"
+   ],
+   "description": "\"No problem; don't worry.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003011",
+    "english_id": "en:000003011",
+    "from": "core",
+    "core_priority": 3356
+   },
+   "study_priority": 156
+  },
+  {
+   "id": "pt-BR:x:100157",
+   "text": "e aí?",
+   "kind": "expression",
+   "alternatives": [
+    "beleza?"
+   ],
+   "description": "\"Hi, how are you?\" (very informal).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003012",
+    "english_id": "en:000003012",
+    "from": "core",
+    "core_priority": 3357
+   },
+   "study_priority": 157
+  },
+  {
+   "id": "pt-BR:x:100159",
+   "text": "comer alguma coisa",
+   "kind": "expression",
+   "alternatives": [
+    "fazer um lanche"
+   ],
+   "description": "To eat something quickly.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003014",
+    "english_id": "en:000003014",
+    "from": "core",
+    "core_priority": 3359
+   },
+   "study_priority": 159
+  },
+  {
+   "id": "pt-BR:x:100160",
+   "text": "estou morto de cansaço",
+   "kind": "expression",
+   "alternatives": [
+    "tô morto"
+   ],
+   "description": "\"I'm beat\" = I am very tired.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003015",
+    "english_id": "en:000003015",
+    "from": "core",
+    "core_priority": 3360
+   },
+   "study_priority": 160
+  },
+  {
+   "id": "pt-BR:x:100161",
+   "text": "foi mal",
+   "kind": "expression",
+   "description": "\"My mistake.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003016",
+    "english_id": "en:000003016",
+    "from": "core",
+    "core_priority": 3361
+   },
+   "study_priority": 161
+  },
+  {
+   "id": "pt-BR:x:100162",
+   "text": "deixar para outra vez",
+   "kind": "expression",
+   "description": "To politely say no now but maybe later.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003026",
+    "english_id": "en:000003026",
+    "from": "core",
+    "core_priority": 3365
+   },
+   "study_priority": 162
+  },
+  {
+   "id": "pt-BR:x:100163",
+   "text": "contar a fofoca",
+   "kind": "expression",
+   "description": "To tell gossip.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003027",
+    "english_id": "en:000003027",
+    "from": "core",
+    "core_priority": 3366
+   },
+   "study_priority": 163
+  },
+  {
+   "id": "pt-BR:x:100164",
+   "text": "meio que",
+   "kind": "expression",
+   "alternatives": [
+    "discretamente"
+   ],
+   "description": "Quietly; a little (secretly).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003028",
+    "english_id": "en:000003028",
+    "from": "core",
+    "core_priority": 3367
+   },
+   "study_priority": 164
+  },
+  {
+   "id": "pt-BR:x:100165",
+   "text": "dar ghosting",
+   "kind": "expression",
+   "alternatives": [
+    "sumir"
+   ],
+   "description": "To stop answering someone suddenly.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003030",
+    "english_id": "en:000003030",
+    "from": "core",
+    "core_priority": 3369
+   },
+   "study_priority": 165
+  },
+  {
+   "id": "pt-BR:x:100166",
+   "text": "se exibir",
+   "kind": "expression",
+   "alternatives": [
+    "ostentar"
+   ],
+   "description": "To show off.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003031",
+    "english_id": "en:000003031",
+    "from": "core",
+    "core_priority": 3370
+   },
+   "study_priority": 166
+  },
+  {
+   "id": "pt-BR:x:100167",
+   "text": "bolado",
+   "kind": "expression",
+   "alternatives": [
+    "mordido"
+   ],
+   "description": "Annoyed or bitter about something.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003032",
+    "english_id": "en:000003032",
+    "from": "core",
+    "core_priority": 3371
+   },
+   "study_priority": 167
+  },
+  {
+   "id": "pt-BR:x:100168",
+   "text": "de verdade",
+   "kind": "expression",
+   "alternatives": [
+    "top"
+   ],
+   "description": "Real; really good.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003033",
+    "english_id": "en:000003033",
+    "from": "core",
+    "core_priority": 3372
+   },
+   "study_priority": 168
+  },
+  {
+   "id": "pt-BR:x:100169",
+   "text": "bombando",
+   "kind": "expression",
+   "description": "Very exciting and fun.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003035",
+    "english_id": "en:000003035",
+    "from": "core",
+    "core_priority": 3373
+   },
+   "study_priority": 169
+  },
+  {
+   "id": "pt-BR:x:100170",
+   "text": "suspeito",
+   "kind": "expression",
+   "alternatives": [
+    "estranho"
+   ],
+   "description": "Suspicious (slang).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003036",
+    "english_id": "en:000003036",
+    "from": "core",
+    "core_priority": 3374
+   },
+   "study_priority": 170
+  },
+  {
+   "id": "pt-BR:x:100171",
+   "text": "papo reto",
+   "kind": "expression",
+   "alternatives": [
+    "é sério"
+   ],
+   "description": "Slang: \"no lie; for real\".",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003038",
+    "english_id": "en:000003038",
+    "from": "core",
+    "core_priority": 3375
+   },
+   "study_priority": 171
+  },
+  {
+   "id": "pt-BR:x:100172",
+   "text": "parça",
+   "kind": "expression",
+   "alternatives": [
+    "galera"
+   ],
+   "description": "Close friends; \"family\" (slang).",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003040",
+    "english_id": "en:000003040",
+    "from": "core",
+    "core_priority": 3376
+   },
+   "study_priority": 172
+  },
+  {
+   "id": "pt-BR:x:100173",
+   "text": "mano",
+   "kind": "expression",
+   "description": "Friendly way to call a male friend.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003041",
+    "english_id": "en:000003041",
+    "from": "core",
+    "core_priority": 3377
+   },
+   "study_priority": 173
+  },
+  {
+   "id": "pt-BR:x:100174",
+   "text": "irritado de fome",
+   "kind": "expression",
+   "description": "Angry because you are hungry.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003043",
+    "english_id": "en:000003043",
+    "from": "core",
+    "core_priority": 3378
+   },
+   "study_priority": 174
+  },
+  {
+   "id": "pt-BR:x:100176",
+   "text": "pegar a estrada",
+   "kind": "expression",
+   "description": "To leave on a trip.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003045",
+    "english_id": "en:000003045",
+    "from": "core",
+    "core_priority": 3380
+   },
+   "study_priority": 176
+  },
+  {
+   "id": "pt-BR:x:100177",
+   "text": "moleza",
+   "kind": "expression",
+   "alternatives": [
+    "mamão com açúcar"
+   ],
+   "description": "Something very easy.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003046",
+    "english_id": "en:000003046",
+    "from": "core",
+    "core_priority": 3381
+   },
+   "study_priority": 177
+  },
+  {
+   "id": "pt-BR:x:100178",
+   "text": "merda! (boa sorte no palco)",
+   "kind": "expression",
+   "alternatives": [
+    "boa sorte"
+   ],
+   "description": "\"Good luck!\" said before a performance.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003047",
+    "english_id": "en:000003047",
+    "from": "core",
+    "core_priority": 3382
+   },
+   "study_priority": 178
+  },
+  {
+   "id": "pt-BR:x:100179",
+   "text": "meio indisposto",
+   "kind": "expression",
+   "alternatives": [
+    "meio mal"
+   ],
+   "description": "Feeling a little sick.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003048",
+    "english_id": "en:000003048",
+    "from": "core",
+    "core_priority": 3383
+   },
+   "study_priority": 179
+  },
+  {
+   "id": "pt-BR:x:100180",
+   "text": "peraí",
+   "kind": "expression",
+   "alternatives": [
+    "um segundo"
+   ],
+   "description": "\"Wait a second, please.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003049",
+    "english_id": "en:000003049",
+    "from": "core",
+    "core_priority": 3384
+   },
+   "study_priority": 180
+  },
+  {
+   "id": "pt-BR:x:100181",
+   "text": "é por minha conta",
+   "kind": "expression",
+   "description": "\"I'll pay for you.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003050",
+    "english_id": "en:000003050",
+    "from": "core",
+    "core_priority": 3385
+   },
+   "study_priority": 181
+  },
+  {
+   "id": "pt-BR:x:100182",
+   "text": "cortesia da casa",
+   "kind": "expression",
+   "description": "Free, paid by the restaurant or bar.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003051",
+    "english_id": "en:000003051",
+    "from": "core",
+    "core_priority": 3386
+   },
+   "study_priority": 182
+  },
+  {
+   "id": "pt-BR:x:100183",
+   "text": "tomar um café",
+   "kind": "expression",
+   "description": "To meet for a coffee.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003052",
+    "english_id": "en:000003052",
+    "from": "core",
+    "core_priority": 3387
+   },
+   "study_priority": 183
+  },
+  {
+   "id": "pt-BR:x:100184",
+   "text": "sem problemas",
+   "kind": "expression",
+   "alternatives": [
+    "de boa"
+   ],
+   "description": "\"It's not a problem.\"",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003089",
+    "english_id": "en:000003089",
+    "from": "core",
+    "core_priority": 3393
+   },
+   "study_priority": 184
+  },
+  {
+   "id": "pt-BR:x:100188",
+   "text": "Roma Antiga",
+   "kind": "expression",
+   "description": "The civilization of Rome in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003656",
+    "english_id": "en:000003656",
+    "from": "core",
+    "core_priority": 3398
+   },
+   "study_priority": 188
+  },
+  {
+   "id": "pt-BR:x:100189",
+   "text": "Grécia Antiga",
+   "kind": "expression",
+   "description": "The civilization of Greece in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003657",
+    "english_id": "en:000003657",
+    "from": "core",
+    "core_priority": 3399
+   },
+   "study_priority": 189
+  },
+  {
+   "id": "pt-BR:x:100190",
+   "text": "China Antiga",
+   "kind": "expression",
+   "description": "China in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003658",
+    "english_id": "en:000003658",
+    "from": "core",
+    "core_priority": 3400
+   },
+   "study_priority": 190
+  },
+  {
+   "id": "pt-BR:x:100191",
+   "text": "Japão Antigo",
+   "kind": "expression",
+   "description": "Japan in ancient times.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003659",
+    "english_id": "en:000003659",
+    "from": "core",
+    "core_priority": 3401
+   },
+   "study_priority": 191
+  },
+  {
+   "id": "pt-BR:x:100192",
+   "text": "rio Amazonas",
+   "kind": "expression",
+   "description": "The great river of South America.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003744",
+    "english_id": "en:000003744",
+    "from": "core",
+    "core_priority": 3409
+   },
+   "study_priority": 192
+  },
+  {
+   "id": "pt-BR:x:100193",
+   "text": "monte Fuji",
+   "kind": "expression",
+   "description": "The highest mountain in Japan.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003745",
+    "english_id": "en:000003745",
+    "from": "core",
+    "core_priority": 3410
+   },
+   "study_priority": 193
+  },
+  {
+   "id": "pt-BR:x:100194",
+   "text": "Cristo Redentor",
+   "kind": "expression",
+   "description": "The large statue of Christ over Rio de Janeiro.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003746",
+    "english_id": "en:000003746",
+    "from": "core",
+    "core_priority": 3411
+   },
+   "study_priority": 194
+  },
+  {
+   "id": "pt-BR:x:100195",
+   "text": "Muralha da China",
+   "kind": "expression",
+   "description": "The ancient wall across northern China.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003747",
+    "english_id": "en:000003747",
+    "from": "core",
+    "core_priority": 3412
+   },
+   "study_priority": 195
+  },
+  {
+   "id": "pt-BR:x:100196",
+   "text": "Torre Eiffel",
+   "kind": "expression",
+   "description": "The iron tower in Paris.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003748",
+    "english_id": "en:000003748",
+    "from": "core",
+    "core_priority": 3413
+   },
+   "study_priority": 196
+  },
+  {
+   "id": "pt-BR:x:100197",
+   "text": "pirâmides de Gizé",
+   "kind": "expression",
+   "description": "The ancient pyramids near Cairo.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003750",
+    "english_id": "en:000003750",
+    "from": "core",
+    "core_priority": 3415
+   },
+   "study_priority": 197
+  },
+  {
+   "id": "pt-BR:x:100198",
+   "text": "Taj Mahal",
+   "kind": "expression",
+   "description": "The white marble monument in Agra, India.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003752",
+    "english_id": "en:000003752",
+    "from": "core",
+    "core_priority": 3417
+   },
+   "study_priority": 198
+  },
+  {
+   "id": "pt-BR:x:100199",
+   "text": "Machu Picchu",
+   "kind": "expression",
+   "description": "The Inca city in the mountains of Peru.",
+   "level": "B2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000003753",
+    "english_id": "en:000003753",
+    "from": "core",
+    "core_priority": 3418
+   },
+   "study_priority": 199
+  },
+  {
+   "id": "pt-BR:x:100213",
+   "text": "ir para a cama",
+   "kind": "expression",
+   "alternatives": [
+    "deitar",
+    "ir dormir"
+   ],
+   "description": "To lie down in bed to sleep.",
+   "level": "A2",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000004647",
+    "english_id": "en:000004647",
+    "from": "core",
+    "core_priority": 4094,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 213
+  },
+  {
+   "id": "pt-BR:x:100214",
+   "text": "conto com você",
+   "kind": "expression",
+   "alternatives": [
+    "muito prazer",
+    "por favor"
+   ],
+   "description": "Polite phrase said when meeting someone or asking for a favor.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000004659",
+    "english_id": "en:000004659",
+    "from": "core",
+    "core_priority": 4106,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 214
+  },
+  {
+   "id": "pt-BR:x:100216",
+   "text": "que tipo de",
+   "kind": "expression",
+   "alternatives": [
+    "qual"
+   ],
+   "description": "Asks about the type or nature of something.",
+   "level": "A1",
+   "part_of_speech": "exp",
+   "region_tags": [],
+   "source": {
+    "core_id": "pt-BR:en:000004676",
+    "english_id": "en:000004676",
+    "from": "core",
+    "core_priority": 4123,
+    "reason": "composite-headword (owner triage 28/11/2026)"
+   },
+   "study_priority": 216
+  }
+ ]
+}
