@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -66,9 +66,9 @@
       "name_pt": "Japonês",
       "name_ja": "日本語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-core-v2.json",
-      "sha256": "975b49f780c7d9828d644fb8016fcd0ddf3931da47de8d1ecf6c2e1bd783c18d",
-      "version": "2.13.4",
-      "size_bytes": 4952601
+      "sha256": "12d8ef8fe03ad1d591bd4516fe3f70040c90d6af189c0a63fef6f354660fd8a4",
+      "version": "2.13.5",
+      "size_bytes": 4723237
     },
     {
       "id": "es-core-v2",
@@ -907,6 +907,7 @@
     "1.18.0: núcleos +1 conceito (en:000005263, ね / né / right? / 对吧: confirmação no fim da frase), 4 idiomas.",
     "1.16.0: ja-core 2.13.2 — construções de registro (formal/informal) removidas (#612).",
     "1.17.0: nomes de lugar e gentílicos aposentados em todos os pacotes (#610).",
-    "1.18.0: famílias passada 1 (verbo) #601."
+    "1.18.0: famílias passada 1 (verbo) #601.",
+    "1.19.0: ja-core 2.13.5 — construções de registro (formal/informal) removidas (#612)."
   ]
 }

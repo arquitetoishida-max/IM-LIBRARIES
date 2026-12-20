@@ -5,7 +5,8 @@ pair as a separate study unit (ja.adj_desu = adjective + です; ja.te_iru PLAIN
 している / しています) only changes register, not meaning, so it is useless as a separate item. Register belongs to the
 learner's style setting (SkeL / Simples-Polido), not to the dictionary.
 
-Removes: pattern ja.adj_desu (all) and ja.te_iru with POLITE key. Keeps the PLAIN progressive (real grammar).
+Removes ALL constructions (ja.adj_desu, ja.te_iru PLAIN and POLITE): a syntactic construction that keeps the word and adds an
+auxiliary/copula (白いです, している) is not a dictionary item. Real conjugated forms (行く / 行きます) stay in `forms`.
 Entries, ids and `forms` (inflections inside the card) are untouched.
 usage: python scripts/prune_ja_register_constructions.py
 """
@@ -16,7 +17,7 @@ def main():
     p = os.path.join(ROOT, 'v2/ja-core-v2.json')
     d = json.load(open(p, encoding='utf-8'))
     old = d['version']
-    keep = [c for c in d['constructions'] if not (c['pattern_id'] == 'ja.adj_desu' or '.POLITE.' in c['grammatical_key'])]
+    keep = []  # decisão do dono (20/12): construção sintática (palavra + です/いる...) não é palavra do dicionário; formas conjugadas reais (行く/行きます) ficam em `forms`
     removed = len(d['constructions']) - len(keep)
     if not removed:
         print('nothing to remove'); return
