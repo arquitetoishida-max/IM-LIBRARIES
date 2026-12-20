@@ -5,7 +5,7 @@
  "language": "zh",
  "region": null,
  "name": "中文 — 词汇",
- "version": "2.13.2",
+ "version": "2.13.3",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -56,7 +56,8 @@
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
   "2.13.1 (2026-12): added `xcheck` (informational) = external consistency check against CC-CEDICT; confirmed/related/unmatched/absent. Not a native-speaker review.",
-  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 0 verbos em famílias existentes, 4 famílias novas. Nada apagado."
  ],
  "entries": [
   {
@@ -135427,7 +135428,9 @@
    "novrev_status": "reviewed",
    "antonyms": [],
    "concept_key": "modernize.v.1",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "search_only",
+   "family_of": "en:000000879"
   },
   {
    "id": "zh:en:000005237",
@@ -135450,7 +135453,9 @@
    "novrev_status": "reviewed",
    "antonyms": [],
    "concept_key": "internationalize.v.1",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "search_only",
+   "family_of": "en:000000420"
   },
   {
    "id": "zh:en:000005238",
@@ -135473,7 +135478,9 @@
    "novrev_status": "reviewed",
    "antonyms": [],
    "concept_key": "standardize.v.1",
-   "xcheck": "CC-CEDICT:confirmed"
+   "xcheck": "CC-CEDICT:confirmed",
+   "core_status": "search_only",
+   "family_of": "en:000000975"
   },
   {
    "id": "zh:en:000005239",
@@ -135574,7 +135581,9 @@
    "novrev_status": "reviewed",
    "antonyms": [],
    "concept_key": "computerize.v.1",
-   "xcheck": "CC-CEDICT:unmatched"
+   "xcheck": "CC-CEDICT:unmatched",
+   "core_status": "search_only",
+   "family_of": "en:000000345"
   },
   {
    "id": "zh:en:000005243",
@@ -139167,6 +139176,38 @@
     "slots": {
      "substantivo": "en:000001200",
      "contrario": "en:000005012"
+    }
+   },
+   {
+    "base": "en:000000879",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005236",
+     "adjetivo": "en:000000879"
+    }
+   },
+   {
+    "base": "en:000000420",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005237",
+     "adjetivo": "en:000000420"
+    }
+   },
+   {
+    "base": "en:000000975",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005238",
+     "adjetivo": "en:000000975"
+    }
+   },
+   {
+    "base": "en:000000345",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000005242",
+     "substantivo": "en:000000345"
     }
    }
   ]

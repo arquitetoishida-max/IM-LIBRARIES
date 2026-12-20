@@ -5,7 +5,7 @@
  "language": "en",
  "region": null,
  "name": "English — core and expressions",
- "version": "2.13.2",
+ "version": "2.13.3",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -55,7 +55,8 @@
   "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (17 direto em famílias), 7 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado.",
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
-  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 5 verbos em famílias existentes, 4 famílias novas. Nada apagado."
  ],
  "grammatical_keys_version": 1,
  "entries": [
@@ -117828,7 +117829,9 @@
    "description": "To make something modern and up to date.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "modernize.v.1"
+   "concept_key": "modernize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000879"
   },
   {
    "id": "en:en:000005237",
@@ -117848,7 +117851,9 @@
    "description": "To make something international in scope.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "internationalize.v.1"
+   "concept_key": "internationalize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000420"
   },
   {
    "id": "en:en:000005238",
@@ -117868,7 +117873,9 @@
    "description": "To make things follow one common standard.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "standardize.v.1"
+   "concept_key": "standardize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000975"
   },
   {
    "id": "en:en:000005239",
@@ -117911,7 +117918,9 @@
    "concept_key": "urbanize.v.1",
    "related": [
     "en:000005243|2|"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002236"
   },
   {
    "id": "en:en:000005241",
@@ -117931,7 +117940,9 @@
    "description": "To make something legal.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "legalize.v.1"
+   "concept_key": "legalize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000849"
   },
   {
    "id": "en:en:000005242",
@@ -117951,7 +117962,9 @@
    "description": "To bring in computers and networks to handle information.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "computerize.v.1"
+   "concept_key": "computerize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000001102"
   },
   {
    "id": "en:en:000005243",
@@ -117974,7 +117987,9 @@
    "concept_key": "industrialize.v.1",
    "related": [
     "en:000005240|2|"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000001964"
   },
   {
    "id": "en:en:000005244",
@@ -118017,7 +118032,9 @@
    "concept_key": "strengthen.v.1",
    "related": [
     "en:000001660|2|"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000001641"
   },
   {
    "id": "en:en:000005246",
@@ -118037,7 +118054,9 @@
    "description": "To make something more beautiful.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "beautify.v.1"
+   "concept_key": "beautify.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000001773"
   },
   {
    "id": "en:en:000005247",
@@ -120160,7 +120179,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001964",
-     "substantivo": "en:000000633"
+     "substantivo": "en:000000633",
+     "verbo": "en:000005243"
     }
    },
    {
@@ -120209,7 +120229,8 @@
     "base_slot": "adjetivo",
     "slots": {
      "adjetivo": "en:000000849",
-     "contrario": "en:000002077"
+     "contrario": "en:000002077",
+     "verbo": "en:000005241"
     }
    },
    {
@@ -120891,7 +120912,8 @@
     "slots": {
      "adjetivo": "en:000000583",
      "substantivo": "en:000001773",
-     "adverbio": "en:000005017"
+     "adverbio": "en:000005017",
+     "verbo": "en:000005246"
     }
    },
    {
@@ -121192,7 +121214,8 @@
     "slots": {
      "adjetivo": "en:000000593",
      "qualidade": "en:000001641",
-     "adverbio": "en:000005018"
+     "adverbio": "en:000005018",
+     "verbo": "en:000005245"
     }
    },
    {
@@ -121290,7 +121313,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000002236",
-     "substantivo": "en:000000209"
+     "substantivo": "en:000000209",
+     "verbo": "en:000005240"
     }
    },
    {
@@ -121574,6 +121598,38 @@
     "slots": {
      "adjetivo": "en:000004431",
      "adverbio": "en:000002783"
+    }
+   },
+   {
+    "base": "en:000000879",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005236",
+     "adjetivo": "en:000000879"
+    }
+   },
+   {
+    "base": "en:000000975",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005238",
+     "adjetivo": "en:000000975"
+    }
+   },
+   {
+    "base": "en:000000420",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005237",
+     "adjetivo": "en:000000420"
+    }
+   },
+   {
+    "base": "en:000001102",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000005242",
+     "substantivo": "en:000001102"
     }
    }
   ]

@@ -5,7 +5,7 @@
  "language": "ja",
  "region": null,
  "name": "日本語 — 語彙",
- "version": "2.13.3",
+ "version": "2.13.4",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -58,7 +58,8 @@
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
   "2.13.1 (2026-12): added `xcheck` (informational) = external consistency check against JMdict; confirmed/related/unmatched/absent. Not a native-speaker review.",
   "2.13.2: 521 construções só de registro (formal/informal: 白い→白いです, している→しています) removidas; permanecem as formas simples e as flexões dentro do card. Nada apagado dos verbetes.",
-  "2.13.3: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "2.13.3: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "2.13.4: famílias, passada 1 (posição verbo, #601): 0 verbos em famílias existentes, 2 famílias novas. Nada apagado."
  ],
  "third_party": [
   "JLPT levels (classifications field): OpenJLPT community lists, CC BY-SA 4.0 — approximate, not official."
@@ -56030,12 +56031,13 @@
    "description": "みんなにおおやけに知らせる。",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "core_status": null,
+   "core_status": "search_only",
    "forms": [],
    "related": [
     "en:000005158|3|"
    ],
-   "xcheck": "JMdict:absent"
+   "xcheck": "JMdict:absent",
+   "family_of": "en:000005158"
   },
   {
    "id": "ja:en:000001126",
@@ -74069,7 +74071,9 @@
     "en:000002221|3|",
     "en:000001784|3|"
    ],
-   "xcheck": "JMdict:confirmed"
+   "xcheck": "JMdict:confirmed",
+   "core_status": "search_only",
+   "family_of": "en:000005156"
   },
   {
    "id": "ja:en:000001661",
@@ -176261,6 +176265,22 @@
     "slots": {
      "substantivo": "en:000001200",
      "contrario": "en:000005012"
+    }
+   },
+   {
+    "base": "en:000005156",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000001660",
+     "substantivo": "en:000005156"
+    }
+   },
+   {
+    "base": "en:000005158",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000001123",
+     "substantivo": "en:000005158"
     }
    }
   ]

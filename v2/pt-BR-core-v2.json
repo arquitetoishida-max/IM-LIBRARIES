@@ -5,7 +5,7 @@
  "language": "pt-BR",
  "region": null,
  "name": "Português brasileiro — vocabulário",
- "version": "2.13.2",
+ "version": "2.13.3",
  "english_explanations": false,
  "status": "published",
  "language_info": {
@@ -55,7 +55,8 @@
   "2.11.0: método de enriquecimento por dados (CC-CEDICT/JMdict/wordfreq + revisão): 162 conceitos novos (27 direto em famílias), 1 vínculos novos; novo slot opcional paciente; concept_key legível nos conceitos novos. Nada apagado.",
   "2.12.1: 10 nomes de cidade/bairro aposentados (Tokyo, Kyoto, Osaka, New York, Seoul, Toronto, Shibuya, Akihabara, Harajuku, Asakusa); IDs mantidos.",
   "VCU14 criterion v2 (2026-12): Vocabulário Cotidiano de Uso aos 14 anos = everyday vocabulary of a 14-year-old native speaker; set extended to ~1,700 words, identical across en/pt-BR/ja/zh by english_id; ranks append-only, ids unchanged. See docs/VCU14_CRITERIOS.md.",
-  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos."
+  "2.13.2: 45 nomes de lugar/gentílicos aposentados (#610); ids mantidos.",
+  "2.13.3: famílias, passada 1 (posição verbo, #601): 4 verbos em famílias existentes, 4 famílias novas. Nada apagado."
  ],
  "entries": [
   {
@@ -102204,7 +102205,9 @@
    "user_hint": "",
    "antonyms": [],
    "translation_confidence": "editorial-reviewed",
-   "alternatives": []
+   "alternatives": [],
+   "core_status": "search_only",
+   "family_of": "en:000001294"
   },
   {
    "id": "pt-BR:en:000004490",
@@ -113229,7 +113232,9 @@
    "description": "Tornar algo moderno, atual.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "modernize.v.1"
+   "concept_key": "modernize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000879"
   },
   {
    "id": "pt-BR:en:000005237",
@@ -113249,7 +113254,9 @@
    "description": "Tornar algo internacional.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "internationalize.v.1"
+   "concept_key": "internationalize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000420"
   },
   {
    "id": "pt-BR:en:000005238",
@@ -113289,7 +113296,9 @@
    "description": "Converter informações para o formato digital.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "digitize.v.1"
+   "concept_key": "digitize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000001524"
   },
   {
    "id": "pt-BR:en:000005240",
@@ -113312,7 +113321,9 @@
    "concept_key": "urbanize.v.1",
    "related": [
     "en:000005243|2|"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000002236"
   },
   {
    "id": "pt-BR:en:000005241",
@@ -113332,7 +113343,9 @@
    "description": "Tornar algo permitido por lei.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "legalize.v.1"
+   "concept_key": "legalize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000000849"
   },
   {
    "id": "pt-BR:en:000005242",
@@ -113375,7 +113388,9 @@
    "concept_key": "industrialize.v.1",
    "related": [
     "en:000005240|2|"
-   ]
+   ],
+   "core_status": "search_only",
+   "family_of": "en:000001964"
   },
   {
    "id": "pt-BR:en:000005244",
@@ -113395,7 +113410,9 @@
    "description": "Tornar um sistema mais democrático.",
    "novrev_status": "reviewed",
    "antonyms": [],
-   "concept_key": "democratize.v.1"
+   "concept_key": "democratize.v.1",
+   "core_status": "search_only",
+   "family_of": "en:000002744"
   },
   {
    "id": "pt-BR:en:000005245",
@@ -115561,7 +115578,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000001964",
-     "substantivo": "en:000000633"
+     "substantivo": "en:000000633",
+     "verbo": "en:000005243"
     }
    },
    {
@@ -115612,7 +115630,8 @@
      "adjetivo": "en:000000849",
      "contrario": "en:000002077",
      "qualidade": "en:000005119",
-     "adverbio": "en:000005121"
+     "adverbio": "en:000005121",
+     "verbo": "en:000005241"
     }
    },
    {
@@ -116062,7 +116081,8 @@
     "slots": {
      "adjetivo": "en:000001856",
      "substantivo": "en:000002898",
-     "agente": "en:000002744"
+     "agente": "en:000002744",
+     "verbo": "en:000005244"
     }
    },
    {
@@ -116711,7 +116731,8 @@
     "base_slot": "substantivo",
     "slots": {
      "adjetivo": "en:000002236",
-     "substantivo": "en:000000209"
+     "substantivo": "en:000000209",
+     "verbo": "en:000005240"
     }
    },
    {
@@ -117142,6 +117163,38 @@
       "kind": "usage-substitute",
       "note": "Real-use adjective of 'campo' (rural)"
      }
+    }
+   },
+   {
+    "base": "en:000000879",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005236",
+     "adjetivo": "en:000000879"
+    }
+   },
+   {
+    "base": "en:000000420",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005237",
+     "adjetivo": "en:000000420"
+    }
+   },
+   {
+    "base": "en:000001524",
+    "base_slot": "adjetivo",
+    "slots": {
+     "verbo": "en:000005239",
+     "adjetivo": "en:000001524"
+    }
+   },
+   {
+    "base": "en:000001294",
+    "base_slot": "substantivo",
+    "slots": {
+     "verbo": "en:000004489",
+     "substantivo": "en:000001294"
     }
    }
   ]
