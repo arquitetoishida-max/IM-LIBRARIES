@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -44,9 +44,9 @@
       "name_pt": "Português (BR)",
       "name_ja": "ポルトガル語（ブラジル）",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-core-v2.json",
-      "sha256": "6e84bb2d8b09600dd4cfc268d4597c1be00e2d7425ce2aa0b2c66cc479e873fc",
-      "version": "2.13.4",
-      "size_bytes": 3132159
+      "sha256": "61e454f65b519ca43bd872f3df6780739422fe225541dc84b3c19d23a3b24ea8",
+      "version": "2.13.5",
+      "size_bytes": 3132179
     },
     {
       "id": "ja-core-v2",
@@ -713,9 +713,9 @@
         "zh": "葡萄牙语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/pt-BR-expressions-v2.json",
-      "sha256": "3b0c2b04a1580375a800c365eeeac744225b05ee1f50340a96d12284d2a3f957",
-      "version": "1.1.1",
-      "size_bytes": 27034,
+      "sha256": "96483d76077dcc24055dd474360ae67c780f7ae853785228c020ca05859fe0f5",
+      "version": "1.1.2",
+      "size_bytes": 30803,
       "description": {
         "pt": "Expressões e gírias em português: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Portuguese: studied only as a target language, with the explanation translated.",
@@ -779,9 +779,9 @@
         "zh": "日语的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/ja-expressions-v2.json",
-      "sha256": "f5f034a3fee068296ab37de74e81db4716e367570b57ef2b9dfd1250bbe27418",
-      "version": "1.1.1",
-      "size_bytes": 29037,
+      "sha256": "3427645c606b50702852bd3a5a7785621e2d191c9de36dc6e28729d0839105bf",
+      "version": "1.1.2",
+      "size_bytes": 33449,
       "description": {
         "pt": "Expressões e gírias em japonês: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Japanese: studied only as a target language, with the explanation translated.",
@@ -812,9 +812,9 @@
         "zh": "中文的表达与俚语"
       },
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/zh-expressions-v2.json",
-      "sha256": "f9dff1cb239c8a4d5a2b65fba69aea5ba82c6a3ad8db97d737acc59f18feffe1",
-      "version": "1.1.1",
-      "size_bytes": 29830,
+      "sha256": "9153f8da26fea1a1afaf65c33c55c9a882ab7db241a3356eb5c9d4730b1a504c",
+      "version": "1.1.2",
+      "size_bytes": 33025,
       "description": {
         "pt": "Expressões e gírias em mandarim: estudadas só como idioma alvo, com a explicação traduzida.",
         "en": "Expressions and slang in Mandarin: studied only as a target language, with the explanation translated.",
