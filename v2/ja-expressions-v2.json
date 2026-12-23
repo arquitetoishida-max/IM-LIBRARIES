@@ -37,7 +37,7 @@
     "〜のうしろに",
     "〜の裏に"
    ],
-   "description": "At the back of.",
+   "description": "あるものの、うしろ側にあることを表す。「家の後ろに」のように、場所を示す。",
    "reading": "〜のうしろに",
    "romanization": "~ no ushiro ni",
    "level": "A1",
@@ -50,7 +50,8 @@
     "core_priority": 137,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 1
+   "study_priority": 1,
+   "description_en": "At the back of."
   },
   {
    "id": "ja:x:100002",
@@ -60,7 +61,7 @@
     "〜のそばに",
     "〜の付近に"
    ],
-   "description": "Close to.",
+   "description": "あるものとの距離が近いことを表す。「駅の近くに住む」のように使い、場所の位置を示す。",
    "reading": "〜のちかくに",
    "romanization": "~ no chikaku ni",
    "level": "A1",
@@ -73,7 +74,8 @@
     "core_priority": 139,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 2
+   "study_priority": 2,
+   "description_en": "Close to."
   },
   {
    "id": "ja:x:100003",
@@ -83,7 +85,7 @@
     "〜の上方に",
     "〜より上に"
    ],
-   "description": "Higher than.",
+   "description": "あるものより、高い位置にあることを表す。「机の上に」のように、場所や位置を示す。",
    "reading": "〜のうえに",
    "romanization": "~ no ue ni",
    "level": "A2",
@@ -96,13 +98,14 @@
     "core_priority": 178,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 3
+   "study_priority": 3,
+   "description_en": "Higher than."
   },
   {
    "id": "ja:x:100004",
    "text": "〜の下に",
    "kind": "expression",
-   "description": "Lower than.",
+   "description": "ある物より、低い位置にあることを表す。「机の下に」「平均より下に」のように使う。",
    "reading": "〜のしたに",
    "romanization": "~ no shita ni",
    "level": "A2",
@@ -115,13 +118,14 @@
     "core_priority": 300,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 4
+   "study_priority": 4,
+   "description_en": "Lower than."
   },
   {
    "id": "ja:x:100043",
    "text": "すみません",
    "kind": "expression",
-   "description": "Polite words to get attention or pass by someone.",
+   "description": "人に声をかけたり、前を通ったりするときのていねいな言葉。",
    "reading": "すみません",
    "romanization": "sumimasen",
    "level": "A2",
@@ -133,7 +137,8 @@
     "from": "core",
     "core_priority": 853
    },
-   "study_priority": 43
+   "study_priority": 43,
+   "description_en": "Polite words to get attention or pass by someone."
   },
   {
    "id": "ja:x:100049",
@@ -143,7 +148,7 @@
     "〜の上に",
     "〜に"
    ],
-   "description": "Touching the top surface of something (\"on the table\").",
+   "description": "物の表面に接している位置を示す。「机の上にある」。日付や曜日（「月曜日に」）、乗り物（「バスで」）にも対応する。",
    "reading": "のうえに",
    "romanization": "~ no ue ni",
    "level": "A1",
@@ -156,17 +161,17 @@
     "core_priority": 921,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 49
+   "study_priority": 49,
+   "description_en": "Touching the top surface of something (\"on the table\")."
   },
   {
    "id": "ja:x:100050",
    "text": "〜の前に",
    "kind": "expression",
    "alternatives": [
-    "〜の前に",
     "以前に"
    ],
-   "description": "Earlier than.",
+   "description": "ある時より前。「食事の前に」。順番や位置が先にあることにも使う。",
    "reading": "〜のまえに",
    "romanization": "~ no mae ni",
    "level": "A1",
@@ -179,7 +184,8 @@
     "core_priority": 971,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 50
+   "study_priority": 50,
+   "description_en": "Earlier than."
   },
   {
    "id": "ja:x:100051",
@@ -189,7 +195,7 @@
     "〜の下に",
     "〜未満の"
    ],
-   "description": "Below something.",
+   "description": "何かの下側。「机の下に」。年齢や数が下回る意味（「十歳未満」）にも使う。",
    "reading": "〜のしたに",
    "romanization": "~ no shita ni",
    "level": "A1",
@@ -202,7 +208,8 @@
     "core_priority": 991,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 51
+   "study_priority": 51,
+   "description_en": "Below something."
   },
   {
    "id": "ja:x:100052",
@@ -212,7 +219,7 @@
     "〜以内に",
     "〜の中で"
    ],
-   "description": "Inside a space or time limit.",
+   "description": "ある範囲や期間の中。「一週間以内に」。距離にも使う：「五キロ以内」。",
    "reading": "〜いないに",
    "romanization": "~ inai ni",
    "level": "A1",
@@ -225,7 +232,8 @@
     "core_priority": 1016,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 52
+   "study_priority": 52,
+   "description_en": "Inside a space or time limit."
   },
   {
    "id": "ja:x:100053",
@@ -250,7 +258,7 @@
    "id": "ja:x:100054",
    "text": "〜じゅう",
    "kind": "expression",
-   "description": "In every part of; during the whole time.",
+   "description": "ある範囲や期間のすみずみまで。",
    "reading": "〜じゅう",
    "romanization": "~ juu",
    "level": "A2",
@@ -263,13 +271,14 @@
     "core_priority": 1180,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 54
+   "study_priority": 54,
+   "description_en": "In every part of; during the whole time."
   },
   {
    "id": "ja:x:100055",
    "text": "〜のほかに",
    "kind": "expression",
-   "description": "In addition to someone or something that has already been mentioned.",
+   "description": "すでに述べた人や物に加えて、さらに別のものがあることを表す。",
    "reading": "〜のほかに",
    "romanization": "~ no hoka ni",
    "level": "B2",
@@ -282,7 +291,8 @@
     "core_priority": 1639,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 55
+   "study_priority": 55,
+   "description_en": "In addition to someone or something that has already been mentioned."
   },
   {
    "id": "ja:x:100056",
@@ -311,7 +321,7 @@
     "〜の横に",
     "〜のそばに"
    ],
-   "description": "Next to.",
+   "description": "〜のとなり。「私のとなりに座る」。〜とくらべて、の意味にも使う。",
    "reading": "〜のそばに",
    "romanization": "~ no soba ni",
    "level": "A1",
@@ -324,13 +334,14 @@
     "core_priority": 1936,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 58
+   "study_priority": 58,
+   "description_en": "Next to."
   },
   {
    "id": "ja:x:100059",
    "text": "〜の下に",
    "kind": "expression",
-   "description": "Under.",
+   "description": "何かの下に。",
    "reading": "〜のしたに",
    "romanization": "~ no shita ni",
    "level": "A1",
@@ -343,13 +354,14 @@
     "core_priority": 1977,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 59
+   "study_priority": 59,
+   "description_en": "Under."
   },
   {
    "id": "ja:x:100113",
    "text": "私も〜ない",
    "kind": "expression",
-   "description": "Not me either (agreeing with a negative).",
+   "description": "否定の言葉に、自分も同じだと答える。",
    "reading": "わたしも〜ない",
    "romanization": "watashi mo ~ nai",
    "level": "B1",
@@ -361,7 +373,8 @@
     "from": "core",
     "core_priority": 2314
    },
-   "study_priority": 113
+   "study_priority": 113,
+   "description_en": "Not me either (agreeing with a negative)."
   },
   {
    "id": "ja:x:100118",
@@ -386,7 +399,7 @@
    "id": "ja:x:100119",
    "text": "〜の資格がある",
    "kind": "expression",
-   "description": "Having the right to something.",
+   "description": "それをする権利がある。",
    "reading": "〜のしかくがある",
    "romanization": "~ no shikaku ga aru",
    "level": "C2",
@@ -399,13 +412,14 @@
     "core_priority": 2719,
     "reason": "composite-headword (owner triage 28/11/2026)"
    },
-   "study_priority": 119
+   "study_priority": 119,
+   "description_en": "Having the right to something."
   },
   {
    "id": "ja:x:100139",
    "text": "名曲",
    "kind": "expression",
-   "description": "A very good song.",
+   "description": "とてもすばらしく、盛り上がる曲。",
    "reading": "めいきょく",
    "romanization": "meikyoku",
    "level": "B2",
@@ -417,13 +431,14 @@
     "from": "core",
     "core_priority": 3040
    },
-   "study_priority": 139
+   "study_priority": 139,
+   "description_en": "A very good song."
   },
   {
    "id": "ja:x:100154",
    "text": "また今度",
    "kind": "expression",
-   "description": "A promise to accept an invitation at a later time.",
+   "description": "今回は断り、あとの機会に受けるという約束。",
    "reading": "またこんど",
    "romanization": "mata kondo",
    "level": "B2",
@@ -435,13 +450,14 @@
     "from": "core",
     "core_priority": 3330
    },
-   "study_priority": 154
+   "study_priority": 154,
+   "description_en": "A promise to accept an invitation at a later time."
   },
   {
    "id": "ja:x:100157",
    "text": "大丈夫",
    "kind": "expression",
-   "description": "It is fine; no problem.",
+   "description": "問題ない、気にしないで、という意味。",
    "reading": "だいじょうぶ",
    "romanization": "daijoubu",
    "level": "B2",
@@ -453,13 +469,14 @@
     "from": "core",
     "core_priority": 3344
    },
-   "study_priority": 157
+   "study_priority": 157,
+   "description_en": "It is fine; no problem."
   },
   {
    "id": "ja:x:100158",
    "text": "元気？",
    "kind": "expression",
-   "description": "How are you?",
+   "description": "「やあ、元気？」（とてもくだけた言い方）。",
    "reading": "げんき？",
    "romanization": "genki?",
    "level": "B2",
@@ -471,13 +488,14 @@
     "from": "core",
     "core_priority": 3345
    },
-   "study_priority": 158
+   "study_priority": 158,
+   "description_en": "How are you?"
   },
   {
    "id": "ja:x:100160",
    "text": "軽く食べる",
    "kind": "expression",
-   "description": "To eat something quickly.",
+   "description": "さっと軽く食べる。",
    "reading": "かるくたべる",
    "romanization": "karuku taberu",
    "level": "B2",
@@ -489,13 +507,14 @@
     "from": "core",
     "core_priority": 3347
    },
-   "study_priority": 160
+   "study_priority": 160,
+   "description_en": "To eat something quickly."
   },
   {
    "id": "ja:x:100161",
    "text": "もうくたくた",
    "kind": "expression",
-   "description": "Very tired.",
+   "description": "くだけた言い方で、とてもつかれている。",
    "reading": "もうくたくた",
    "romanization": "mou kutakuta",
    "level": "B2",
@@ -507,7 +526,8 @@
     "from": "core",
     "core_priority": 3348
    },
-   "study_priority": 161
+   "study_priority": 161,
+   "description_en": "Very tired."
   },
   {
    "id": "ja:x:100162",
@@ -531,7 +551,7 @@
    "id": "ja:x:100163",
    "text": "また今度にする",
    "kind": "expression",
-   "description": "To say no for now, maybe later.",
+   "description": "今回はていねいに断り、また今度にしてもらう。",
    "reading": "またこんどにする",
    "romanization": "mata kondo ni suru",
    "level": "B2",
@@ -543,13 +563,14 @@
     "from": "core",
     "core_priority": 3353
    },
-   "study_priority": 163
+   "study_priority": 163,
+   "description_en": "To say no for now, maybe later."
   },
   {
    "id": "ja:x:100164",
    "text": "うわさ話をする",
    "kind": "expression",
-   "description": "To tell gossip.",
+   "description": "うわさ話や内緒の話を打ち明ける。",
    "reading": "うわさばなしをする",
    "romanization": "uwasabanashi o suru",
    "level": "B2",
@@ -561,13 +582,14 @@
     "from": "core",
     "core_priority": 3354
    },
-   "study_priority": 164
+   "study_priority": 164,
+   "description_en": "To tell gossip."
   },
   {
    "id": "ja:x:100165",
    "text": "ひそかに",
    "kind": "expression",
-   "description": "Secretly.",
+   "description": "ひそかに。ちょっとだけ（こっそり）。",
    "reading": "ひそかに",
    "romanization": "hisoka ni",
    "level": "B2",
@@ -579,7 +601,8 @@
     "from": "core",
     "core_priority": 3355
    },
-   "study_priority": 165
+   "study_priority": 165,
+   "description_en": "Secretly."
   },
   {
    "id": "ja:x:100166",
@@ -588,7 +611,7 @@
    "alternatives": [
     "既読無視する"
    ],
-   "description": "To stop answering someone suddenly.",
+   "description": "相手に急に返事をしなくなる。",
    "reading": "きゅうにれんらくをたつ",
    "romanization": "kyuu ni renraku o tatsu",
    "level": "B2",
@@ -600,13 +623,14 @@
     "from": "core",
     "core_priority": 3357
    },
-   "study_priority": 166
+   "study_priority": 166,
+   "description_en": "To stop answering someone suddenly."
   },
   {
    "id": "ja:x:100167",
    "text": "見せびらかす",
    "kind": "expression",
-   "description": "To show off.",
+   "description": "自慢して見せつける。",
    "reading": "みせびらかす",
    "romanization": "misebirakasu",
    "level": "B2",
@@ -618,13 +642,14 @@
     "from": "core",
     "core_priority": 3358
    },
-   "study_priority": 167
+   "study_priority": 167,
+   "description_en": "To show off."
   },
   {
    "id": "ja:x:100168",
    "text": "ムカついてる",
    "kind": "expression",
-   "description": "To hold a grudge.",
+   "description": "あることでむっとして、とげとげしい。",
    "reading": "ムカついてる",
    "romanization": "mukatsuiteru",
    "level": "B2",
@@ -636,13 +661,14 @@
     "from": "core",
     "core_priority": 3359
    },
-   "study_priority": 168
+   "study_priority": 168,
+   "description_en": "To hold a grudge."
   },
   {
    "id": "ja:x:100169",
    "text": "本物の",
    "kind": "expression",
-   "description": "Real; genuine.",
+   "description": "本物で、信頼できる。",
    "reading": "ほんものの",
    "romanization": "honmono no",
    "level": "B2",
@@ -654,13 +680,14 @@
     "from": "core",
     "core_priority": 3360
    },
-   "study_priority": 169
+   "study_priority": 169,
+   "description_en": "Real; genuine."
   },
   {
    "id": "ja:x:100170",
    "text": "最高に盛り上がってる",
    "kind": "expression",
-   "description": "Very exciting and fun.",
+   "description": "とても盛り上がって楽しい。",
    "reading": "さいこうにもりあがってる",
    "romanization": "saikou ni moriagatteru",
    "level": "B2",
@@ -672,13 +699,14 @@
     "from": "core",
     "core_priority": 3361
    },
-   "study_priority": 170
+   "study_priority": 170,
+   "description_en": "Very exciting and fun."
   },
   {
    "id": "ja:x:100171",
    "text": "怪しい",
    "kind": "expression",
-   "description": "Suspicious (slang).",
+   "description": "あやしい、うさんくさい（くだけた言い方）。",
    "reading": "あやしい",
    "romanization": "ayashii",
    "level": "B2",
@@ -690,13 +718,14 @@
     "from": "core",
     "core_priority": 3362
    },
-   "study_priority": 171
+   "study_priority": 171,
+   "description_en": "Suspicious (slang)."
   },
   {
    "id": "ja:x:100172",
    "text": "ガチで",
    "kind": "expression",
-   "description": "Seriously; for real.",
+   "description": "くだけた言い方で、うそじゃない、本当に。",
    "reading": "ガチで",
    "romanization": "gachi de",
    "level": "B2",
@@ -708,13 +737,14 @@
     "from": "core",
     "core_priority": 3363
    },
-   "study_priority": 172
+   "study_priority": 172,
+   "description_en": "Seriously; for real."
   },
   {
    "id": "ja:x:100173",
    "text": "仲間",
    "kind": "expression",
-   "description": "A close group of friends.",
+   "description": "家族のように親しい友だちのこと（くだけた言い方）。",
    "reading": "なかま",
    "romanization": "nakama",
    "level": "B2",
@@ -726,13 +756,14 @@
     "from": "core",
     "core_priority": 3364
    },
-   "study_priority": 173
+   "study_priority": 173,
+   "description_en": "A close group of friends."
   },
   {
    "id": "ja:x:100174",
    "text": "兄弟",
    "kind": "expression",
-   "description": "Brother; a friend (slang).",
+   "description": "男の友だちに親しみをこめて呼びかける言葉。",
    "reading": "きょうだい",
    "romanization": "kyoudai",
    "level": "B2",
@@ -744,13 +775,14 @@
     "from": "core",
     "core_priority": 3365
    },
-   "study_priority": 174
+   "study_priority": 174,
+   "description_en": "Brother; a friend (slang)."
   },
   {
    "id": "ja:x:100175",
    "text": "お腹がすいてイライラする",
    "kind": "expression",
-   "description": "Angry because you are hungry.",
+   "description": "おなかがすいて、いらいらしている。",
    "reading": "おなかがすいていらいらする",
    "romanization": "onaka ga suite iraira suru",
    "level": "B2",
@@ -762,13 +794,14 @@
     "from": "core",
     "core_priority": 3366
    },
-   "study_priority": 175
+   "study_priority": 175,
+   "description_en": "Angry because you are hungry."
   },
   {
    "id": "ja:x:100177",
    "text": "出発する",
    "kind": "expression",
-   "description": "To leave on a trip.",
+   "description": "旅や移動に出かける。",
    "reading": "しゅっぱつする",
    "romanization": "shuppatsu suru",
    "level": "B2",
@@ -780,13 +813,14 @@
     "from": "core",
     "core_priority": 3368
    },
-   "study_priority": 177
+   "study_priority": 177,
+   "description_en": "To leave on a trip."
   },
   {
    "id": "ja:x:100178",
    "text": "朝飯前",
    "kind": "expression",
-   "description": "Very easy.",
+   "description": "とてもかんたんなこと。",
    "reading": "あさめしまえ",
    "romanization": "asameshimae",
    "level": "B2",
@@ -798,13 +832,14 @@
     "from": "core",
     "core_priority": 3369
    },
-   "study_priority": 178
+   "study_priority": 178,
+   "description_en": "Very easy."
   },
   {
    "id": "ja:x:100179",
    "text": "頑張って",
    "kind": "expression",
-   "description": "Do your best.",
+   "description": "本番の前に幸運を祈るときの、くだけた言い方。",
    "reading": "がんばって",
    "romanization": "ganbatte",
    "level": "B2",
@@ -816,13 +851,14 @@
     "from": "core",
     "core_priority": 3370
    },
-   "study_priority": 179
+   "study_priority": 179,
+   "description_en": "Do your best."
   },
   {
    "id": "ja:x:100180",
    "text": "体調がよくない",
    "kind": "expression",
-   "description": "Feeling a little sick.",
+   "description": "体調が少しよくない。",
    "reading": "たいちょうがよくない",
    "romanization": "taichou ga yokunai",
    "level": "B2",
@@ -834,7 +870,8 @@
     "from": "core",
     "core_priority": 3371
    },
-   "study_priority": 180
+   "study_priority": 180,
+   "description_en": "Feeling a little sick."
   },
   {
    "id": "ja:x:100181",
@@ -879,7 +916,7 @@
    "alternatives": [
     "店のおごり"
    ],
-   "description": "Free, paid by the restaurant or bar.",
+   "description": "店のサービスで、お金はいらない。",
    "reading": "サービスです",
    "romanization": "saabisu desu",
    "level": "B2",
@@ -891,13 +928,14 @@
     "from": "core",
     "core_priority": 3374
    },
-   "study_priority": 183
+   "study_priority": 183,
+   "description_en": "Free, paid by the restaurant or bar."
   },
   {
    "id": "ja:x:100184",
    "text": "コーヒーでも飲む",
    "kind": "expression",
-   "description": "To meet for a coffee.",
+   "description": "人と会ってコーヒーを飲む。",
    "reading": "コーヒーでものむ",
    "romanization": "koohii demo nomu",
    "level": "B2",
@@ -909,7 +947,8 @@
     "from": "core",
     "core_priority": 3375
    },
-   "study_priority": 184
+   "study_priority": 184,
+   "description_en": "To meet for a coffee."
   },
   {
    "id": "ja:x:100185",
@@ -933,7 +972,7 @@
    "id": "ja:x:100189",
    "text": "古代ローマ",
    "kind": "expression",
-   "description": "The civilization of Rome in ancient times.",
+   "description": "大昔にローマで栄えた文明。",
    "reading": "こだいローマ",
    "romanization": "kodairooma",
    "level": "B2",
@@ -947,13 +986,14 @@
    },
    "study_priority": 189,
    "core_status": "retired",
-   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)",
+   "description_en": "The civilization of Rome in ancient times."
   },
   {
    "id": "ja:x:100190",
    "text": "古代ギリシャ",
    "kind": "expression",
-   "description": "The civilization of Greece in ancient times.",
+   "description": "大昔にギリシャで栄えた文明。",
    "reading": "こだいギリシャ",
    "romanization": "kodaigirisha",
    "level": "B2",
@@ -965,13 +1005,14 @@
     "from": "core",
     "core_priority": 3387
    },
-   "study_priority": 190
+   "study_priority": 190,
+   "description_en": "The civilization of Greece in ancient times."
   },
   {
    "id": "ja:x:100191",
    "text": "古代中国",
    "kind": "expression",
-   "description": "China in ancient times.",
+   "description": "大昔の中国。",
    "reading": "こだいちゅうごく",
    "romanization": "kodaichuugoku",
    "level": "B2",
@@ -983,13 +1024,14 @@
     "from": "core",
     "core_priority": 3388
    },
-   "study_priority": 191
+   "study_priority": 191,
+   "description_en": "China in ancient times."
   },
   {
    "id": "ja:x:100192",
    "text": "古代日本",
    "kind": "expression",
-   "description": "Japan in ancient times.",
+   "description": "大昔の日本。",
    "reading": "こだいにほん",
    "romanization": "kodainihon",
    "level": "B2",
@@ -1001,13 +1043,14 @@
     "from": "core",
     "core_priority": 3389
    },
-   "study_priority": 192
+   "study_priority": 192,
+   "description_en": "Japan in ancient times."
   },
   {
    "id": "ja:x:100193",
    "text": "アマゾン川",
    "kind": "expression",
-   "description": "The great river of South America.",
+   "description": "南アメリカを流れる大きな川。",
    "reading": "アマゾンがわ",
    "romanization": "amazongawa",
    "level": "B2",
@@ -1019,13 +1062,14 @@
     "from": "core",
     "core_priority": 3397
    },
-   "study_priority": 193
+   "study_priority": 193,
+   "description_en": "The great river of South America."
   },
   {
    "id": "ja:x:100194",
    "text": "富士山",
    "kind": "expression",
-   "description": "The highest mountain in Japan.",
+   "description": "日本でいちばん高い山。",
    "reading": "ふじさん",
    "romanization": "fujisan",
    "level": "B2",
@@ -1037,13 +1081,14 @@
     "from": "core",
     "core_priority": 3398
    },
-   "study_priority": 194
+   "study_priority": 194,
+   "description_en": "The highest mountain in Japan."
   },
   {
    "id": "ja:x:100195",
    "text": "コルコバードのキリスト像",
    "kind": "expression",
-   "description": "The large statue of Christ over Rio de Janeiro.",
+   "description": "リオデジャネイロを見おろす、大きなキリスト像。",
    "reading": "コルコバードのキリストぞう",
    "romanization": "korukobaadonokirisutozou",
    "level": "B2",
@@ -1057,13 +1102,14 @@
    },
    "study_priority": 195,
    "core_status": "retired",
-   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)",
+   "description_en": "The large statue of Christ over Rio de Janeiro."
   },
   {
    "id": "ja:x:100196",
    "text": "万里の長城",
    "kind": "expression",
-   "description": "The ancient wall across northern China.",
+   "description": "中国の北部に続く、古い長大な城壁。",
    "reading": "ばんりのちょうじょう",
    "romanization": "banrinochoujou",
    "level": "B2",
@@ -1075,13 +1121,14 @@
     "from": "core",
     "core_priority": 3400
    },
-   "study_priority": 196
+   "study_priority": 196,
+   "description_en": "The ancient wall across northern China."
   },
   {
    "id": "ja:x:100197",
    "text": "エッフェル塔",
    "kind": "expression",
-   "description": "The iron tower in Paris.",
+   "description": "パリにある、鉄でできた塔。",
    "reading": "エッフェルとう",
    "romanization": "efferutou",
    "level": "B2",
@@ -1095,13 +1142,14 @@
    },
    "study_priority": 197,
    "core_status": "retired",
-   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)"
+   "retired_reason": "nome de lugar ou gentílico fora do dicionário (decisão do dono, 20/12/2026, #610)",
+   "description_en": "The iron tower in Paris."
   },
   {
    "id": "ja:x:100198",
    "text": "ギザのピラミッド",
    "kind": "expression",
-   "description": "The ancient pyramids near Cairo.",
+   "description": "カイロの近くにある、古代のピラミッド。",
    "reading": "ギザのピラミッド",
    "romanization": "gizanopiramiddo",
    "level": "B2",
@@ -1113,13 +1161,14 @@
     "from": "core",
     "core_priority": 3403
    },
-   "study_priority": 198
+   "study_priority": 198,
+   "description_en": "The ancient pyramids near Cairo."
   },
   {
    "id": "ja:x:100199",
    "text": "タージ・マハル",
    "kind": "expression",
-   "description": "The white marble monument in Agra, India.",
+   "description": "インドのアグラにある、白い大理石の建物。",
    "reading": "タージ・マハル",
    "romanization": "taaji maharu",
    "level": "B2",
@@ -1131,13 +1180,14 @@
     "from": "core",
     "core_priority": 3405
    },
-   "study_priority": 199
+   "study_priority": 199,
+   "description_en": "The white marble monument in Agra, India."
   },
   {
    "id": "ja:x:100200",
    "text": "マチュ・ピチュ",
    "kind": "expression",
-   "description": "The Inca city in the mountains of Peru.",
+   "description": "ペルーの山の上にある、インカの古い都市。",
    "reading": "マチュ・ピチュ",
    "romanization": "machu pichu",
    "level": "B2",
@@ -1149,7 +1199,8 @@
     "from": "core",
     "core_priority": 3406
    },
-   "study_priority": 200
+   "study_priority": 200,
+   "description_en": "The Inca city in the mountains of Peru."
   }
  ]
 }
