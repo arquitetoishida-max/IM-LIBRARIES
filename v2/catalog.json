@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "format": "ishida-monolingual-only",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "discovery_rule": "available == true and kind == ishida-monolingual and schema_version == 2",
   "packages": [
     {
@@ -78,8 +78,8 @@
       "role": "core",
       "kind": "ishida-monolingual",
       "schema_version": 2,
-      "available": false,
-      "entry_count": 3035,
+      "available": true,
+      "entry_count": 4425,
       "has_ui": true,
       "flag": "🇪🇸",
       "locale": "es-ES",
@@ -88,9 +88,9 @@
       "name_pt": "Espanhol",
       "name_ja": "スペイン語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/es-core-v2.json",
-      "sha256": "98d65a87df6f7d9e8185e5f9f62e471d54734752f4e6dd8d70aae8ebff8971f3",
-      "version": "1.2.1",
-      "size_bytes": 1744240,
+      "sha256": "3b3e1f3c90f024a391e3a0b27efe8478ce446277b567df6853bfc55cf02e0792",
+      "version": "2.0.0",
+      "size_bytes": 3330015,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -101,8 +101,8 @@
       "role": "core",
       "kind": "ishida-monolingual",
       "schema_version": 2,
-      "available": false,
-      "entry_count": 3042,
+      "available": true,
+      "entry_count": 4432,
       "has_ui": true,
       "flag": "🇫🇷",
       "locale": "fr-FR",
@@ -111,9 +111,9 @@
       "name_pt": "Francês",
       "name_ja": "フランス語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/fr-core-v2.json",
-      "sha256": "6a90f65e0576c2cbba26fb5dec3f2090f8a019409796bf99c616c6900b8e98d5",
-      "version": "1.2.1",
-      "size_bytes": 1725412,
+      "sha256": "94e106a7a3316261e8ffbcc49f61b851637daeb16210f0ae47bbae8e713d34e1",
+      "version": "2.0.0",
+      "size_bytes": 3301222,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
@@ -124,8 +124,8 @@
       "role": "core",
       "kind": "ishida-monolingual",
       "schema_version": 2,
-      "available": false,
-      "entry_count": 3021,
+      "available": true,
+      "entry_count": 4415,
       "has_ui": true,
       "flag": "🇮🇹",
       "locale": "it-IT",
@@ -134,9 +134,9 @@
       "name_pt": "Italiano",
       "name_ja": "イタリア語",
       "url": "https://raw.githubusercontent.com/arquitetoishida-max/IM-LIBRARIES/main/v2/it-core-v2.json",
-      "sha256": "2ed3c054dda39a184280349c05ba425303d5bd6bda6e87f16dc008f1611d239c",
-      "version": "1.2.1",
-      "size_bytes": 1718918,
+      "sha256": "10aa0054de8da439d54f97ebce1d18a04bd104dab234f7def26918c931e6e577",
+      "version": "2.0.0",
+      "size_bytes": 3296105,
       "retired_reason": "fora da publicação até passar pela NOVREV (decisão do dono, 19/11/2026); arquivo preservado"
     },
     {
